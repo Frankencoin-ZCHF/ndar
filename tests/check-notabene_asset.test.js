@@ -1,10 +1,9 @@
 describe("notabene_asset field", () => {
-  let coins;
-
   ("use strict");
   const fs = require("fs");
-  let rawdata = fs.readFileSync("coins_build.json");
-  coins = JSON.parse(rawdata);
+  const coins = JSON.parse(fs.readFileSync("coins_build.json"));
+  const networks = JSON.parse(fs.readFileSync("networks_build.json"));
+  const networkSufixes = networks.map((n) => n.notabene_asset_sufix);
 
   describe.each(
     coins.map((c) => {
@@ -32,35 +31,21 @@ describe("notabene_asset field", () => {
       }
     });
 
-    const networkPrefix = [
-      "TEST",
-      "ARB",
-      "POLY",
-      "OPT",
-      "RON",
-      "ETH",
-      "BSC",
-      "ZIL",
-      "MVRX",
-      "AVAX",
-      "TRON",
-      "SOL",
-      "POLYZK",
-      "ZKSYNC",
-      "STELLAR",
-      "FUSE",
-      "FLOW",
-      "FANT",
-      "ROPSTEN",
-      "RINKEBY",
-      "GOERLI",
-    ];
-
-    test("check if - is prefix for supported networks", () => {
+    test("check if sufix is on supported networks suffix", () => {
       if (notabene_asset.split("-")[1]) {
         expect(
-          networkPrefix.includes(notabene_asset.split("-")[1])
+          networkSufixes.includes(notabene_asset.split("-")[1])
         ).toBeTruthy();
+      }
+    });
+
+    test("check if sufix matches notabene_network", () => {
+      const netSufix = notabene_asset.split("-")[1];
+      if (netSufix && netSufix != "TEST") {
+        const network = networks.filter(
+          (n) => n.notabene_asset_sufix === netSufix
+        );
+        expect(asset.notabene_network).toEqual(network[0].notabene_network);
       }
     });
   });

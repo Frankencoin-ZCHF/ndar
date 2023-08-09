@@ -1,0 +1,5 @@
+{
+  "notabene_network": "arbitrum-one",
+  "notabene_asset_sufix": "ARB",
+  "caip2": "eip155:42161"
+}

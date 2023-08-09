@@ -1,0 +1,6 @@
+{
+  "notabene_network": "ethereum",
+  "notabene_asset_sufix": "ETH",
+  "chainalysis_network": "Ethereum",
+  "caip2": "eip155:1"
+}

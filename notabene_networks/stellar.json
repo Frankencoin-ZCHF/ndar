@@ -1,0 +1,6 @@
+{
+  "notabene_network": "stellar",
+  "notabene_asset_sufix": "STELLAR",
+  "chainalysis_network": "Stellar",
+  "caip2": "stellar:pubnet"
+}

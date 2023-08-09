@@ -1,0 +1,6 @@
+{
+  "notabene_network": "optimism",
+  "notabene_asset_sufix": "OPT",
+  "chainalysis_network": "Optimism",
+  "caip2": "eip155:10"
+}

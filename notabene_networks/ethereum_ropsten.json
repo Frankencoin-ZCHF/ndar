@@ -1,0 +1,5 @@
+{
+  "notabene_network": "ethereum_ropsten",
+  "notabene_asset_sufix": "ROPSTEN",
+  "caip2": "eip155:3"
+}

@@ -1,0 +1,5 @@
+{
+  "notabene_network": "bitcoin_testnet",
+  "notabene_asset_sufix": "TEST",
+  "caip2": "bip122:000000000933ea01ad0ee984209779ba"
+}

@@ -1,0 +1,5 @@
+{
+  "notabene_network": "ethereum_rinkeby",
+  "notabene_asset_sufix": "RINKEBY",
+  "caip2": "eip155:4"
+}

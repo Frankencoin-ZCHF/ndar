@@ -4,9 +4,9 @@
   "description": "Notabene Digital Asset Registry",
   "main": "index.js",
   "scripts": {
-    "split": "npm run gets3 && node split.js",
+    "split": "npm run gets3 && node scripts/split.js",
     "gets3": "curl --silent -o coins.json https://notabene-coins.s3.eu-central-1.amazonaws.com/coins.json",
-    "build": "node build.js",
+    "build": "node scripts/build.js && node scripts/build_networks.js",
     "test": "npm run build && jest"
   },
   "repository": {

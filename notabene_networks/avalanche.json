@@ -1,0 +1,5 @@
+{
+  "notabene_network": "avalanche",
+  "notabene_asset_sufix": "AVAX",
+  "caip2": "eip155:43114"
+}

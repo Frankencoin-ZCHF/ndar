@@ -1,0 +1,6 @@
+{
+  "notabene_network": "tron",
+  "notabene_asset_sufix": "TRON",
+  "chainalysis_network": "Tron",
+  "caip2": "tron:mainnet"
+}
