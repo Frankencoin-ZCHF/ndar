@@ -11,7 +11,7 @@ cache:
 test:
   script:
     - npm install
-    - npm tets
+    - npm test
 
 deploy:
   stage: deploy
