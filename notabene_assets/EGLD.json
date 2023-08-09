@@ -1,6 +1,6 @@
 {
   "asset_type": "multiversx:mainnet/slip44:508",
-  "notabene_asset": "EGDL",
+  "notabene_asset": "EGLD",
   "notabene_description": "MultiversX",
   "decimals": "18",
   "coingecko_id": "elrond-erd-2",
