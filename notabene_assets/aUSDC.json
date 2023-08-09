@@ -1,6 +1,6 @@
 {
   "asset_type": "eip155:1/erc20:0xbcca60bb61934080951369a648fb03df4f96263c",
-  "notabene_asset": "aUSDC",
+  "notabene_asset": "AUSDC",
   "notabene_description": "Aave USDC",
   "decimals": "6",
   "coingecko_id": "aave-usdc",
