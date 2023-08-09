@@ -1,0 +1,10 @@
+{
+  "asset_type": "horizen:mainnet/slip44:121",
+  "notabene_asset": "ZEN",
+  "notabene_description": "Horizen",
+  "decimals": "8",
+  "coingecko_id": "zencash",
+  "notabene_network": "horizen",
+  "elliptic_asset": "ZEN",
+  "elliptic_blockchain": "horizen"
+}

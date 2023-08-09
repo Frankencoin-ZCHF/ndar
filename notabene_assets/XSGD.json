@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x70e8de73ce538da2beed35d14187f6959a8eca96",
+  "notabene_asset": "XSGD",
+  "notabene_description": "XSGD",
+  "decimals": "6",
+  "coingecko_id": "xsgd",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "XSGD",
+  "chainalysis_asset": "XSGD",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "155214",
+  "crystal_currency": "eth"
+}

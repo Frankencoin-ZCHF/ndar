@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x111111111117dc0aa78b770fa6a738034120c302",
+  "notabene_asset": "1INCH",
+  "notabene_description": "1inch",
+  "decimals": "18",
+  "coingecko_id": "1inch",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "1INCH",
+  "chainalysis_asset": "1INCH",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "230697",
+  "crystal_currency": "eth"
+}

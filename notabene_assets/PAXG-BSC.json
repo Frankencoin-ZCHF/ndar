@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:56/bep20:0x7950865a9140cb519342433146ed5b40c6f210f7",
+  "notabene_asset": "PAXG-BSC",
+  "notabene_description": "Paxos Gold (BSC)",
+  "decimals": "18",
+  "coingecko_id": "pax-gold",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "PAXG",
+  "elliptic_blockchain": "binance_smart_chain",
+  "chainalysis_asset": "PAXG",
+  "chainalysis_network": "Binance_Smart_Chain"
+}

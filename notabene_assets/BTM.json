@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0xcB97e65F07DA24D46BcDD078EBebd7C6E6E3d750",
+  "notabene_asset": "BTM",
+  "notabene_description": "Bytom",
+  "decimals": "8",
+  "coingecko_id": "bytom",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "BTM",
+  "chainalysis_asset": "BTM",
+  "chainalysis_network": "Ethereum"
+}

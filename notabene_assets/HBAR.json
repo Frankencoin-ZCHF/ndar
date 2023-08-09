@@ -1,0 +1,8 @@
+{
+  "asset_type": "hedera:mainnet/slip44:3030",
+  "notabene_asset": "HBAR",
+  "notabene_description": "Hedera",
+  "decimals": "8",
+  "coingecko_id": "hedera-hashgraph",
+  "notabene_network": "hedera"
+}

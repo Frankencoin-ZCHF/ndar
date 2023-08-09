@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:42161/erc20:0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+  "notabene_asset": "WBTC-ARB",
+  "notabene_description": "Wrapped Bitcoin (Arbitrum One)",
+  "decimals": "8",
+  "coingecko_id": "wrapped-bitcoin",
+  "notabene_network": "arbitrum-one"
+}

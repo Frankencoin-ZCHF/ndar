@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x430EF9263E76DAE63c84292C3409D61c598E9682",
+  "notabene_asset": "PYR",
+  "notabene_description": "Vulcan Forged",
+  "decimals": "18",
+  "coingecko_id": "vulcan-forged",
+  "notabene_network": "ethereum",
+  "crystal_id": "335954",
+  "crystal_currency": "eth"
+}

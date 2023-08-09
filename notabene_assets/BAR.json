@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:88888/erc20:0xECc000EBd318bee2a052EB174A71fAF2C3c9e898",
+  "notabene_asset": "BAR",
+  "notabene_description": "FC Barcelona Fan Token",
+  "decimals": "0",
+  "coingecko_id": "fc-barcelona-fan-token",
+  "notabene_network": "chiliz"
+}

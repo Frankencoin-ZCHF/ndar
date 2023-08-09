@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:56/bep20:0x55d398326f99059ff775485246999027b3197955",
+  "notabene_asset": "USDT-BSC",
+  "notabene_description": "USDT (Binance Smart Chain)",
+  "decimals": "18",
+  "coingecko_id": "tether",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "USDT",
+  "elliptic_blockchain": "binance_smart_chain",
+  "chainalysis_asset": "USDT",
+  "chainalysis_network": "Binance_Smart_Chain"
+}

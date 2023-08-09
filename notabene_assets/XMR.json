@@ -1,0 +1,9 @@
+{
+  "notabene_asset": "XMR",
+  "notabene_description": "Monero",
+  "decimals": "12",
+  "coingecko_id": "monero",
+  "notabene_network": "monero",
+  "crystal_id": "32614",
+  "crystal_currency": "xlm"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x0e5c8c387c5eba2ecbc137ad012aed5fe729e251",
+  "notabene_asset": "RPG",
+  "notabene_description": "Rangers Protocol",
+  "decimals": "18",
+  "coingecko_id": "rangers-protocol-gas",
+  "notabene_network": "ethereum"
+}

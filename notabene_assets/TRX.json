@@ -1,0 +1,12 @@
+{
+  "asset_type": "tron:mainnet/slip44:195",
+  "notabene_asset": "TRX",
+  "notabene_description": "Tron",
+  "decimals": "6",
+  "coingecko_id": "tron",
+  "notabene_network": "tron",
+  "chainalysis_asset": "TRX",
+  "chainalysis_network": "Tron",
+  "crystal_id": "1584",
+  "crystal_currency": "trx"
+}

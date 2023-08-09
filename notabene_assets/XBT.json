@@ -1,0 +1,12 @@
+{
+  "asset_type": "bip122:000000000019d6689c085ae165831e93/slip44:0",
+  "notabene_asset": "XBT",
+  "notabene_description": "Bitcoin",
+  "decimals": "8",
+  "coingecko_id": "bitcoin",
+  "notabene_network": "bitcoin",
+  "trmlabs_asset": "btc",
+  "trmlabs_chain": "bitcoin",
+  "chainalysis_asset": "BTC",
+  "chainalysis_network": "Bitcoin"
+}

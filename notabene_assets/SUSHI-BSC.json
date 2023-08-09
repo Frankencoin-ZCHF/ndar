@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x947950bcc74888a40ffa2593c5798f11fc9124c4",
+  "notabene_asset": "SUSHI-BSC",
+  "notabene_description": "Sushi (Binance Smart Chain)",
+  "decimals": "18",
+  "coingecko_id": "sushi",
+  "notabene_network": "binance_smart_chain"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:250/erc20:0x5cc61a78f164885776aa610fb0fe1257df78e59b",
+  "notabene_asset": "SPIRIT",
+  "notabene_description": "SpiritSwap",
+  "decimals": "18",
+  "coingecko_id": "spiritswap",
+  "notabene_network": "fantom"
+}

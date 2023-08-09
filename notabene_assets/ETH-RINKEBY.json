@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:4/slip44:1",
+  "notabene_asset": "ETH-RINKEBY",
+  "notabene_description": "Ethereum (Rinkeby)",
+  "decimals": "18",
+  "coingecko_id": "ethereum",
+  "notabene_network": "ethereum_rinkeby"
+}

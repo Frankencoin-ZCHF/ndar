@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:10/erc20:0x68f180fcce6836688e9084f035309e29bf0a2095",
+  "notabene_asset": "WBTC-OPT",
+  "notabene_description": "Wrapped Bitcoin (Optimism)",
+  "decimals": "8",
+  "coingecko_id": "wrapped-bitcoin",
+  "notabene_network": "optimism"
+}

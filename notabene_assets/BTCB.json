@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+  "notabene_asset": "BTCB",
+  "notabene_description": "Binance Bitcoin",
+  "decimals": "18",
+  "coingecko_id": "binance-bitcoin",
+  "notabene_network": "binance_smart_chain"
+}

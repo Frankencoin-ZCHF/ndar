@@ -1,0 +1,11 @@
+{
+  "notabene_asset": "XSGD-ZIL",
+  "notabene_description": "XSGD (Zilliqa)",
+  "decimals": "6",
+  "coingecko_id": "xsgd",
+  "notabene_network": "zilliqa",
+  "elliptic_asset": "XSGD",
+  "elliptic_blockchain": "zilliqa",
+  "crystal_id": "155214",
+  "crystal_currency": "eth"
+}

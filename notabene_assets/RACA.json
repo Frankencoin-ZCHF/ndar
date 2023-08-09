@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x12bb890508c125661e03b09ec06e404bc9289040",
+  "notabene_asset": "RACA",
+  "notabene_description": "Radio Caca",
+  "decimals": "18",
+  "coingecko_id": "radio-caca",
+  "notabene_network": "binance_smart_chain"
+}

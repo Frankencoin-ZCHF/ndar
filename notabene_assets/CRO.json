@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:25/slip44:394",
+  "notabene_asset": "CRO",
+  "notabene_description": "Cronos ",
+  "decimals": "8",
+  "coingecko_id": "crypto-com-chain",
+  "notabene_network": "cryptocom",
+  "elliptic_asset": "CRO",
+  "elliptic_blockchain": "cryptocom",
+  "chainalysis_asset": "CRO",
+  "chainalysis_network": "Cronos",
+  "crystal_id": "160343",
+  "crystal_currency": "eth"
+}

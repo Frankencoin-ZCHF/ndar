@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:43114/erc20:0x9702230a8ea53601f5cd2dc00fdbc13d4df4a8c7",
+  "notabene_asset": "USDT-AVAX",
+  "notabene_description": "USDT (Avalanche)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "avalanche"
+}

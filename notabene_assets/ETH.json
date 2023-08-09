@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/slip44:60",
+  "notabene_asset": "ETH",
+  "notabene_description": "Ethereum",
+  "decimals": "18",
+  "coingecko_id": "ethereum",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ETH",
+  "elliptic_blockchain": "ethereum",
+  "trmlabs_asset": "eth",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "ETH",
+  "chainalysis_network": "Ethereum",
+  "coinfirm_asset_type": "ETH",
+  "crystal_id": "0",
+  "crystal_currency": "eth"
+}

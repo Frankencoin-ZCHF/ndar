@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/EPeUFDgHRxs9xxEPVaL6kfGQvCon7jmAWKVUHuux1Tpz",
+  "notabene_asset": "BAT-SOL",
+  "notabene_description": "Basic Attention Token (Solana)",
+  "decimals": "8",
+  "coingecko_id": "basic-attention-token",
+  "notabene_network": "solana"
+}

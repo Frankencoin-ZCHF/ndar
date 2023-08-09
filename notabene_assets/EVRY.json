@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xd7dcd9b99787c619b4d57979521258d1a7267ad7",
+  "notabene_asset": "EVRY",
+  "notabene_description": "Evrynet",
+  "decimals": "18",
+  "coingecko_id": "evrynet",
+  "notabene_network": "ethereum"
+}

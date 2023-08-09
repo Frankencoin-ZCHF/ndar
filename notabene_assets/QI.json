@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:43114/erc20:0x8729438eb15e2c8b576fcc6aecda6a148776c0f5",
+  "notabene_asset": "QI",
+  "notabene_description": "BENQI",
+  "decimals": "18",
+  "coingecko_id": "benqi",
+  "notabene_network": "avalanche"
+}

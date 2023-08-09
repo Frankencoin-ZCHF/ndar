@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xf629cbd94d3791c9250152bd8dfbdf380e2a3b9c",
+  "notabene_asset": "ENJ",
+  "notabene_description": "Enjin Coin ",
+  "decimals": "18",
+  "coingecko_id": "enjincoin",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "ENJ",
+  "chainalysis_asset": "ENJ",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "95340",
+  "crystal_currency": "eth"
+}

@@ -1,0 +1,12 @@
+{
+  "asset_type": "eosio:aca376f206b8fc25a6ed44dbdc66547c/slip44:194",
+  "notabene_asset": "EOS",
+  "notabene_description": "EOS",
+  "decimals": "4",
+  "coingecko_id": "eos",
+  "notabene_network": "eos",
+  "chainalysis_asset": "EOS",
+  "chainalysis_network": "EOS",
+  "crystal_id": "0",
+  "crystal_currency": "eos"
+}

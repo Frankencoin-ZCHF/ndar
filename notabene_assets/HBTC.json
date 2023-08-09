@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x0316eb71485b0ab14103307bf65a021042c6d380",
+  "notabene_asset": "HBTC",
+  "notabene_description": "Huobi BTC",
+  "decimals": "18",
+  "coingecko_id": "huobi-btc",
+  "notabene_network": "ethereum"
+}

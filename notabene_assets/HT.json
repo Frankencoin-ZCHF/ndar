@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x6f259637dcd74c767781e37bc6133cd6a68aa161",
+  "notabene_asset": "HT",
+  "notabene_description": "Huobi",
+  "decimals": "18",
+  "coingecko_id": "huobi-token",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "HT",
+  "chainalysis_asset": "HT",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "95022",
+  "crystal_currency": "eth"
+}

@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xf1290473e210b2108a85237fbcd7b6eb42cc654f",
+  "notabene_asset": "HEDG",
+  "notabene_description": "HedgeTrade",
+  "decimals": "18",
+  "coingecko_id": "hedgetrade",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "HEDG",
+  "chainalysis_asset": "HEDG",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "173836",
+  "crystal_currency": "eth"
+}

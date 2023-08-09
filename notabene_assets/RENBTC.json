@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+  "notabene_asset": "RENBTC",
+  "notabene_description": "renBTC",
+  "decimals": "8",
+  "coingecko_id": "renbtc",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "RENBTC",
+  "elliptic_blockchain": "ethereum",
+  "chainalysis_asset": "RENBTC",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "63555",
+  "crystal_currency": "eth"
+}

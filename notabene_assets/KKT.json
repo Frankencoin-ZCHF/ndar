@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:56/bep20:0xe64017bDAcbe7dfc84886C3704a26d566e7550de",
+  "notabene_asset": "KKT",
+  "notabene_description": "Kingdom Karnage",
+  "decimals": "18",
+  "coingecko_id": "kingdom-karnage",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "KKT",
+  "chainalysis_network": "Binance_Smart_Chain"
+}

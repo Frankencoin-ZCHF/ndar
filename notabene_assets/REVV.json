@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0x557b933a7c2c45672b610f8954a3deb39a51a8ca",
+  "notabene_asset": "REVV",
+  "notabene_description": "REVV",
+  "decimals": "18",
+  "coingecko_id": "revv",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "Ethereum",
+  "elliptic_token": "REVV",
+  "chainalysis_asset": "REVV",
+  "chainalysis_network": "Ethereum",
+  "coinfirm_asset_type": "REVV"
+}

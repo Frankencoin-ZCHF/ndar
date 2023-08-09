@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xba5bde662c17e2adff1075610382b9b691296350",
+  "notabene_asset": "RARE",
+  "notabene_description": "SuperRare",
+  "decimals": "18",
+  "coingecko_id": "superrare",
+  "notabene_network": "ethereum"
+}

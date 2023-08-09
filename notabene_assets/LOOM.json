@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xa4e8c3ec456107ea67d3075bf9e3df3a75823db0",
+  "notabene_asset": "LOOM",
+  "notabene_description": "Loom Network",
+  "decimals": "18",
+  "coingecko_id": "loom-network-new",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "LOOM",
+  "chainalysis_asset": "LOOM",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "238685",
+  "crystal_currency": "eth"
+}

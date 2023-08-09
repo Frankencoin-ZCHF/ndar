@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xfa5047c9c78b8877af97bdcb85db743fd7313d4a",
+  "notabene_asset": "ROOK",
+  "notabene_description": "Rook",
+  "decimals": "18",
+  "coingecko_id": "rook",
+  "notabene_network": "ethereum"
+}

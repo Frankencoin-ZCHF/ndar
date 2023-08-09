@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0x178c820f862B14f316509ec36b13123DA19A6054",
+  "notabene_asset": "EWTB",
+  "notabene_description": "Energy Web",
+  "decimals": "18",
+  "coingecko_id": "energy-web-token",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "EWT",
+  "chainalysis_asset": "EWTB",
+  "chainalysis_network": "Ethereum"
+}

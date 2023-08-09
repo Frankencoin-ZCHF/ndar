@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:250/erc20:0x04068da6c83afcfa0e13ba15a6696662335d5b75",
+  "notabene_asset": "USDC-FANT",
+  "notabene_description": "USDC (Fantom)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "fantom"
+}

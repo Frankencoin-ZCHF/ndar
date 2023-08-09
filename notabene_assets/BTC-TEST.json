@@ -1,0 +1,8 @@
+{
+  "asset_type": "bip122:000000000933ea01ad0ee984209779ba/slip44:1",
+  "notabene_asset": "BTC-TEST",
+  "notabene_description": "Bitcoin (Test)",
+  "decimals": "8",
+  "coingecko_id": "bitcoin",
+  "notabene_network": "bitcoin_testnet"
+}

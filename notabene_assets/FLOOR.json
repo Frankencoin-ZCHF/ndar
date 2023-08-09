@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xf59257e961883636290411c11ec5ae622d19455e",
+  "notabene_asset": "FLOOR",
+  "notabene_description": "FloorDAO",
+  "decimals": "9",
+  "coingecko_id": "floordao",
+  "notabene_network": "ethereum"
+}

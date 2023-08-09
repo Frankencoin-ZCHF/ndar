@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:10001/slip44:60",
+  "notabene_asset": "ETHW",
+  "notabene_description": "EthereumPoW",
+  "decimals": "18",
+  "coingecko_id": "ethereumpow",
+  "notabene_network": "ethereum_pow"
+}

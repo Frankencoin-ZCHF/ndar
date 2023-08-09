@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:56/bep20:0x2794dad4077602ed25a88d03781528d1637898b4",
+  "notabene_asset": "VITE",
+  "notabene_description": "Vite",
+  "decimals": "18",
+  "coingecko_id": "vite",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "VITE",
+  "elliptic_blockchain": "binance_smart_chain",
+  "chainalysis_asset": "VITE",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "crystal_id": "246765",
+  "crystal_currency": "eth"
+}

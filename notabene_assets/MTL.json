@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xf433089366899d83a9f26a773d59ec7ecf30355e",
+  "notabene_asset": "MTL",
+  "notabene_description": "Metal",
+  "decimals": "8",
+  "coingecko_id": "metal",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "MTL",
+  "chainalysis_asset": "MTL",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "165477",
+  "crystal_currency": "eth"
+}

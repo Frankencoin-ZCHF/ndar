@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0xad3e3fc59dff318beceaab7d00eb4f68b1ecf195",
+  "notabene_asset": "CUSD",
+  "notabene_description": "Celo Dollar",
+  "decimals": "18",
+  "coingecko_id": "celo-dollar",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "CUSD",
+  "elliptic_blockchain": "ethereum",
+  "chainalysis_asset": "CUSD",
+  "chainalysis_network": "Ethereum"
+}

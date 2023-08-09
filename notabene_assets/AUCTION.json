@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0xA9B1Eb5908CfC3cdf91F9B8B3a74108598009096",
+  "notabene_asset": "AUCTION",
+  "notabene_description": "Bounce",
+  "decimals": "18",
+  "coingecko_id": "auction",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "AUCTION",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "239227",
+  "crystal_currency": "eth"
+}

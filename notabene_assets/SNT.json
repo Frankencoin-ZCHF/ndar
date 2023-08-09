@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x744d70fdbe2ba4cf95131626614a1763df805b9e",
+  "notabene_asset": "SNT",
+  "notabene_description": "Status",
+  "decimals": "18",
+  "coingecko_id": "status",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "SNT",
+  "chainalysis_asset": "SNT",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "53124",
+  "crystal_currency": "eth"
+}

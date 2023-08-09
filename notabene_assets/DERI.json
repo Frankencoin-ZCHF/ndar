@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xa487bf43cf3b10dffc97a9a744cbb7036965d3b9",
+  "notabene_asset": "DERI",
+  "notabene_description": "Deri Protocol",
+  "decimals": "18",
+  "coingecko_id": "deri-protocol",
+  "notabene_network": "ethereum"
+}

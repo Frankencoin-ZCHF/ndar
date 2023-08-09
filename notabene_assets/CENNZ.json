@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x1122b6a0e00dce0563082b6e2953f3a943855c1f",
+  "notabene_asset": "CENNZ",
+  "notabene_description": "CENNZnet ",
+  "decimals": "18",
+  "coingecko_id": "centrality",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "CENNZ",
+  "chainalysis_asset": "CENNZ",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "69805",
+  "crystal_currency": "eth"
+}

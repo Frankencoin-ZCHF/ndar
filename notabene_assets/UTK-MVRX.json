@@ -1,0 +1,10 @@
+{
+  "asset_type": "multiversx:mainnet/esdt:UTK-2f80e9",
+  "notabene_asset": "UTK-MVRX",
+  "notabene_description": "UTRUST (MultiversX)",
+  "decimals": "18",
+  "coingecko_id": "utrust",
+  "notabene_network": "multiversx",
+  "chainalysis_asset": "UTK",
+  "chainalysis_network": "Elrond"
+}

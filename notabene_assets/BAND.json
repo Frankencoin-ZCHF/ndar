@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xba11d00c5f74255f56a5e366f4f77f5a186d7f55",
+  "notabene_asset": "BAND",
+  "notabene_description": "Band Protocol",
+  "decimals": "18",
+  "coingecko_id": "band-protocol",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "BAND",
+  "chainalysis_asset": "BAND",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "163453",
+  "crystal_currency": "eth"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x7d1afa7b718fb893db30a3abc0cfc608aacfebb0",
+  "notabene_asset": "MATIC",
+  "notabene_description": "Polygon (Ethereum)",
+  "decimals": "18",
+  "coingecko_id": "matic-network",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "MATIC",
+  "trmlabs_asset": "matic",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "MATIC",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "0",
+  "crystal_currency": "matic"
+}

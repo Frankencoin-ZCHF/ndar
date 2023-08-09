@@ -1,0 +1,8 @@
+{
+  "asset_type": "flow:mainnet/erc20:A.b19436aae4d94622.FiatToken",
+  "notabene_asset": "USDC-FLOW",
+  "notabene_description": "USDC (Flow)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "flow"
+}

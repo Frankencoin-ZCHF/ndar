@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0x3F382DbD960E3a9bbCeaE22651E88158d2791550",
+  "notabene_asset": "GHST",
+  "notabene_description": "Aavegotchi",
+  "decimals": "18",
+  "coingecko_id": "aavegotchi",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "GHST",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "181245",
+  "crystal_currency": "eth"
+}

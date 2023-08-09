@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x08389495D7456E1951ddF7c3a1314A4bfb646d8B",
+  "notabene_asset": "CRPT",
+  "notabene_description": "Crypterium",
+  "decimals": "18",
+  "coingecko_id": "crypterium",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "CRPT",
+  "chainalysis_asset": "CRPT",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "187360",
+  "crystal_currency": "eth"
+}

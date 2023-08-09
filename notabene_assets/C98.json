@@ -1,0 +1,12 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/C98A4nkJXhpVZNAZdHUA95RpTF3T4whtQubL3YobiUX9",
+  "notabene_asset": "C98",
+  "notabene_description": "Coin98 ",
+  "decimals": "6",
+  "coingecko_id": "coin98",
+  "notabene_network": "solana",
+  "elliptic_asset": "C98",
+  "elliptic_blockchain": "solana",
+  "crystal_id": "298813",
+  "crystal_currency": "eth"
+}

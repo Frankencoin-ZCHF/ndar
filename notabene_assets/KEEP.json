@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0x85eee30c52b0b379b046fb0f85f4f3dc3009afec",
+  "notabene_asset": "KEEP",
+  "notabene_description": "Keep Network",
+  "decimals": "18",
+  "coingecko_id": "keep-network",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "KEEP",
+  "elliptic_blockchain": "ethereum",
+  "chainalysis_asset": "KEEP",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "174222",
+  "crystal_currency": "eth"
+}

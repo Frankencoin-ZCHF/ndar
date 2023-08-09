@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0xd2bA23dE8a19316A638dc1e7a9ADdA1d74233368",
+  "notabene_asset": "QUICK",
+  "notabene_description": "Quickswap",
+  "decimals": "18",
+  "coingecko_id": "quickswap",
+  "notabene_network": "ethereum",
+  "crystal_id": "193754",
+  "crystal_currency": "eth"
+}

@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+  "notabene_asset": "WETH",
+  "notabene_description": "Wrapped ETH",
+  "decimals": "18",
+  "coingecko_id": "weth",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "WETH",
+  "chainalysis_asset": "WETH",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "50608",
+  "crystal_currency": "eth"
+}

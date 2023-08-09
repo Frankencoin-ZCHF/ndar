@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0x4fe83213d56308330ec302a8bd641f1d0113a4cc",
+  "notabene_asset": "NU",
+  "notabene_description": "NuCypher ",
+  "decimals": "18",
+  "coingecko_id": "nucypher",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "NU",
+  "elliptic_blockchain": "ethereum",
+  "chainalysis_asset": "NU",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "74563",
+  "crystal_currency": "eth"
+}

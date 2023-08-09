@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x4e352cf164e64adcbad318c3a1e222e9eba4ce42",
+  "notabene_asset": "MCB",
+  "notabene_description": "MUX Protocol",
+  "decimals": "18",
+  "coingecko_id": "mcdex",
+  "notabene_network": "ethereum"
+}

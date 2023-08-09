@@ -1,0 +1,12 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/7i5KKsX2weiTkry7jA4ZwSuXGhs5eJBEjY8vVxR4pfRx",
+  "notabene_asset": "GMT",
+  "notabene_description": "STEPN",
+  "decimals": "9",
+  "coingecko_id": "stepn",
+  "notabene_network": "solana",
+  "chainalysis_asset": "GMT",
+  "chainalysis_network": "Solana",
+  "crystal_id": "258300",
+  "crystal_currency": "eth"
+}

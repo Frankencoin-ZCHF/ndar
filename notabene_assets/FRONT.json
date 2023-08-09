@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0xf8C3527CC04340b208C854E985240c02F7B7793f",
+  "notabene_asset": "FRONT",
+  "notabene_description": "Frontier",
+  "decimals": "18",
+  "coingecko_id": "frontier-token",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "FRONT",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "180213",
+  "crystal_currency": "eth"
+}

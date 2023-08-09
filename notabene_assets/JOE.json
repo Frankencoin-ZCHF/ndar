@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:43114/erc20:0x6e84a6216ea6dacc71ee8e6b0a5b7322eebc0fdd",
+  "notabene_asset": "JOE",
+  "notabene_description": "JOE",
+  "decimals": "18",
+  "coingecko_id": "joe",
+  "notabene_network": "avalanche"
+}

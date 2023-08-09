@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x9fB83c0635De2E815fd1c21b3a292277540C2e8d",
+  "notabene_asset": "FEVR-ETH",
+  "notabene_description": "RealFevr (Ethereum)",
+  "decimals": "18",
+  "coingecko_id": "realfevr",
+  "notabene_network": "ethereum"
+}

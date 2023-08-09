@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0x4fb721ef3bf99e0f2c193847afa296b9257d3c30",
+  "notabene_asset": "TOK",
+  "notabene_description": "Tokenplace",
+  "decimals": "8",
+  "coingecko_id": "tokenplace",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "TOK",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "22351",
+  "crystal_currency": "eth"
+}

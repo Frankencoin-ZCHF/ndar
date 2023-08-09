@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x0cf0ee63788a0849fe5297f3407f701e122cc023",
+  "notabene_asset": "DATA",
+  "notabene_description": "Streamr",
+  "decimals": "18",
+  "coingecko_id": "streamr",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "DATA",
+  "chainalysis_asset": "DATA",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "313354",
+  "crystal_currency": "eth"
+}

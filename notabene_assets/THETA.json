@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x3883f5e181fccaF8410FA61e12b59BAd963fb645",
+  "notabene_asset": "THETA",
+  "notabene_description": "Theta Network",
+  "decimals": "18",
+  "coingecko_id": "theta-token",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "THETA",
+  "chainalysis_asset": "THETA",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "149617",
+  "crystal_currency": "eth"
+}

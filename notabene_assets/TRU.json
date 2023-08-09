@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0x4C19596f5aAfF459fA38B0f7eD92F11AE6543784",
+  "notabene_asset": "TRU",
+  "notabene_description": "TrueFi",
+  "decimals": "8",
+  "coingecko_id": "truefi",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "TRU",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "253384",
+  "crystal_currency": "eth"
+}

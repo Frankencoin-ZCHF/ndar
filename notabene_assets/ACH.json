@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xed04915c23f00a313a544955524eb7dbd823143d",
+  "notabene_asset": "ACH",
+  "notabene_description": "Alchemy Pay",
+  "decimals": "8",
+  "coingecko_id": "alchemy-pay",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "ACH",
+  "trmlabs_asset": "alchemy_pay",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "ACH",
+  "chainalysis_network": "Ethereum"
+}

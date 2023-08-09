@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x8eb24319393716668d768dcec29356ae9cffe285",
+  "notabene_asset": "AGI",
+  "notabene_description": "SingularityNET",
+  "decimals": "8",
+  "coingecko_id": "singularitynet",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "AGI",
+  "chainalysis_asset": "AGI",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "3683",
+  "crystal_currency": "eth"
+}

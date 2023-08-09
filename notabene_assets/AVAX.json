@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:43114/slip44:9005",
+  "notabene_asset": "AVAX",
+  "notabene_description": "Avalanche",
+  "decimals": "9",
+  "coingecko_id": "avalanche-2",
+  "notabene_network": "avalanche",
+  "chainalysis_asset": "AVAX",
+  "chainalysis_network": "Avalanche",
+  "crystal_id": "21363",
+  "crystal_currency": "bsc"
+}

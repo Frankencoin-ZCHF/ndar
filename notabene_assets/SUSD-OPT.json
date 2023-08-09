@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:10/erc20:0x8c6f28f2f1a3c87f0f938b96d27520d9751ec8d9",
+  "notabene_asset": "SUSD-OPT",
+  "notabene_description": "sUSD (Optimism)",
+  "decimals": "18",
+  "coingecko_id": "nusd",
+  "notabene_network": "optimism"
+}

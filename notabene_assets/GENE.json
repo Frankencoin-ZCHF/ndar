@@ -1,0 +1,10 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/GENEtH5amGSi8kHAtQoezp1XEXwZJ8vcuePYnXdKrMYz",
+  "notabene_asset": "GENE",
+  "notabene_description": "Genopets",
+  "decimals": "9",
+  "coingecko_id": "genopets",
+  "notabene_network": "solana",
+  "crystal_id": "199446",
+  "crystal_currency": "eth"
+}

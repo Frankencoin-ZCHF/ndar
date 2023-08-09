@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0xdf574c24545e5ffecb9a659c229253d4111d87e1",
+  "notabene_asset": "HUSD",
+  "notabene_description": "HUSD",
+  "decimals": "8",
+  "coingecko_id": "husd",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "HUSD",
+  "elliptic_blockchain": "ethereum",
+  "chainalysis_asset": "HUSD",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "109642",
+  "crystal_currency": "eth"
+}

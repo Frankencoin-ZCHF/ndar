@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x0f5d2fb29fb7d3cfee444a200298f468908cc942",
+  "notabene_asset": "MANA",
+  "notabene_description": "Decentraland",
+  "decimals": "18",
+  "coingecko_id": "decentraland",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "MANA",
+  "chainalysis_asset": "MANA",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "169260",
+  "crystal_currency": "eth"
+}

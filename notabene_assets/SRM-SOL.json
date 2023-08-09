@@ -1,0 +1,12 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/SRMuApVNdxXokk5GT7XD5cUUgXMBCoAz2LHeuAoKWRt",
+  "notabene_asset": "SRM-SOL",
+  "notabene_description": "Serum (Solana)",
+  "decimals": "6",
+  "coingecko_id": "serum",
+  "notabene_network": "solana",
+  "elliptic_asset": "SRM",
+  "elliptic_blockchain": "solana",
+  "chainalysis_asset": "SRM",
+  "chainalysis_network": "Solana"
+}

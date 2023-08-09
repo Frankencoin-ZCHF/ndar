@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x6810e776880c02933d47db1b9fc05908e5386b96",
+  "notabene_asset": "GNO",
+  "notabene_description": "Gnosis",
+  "decimals": "18",
+  "coingecko_id": "gnosis",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "GNO",
+  "chainalysis_asset": "GNO",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "78584",
+  "crystal_currency": "eth"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:10/erc20:0x4200000000000000000000000000000000000006",
+  "notabene_asset": "WETH-OPT",
+  "notabene_description": "Wrapped ETH (Optimism)",
+  "decimals": "18",
+  "coingecko_id": "weth",
+  "notabene_network": "optimism"
+}

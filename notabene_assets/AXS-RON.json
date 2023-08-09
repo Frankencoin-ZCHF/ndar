@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:2020/erc20:97a9107c1793bc407d6f527b77e7fff4d812bece",
+  "notabene_asset": "AXS-RON",
+  "notabene_description": "Axie Infinity (Ronin)",
+  "decimals": "18",
+  "coingecko_id": "axie-infinity",
+  "notabene_network": "ronin",
+  "chainalysis_asset": "AXS",
+  "chainalysis_network": "Ronin"
+}

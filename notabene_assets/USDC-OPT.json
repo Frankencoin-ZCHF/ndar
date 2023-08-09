@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:10/erc20:0x7f5c764cbc14f9669b88837ca1490cca17c31607",
+  "notabene_asset": "USDC-OPT",
+  "notabene_description": "USDC (Optimism)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "optimism"
+}

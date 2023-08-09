@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:137/erc20:0x3a58a54c066fdc0f2d55fc9c89f0415c92ebf3c4",
+  "notabene_asset": "STMATIC",
+  "notabene_description": "Lido Staked Matic",
+  "decimals": "18",
+  "coingecko_id": "lido-staked-matic",
+  "notabene_network": "polygon"
+}

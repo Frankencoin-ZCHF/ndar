@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0xd01409314aCb3b245CEa9500eCE3F6Fd4d70ea30",
+  "notabene_asset": "LTO",
+  "notabene_description": "LTO Network",
+  "decimals": "8",
+  "coingecko_id": "lto-network",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "LTO",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "318407",
+  "crystal_currency": "eth"
+}

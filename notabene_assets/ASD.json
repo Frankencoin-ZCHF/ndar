@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xff742d05420b6aca4481f635ad8341f81a6300c2",
+  "notabene_asset": "ASD",
+  "notabene_description": "AscendEx ",
+  "decimals": "18",
+  "coingecko_id": "asd",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "ASD",
+  "chainalysis_asset": "ASD",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "264828",
+  "crystal_currency": "eth"
+}

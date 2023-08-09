@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0xbc396689893d065f41bc2c6ecbee5e0085233447",
+  "notabene_asset": "PERP",
+  "notabene_description": "Perpetual Protocol",
+  "decimals": "18",
+  "coingecko_id": "perpetual-protocol",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "PERP",
+  "elliptic_blockchain": "ethereum",
+  "chainalysis_asset": "PERP",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "177557",
+  "crystal_currency": "eth"
+}

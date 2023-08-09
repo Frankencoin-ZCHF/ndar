@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x607f4c5bb672230e8672085532f7e901544a7375",
+  "notabene_asset": "RLC",
+  "notabene_description": "iExec RLC",
+  "decimals": "9",
+  "coingecko_id": "iexec-rlc",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "RLC",
+  "chainalysis_asset": "RLC",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "176462",
+  "crystal_currency": "eth"
+}

@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:56/bep20:0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+  "notabene_asset": "ETH-BSC",
+  "notabene_description": "Ethereum (BSC)",
+  "decimals": "18",
+  "coingecko_id": "ethereum",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "ETH",
+  "elliptic_blockchain": "binance_smart_chain",
+  "chainalysis_asset": "ETH",
+  "chainalysis_network": "Binance_Smart_Chain"
+}

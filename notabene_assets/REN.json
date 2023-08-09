@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x408e41876cccdc0f92210600ef50372656052a38",
+  "notabene_asset": "REN",
+  "notabene_description": "Ren",
+  "decimals": "18",
+  "coingecko_id": "republic-protocol",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "REN",
+  "chainalysis_asset": "REN",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "150403",
+  "crystal_currency": "eth"
+}

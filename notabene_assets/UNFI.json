@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0x441761326490cACF7aF299725B6292597EE822c2",
+  "notabene_asset": "UNFI",
+  "notabene_description": "Unifi Protocol DAO",
+  "decimals": "18",
+  "coingecko_id": "unifi-protocol-dao",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "UNFI",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "214656",
+  "crystal_currency": "eth"
+}

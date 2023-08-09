@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:43114/erc20:0xb599c3590f42f8f995ecfa0f85d2980b76862fc1",
+  "notabene_asset": "UST-AVAX",
+  "notabene_description": "Terra USD (Avalanche)",
+  "decimals": "6",
+  "coingecko_id": "terrausd-wormhole",
+  "notabene_network": "avalanche"
+}

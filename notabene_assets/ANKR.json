@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0x8290333cef9e6d528dd5618fb97a76f268f3edd4",
+  "notabene_asset": "ANKR",
+  "notabene_description": "Ankr",
+  "decimals": "18",
+  "coingecko_id": "ankr",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ANKR",
+  "elliptic_blockchain": "ethereum",
+  "chainalysis_asset": "ANKR",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "143302",
+  "crystal_currency": "eth"
+}

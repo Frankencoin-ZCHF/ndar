@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xbf2179859fc6d5bee9bf9158632dc51678a4100e",
+  "notabene_asset": "ELF",
+  "notabene_description": "aelf",
+  "decimals": "18",
+  "coingecko_id": "aelf",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "ELF",
+  "chainalysis_asset": "ELF",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "160993",
+  "crystal_currency": "eth"
+}

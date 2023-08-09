@@ -1,0 +1,8 @@
+{
+  "asset_type": "nem:mainnet/slip44:43",
+  "notabene_asset": "XEM",
+  "notabene_description": "NEM",
+  "decimals": "6",
+  "coingecko_id": "nem",
+  "notabene_network": "nem"
+}

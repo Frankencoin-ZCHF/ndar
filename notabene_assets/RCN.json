@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xf970b8e36e23f7fc3fd752eea86f8be8d83375a6",
+  "notabene_asset": "RCN",
+  "notabene_description": "Ripio Credit Network",
+  "decimals": "18",
+  "coingecko_id": "ripio-credit-network",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "RCN",
+  "chainalysis_asset": "RCN",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "152688",
+  "crystal_currency": "eth"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xb056c38f6b7dc4064367403e26424cd2c60655e1",
+  "notabene_asset": "CEEK",
+  "notabene_description": "CEEK Smart VR",
+  "decimals": "18",
+  "coingecko_id": "ceek",
+  "notabene_network": "ethereum"
+}

@@ -1,0 +1,13 @@
+{
+  "notabene_asset": "ZEC",
+  "notabene_description": "Zcash",
+  "decimals": "8",
+  "coingecko_id": "zcash",
+  "notabene_network": "zcash",
+  "elliptic_asset": "ZEC",
+  "elliptic_blockchain": "zcash",
+  "chainalysis_asset": "ZEC",
+  "chainalysis_network": "Zcash",
+  "crystal_id": "0",
+  "crystal_currency": "zec"
+}

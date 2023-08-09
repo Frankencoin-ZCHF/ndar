@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xc57d533c50bc22247d49a368880fb49a1caa39f7",
+  "notabene_asset": "PTF",
+  "notabene_description": "PowerTrade Fuel",
+  "decimals": "18",
+  "coingecko_id": "powertrade-fuel",
+  "notabene_network": "ethereum"
+}

@@ -1,0 +1,10 @@
+{
+  "asset_type": "neo:mainnet3/slip44:888",
+  "notabene_asset": "NEO",
+  "notabene_description": "NEO",
+  "decimals": "0",
+  "coingecko_id": "neo",
+  "notabene_network": "neo",
+  "crystal_id": "33460",
+  "crystal_currency": "xlm"
+}

@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:2020/erc20:0b7007c13325c48911f73a2dad5fa5dcbf808adc",
+  "notabene_asset": "USDC-RON",
+  "notabene_description": "USDC (Ronin)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "ronin",
+  "chainalysis_asset": "USDC",
+  "chainalysis_network": "Ronin"
+}

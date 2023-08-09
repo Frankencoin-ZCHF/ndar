@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xff56cc6b1e6ded347aa0b7676c85ab0b3d08b0fa",
+  "notabene_asset": "ORBS",
+  "notabene_description": "ORBS",
+  "decimals": "18",
+  "coingecko_id": "orbs",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "ORBS",
+  "chainalysis_asset": "ORBS",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "10844",
+  "crystal_currency": "eth"
+}

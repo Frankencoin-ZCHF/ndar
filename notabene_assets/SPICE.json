@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0x1fdab294eda5112b7d066ed8f2e4e562d5bcc664",
+  "notabene_asset": "SPICE",
+  "notabene_description": "SPICE",
+  "decimals": "18",
+  "coingecko_id": "spice-finance",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "SPiCE",
+  "elliptic_blockchain": "ethereum",
+  "chainalysis_asset": "SPICE",
+  "chainalysis_network": "Ethereum"
+}

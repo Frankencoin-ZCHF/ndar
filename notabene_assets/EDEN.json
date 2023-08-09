@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x1559fa1b8f28238fd5d76d9f434ad86fd20d1559",
+  "notabene_asset": "EDEN",
+  "notabene_description": "EDEN",
+  "decimals": "18",
+  "coingecko_id": "eden",
+  "notabene_network": "ethereum"
+}

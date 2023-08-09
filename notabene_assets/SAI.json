@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0x89d24A6b4CcB1B6fAA2625fE562bDD9a23260359",
+  "notabene_asset": "SAI",
+  "notabene_description": "Sai",
+  "decimals": "18",
+  "coingecko_id": "sai",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "SAI",
+  "chainalysis_asset": "SAI",
+  "chainalysis_network": "Ethereum"
+}

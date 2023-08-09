@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1101/erc20:0xA8CE8aee21bC2A48a5EF670afCc9274C7bbbC035",
+  "notabene_asset": "USDC-POLYZK",
+  "notabene_description": "USDC (Polygon zkEVM)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "polygon_zkevm",
+  "chainalysis_asset": "USDC",
+  "chainalysis_network": "Polygon_ZKEVM"
+}

@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x1985365e9f78359a9b6ad760e32412f4a445e862",
+  "notabene_asset": "REP",
+  "notabene_description": "Augur",
+  "decimals": "18",
+  "coingecko_id": "augur",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "REP",
+  "chainalysis_asset": "REP",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "7837",
+  "crystal_currency": "eth"
+}

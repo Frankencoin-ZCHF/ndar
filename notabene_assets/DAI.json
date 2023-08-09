@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x6b175474e89094c44da98b954eedeac495271d0f",
+  "notabene_asset": "DAI",
+  "notabene_description": "Dai",
+  "decimals": "18",
+  "coingecko_id": "dai",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "DAI",
+  "chainalysis_asset": "DAI",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "35399",
+  "crystal_currency": "eth"
+}

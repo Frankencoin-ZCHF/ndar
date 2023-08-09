@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:56/bep20:0x4B0F1812e5Df2A09796481Ff14017e6005508003",
+  "notabene_asset": "TWT",
+  "notabene_description": "Trust Wallet Token",
+  "decimals": "18",
+  "coingecko_id": "trust-wallet-token",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "TWT",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "crystal_id": "881",
+  "crystal_currency": "bsc"
+}

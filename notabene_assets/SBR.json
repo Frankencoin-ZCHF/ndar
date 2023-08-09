@@ -1,0 +1,12 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/Saber2gLauYim4Mvftnrasomsv6NvAuncvMEZwcLpD1",
+  "notabene_asset": "SBR",
+  "notabene_description": "Saber",
+  "decimals": "6",
+  "coingecko_id": "saber",
+  "notabene_network": "solana",
+  "elliptic_asset": "SBR",
+  "elliptic_blockchain": "solana",
+  "chainalysis_asset": "SBR",
+  "chainalysis_network": "Solana"
+}

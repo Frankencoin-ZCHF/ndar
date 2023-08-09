@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xb62132e35a6c13ee1ee0f84dc5d40bad8d815206",
+  "notabene_asset": "NEXO",
+  "notabene_description": "NEXO",
+  "decimals": "18",
+  "coingecko_id": "nexo",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "NEXO",
+  "chainalysis_asset": "NEXO",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "73792",
+  "crystal_currency": "eth"
+}

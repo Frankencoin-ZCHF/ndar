@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x4e568ab95f029e8df1e39b30c9d6d076eaa15945",
+  "notabene_asset": "FLY",
+  "notabene_description": "Flycoin FLY",
+  "decimals": "18",
+  "coingecko_id": "flycoin-fly",
+  "notabene_network": "ethereum"
+}

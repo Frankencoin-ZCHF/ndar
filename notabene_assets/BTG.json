@@ -1,0 +1,10 @@
+{
+  "asset_type": "bip122:00069578d7a76f82b2c7117c1334c7ef/slip44:156",
+  "notabene_asset": "BTG",
+  "notabene_description": "Bitcoin Gold",
+  "decimals": "8",
+  "coingecko_id": "bitcoin-gold",
+  "notabene_network": "bitcoin_gold",
+  "crystal_id": "7477",
+  "crystal_currency": "xrp"
+}

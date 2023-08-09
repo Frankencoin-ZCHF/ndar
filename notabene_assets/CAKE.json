@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:56/bep20:0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+  "notabene_asset": "CAKE",
+  "notabene_description": "PancakeSwap",
+  "decimals": "18",
+  "coingecko_id": "pancakeswap-token",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "CAKE",
+  "elliptic_blockchain": "binance_smart_chain",
+  "chainalysis_asset": "CAKE",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "crystal_id": "470",
+  "crystal_currency": "bsc"
+}

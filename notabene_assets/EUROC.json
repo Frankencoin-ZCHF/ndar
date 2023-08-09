@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x1abaea1f7c830bd89acc67ec4af516284b1bc33c",
+  "notabene_asset": "EUROC",
+  "notabene_description": "Euro Coin",
+  "decimals": "6",
+  "coingecko_id": "euro-coin",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "EUROC",
+  "chainalysis_network": "Ethereum"
+}

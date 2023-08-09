@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0xe0e514c71282b6f4e823703a39374cf58dc3ea4f",
+  "notabene_asset": "BELT",
+  "notabene_description": "Belt",
+  "decimals": "18",
+  "coingecko_id": "belt",
+  "notabene_network": "binance_smart_chain"
+}

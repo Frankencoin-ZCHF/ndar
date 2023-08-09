@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x5b7533812759b45c2b44c19e320ba2cd2681b542",
+  "notabene_asset": "AGIX",
+  "notabene_description": "SingularityNET",
+  "decimals": "8",
+  "coingecko_id": "singularitynet",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "AGI",
+  "trmlabs_asset": "singularity_net",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "AGIX",
+  "chainalysis_network": "Ethereum"
+}

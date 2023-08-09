@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:137/erc20:0x8f3cf7ad23cd3cadbd9735aff958023239c6a063",
+  "notabene_asset": "DAI-POLY",
+  "notabene_description": "Dai (Polygon)",
+  "decimals": "18",
+  "coingecko_id": "dai",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "DAI",
+  "chainalysis_network": "Polygon"
+}

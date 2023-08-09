@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0xd084B83C305daFD76AE3E1b4E1F1fe2eCcCb3988",
+  "notabene_asset": "TVK",
+  "notabene_description": "The Virtua Kolect",
+  "decimals": "18",
+  "coingecko_id": "the-virtua-kolect",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "TVK",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "225618",
+  "crystal_currency": "eth"
+}

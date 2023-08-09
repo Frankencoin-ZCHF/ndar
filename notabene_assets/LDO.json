@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0x5A98FcBEA516Cf06857215779Fd812CA3beF1B32",
+  "notabene_asset": "LDO",
+  "notabene_description": "Lido DAO",
+  "decimals": "18",
+  "coingecko_id": "lido-dao",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "LDO",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "228829",
+  "crystal_currency": "eth"
+}

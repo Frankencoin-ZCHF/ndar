@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xba100000625a3754423978a60c9317c58a424e3d",
+  "notabene_asset": "BAL",
+  "notabene_description": "Balancer",
+  "decimals": "18",
+  "coingecko_id": "balancer",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "BAL",
+  "chainalysis_asset": "BAL",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "79508",
+  "crystal_currency": "eth"
+}

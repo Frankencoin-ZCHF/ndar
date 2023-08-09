@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:137/erc20:0xa1c57f48f0deb89f569dfbe6e2b7f46d33606fd4",
+  "notabene_asset": "MANA-POLY",
+  "notabene_description": "Decentraland (Polygon)",
+  "decimals": "18",
+  "coingecko_id": "decentraland",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "MANA",
+  "chainalysis_network": "Polygon"
+}

@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0x960b236a07cf122663c4303350609a66a7b288c0",
+  "notabene_asset": "ANT_V1",
+  "notabene_description": "Aragon V1",
+  "decimals": "18",
+  "coingecko_id": "aragon",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "ANT",
+  "chainalysis_asset": "ANT_V1",
+  "chainalysis_network": "Ethereum"
+}

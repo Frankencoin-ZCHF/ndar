@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x1f9840a85d5af5bf1d1762f925bdaddc4201f984",
+  "notabene_asset": "UNI",
+  "notabene_description": "Uniswap",
+  "decimals": "18",
+  "coingecko_id": "uniswap",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "UNI",
+  "chainalysis_asset": "UNI",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "73889",
+  "crystal_currency": "eth"
+}

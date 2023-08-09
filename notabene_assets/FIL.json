@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:314/slip44:461",
+  "notabene_asset": "FIL",
+  "notabene_description": "Filecoin",
+  "decimals": "18",
+  "coingecko_id": "filecoin",
+  "notabene_network": "filecoin",
+  "elliptic_asset": "FIL",
+  "elliptic_blockchain": "filecoin",
+  "crystal_id": "1371",
+  "crystal_currency": "bsc"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0xb0d502e938ed5f4df2e681fe6e419ff29631d62b",
+  "notabene_asset": "STG-BSC",
+  "notabene_description": "Stargate Finance (Binance Smart Chain)",
+  "decimals": "18",
+  "coingecko_id": "stargate-finance",
+  "notabene_network": "binance_smart_chain"
+}

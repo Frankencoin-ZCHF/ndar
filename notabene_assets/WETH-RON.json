@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:2020/erc20:c99a6a985ed2cac1ef41640596c5a5f9f4e19ef5",
+  "notabene_asset": "WETH-RON",
+  "notabene_description": "Wrapped ETH (Ronin)",
+  "decimals": "18",
+  "coingecko_id": "weth",
+  "notabene_network": "ronin"
+}

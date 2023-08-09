@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x0000000000085d4780b73119b644ae5ecd22b376",
+  "notabene_asset": "TUSD",
+  "notabene_description": "TrueUSD",
+  "decimals": "18",
+  "coingecko_id": "true-usd",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "TUSD",
+  "trmlabs_asset": "tusd",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "TUSD",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "12",
+  "crystal_currency": "trx"
+}

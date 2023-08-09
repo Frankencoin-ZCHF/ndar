@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x39aa39c021dfbae8fac545936693ac917d5e7563",
+  "notabene_asset": "CUSDC",
+  "notabene_description": "cUSDC",
+  "decimals": "8",
+  "coingecko_id": "compound-usd-coin",
+  "notabene_network": "ethereum"
+}

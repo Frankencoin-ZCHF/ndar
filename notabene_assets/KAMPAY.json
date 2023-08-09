@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:56/bep20:0x8E984e03ab35795C60242c902ECe2450242C90e9",
+  "notabene_asset": "KAMPAY",
+  "notabene_description": "Kampay",
+  "decimals": "18",
+  "coingecko_id": "kampay",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "KAMPAY",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "crystal_id": "309779",
+  "crystal_currency": "eth"
+}

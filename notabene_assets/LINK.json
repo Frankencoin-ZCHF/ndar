@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x514910771af9ca656af840dff83e8264ecf986ca",
+  "notabene_asset": "LINK",
+  "notabene_description": "Chainlink",
+  "decimals": "18",
+  "coingecko_id": "chainlink",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "LINK",
+  "trmlabs_asset": "chainlink",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "LINK",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "41846",
+  "crystal_currency": "eth"
+}

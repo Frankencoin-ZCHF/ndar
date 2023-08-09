@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x0000000000095413afc295d19edeb1ad7b71c952",
+  "notabene_asset": "LON",
+  "notabene_description": "Tokenlon",
+  "decimals": "18",
+  "coingecko_id": "tokenlon",
+  "notabene_network": "ethereum"
+}

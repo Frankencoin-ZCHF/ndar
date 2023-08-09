@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:61/slip44:61",
+  "notabene_asset": "ETC",
+  "notabene_description": "Ethereum Classic",
+  "decimals": "18",
+  "coingecko_id": "ethereum-classic",
+  "notabene_network": "ethereum_classic",
+  "chainalysis_asset": "ETC",
+  "chainalysis_network": "Ethereum_Classic",
+  "coinfirm_asset_type": "ETC",
+  "crystal_id": "0",
+  "crystal_currency": "etc"
+}

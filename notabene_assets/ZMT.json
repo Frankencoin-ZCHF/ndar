@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0xaa602de53347579f86b996d2add74bb6f79462b2",
+  "notabene_asset": "ZMT",
+  "notabene_description": "Zipmex token",
+  "decimals": "18",
+  "coingecko_id": "zipmex-token",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ZMT",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "3280",
+  "crystal_currency": "eth"
+}

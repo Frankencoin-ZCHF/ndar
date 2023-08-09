@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:137/erc20:0x1631244689EC1fEcbDD22fb5916E920dFC9b8D30",
+  "notabene_asset": "OVR-POLY",
+  "notabene_description": "Ovr (Poly)",
+  "decimals": "18",
+  "coingecko_id": "ovr",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "OVR",
+  "chainalysis_network": "Polygon"
+}

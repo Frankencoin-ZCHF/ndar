@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+  "notabene_asset": "STETH",
+  "notabene_description": "Lido Staked Ether",
+  "decimals": "18",
+  "coingecko_id": "staked-ether",
+  "notabene_network": "ethereum"
+}

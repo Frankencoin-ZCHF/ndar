@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0xa693B19d2931d498c5B318dF961919BB4aee87a5",
+  "notabene_asset": "UST",
+  "notabene_description": "Terra USD",
+  "decimals": "6",
+  "coingecko_id": "terrausd-wormhole",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "UST",
+  "elliptic_blockchain": "ethereum",
+  "chainalysis_asset": "UST",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "8",
+  "crystal_currency": "trx"
+}

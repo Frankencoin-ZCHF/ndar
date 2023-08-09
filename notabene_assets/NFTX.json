@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x87d73e916d7057945c9bcd8cdd94e42a6f47f776",
+  "notabene_asset": "NFTX",
+  "notabene_description": "NFTX",
+  "decimals": "18",
+  "coingecko_id": "nftx",
+  "notabene_network": "ethereum"
+}

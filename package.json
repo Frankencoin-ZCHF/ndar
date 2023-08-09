@@ -1,0 +1,25 @@
+{
+  "name": "ndar",
+  "version": "1.0.0",
+  "description": "Notabene Digital Asset Registry",
+  "main": "index.js",
+  "scripts": {
+    "split": "npm run gets3 && node split.js",
+    "gets3": "curl --silent -o coins.json https://notabene-coins.s3.eu-central-1.amazonaws.com/coins.json",
+    "build": "node build.js",
+    "test": "npm run build && jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@gitlab.com/notabene/open-source/ndar.git"
+  },
+  "author": "Notabene <tech@notabene.id>",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://gitlab.com/notabene/open-source/ndar/issues"
+  },
+  "homepage": "https://gitlab.com/notabene/open-source/ndar#readme",
+  "devDependencies": {
+    "jest": "^29.6.2"
+  }
+}

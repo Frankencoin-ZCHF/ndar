@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0x57ab1ec28d129707052df4df418d58a2d46d5f51",
+  "notabene_asset": "SUSD",
+  "notabene_description": "sUSD",
+  "decimals": "18",
+  "coingecko_id": "nusd",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "sUSD",
+  "elliptic_blockchain": "ethereum",
+  "chainalysis_asset": "SUSD",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "19699",
+  "crystal_currency": "eth"
+}

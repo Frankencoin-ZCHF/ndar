@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:88888/erc20:0x252b88d52c4701a4466671dca7b0f893d721b2ba",
+  "notabene_asset": "TIGRES",
+  "notabene_description": "Tigres Fan Token",
+  "decimals": "0",
+  "coingecko_id": "tigres-fan-token",
+  "notabene_network": "chiliz",
+  "chainalysis_asset": "TIGRES",
+  "chainalysis_network": "Chiliz"
+}

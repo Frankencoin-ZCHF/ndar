@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x799a4202c12ca952cb311598a024c80ed371a41e",
+  "notabene_asset": "ONE",
+  "notabene_description": "Harmony",
+  "decimals": "18",
+  "coingecko_id": "harmony",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "ONE",
+  "chainalysis_asset": "ONE",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "141786",
+  "crystal_currency": "eth"
+}

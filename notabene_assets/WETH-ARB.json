@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:42161/erc20:0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+  "notabene_asset": "WETH-ARB",
+  "notabene_description": "Wrapped ETH (Arbitrum One)",
+  "decimals": "18",
+  "coingecko_id": "weth",
+  "notabene_network": "arbitrum-one"
+}

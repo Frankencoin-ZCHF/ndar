@@ -1,0 +1,12 @@
+{
+  "asset_type": "bip122:00000000000000000102d94fde9bd080/slip44:236",
+  "notabene_asset": "BSV",
+  "notabene_description": "Bitcoin SV",
+  "decimals": "8",
+  "coingecko_id": "bitcoin-cash-sv",
+  "notabene_network": "bitcoin_sv",
+  "chainalysis_asset": "BSV",
+  "chainalysis_network": "Bitcoin_Satoshi_Vision",
+  "crystal_id": "0",
+  "crystal_currency": "bsv"
+}

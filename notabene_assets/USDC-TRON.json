@@ -1,0 +1,12 @@
+{
+  "asset_type": "tron:mainnet/trc20:TEkxiTehnzSmSe2XqrBj4w32RUN966rdz8",
+  "notabene_asset": "USDC-TRON",
+  "notabene_description": "USDC (Tron)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "tron",
+  "elliptic_asset": "USDC",
+  "elliptic_blockchain": "tron",
+  "chainalysis_asset": "USDC",
+  "chainalysis_network": "Tron"
+}

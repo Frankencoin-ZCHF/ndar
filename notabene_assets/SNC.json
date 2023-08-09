@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0xF4134146AF2d511Dd5EA8cDB1C4AC88C57D60404",
+  "notabene_asset": "SNC",
+  "notabene_description": "SunContract",
+  "decimals": "18",
+  "coingecko_id": "suncontract",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "SNC",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "110851",
+  "crystal_currency": "eth"
+}

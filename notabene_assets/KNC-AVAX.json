@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:43114/erc20:0x39fc9e94caeacb435842fadedecb783589f50f5f",
+  "notabene_asset": "KNC-AVAX",
+  "notabene_description": "Kyber Network Crystal (Avalanche)",
+  "decimals": "18",
+  "coingecko_id": "kyber-network-crystal",
+  "notabene_network": "avalanche"
+}

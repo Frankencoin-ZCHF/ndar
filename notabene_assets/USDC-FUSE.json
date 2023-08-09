@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:122/erc20:0x620fd5fa44BE6af63715Ef4E65DDFA0387aD13F5",
+  "notabene_asset": "USDC-FUSE",
+  "notabene_description": "USDC (Fuse)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "fuse"
+}

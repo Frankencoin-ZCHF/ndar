@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:56/bep20:0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+  "notabene_asset": "USDC-BSC",
+  "notabene_description": "USDC (BSC)",
+  "decimals": "18",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "USDC",
+  "elliptic_blockchain": "binance_smart_chain",
+  "chainalysis_asset": "USDC",
+  "chainalysis_network": "Binance_Smart_Chain"
+}

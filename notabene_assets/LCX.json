@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x037a54aab062628c9bbae1fdb1583c195585fe41",
+  "notabene_asset": "LCX",
+  "notabene_description": "LCX",
+  "decimals": "18",
+  "coingecko_id": "lcx",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "LCX",
+  "chainalysis_asset": "LCX",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "116267",
+  "crystal_currency": "eth"
+}

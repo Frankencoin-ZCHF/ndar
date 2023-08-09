@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xc944e90c64b2c07662a292be6244bdf05cda44a7",
+  "notabene_asset": "GRT",
+  "notabene_description": "The Graph",
+  "decimals": "18",
+  "coingecko_id": "the-graph",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "GRT",
+  "chainalysis_asset": "GRT",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "150526",
+  "crystal_currency": "eth"
+}

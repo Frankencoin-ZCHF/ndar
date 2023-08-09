@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/SLNDpmoWTVADgEdndyvWzroNL7zSi1dF9PC3xHGtPwp",
+  "notabene_asset": "SLND",
+  "notabene_description": "Solend",
+  "decimals": "6",
+  "coingecko_id": "solend",
+  "notabene_network": "solana"
+}

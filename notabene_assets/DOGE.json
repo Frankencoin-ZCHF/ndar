@@ -1,0 +1,14 @@
+{
+  "asset_type": "dogecoin:main/slip44:4",
+  "notabene_asset": "DOGE",
+  "notabene_description": "Dogecoin",
+  "decimals": "8",
+  "coingecko_id": "dogecoin",
+  "notabene_network": "doge",
+  "elliptic_asset": "DOGE",
+  "elliptic_blockchain": "doge",
+  "chainalysis_asset": "DOGE",
+  "chainalysis_network": "Dogecoin",
+  "crystal_id": "0",
+  "crystal_currency": "doge"
+}

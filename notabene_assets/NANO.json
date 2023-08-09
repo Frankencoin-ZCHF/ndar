@@ -1,0 +1,8 @@
+{
+  "asset_type": "nano:main/slip44:165",
+  "notabene_asset": "NANO",
+  "notabene_description": "NANO",
+  "decimals": "30",
+  "coingecko_id": "nano",
+  "notabene_network": "nano"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x71ab77b7dbb4fa7e017bc15090b2163221420282",
+  "notabene_asset": "HIGH",
+  "notabene_description": "Highstreet",
+  "decimals": "18",
+  "coingecko_id": "highstreet",
+  "notabene_network": "ethereum"
+}

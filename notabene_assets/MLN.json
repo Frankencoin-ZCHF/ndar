@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xec67005c4e498ec7f55e092bd1d35cbc47c91892",
+  "notabene_asset": "MLN",
+  "notabene_description": "Enzyme",
+  "decimals": "18",
+  "coingecko_id": "melon",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "MLN",
+  "chainalysis_asset": "MLN",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "175380",
+  "crystal_currency": "eth"
+}

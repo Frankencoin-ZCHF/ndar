@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0x3432B6A60D23Ca0dFCa7761B7ab56459D9C964D0",
+  "notabene_asset": "FXS",
+  "notabene_description": "Frax Share",
+  "decimals": "18",
+  "coingecko_id": "frax-share",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "FXS",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "225084",
+  "crystal_currency": "eth"
+}

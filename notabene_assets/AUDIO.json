@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0x18aAA7115705e8be94bfFEBDE57Af9BFc265B998",
+  "notabene_asset": "AUDIO",
+  "notabene_description": "Audius",
+  "decimals": "18",
+  "coingecko_id": "audius",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "AUDIO",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "201918",
+  "crystal_currency": "eth"
+}

@@ -1,0 +1,10 @@
+{
+  "asset_type": "ontology:mainnet/slip144:1024",
+  "notabene_asset": "ONT",
+  "notabene_description": "Ontology",
+  "decimals": "9",
+  "coingecko_id": "ontology",
+  "notabene_network": "ontology",
+  "crystal_id": "92",
+  "crystal_currency": "matic"
+}

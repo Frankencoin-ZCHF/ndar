@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:56/bep20:0xe9e7cea3dedca5984780bafc599bd69add087d56",
+  "notabene_asset": "BUSD",
+  "notabene_description": "Binance USD (BSC)",
+  "decimals": "18",
+  "coingecko_id": "binance-usd",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "BUSD",
+  "elliptic_blockchain": "binance_smart_chain",
+  "chainalysis_asset": "BUSD",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "crystal_id": "93072",
+  "crystal_currency": "eth"
+}

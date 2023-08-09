@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0xdeFA4e8a7bcBA345F687a2f1456F5Edd9CE97202",
+  "notabene_asset": "KNC_V2",
+  "notabene_description": "Kyber Network Crystal V2",
+  "decimals": "18",
+  "coingecko_id": "kyber-network-crystal",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "KNCv2",
+  "chainalysis_asset": "KNC_V2",
+  "chainalysis_network": "Ethereum"
+}

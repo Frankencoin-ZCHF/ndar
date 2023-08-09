@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:10/erc20:0xdC6fF44d5d932Cbd77B52E5612Ba0529DC6226F1",
+  "notabene_asset": "WLD-OPT",
+  "notabene_description": "Worldcoin (Optimism)",
+  "decimals": "18",
+  "coingecko_id": "worldcoin",
+  "notabene_network": "optimism",
+  "chainalysis_asset": "WLD",
+  "chainalysis_network": "Optimism"
+}

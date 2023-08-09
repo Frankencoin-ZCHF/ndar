@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0x25f8087EAD173b73D6e8B84329989A8eEA16CF73",
+  "notabene_asset": "YGG",
+  "notabene_description": "Yield Guild Games",
+  "decimals": "18",
+  "coingecko_id": "yield-guild-games",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "YGG",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "302412",
+  "crystal_currency": "eth"
+}

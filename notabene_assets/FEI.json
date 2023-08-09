@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x956f47f50a910163d8bf957cf5846d573e7f87ca",
+  "notabene_asset": "FEI",
+  "notabene_description": "Fei USD",
+  "decimals": "18",
+  "coingecko_id": "fei-usd",
+  "notabene_network": "ethereum"
+}

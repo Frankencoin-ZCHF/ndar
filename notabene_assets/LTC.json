@@ -1,0 +1,14 @@
+{
+  "asset_type": "bip122:12a765e31ffd4059bada1e25190f6e98/slip44:2",
+  "notabene_asset": "LTC",
+  "notabene_description": "Litecoin",
+  "decimals": "8",
+  "coingecko_id": "litecoin",
+  "notabene_network": "litecoin",
+  "elliptic_asset": "LTC",
+  "elliptic_blockchain": "litecoin",
+  "chainalysis_asset": "LTC",
+  "chainalysis_network": "Litecoin",
+  "crystal_id": "0",
+  "crystal_currency": "ltc"
+}

@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:56/bep20:0x1633b7157e7638c4d6593436111bf125ee74703f",
+  "notabene_asset": "SPS",
+  "notabene_description": "Splintershards ",
+  "decimals": "18",
+  "coingecko_id": "splinterlands ",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "SPS",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "1839",
+  "crystal_id": "317414",
+  "crystal_currency": "eth"
+}

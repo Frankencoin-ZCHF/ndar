@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:10/erc20:0x8700daec35af8ff88c16bdf0418774cb3d7599b4",
+  "notabene_asset": "SNX-OPT",
+  "notabene_description": "Synthetix Network Token (Optimism)",
+  "decimals": "18",
+  "coingecko_id": "havven",
+  "notabene_network": "optimism"
+}

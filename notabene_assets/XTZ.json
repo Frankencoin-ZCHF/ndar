@@ -1,0 +1,11 @@
+{
+  "notabene_asset": "XTZ",
+  "notabene_description": "Tezos",
+  "decimals": "6",
+  "coingecko_id": "tezos",
+  "notabene_network": "tezos",
+  "elliptic_asset": "XTZ",
+  "elliptic_blockchain": "tezos",
+  "crystal_id": "33013",
+  "crystal_currency": "xlm"
+}

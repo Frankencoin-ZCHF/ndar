@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xb7cb1c96db6b22b0d3d9536e0108d062bd488f74",
+  "notabene_asset": "WTC",
+  "notabene_description": "Waltonchain ",
+  "decimals": "18",
+  "coingecko_id": "waltonchain",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "WTC",
+  "chainalysis_asset": "WTC",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "130019",
+  "crystal_currency": "eth"
+}

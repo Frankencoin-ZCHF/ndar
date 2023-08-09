@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:56/bep20:0xD41FDb03Ba84762dD66a0af1a6C8540FF1ba5dfb",
+  "notabene_asset": "SFP",
+  "notabene_description": "SafePal",
+  "decimals": "18",
+  "coingecko_id": "safepal",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "SFP",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "crystal_id": "4587",
+  "crystal_currency": "bsc"
+}

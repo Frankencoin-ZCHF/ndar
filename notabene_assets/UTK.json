@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0xdc9Ac3C20D1ed0B540dF9b1feDC10039Df13F99c",
+  "notabene_asset": "UTK",
+  "notabene_description": "UTRUST",
+  "decimals": "18",
+  "coingecko_id": "utrust",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "UTK",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "74933",
+  "crystal_currency": "eth"
+}

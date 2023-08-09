@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0x8Fc8f8269ebca376D046Ce292dC7eaC40c8D358A",
+  "notabene_asset": "DFI-ETH",
+  "notabene_description": "DeFiChain (ETH)",
+  "decimals": "8",
+  "coingecko_id": "defichain",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "DFI",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "238249",
+  "crystal_currency": "eth"
+}

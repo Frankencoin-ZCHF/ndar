@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0xebf2096e01455108badcbaf86ce30b6e5a72aa52",
+  "notabene_asset": "XIDR",
+  "notabene_description": "XIDR",
+  "decimals": "6",
+  "coingecko_id": "straitsx-indonesia-rupiah",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "XIDR",
+  "chainalysis_asset": "XIDR",
+  "chainalysis_network": "Ethereum"
+}

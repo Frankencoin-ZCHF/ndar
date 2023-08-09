@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/sRLY3migNrkC1HLgqotpvi66qGkdNedqPZ9TJpAQhyh",
+  "notabene_asset": "RLY-SOL",
+  "notabene_description": "Rally (Solana)",
+  "decimals": "9",
+  "coingecko_id": "rally-2",
+  "notabene_network": "solana"
+}

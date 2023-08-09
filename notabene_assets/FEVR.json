@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x82030CDBD9e4B7c5bb0b811A61DA6360D69449cc",
+  "notabene_asset": "FEVR",
+  "notabene_description": "RealFevr ",
+  "decimals": "18",
+  "coingecko_id": "realfevr",
+  "notabene_network": "binance_smart_chain"
+}

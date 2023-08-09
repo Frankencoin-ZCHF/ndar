@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xbe9375c6a420d2eeb258962efb95551a5b722803",
+  "notabene_asset": "STMX",
+  "notabene_description": "StormX",
+  "decimals": "18",
+  "coingecko_id": "storm",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "STMX",
+  "chainalysis_asset": "STMX",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "44146",
+  "crystal_currency": "eth"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "digibyte:mainnet/slip44:20",
+  "notabene_asset": "DGB",
+  "notabene_description": "DigiByte",
+  "decimals": "8",
+  "coingecko_id": "digibyte",
+  "notabene_network": "digibyte"
+}

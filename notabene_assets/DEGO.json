@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0x3Da932456D082CBa208FEB0B096d49b202Bf89c8",
+  "notabene_asset": "DEGO",
+  "notabene_description": "Dego Finance",
+  "decimals": "18",
+  "coingecko_id": "dego-finance",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "DEGO",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "180507",
+  "crystal_currency": "eth"
+}

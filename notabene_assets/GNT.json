@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0xa74476443119A942dE498590Fe1f2454d7D4aC0d",
+  "notabene_asset": "GNT",
+  "notabene_description": "Golem Old",
+  "decimals": "18",
+  "coingecko_id": "golem",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "GNT",
+  "chainalysis_asset": "GNT",
+  "chainalysis_network": "Ethereum"
+}

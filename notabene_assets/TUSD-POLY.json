@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:137/erc20:0x2e1ad108ff1d8c782fcbbb89aad783ac49586756",
+  "notabene_asset": "TUSD-POLY",
+  "notabene_description": "TrueUSD (Polygon)",
+  "decimals": "18",
+  "coingecko_id": "true-usd",
+  "notabene_network": "polygon"
+}

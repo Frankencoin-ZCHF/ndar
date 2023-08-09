@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x056fd409e1d7a124bd7017459dfea2f387b6d5cd",
+  "notabene_asset": "GUSD",
+  "notabene_description": "Gemini Dollar",
+  "decimals": "2",
+  "coingecko_id": "gemini-dollar",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "GUSD",
+  "chainalysis_asset": "GUSD",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "42571",
+  "crystal_currency": "eth"
+}

@@ -1,0 +1,12 @@
+{
+  "asset_type": "cosmos:cosmoshub-3/slip44:118",
+  "notabene_asset": "ATOM",
+  "notabene_description": "Cosmos Hub",
+  "decimals": "6",
+  "coingecko_id": "cosmos",
+  "notabene_network": "cosmos",
+  "elliptic_asset": "ATOM",
+  "elliptic_blockchain": "cosmos",
+  "crystal_id": "33429",
+  "crystal_currency": "xlm"
+}

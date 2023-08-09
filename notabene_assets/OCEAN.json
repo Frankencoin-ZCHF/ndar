@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x967da4048cD07aB37855c090aAF366e4ce1b9F48",
+  "notabene_asset": "OCEAN",
+  "notabene_description": "Ocean Protocol",
+  "decimals": "18",
+  "coingecko_id": "ocean-protocol",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "OCEAN",
+  "chainalysis_asset": "OCEAN",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "174601",
+  "crystal_currency": "eth"
+}

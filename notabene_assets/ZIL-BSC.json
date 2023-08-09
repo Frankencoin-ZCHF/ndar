@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:56/bep20:0xb86abcb37c3a4b64f74f59301aff131a1becc787",
+  "notabene_asset": "ZIL-BSC",
+  "notabene_description": "Zilliqa (BSC)",
+  "decimals": "12",
+  "coingecko_id": "zilliqa",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "ZIL",
+  "elliptic_blockchain": "binance_smart_chain",
+  "chainalysis_asset": "ZIL",
+  "chainalysis_network": "Binance_Smart_Chain"
+}

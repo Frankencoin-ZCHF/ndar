@@ -1,0 +1,10 @@
+{
+  "asset_type": "cosmos:Binance-Chain-Tigris/slip44:3077",
+  "notabene_asset": "COS",
+  "notabene_description": "Contentos",
+  "decimals": "18",
+  "coingecko_id": "contentos",
+  "notabene_network": "binance_chain",
+  "crystal_id": "12899",
+  "crystal_currency": "bsc"
+}

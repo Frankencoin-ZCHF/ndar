@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0xf4d2888d29D722226FafA5d9B24F9164c092421E",
+  "notabene_asset": "LOOKS",
+  "notabene_description": "LooksRare",
+  "decimals": "18",
+  "coingecko_id": "looksrare",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "LOOKS",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "335869",
+  "crystal_currency": "eth"
+}

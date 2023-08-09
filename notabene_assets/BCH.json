@@ -1,0 +1,14 @@
+{
+  "asset_type": "bip122:0000000000000000011865af4122fe3b144e2cbeea86142e8ff2fb4107352d43/slip44:145",
+  "notabene_asset": "BCH",
+  "notabene_description": "Bitcoin Cash",
+  "decimals": "8",
+  "coingecko_id": "bitcoin-cash",
+  "notabene_network": "bitcoin_cash",
+  "elliptic_asset": "BCH",
+  "elliptic_blockchain": "bitcoin_cash",
+  "chainalysis_asset": "BCH",
+  "chainalysis_network": "Bitcoin_Cash",
+  "crystal_id": "0",
+  "crystal_currency": "bch"
+}

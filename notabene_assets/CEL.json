@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xaaaebe6fe48e54f431b0c390cfaf0b017d09d42d",
+  "notabene_asset": "CEL",
+  "notabene_description": "Celsius Network ",
+  "decimals": "4",
+  "coingecko_id": "celsius-degree-token",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "CEL",
+  "chainalysis_asset": "CEL",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "111685",
+  "crystal_currency": "eth"
+}

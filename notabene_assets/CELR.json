@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x4f9254c83eb525f9fcf346490bbb3ed28a81c667",
+  "notabene_asset": "CELR",
+  "notabene_description": "Celer Network",
+  "decimals": "18",
+  "coingecko_id": "celer-network",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "CELR",
+  "chainalysis_asset": "CELR",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "130905",
+  "crystal_currency": "eth"
+}

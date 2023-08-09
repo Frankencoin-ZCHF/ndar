@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0xa1faa113cbe53436df28ff0aee54275c13b40975",
+  "notabene_asset": "ALPHA",
+  "notabene_description": "Alpha Venture DAO",
+  "decimals": "18",
+  "coingecko_id": "alpha-finance",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ALPHA",
+  "elliptic_blockchain": "ethereum",
+  "chainalysis_asset": "ALPHA",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "171315",
+  "crystal_currency": "eth"
+}

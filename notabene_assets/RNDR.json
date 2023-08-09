@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0x6De037ef9aD2725EB40118Bb1702EBb27e4Aeb24",
+  "notabene_asset": "RNDR",
+  "notabene_description": "Render Token",
+  "decimals": "18",
+  "coingecko_id": "render-token",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "RNDR",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "25456",
+  "crystal_currency": "eth"
+}

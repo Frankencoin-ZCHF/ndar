@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x75231f58b43240c9718dd58b4967c5114342a86c",
+  "notabene_asset": "OKB",
+  "notabene_description": "OKB",
+  "decimals": "18",
+  "coingecko_id": "okb",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "OKB",
+  "chainalysis_asset": "OKB",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "174371",
+  "crystal_currency": "eth"
+}

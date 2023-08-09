@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xdb25f211ab05b1c97d595516f45794528a807ad8",
+  "notabene_asset": "EURS",
+  "notabene_description": "STASIS EURO",
+  "decimals": "2",
+  "coingecko_id": "stasis-eurs",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "EURS",
+  "chainalysis_asset": "EURS",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "159122",
+  "crystal_currency": "eth"
+}

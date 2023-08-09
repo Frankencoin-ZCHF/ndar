@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0x4ddc2d193948926d02f9b1fe9e1daa0718270ed5",
+  "notabene_asset": "CETH",
+  "notabene_description": "cETH ",
+  "decimals": "8",
+  "coingecko_id": "compound-ether",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "cETH",
+  "elliptic_blockchain": "ethereum",
+  "chainalysis_asset": "CETH",
+  "chainalysis_network": "Ethereum"
+}

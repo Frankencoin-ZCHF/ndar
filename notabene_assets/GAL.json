@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x5faa989af96af85384b8a938c2ede4a7378d9875",
+  "notabene_asset": "GAL",
+  "notabene_description": "Galxe",
+  "decimals": "18",
+  "coingecko_id": "project-galaxy",
+  "notabene_network": "ethereum"
+}

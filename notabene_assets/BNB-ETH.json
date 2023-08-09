@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0xB8c77482e45F1F44dE1745F52C74426C631bDD52",
+  "notabene_asset": "BNB-ETH",
+  "notabene_description": "Binance Coin (ETH)",
+  "decimals": "18",
+  "coingecko_id": "binancecoin",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "BNB",
+  "chainalysis_asset": "BNB",
+  "chainalysis_network": "Ethereum"
+}

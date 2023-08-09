@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x8e870d67f660d95d5be530380d0ec0bd388289e1",
+  "notabene_asset": "PAX",
+  "notabene_description": "Paxos Standard",
+  "decimals": "18",
+  "coingecko_id": "paxos-standard",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "USDP",
+  "elliptic_blockchain": "ethereum",
+  "trmlabs_asset": "pax",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "PAX",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "94689",
+  "crystal_currency": "eth"
+}

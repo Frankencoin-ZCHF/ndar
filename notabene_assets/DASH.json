@@ -1,0 +1,12 @@
+{
+  "asset_type": "dash:mainnet/slip44:5",
+  "notabene_asset": "DASH",
+  "notabene_description": "DASH",
+  "decimals": "8",
+  "coingecko_id": "dash",
+  "notabene_network": "dash",
+  "chainalysis_asset": "DASH",
+  "chainalysis_network": "Dash",
+  "crystal_id": "0",
+  "crystal_currency": "dash"
+}

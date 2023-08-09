@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e",
+  "notabene_asset": "YFI",
+  "notabene_description": "yearn.finance",
+  "decimals": "18",
+  "coingecko_id": "yearn-finance",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "YFI",
+  "chainalysis_asset": "YFI",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "23364",
+  "crystal_currency": "eth"
+}

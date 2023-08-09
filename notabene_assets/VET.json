@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xd850942ef8811f2a866692a623011bde52a462c1",
+  "notabene_asset": "VET",
+  "notabene_description": "VeChain",
+  "decimals": "18",
+  "coingecko_id": "vechain",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "VEN",
+  "chainalysis_asset": "VET",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "2014969",
+  "crystal_currency": "bsc"
+}

@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0x00AbA6fE5557De1a1d565658cBDdddf7C710a1eb",
+  "notabene_asset": "EZ",
+  "notabene_description": "EasyFi",
+  "decimals": "18",
+  "coingecko_id": "easyfi",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "EZ",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "259665",
+  "crystal_currency": "eth"
+}

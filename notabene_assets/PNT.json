@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xD8912C10681D8B21Fd3742244f44658dBA12264E",
+  "notabene_asset": "PNT",
+  "notabene_description": "pNetwork",
+  "decimals": "18",
+  "coingecko_id": "pnetwork",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "PLU",
+  "chainalysis_asset": "PNT",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "96314",
+  "crystal_currency": "eth"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x1bdd3cf7f79cfb8edbb955f20ad99211551ba275",
+  "notabene_asset": "BNBX",
+  "notabene_description": "Stader BNBx",
+  "decimals": "18",
+  "coingecko_id": "stader-bnbx",
+  "notabene_network": "binance_smart_chain"
+}

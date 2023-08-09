@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:10/erc20:0xda10009cbd5d07dd0cecc66161fc93d7c9000da1",
+  "notabene_asset": "DAI-OPT",
+  "notabene_description": "Dai (Optimism)",
+  "decimals": "18",
+  "coingecko_id": "dai",
+  "notabene_network": "optimism"
+}

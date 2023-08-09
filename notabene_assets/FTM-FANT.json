@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:250/slip44:1007",
+  "notabene_asset": "FTM-FANT",
+  "notabene_description": "Fantom (Native)",
+  "decimals": "18",
+  "coingecko_id": "fantom",
+  "notabene_network": "fantom",
+  "chainalysis_asset": "FTM",
+  "chainalysis_network": "Fantom"
+}

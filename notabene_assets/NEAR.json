@@ -1,0 +1,12 @@
+{
+  "asset_type": "near:mainnet/slip44:397",
+  "notabene_asset": "NEAR",
+  "notabene_description": "NEAR Protocol",
+  "decimals": "24",
+  "coingecko_id": "near",
+  "notabene_network": "near",
+  "elliptic_asset": "NEAR",
+  "elliptic_blockchain": "near",
+  "crystal_id": "1407",
+  "crystal_currency": "bsc"
+}

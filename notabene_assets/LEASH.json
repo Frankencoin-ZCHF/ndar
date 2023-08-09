@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x27c70cd1946795b66be9d954418546998b546634",
+  "notabene_asset": "LEASH",
+  "notabene_description": "Doge Killer",
+  "decimals": "18",
+  "coingecko_id": "leash",
+  "notabene_network": "ethereum"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:42161/erc20:0xfc5a1a6eb076a2c7ad06ed22c90d7e710e35ad0a",
+  "notabene_asset": "GMX",
+  "notabene_description": "GMX",
+  "decimals": "18",
+  "coingecko_id": "gmx",
+  "notabene_network": "arbitrum-one"
+}

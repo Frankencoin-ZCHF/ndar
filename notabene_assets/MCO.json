@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xb63b606ac810a52cca15e44bb630fd42d8d1d83d",
+  "notabene_asset": "MCO",
+  "notabene_description": "MCO",
+  "decimals": "8",
+  "coingecko_id": "monaco",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "MCO",
+  "chainalysis_asset": "MCO",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "10052",
+  "crystal_currency": "eth"
+}

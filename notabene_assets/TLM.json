@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0x888888848B652B3E3a0f34c96E00EEC0F3a23F72",
+  "notabene_asset": "TLM",
+  "notabene_description": "Alien Worlds",
+  "decimals": "4",
+  "coingecko_id": "alien-worlds",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "TLM",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "243520",
+  "crystal_currency": "eth"
+}

@@ -1,0 +1,12 @@
+{
+  "asset_type": "polkadot:91b171bb158e2d3848fa23a9f1c25182/slip44:354",
+  "notabene_asset": "DOT",
+  "notabene_description": "Polkadot",
+  "decimals": "10",
+  "coingecko_id": "polkadot",
+  "notabene_network": "polkadot",
+  "elliptic_asset": "DOT",
+  "elliptic_blockchain": "polkadot",
+  "crystal_id": "32608",
+  "crystal_currency": "xlm"
+}

@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0xe53EC727dbDEB9E2d5456c3be40cFF031AB40A55",
+  "notabene_asset": "SUPER",
+  "notabene_description": "SuperFarm",
+  "decimals": "18",
+  "coingecko_id": "superfarm",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "SUPER",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "243395",
+  "crystal_currency": "eth"
+}

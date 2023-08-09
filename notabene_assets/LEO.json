@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x2af5d2ad76741191d15dfe7bf6ac92d4bd912ca3",
+  "notabene_asset": "LEO",
+  "notabene_description": "LEO Token",
+  "decimals": "18",
+  "coingecko_id": "leo-token",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "LEO",
+  "chainalysis_asset": "LEO",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "66314",
+  "crystal_currency": "eth"
+}

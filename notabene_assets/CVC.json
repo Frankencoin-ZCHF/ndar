@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x41e5560054824ea6b0732e656e3ad64e20e94e45",
+  "notabene_asset": "CVC",
+  "notabene_description": "Civic",
+  "decimals": "8",
+  "coingecko_id": "civic",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "CVC",
+  "chainalysis_asset": "CVC",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "114316",
+  "crystal_currency": "eth"
+}

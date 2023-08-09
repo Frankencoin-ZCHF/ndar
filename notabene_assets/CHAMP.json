@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:137/erc20:0x8f9e8e833a69aa467e42c46cca640da84dd4585f",
+  "notabene_asset": "CHAMP",
+  "notabene_description": "NFT Champions",
+  "decimals": "8",
+  "coingecko_id": "nft-champions",
+  "notabene_network": "polygon"
+}

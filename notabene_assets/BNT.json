@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x1f573d6fb3f13d689ff844b4ce37794d79a7ff1c",
+  "notabene_asset": "BNT",
+  "notabene_description": "Bancor Network Token (BNT)",
+  "decimals": "18",
+  "coingecko_id": "bancor",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "BNT",
+  "chainalysis_asset": "BNT",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "121066",
+  "crystal_currency": "eth"
+}

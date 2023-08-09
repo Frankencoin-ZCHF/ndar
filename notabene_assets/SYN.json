@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x0f2d719407fdbeff09d87557abb7232601fd9f29",
+  "notabene_asset": "SYN",
+  "notabene_description": "Synapse",
+  "decimals": "18",
+  "coingecko_id": "synapse-2",
+  "notabene_network": "ethereum"
+}

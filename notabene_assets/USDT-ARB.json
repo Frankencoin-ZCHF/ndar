@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:42161/erc20:0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+  "notabene_asset": "USDT-ARB",
+  "notabene_description": "USDT (Arbitrum One)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "arbitrum-one"
+}

@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:42220/slip44:52752",
+  "notabene_asset": "CELO",
+  "notabene_description": "Celo",
+  "decimals": "18",
+  "coingecko_id": "celo",
+  "notabene_network": "celo",
+  "chainalysis_asset": "CELO",
+  "chainalysis_network": "Celo"
+}

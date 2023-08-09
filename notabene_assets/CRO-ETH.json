@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b",
+  "notabene_asset": "CRO-ETH",
+  "notabene_description": "Cronos ",
+  "decimals": "8",
+  "coingecko_id": "crypto-com-chain",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "CRO",
+  "chainalysis_asset": "CRO",
+  "chainalysis_network": "Ethereum"
+}

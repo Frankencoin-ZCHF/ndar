@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x42981d0bfbaf196529376ee702f2a9eb9092fcb5",
+  "notabene_asset": "SFM",
+  "notabene_description": "SafeMoon",
+  "decimals": "9",
+  "coingecko_id": "safemoon-2",
+  "notabene_network": "binance_smart_chain"
+}

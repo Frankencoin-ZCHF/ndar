@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x1c48f86ae57291f7686349f12601910bd8d470bb",
+  "notabene_asset": "USDK",
+  "notabene_description": "USDK",
+  "decimals": "18",
+  "coingecko_id": "usdk",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "USDK",
+  "chainalysis_asset": "USDK",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "92459",
+  "crystal_currency": "eth"
+}

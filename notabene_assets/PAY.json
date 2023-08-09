@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xb97048628db6b661d4c2aa833e95dbe1a905b280",
+  "notabene_asset": "PAY",
+  "notabene_description": "TenX",
+  "decimals": "18",
+  "coingecko_id": "tenx",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "PAY",
+  "chainalysis_asset": "PAY",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "32403",
+  "crystal_currency": "eth"
+}

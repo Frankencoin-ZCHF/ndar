@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0x4d224452801aced8b2f0aebe155379bb5d594381",
+  "notabene_asset": "APE",
+  "notabene_description": "ApeCoin",
+  "decimals": "18",
+  "coingecko_id": "apecoin",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "APE",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "36160",
+  "crystal_currency": "xlm"
+}

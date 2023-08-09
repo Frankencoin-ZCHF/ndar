@@ -1,0 +1,11 @@
+{
+  "notabene_asset": "ZIL",
+  "notabene_description": "Zilliqa",
+  "decimals": "12",
+  "coingecko_id": "zilliqa",
+  "notabene_network": "zilliqa",
+  "elliptic_asset": "ZIL",
+  "elliptic_blockchain": "zilliqa",
+  "crystal_id": "21356",
+  "crystal_currency": "bsc"
+}

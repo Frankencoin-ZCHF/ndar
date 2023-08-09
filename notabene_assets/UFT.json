@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0x0202Be363B8a4820f3F4DE7FaF5224fF05943AB1",
+  "notabene_asset": "UFT",
+  "notabene_description": "UniLend Finance",
+  "decimals": "18",
+  "coingecko_id": "unlend-finance",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "UFT",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "194316",
+  "crystal_currency": "eth"
+}

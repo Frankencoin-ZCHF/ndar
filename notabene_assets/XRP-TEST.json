@@ -1,0 +1,8 @@
+{
+  "asset_type": "xrpl:test/slip44:144",
+  "notabene_asset": "XRP-TEST",
+  "notabene_description": "Ripple (Test)",
+  "decimals": "6",
+  "coingecko_id": "ripple",
+  "notabene_network": "ripple_test"
+}

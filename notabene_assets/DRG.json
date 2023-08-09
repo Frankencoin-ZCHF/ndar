@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x814f67fa286f7572b041d041b1d99b432c9155ee",
+  "notabene_asset": "DRG",
+  "notabene_description": "Dragon",
+  "decimals": "8",
+  "coingecko_id": "dragon-coin",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "DRG",
+  "chainalysis_asset": "DRG",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "55906",
+  "crystal_currency": "eth"
+}

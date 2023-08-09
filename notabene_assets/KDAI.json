@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:8217/erc20:0x5c74070fdea071359b86082bd9f9b3deaafbe32b",
+  "notabene_asset": "KDAI",
+  "notabene_description": "Klaytn Dai",
+  "decimals": "18",
+  "coingecko_id": "klaytn-dai",
+  "notabene_network": "klay-token"
+}

@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xaaaf91d9b90df800df4f55c205fd6989c977e73a",
+  "notabene_asset": "TKN",
+  "notabene_description": "Monolith",
+  "decimals": "8",
+  "coingecko_id": "tokencard",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "TKN",
+  "chainalysis_asset": "TKN",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "95006",
+  "crystal_currency": "eth"
+}

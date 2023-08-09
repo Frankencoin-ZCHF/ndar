@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/2FPyTwcZLUg1MDrwsyoP4D6s1tM7hAkHYRjkNb5w6Pxk",
+  "notabene_asset": "SOETH",
+  "notabene_description": "Wrapped Ethereum (Sollet)",
+  "decimals": "6",
+  "coingecko_id": "wrapped-ethereum-sollet",
+  "notabene_network": "solana"
+}

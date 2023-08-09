@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1101/erc20:0x1E4a5963aBFD975d8c9021ce480b42188849D41d",
+  "notabene_asset": "USDT-POLYZK",
+  "notabene_description": "USDT (Polygon zkEVM)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "polygon_zkevm",
+  "chainalysis_asset": "USDT",
+  "chainalysis_network": "Polygon_ZKEVM"
+}

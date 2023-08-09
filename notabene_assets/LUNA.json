@@ -1,0 +1,10 @@
+{
+  "asset_type": "cosmos:phoenix-1/slip44:330",
+  "notabene_asset": "LUNA",
+  "notabene_description": "Terra",
+  "decimals": "18",
+  "coingecko_id": "terra-luna-2",
+  "notabene_network": "terra",
+  "crystal_id": "224111",
+  "crystal_currency": "eth"
+}

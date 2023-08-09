@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x8ce9137d39326ad0cd6491fb5cc0cba0e089b6a9",
+  "notabene_asset": "SXP",
+  "notabene_description": "SXP",
+  "decimals": "18",
+  "coingecko_id": "swipe",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "SXP",
+  "chainalysis_asset": "SXP",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "121239",
+  "crystal_currency": "eth"
+}

@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0x05f4a42e251f2d52b8ed15E9FEdAacFcEF1FAD27",
+  "notabene_asset": "ZIL-ETH",
+  "notabene_description": "Zilliqa (ETH)",
+  "decimals": "12",
+  "coingecko_id": "zilliqa",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "ZIL",
+  "chainalysis_asset": "ZIL",
+  "chainalysis_network": "Ethereum"
+}

@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:56/bep20:0x2859e4544c4bb03966803b044a93563bd2d0dd4d",
+  "notabene_asset": "SHIB-BSC",
+  "notabene_description": "Shiba Inu (BSC)",
+  "decimals": "18",
+  "coingecko_id": "shiba-inu",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "SHIB",
+  "elliptic_blockchain": "binance_smart_chain",
+  "chainalysis_asset": "SHIB-BSC",
+  "chainalysis_network": "Binance_Smart_Chain"
+}

@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0xde4EE8057785A7e8e800Db58F9784845A5C2Cbd6",
+  "notabene_asset": "DEXE",
+  "notabene_description": "DeXe",
+  "decimals": "18",
+  "coingecko_id": "dexe",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "DEXE",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "188111",
+  "crystal_currency": "eth"
+}

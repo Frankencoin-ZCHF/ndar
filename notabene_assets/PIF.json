@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xb30f5d11b94efbbfdeaa4de38edffceec0be6513",
+  "notabene_asset": "PIF",
+  "notabene_description": "Play It Forward DAO",
+  "decimals": "18",
+  "coingecko_id": "play-it-forward-dao",
+  "notabene_network": "ethereum"
+}

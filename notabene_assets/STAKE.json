@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x0ae055097c6d159879521c384f1d2123d1f195e6",
+  "notabene_asset": "STAKE",
+  "notabene_description": "STAKE",
+  "decimals": "18",
+  "coingecko_id": "xdai-stake",
+  "notabene_network": "ethereum"
+}

@@ -1,0 +1,14 @@
+{
+  "asset_type": "algorand:mainnet/slip44:283",
+  "notabene_asset": "ALGO",
+  "notabene_description": "Algorand",
+  "decimals": "6",
+  "coingecko_id": "algorand",
+  "notabene_network": "algorand",
+  "elliptic_asset": "ALGO",
+  "elliptic_blockchain": "algorand",
+  "chainalysis_asset": "ALGO",
+  "chainalysis_network": "Algorand",
+  "crystal_id": "0",
+  "crystal_currency": "algo"
+}

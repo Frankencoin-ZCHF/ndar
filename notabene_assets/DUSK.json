@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0x940a2dB1B7008B6C776d4faaCa729d6d4A4AA551",
+  "notabene_asset": "DUSK",
+  "notabene_description": "DUSK Network",
+  "decimals": "18",
+  "coingecko_id": "dusk-network",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "DUSK",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "12795",
+  "crystal_currency": "eth"
+}

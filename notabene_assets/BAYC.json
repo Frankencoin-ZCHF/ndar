@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xea47b64e1bfccb773a0420247c0aa0a3c1d2e5c5",
+  "notabene_asset": "BAYC",
+  "notabene_description": "BAYC Vault (NFTX)",
+  "decimals": "18",
+  "coingecko_id": "bayc-vault-nftx",
+  "notabene_network": "ethereum"
+}

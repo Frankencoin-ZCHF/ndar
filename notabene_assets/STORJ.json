@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xb64ef51c888972c908cfacf59b47c1afbc0ab8ac",
+  "notabene_asset": "STORJ",
+  "notabene_description": "Storj",
+  "decimals": "8",
+  "coingecko_id": "storj",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "STORJ",
+  "chainalysis_asset": "STORJ",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "53902",
+  "crystal_currency": "eth"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "iota:mainnet/slip44:4218",
+  "notabene_asset": "MIOTA",
+  "notabene_description": "IOTA",
+  "decimals": "18",
+  "coingecko_id": "iota",
+  "notabene_network": "iota"
+}

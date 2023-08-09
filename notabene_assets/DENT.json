@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x3597bfd533a99c9aa083587b074434e61eb0a258",
+  "notabene_asset": "DENT",
+  "notabene_description": "Dent",
+  "decimals": "8",
+  "coingecko_id": "dent",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "DENT",
+  "chainalysis_asset": "DENT",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "80821",
+  "crystal_currency": "eth"
+}

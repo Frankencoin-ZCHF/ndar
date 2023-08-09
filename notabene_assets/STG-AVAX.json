@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:43114/erc20:0x2f6f07cdcf3588944bf4c42ac74ff24bf56e7590",
+  "notabene_asset": "STG-AVAX",
+  "notabene_description": "Stargate Finance (Avalanche)",
+  "decimals": "18",
+  "coingecko_id": "stargate-finance",
+  "notabene_network": "avalanche"
+}

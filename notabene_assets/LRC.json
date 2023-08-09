@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xbbbbca6a901c926f240b89eacb641d8aec7aeafd",
+  "notabene_asset": "LRC",
+  "notabene_description": "Loopring",
+  "decimals": "18",
+  "coingecko_id": "loopring",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "LRC",
+  "chainalysis_asset": "LRC",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "101963",
+  "crystal_currency": "eth"
+}

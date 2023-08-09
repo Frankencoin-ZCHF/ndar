@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xba9d4199fab4f26efe3551d490e3821486f135ba",
+  "notabene_asset": "CHSB",
+  "notabene_description": "SwissBorg",
+  "decimals": "8",
+  "coingecko_id": "swissborg",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "CHSB",
+  "chainalysis_asset": "CHSB",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "121383",
+  "crystal_currency": "eth"
+}
