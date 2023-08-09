@@ -1,6 +1,6 @@
 {
   "asset_type": "eip155:1/erc20:0x62b9c7356a2dc64a1969e19c23e4f579f9810aa7",
-  "notabene_asset": "cvxCRV",
+  "notabene_asset": "CVXCRV",
   "notabene_description": "Convex CRV",
   "decimals": "18",
   "coingecko_id": "convex-crv",

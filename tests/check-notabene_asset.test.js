@@ -14,15 +14,11 @@ describe("notabene_asset field", () => {
     })
   )("Coin: $notabene_asset", ({ notabene_asset, asset }) => {
     test("all capital", () => {
-      //TODO: Check what to do with this exceptions
-      if (!["aUSDC", "cvxCRV"].includes(notabene_asset))
-        expect(notabene_asset).toEqual(notabene_asset.toUpperCase());
+      expect(notabene_asset).toEqual(notabene_asset.toUpperCase());
     });
 
     test("only letters and numbers (+ dash and underscore)", () => {
-      //TODO: Check what to do with this exceptions
-      if (!["aUSDC", "cvxCRV"].includes(notabene_asset))
-        expect(notabene_asset).toMatch(/^[A-Z0-9\-_]*$/);
+      expect(notabene_asset).toMatch(/^[A-Z0-9\-_]*$/);
     });
 
     test("check if _ is only for version", () => {
