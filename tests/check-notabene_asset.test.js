@@ -5,6 +5,15 @@ describe("notabene_asset field", () => {
   const networks = JSON.parse(fs.readFileSync("networks_build.json"));
   const networkSufixes = networks.map((n) => n.notabene_asset_sufix);
 
+  test("unique notabene_asset", () => {
+    const nb_assets = coins.map((c) => c.notabene_asset);
+    expect(
+      nb_assets.filter((a, i) => nb_assets.indexOf(a) !== i)
+    ).toStrictEqual([]);
+  });
+
+  //Iterate for each coin
+
   describe.each(
     coins.map((c) => {
       return {

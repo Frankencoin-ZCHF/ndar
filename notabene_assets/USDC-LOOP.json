@@ -1,0 +1,8 @@
+{
+  "asset_type": "loopring:mainnet/erc20:0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+  "notabene_asset": "USDC-LOOP",
+  "notabene_description": "USDC (Loopring)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "loopring"
+}

@@ -1,5 +1,5 @@
 {
-  "asset_type": "ontology:mainnet/slip144:1024",
+  "asset_type": "ontology:mainnet/slip44:1024",
   "notabene_asset": "ONT",
   "notabene_description": "Ontology",
   "decimals": "9",

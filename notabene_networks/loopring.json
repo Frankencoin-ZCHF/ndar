@@ -1,0 +1,6 @@
+{
+  "notabene_network": "loopring",
+  "notabene_asset_sufix": "LOOP",
+  "caip2": "loopring:mainnet",
+  "notes": "L2 networks for ethereum. Same contract address for tokens"
+}

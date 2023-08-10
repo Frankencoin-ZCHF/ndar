@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:137/erc20:0x1b396CF90504686b7edE2760eebb053d30d1f389",
+  "notabene_asset": "RLTM-POLY",
+  "notabene_description": "RealityToken (Poly)",
+  "decimals": "18",
+  "coingecko_id": "reality-metaverse",
+  "notabene_network": "polygon"
+}

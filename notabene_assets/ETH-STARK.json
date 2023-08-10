@@ -1,0 +1,8 @@
+{
+  "asset_type": "starknet:mainnet/slip44:60",
+  "notabene_asset": "ETH-STARK",
+  "notabene_description": "Ethereum (Starknet)",
+  "decimals": "18",
+  "coingecko_id": "ethereum",
+  "notabene_network": "starknet"
+}

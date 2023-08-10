@@ -1,0 +1,7 @@
+{
+  "notabene_network": "zksync2",
+  "notabene_asset_sufix": "ZKSYNC2",
+  "chainalysis_network": "zkSync2",
+  "caip2": "eip155:324",
+  "blockchain_explorer": ["https://explorer.zksync.io/tokenlist"]
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "zksync:lite/erc20:0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
+  "notabene_asset": "WBTC-ZKSYNC",
+  "notabene_description": "Wrapped Bitcoin (zkSync)",
+  "decimals": "8",
+  "coingecko_id": "wrapped-bitcoin",
+  "notabene_network": "zksync"
+}

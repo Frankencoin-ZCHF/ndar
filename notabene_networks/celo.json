@@ -1,5 +1,6 @@
 {
   "notabene_network": "celo",
+  "notabene_asset_sufix": "CELO",
   "chainalysis_network": "Celo",
   "caip2": "eip155:42220"
 }

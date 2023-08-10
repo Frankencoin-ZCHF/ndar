@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1101/slip44:60",
+  "notabene_asset": "ETH-POLYZK",
+  "notabene_description": "Ethereum (Polygon zkEVM)",
+  "decimals": "18",
+  "coingecko_id": "ethereum",
+  "notabene_network": "polygon_zkevm"
+}
