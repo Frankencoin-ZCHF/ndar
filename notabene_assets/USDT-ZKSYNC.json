@@ -1,0 +1,8 @@
+{
+  "asset_type": "zksync:lite/erc20:0xdAC17F958D2ee523a2206206994597C13D831ec7",
+  "notabene_asset": "USDT-ZKSYNC",
+  "notabene_description": "USDT (zkSync)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "zksync"
+}

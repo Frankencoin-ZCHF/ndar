@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:324/slip44:60",
+  "notabene_asset": "ETH-ZKSYNC2",
+  "notabene_description": "Ethereum (zkSync2)",
+  "decimals": "18",
+  "coingecko_id": "ethereum",
+  "notabene_network": "zksync2"
+}

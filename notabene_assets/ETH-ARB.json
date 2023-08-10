@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:42161/slip44:60",
+  "notabene_asset": "ETH-ARB",
+  "notabene_description": "Ethereum (Arbitrum)",
+  "decimals": "18",
+  "coingecko_id": "ethereum",
+  "notabene_network": "arbitrum-one"
+}

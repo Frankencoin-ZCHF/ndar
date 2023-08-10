@@ -1,10 +1,10 @@
 {
   "asset_type": "eip155:324/erc20:0x3355df6d4c9c3035724fd0e3914de96a5a83aaf4",
-  "notabene_asset": "USDC-ZKSYNC",
-  "notabene_description": "USDC (zkSync)",
+  "notabene_asset": "USDC-ZKSYNC2",
+  "notabene_description": "USDC (zkSync2)",
   "decimals": "6",
   "coingecko_id": "usd-coin",
-  "notabene_network": "zksync",
+  "notabene_network": "zksync2",
   "chainalysis_asset": "USDC",
   "chainalysis_network": "zkSync2"
 }

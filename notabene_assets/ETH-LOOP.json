@@ -1,0 +1,8 @@
+{
+  "asset_type": "loopring:mainnet/slip44:60",
+  "notabene_asset": "ETH-LOOP",
+  "notabene_description": "Ethereum (Loopring)",
+  "decimals": "18",
+  "coingecko_id": "ethereum",
+  "notabene_network": "loopring"
+}

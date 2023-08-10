@@ -2,5 +2,6 @@
   "notabene_network": "polygon_zkevm",
   "notabene_asset_sufix": "POLYZK",
   "chainalysis_network": "Polygon_ZKEVM",
-  "caip2": "eip155:1101"
+  "caip2": "eip155:1101",
+  "blockchain_explorer": ["https://zkevm.polygonscan.com/tokens"]
 }

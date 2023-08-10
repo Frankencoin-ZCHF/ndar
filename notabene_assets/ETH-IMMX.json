@@ -1,0 +1,8 @@
+{
+  "asset_type": "immutable:immutablex/slip44:60",
+  "notabene_asset": "ETH-IMMX",
+  "notabene_description": "Ethereum (Immutablex)",
+  "decimals": "18",
+  "coingecko_id": "ethereum",
+  "notabene_network": "immutablex"
+}

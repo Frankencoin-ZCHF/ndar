@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:137/slip144:966",
+  "asset_type": "eip155:137/slip44:966",
   "notabene_asset": "MATIC-POLY",
   "notabene_description": "Polygon (Polygon)",
   "decimals": "18",
