@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:42161/erc20:0xFF970A61A04b1cA14834A43f5dE4533eBDDB5CC8",
+  "notabene_asset": "USDCE-ARB",
+  "notabene_description": "Bridged USDC (Arbitrum One)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "arbitrum-one",
+  "chainalysis_asset": "USDC",
+  "chainalysis_network": "Arbitrum"
+}
