@@ -15,5 +15,6 @@ test:
 
 deploy:
   stage: deploy
-  script: echo "(TBD) Need to find out how to deploy to s3"
-  environment: production
+  script: npm run deploy
+  only:
+    - main
