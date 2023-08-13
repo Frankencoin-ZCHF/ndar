@@ -8,7 +8,8 @@
     "gets3": "curl --silent -o coins.json https://notabene-coins.s3.eu-central-1.amazonaws.com/coins.json",
     "build": "node scripts/build.js && node scripts/build_networks.js",
     "test": "npm run build && jest",
-    "deploy": "npm run build && aws s3 cp coins_build.json s3://notabene-coins/coins.json && aws s3 cp networks_build.json s3://notabene-coins/networks.json"
+    "deploy:manual": "npm run build && aws s3 cp coins_build.json s3://notabene-coins/coins.json && aws s3 cp networks_build.json s3://notabene-coins/networks.json",
+    "deploy": "npm run build && node scripts/deploy_s3.js"
   },
   "repository": {
     "type": "git",
@@ -22,5 +23,8 @@
   "homepage": "https://gitlab.com/notabene/open-source/ndar#readme",
   "devDependencies": {
     "jest": "^29.6.2"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.388.0"
   }
 }
