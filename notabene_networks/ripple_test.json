@@ -1,5 +1,5 @@
 {
   "notabene_network": "ripple_test",
   "notabene_asset_sufix": "TEST",
-  "caip2": "xrpl:test"
+  "caip2": "xrpl:1"
 }

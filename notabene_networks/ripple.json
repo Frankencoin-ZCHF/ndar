@@ -1,5 +1,5 @@
 {
   "notabene_network": "ripple",
   "chainalysis_network": "XRP",
-  "caip2": "xrpl:main"
+  "caip2": "xrpl:0"
 }

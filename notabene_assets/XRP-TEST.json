@@ -1,5 +1,5 @@
 {
-  "asset_type": "xrpl:test/slip44:1",
+  "asset_type": "xrpl:1/slip44:1",
   "notabene_asset": "XRP-TEST",
   "notabene_description": "Ripple (Test)",
   "decimals": "6",

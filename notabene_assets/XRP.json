@@ -1,5 +1,5 @@
 {
-  "asset_type": "xrpl:main/slip44:144",
+  "asset_type": "xrpl:0/slip44:144",
   "notabene_asset": "XRP",
   "notabene_description": "Ripple",
   "decimals": "6",

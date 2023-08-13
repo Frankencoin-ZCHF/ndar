@@ -1,5 +1,5 @@
 {
   "notabene_network": "zcash",
   "chainalysis_network": "Zcash",
-  "caip2": ""
+  "caip2": "zcash:mainnet"
 }
