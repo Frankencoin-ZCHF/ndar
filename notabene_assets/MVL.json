@@ -1,1 +1,11 @@
-{"asset_type":"0xa849eaae994fb86afa73382e9bd88c2b6b18dc71","notabene_asset":"MVL","notabene_description":"MVL ()","decimals":"18","coingecko_id":"mass-vehicle-ledger","notabene_network":"","elliptic_asset":"","elliptic_blockchain":"","elliptic_token":"","trmlabs_asset":"","trmlabs_chain":"","chainalysis_asset":"MVL","chainalysis_network":"Ethereum","coinfirm_asset_type":"","coinmarketcap_id":"2982","crystal_id":"","crystal_currency":""}
+{
+  "asset_type": "eip155:1/erc20:0xa849eaae994fb86afa73382e9bd88c2b6b18dc71",
+  "notabene_asset": "MVL",
+  "notabene_description": "MVL",
+  "decimals": "18",
+  "coingecko_id": "mass-vehicle-ledger",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "MVL",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "2982"
+}
