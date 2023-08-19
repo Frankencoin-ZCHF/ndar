@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:2222/slip44:459",
+  "notabene_asset": "KAVA",
+  "notabene_description": "Kava",
+  "decimals": "18",
+  "coingecko_id": "kava",
+  "notabene_network": "kava"
+}
