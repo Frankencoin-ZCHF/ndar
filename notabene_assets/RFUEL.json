@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xaf9f549774ecedbd0966c52f250acc548d3f36e5",
+  "notabene_asset": "RFUEL",
+  "notabene_description": "RioDeFi",
+  "decimals": "18",
+  "coingecko_id": "rio-defi",
+  "notabene_network": "ethereum"
+}
