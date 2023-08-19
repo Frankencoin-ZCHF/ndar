@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:11297108109/erc20:0x4C1f6fCBd233241bF2f4D02811E3bF8429BC27B8",
+  "notabene_asset": "DAI-PALM",
+  "notabene_description": "Dai (PALM)",
+  "decimals": "18",
+  "coingecko_id": "dai",
+  "notabene_network": "palm"
+}
