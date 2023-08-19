@@ -1,0 +1,8 @@
+{
+  "asset_type": "xrpl:0/iso4217:EUR",
+  "notabene_asset": "EUR-XRP",
+  "notabene_description": "EUR (Ripple)",
+  "decimals": "2",
+  "iso4217": "EUR",
+  "notabene_network": "ripple"
+}
