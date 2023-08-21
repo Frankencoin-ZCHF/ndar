@@ -1,0 +1,8 @@
+{
+  "asset_type": "stacks:mainnet/slip44:5757",
+  "notabene_asset": "STX",
+  "notabene_description": "Stacks",
+  "decimals": "8",
+  "coingecko_id": "blockstack",
+  "notabene_network": "stacks"
+}
