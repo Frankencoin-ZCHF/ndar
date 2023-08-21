@@ -2,7 +2,7 @@
   "asset_type": "eip155:88/slip44:889",
   "notabene_asset": "TOMO",
   "notabene_description": "TomoChain",
-  "decimals": "8",
+  "decimals": "18",
   "coingecko_id": "tomochain",
   "notabene_network": "tomochain"
 }
