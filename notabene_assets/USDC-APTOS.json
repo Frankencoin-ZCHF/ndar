@@ -1,0 +1,8 @@
+{
+  "asset_type": "aptos:mainnet/coins:0x8d87a65ba30e09357fa2edea2c80dbac296e5dec2b18287113500b902942929d",
+  "notabene_asset": "USDC-APTOS",
+  "notabene_description": "USDC (Aptos)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "aptos"
+}
