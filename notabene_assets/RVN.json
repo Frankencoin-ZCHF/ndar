@@ -1,0 +1,8 @@
+{
+  "asset_type": "ravencoin:mainnet/slip44:175",
+  "notabene_asset": "RVN",
+  "notabene_description": "Ravencoin",
+  "decimals": "8",
+  "coingecko_id": "ravencoin",
+  "notabene_network": "ravencoin"
+}
