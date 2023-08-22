@@ -1,0 +1,8 @@
+{
+  "asset_type": "tron:mainnet/trc20:TAFjULxiVgT4qWk6UZwjqwZXTSaGaqnVp4",
+  "notabene_asset": "BTT",
+  "notabene_description": "BitTorrent",
+  "decimals": "18",
+  "coingecko_id": "bittorrent",
+  "notabene_network": "tron"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "aptos:mainnet/slip44:637",
+  "notabene_asset": "APT",
+  "notabene_description": "Aptos",
+  "decimals": "8",
+  "coingecko_id": "aptos",
+  "notabene_network": "aptos"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "near:mainnet/nep141:5757",
+  "notabene_asset": "SWEAT",
+  "notabene_description": "Sweatcoin",
+  "decimals": "18",
+  "coingecko_id": "sweatcoin",
+  "notabene_network": "near"
+}

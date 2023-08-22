@@ -1,0 +1,8 @@
+{
+  "asset_type": "nimiq:42/slip44:242",
+  "notabene_asset": "NIM",
+  "notabene_description": "Nimiq",
+  "decimals": "5",
+  "coingecko_id": "nimiq-2",
+  "notabene_network": "nimiq"
+}

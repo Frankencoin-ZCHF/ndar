@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:137/slip44:60",
+  "notabene_asset": "ETH-POLY",
+  "notabene_description": "Ethereum (Polygon)",
+  "decimals": "18",
+  "coingecko_id": "ethereum",
+  "notabene_network": "polygon"
+}

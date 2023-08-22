@@ -1,0 +1,8 @@
+{
+  "asset_type": "sui:mainnet/slip44:784",
+  "notabene_asset": "SUI",
+  "notabene_description": "Sui",
+  "decimals": "9",
+  "coingecko_id": "sui",
+  "notabene_network": "sui"
+}

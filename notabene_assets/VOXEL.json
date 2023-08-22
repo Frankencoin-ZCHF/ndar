@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:137/erc20:0xd0258a3fD00f38aa8090dfee343f10A9D4d30D3F",
+  "notabene_asset": "VOXEL",
+  "notabene_description": "Voxies (Polygon)",
+  "decimals": "18",
+  "coingecko_id": "voxies",
+  "notabene_network": "polygon"
+}
