@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:59144/slip44:1",
+  "notabene_asset": "ETH-LINEA",
+  "notabene_description": "Ethereum (Linea)",
+  "decimals": "18",
+  "coingecko_id": "ethereum",
+  "notabene_network": "linea"
+}
