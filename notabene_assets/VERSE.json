@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x249cA82617eC3DfB2589c4c17ab7EC9765350a18",
+  "notabene_asset": "VERSE",
+  "notabene_description": "VERSE",
+  "decimals": "18",
+  "coingecko_id": "verse-bitcoin",
+  "notabene_network": "ethereum"
+}
