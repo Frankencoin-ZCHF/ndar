@@ -1,1 +1,8 @@
-{"data":{"asset_type":"eip155:1/erc20:0x3c3a81e81dc49a522a592e7622a7e711c06bf354","notabene_asset":"MNT","notabene_description":"Mantle (Ethereum)","decimals":"18","coingecko_id":"mantle","notabene_network":"ethereum","coinmarketcap_id":"0"}}
+{
+  "asset_type": "eip155:1/erc20:0x3c3a81e81dc49a522a592e7622a7e711c06bf354",
+  "notabene_asset": "MNT",
+  "notabene_description": "Mantle (Ethereum)",
+  "decimals": "18",
+  "coingecko_id": "mantle",
+  "notabene_network": "ethereum"
+}
