@@ -1,1 +1,9 @@
-{"data":{"asset_type":"eip155:8453/slip44:61","notabene_asset":"ETH-BASE","notabene_description":"Ethereum (Base)","decimals":"18","coingecko_id":"ethereum","notabene_network":"base","coinmarketcap_id":"1027"}}
+{
+  "asset_type": "eip155:8453/slip44:61",
+  "notabene_asset": "ETH-BASE",
+  "notabene_description": "Ethereum (Base)",
+  "decimals": "18",
+  "coingecko_id": "ethereum",
+  "notabene_network": "base",
+  "coinmarketcap_id": "1027"
+}
