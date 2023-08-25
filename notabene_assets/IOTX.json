@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x6fb3e0a217407efff7ca062d46c26e5d60a14d69",
+  "notabene_asset": "IOTX",
+  "notabene_description": "IoTeX",
+  "decimals": "18",
+  "coingecko_id": "iotex",
+  "notabene_network": "ethereum"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x081131434f93063751813C619Ecca9C4dC7862a3",
+  "notabene_asset": "DAR-ETH",
+  "notabene_description": "Mines of Dalarnia (ETH)",
+  "decimals": "6",
+  "coingecko_id": "mines-of-dalarnia",
+  "notabene_network": "ethereum"
+}

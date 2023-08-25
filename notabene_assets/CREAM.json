@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x2ba592F78dB6436527729929AAf6c908497cB200",
+  "notabene_asset": "CREAM",
+  "notabene_description": "Cream",
+  "decimals": "18",
+  "coingecko_id": "cream-2",
+  "notabene_network": "ethereum"
+}

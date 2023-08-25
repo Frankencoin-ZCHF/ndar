@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xa0246c9032bc3a600820415ae600c6388619a14d",
+  "notabene_asset": "FARM",
+  "notabene_description": "Harvest Finance",
+  "decimals": "18",
+  "coingecko_id": "harvest-finance",
+  "notabene_network": "ethereum"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x72ff5742319ef07061836f5c924ac6d72c919080",
+  "notabene_asset": "GFT",
+  "notabene_description": "Gifto",
+  "decimals": "18",
+  "coingecko_id": "gifto",
+  "notabene_network": "binance_smart_chain"
+}

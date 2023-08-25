@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xcdf7028ceab81fa0c6971208e83fa7872994bee5",
+  "notabene_asset": "T",
+  "notabene_description": "Threshold Network",
+  "decimals": "18",
+  "coingecko_id": "threshold-network-token",
+  "notabene_network": "ethereum"
+}

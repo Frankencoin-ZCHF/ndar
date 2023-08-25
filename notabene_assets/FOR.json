@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x1fcdce58959f536621d76f5b7ffb955baa5a672f",
+  "notabene_asset": "FOR",
+  "notabene_description": "ForTube",
+  "decimals": "18",
+  "coingecko_id": "force-protocol",
+  "notabene_network": "ethereum"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x32353a6c91143bfd6c7d363b546e62a9a2489a20",
+  "notabene_asset": "AGLD",
+  "notabene_description": "Adventure Gold",
+  "decimals": "18",
+  "coingecko_id": "adventure-gold",
+  "notabene_network": "ethereum"
+}

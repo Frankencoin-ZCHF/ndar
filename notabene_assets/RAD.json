@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x31c8eacbffdd875c74b94b077895bd78cf1e64a3",
+  "notabene_asset": "RAD",
+  "notabene_description": "Radworks",
+  "decimals": "18",
+  "coingecko_id": "radicle",
+  "notabene_network": "ethereum"
+}

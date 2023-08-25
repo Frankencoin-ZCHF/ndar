@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x2A79324c19Ef2B89Ea98b23BC669B7E7c9f8A517",
+  "notabene_asset": "WAXP",
+  "notabene_description": "WAXP Token",
+  "decimals": "8",
+  "coingecko_id": "wax",
+  "notabene_network": "ethereum"
+}

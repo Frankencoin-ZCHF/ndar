@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0xcf6bb5389c92bdda8a3747ddb454cb7a64626c63",
+  "notabene_asset": "XVS",
+  "notabene_description": "Venus",
+  "decimals": "18",
+  "coingecko_id": "venus",
+  "notabene_network": "binance_smart_chain"
+}

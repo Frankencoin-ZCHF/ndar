@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x949d48eca67b17269629c7194f4b727d4ef9e5d6",
+  "notabene_asset": "MC",
+  "notabene_description": "Merit Circle",
+  "decimals": "18",
+  "coingecko_id": "merit-circle",
+  "notabene_network": "ethereum"
+}

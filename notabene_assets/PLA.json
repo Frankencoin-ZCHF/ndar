@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x3a4f40631a4f906c2bad353ed06de7a5d3fcb430",
+  "notabene_asset": "PLA",
+  "notabene_description": "PlayDapp",
+  "decimals": "18",
+  "coingecko_id": "playdapp",
+  "notabene_network": "ethereum"
+}

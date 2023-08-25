@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xa2791BdF2D5055Cda4d46EC17f9F429568275047",
+  "notabene_asset": "NULS",
+  "notabene_description": "Nuls",
+  "decimals": "8",
+  "coingecko_id": "nuls",
+  "notabene_network": "ethereum"
+}

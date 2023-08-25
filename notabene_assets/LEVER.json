@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x4b5f49487ea7b3609b1ad05459be420548789f1f",
+  "notabene_asset": "LEVER",
+  "notabene_description": "LeverFi",
+  "decimals": "18",
+  "coingecko_id": "lever",
+  "notabene_network": "ethereum"
+}
