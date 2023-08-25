@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x20de22029ab63cf9a7cf5feb2b737ca1ee4c82a6",
+  "notabene_asset": "CHESS",
+  "notabene_description": "Tranchess",
+  "decimals": "18",
+  "coingecko_id": "tranchess",
+  "notabene_network": "binance_smart_chain"
+}

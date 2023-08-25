@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1030/slip44:503",
+  "notabene_asset": "CFX",
+  "notabene_description": "Conflux",
+  "decimals": "18",
+  "coingecko_id": "conflux-token",
+  "notabene_network": "conflux"
+}

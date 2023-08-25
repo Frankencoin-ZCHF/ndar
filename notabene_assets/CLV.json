@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x80c62fe4487e1351b47ba49809ebd60ed085bf52",
+  "notabene_asset": "CLV",
+  "notabene_description": "Clover Finance",
+  "decimals": "18",
+  "coingecko_id": "clover-finance",
+  "notabene_network": "ethereum"
+}

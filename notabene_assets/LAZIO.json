@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x77d547256a2cd95f32f67ae0313e450ac200648d",
+  "notabene_asset": "LAZIO",
+  "notabene_description": "Lazio Fan Token",
+  "decimals": "8",
+  "coingecko_id": "lazio-fan-token",
+  "notabene_network": "binance_smart_chain"
+}

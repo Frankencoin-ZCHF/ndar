@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x7420b4b9a0110cdc71fb720908340c03f9bc03ec",
+  "notabene_asset": "JASMY",
+  "notabene_description": "JasmyCoin",
+  "decimals": "18",
+  "coingecko_id": "jasmycoin",
+  "notabene_network": "ethereum"
+}

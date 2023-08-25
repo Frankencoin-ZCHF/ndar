@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x6c5ba91642f10282b576d91922ae6448c9d52f4e",
+  "notabene_asset": "PHA",
+  "notabene_description": "Phala",
+  "decimals": "18",
+  "coingecko_id": "pha",
+  "notabene_network": "ethereum"
+}

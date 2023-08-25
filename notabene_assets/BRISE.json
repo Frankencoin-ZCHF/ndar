@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x8fff93e810a2edaafc326edee51071da9d398e83",
+  "notabene_asset": "BRISE",
+  "notabene_description": "Bitgert",
+  "decimals": "9",
+  "coingecko_id": "bitrise-token",
+  "notabene_network": "binance_smart_chain"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x5283d291dbcf85356a21ba090e6db59121208b44",
+  "notabene_asset": "BLUR",
+  "notabene_description": "Blur",
+  "decimals": "18",
+  "coingecko_id": "blur",
+  "notabene_network": "ethereum"
+}

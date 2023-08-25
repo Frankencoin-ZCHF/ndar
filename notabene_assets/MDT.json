@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x814e0908b12a99fecf5bc101bb5d0b8b5cdf7d26",
+  "notabene_asset": "MDT",
+  "notabene_description": "Measurable Data",
+  "decimals": "18",
+  "coingecko_id": "measurable-data-token",
+  "notabene_network": "ethereum"
+}

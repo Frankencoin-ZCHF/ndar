@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x61e90a50137e1f645c9ef4a0d3a4f01477738406",
+  "notabene_asset": "LOKA",
+  "notabene_description": "League of Kingdoms",
+  "decimals": "18",
+  "coingecko_id": "league-of-kingdoms",
+  "notabene_network": "ethereum"
+}

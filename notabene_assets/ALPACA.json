@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x8f0528ce5ef7b51152a59745befdd91d97091d2f",
+  "notabene_asset": "ALPACA",
+  "notabene_description": "Alpaca Finance",
+  "decimals": "18",
+  "coingecko_id": "alpaca-finance",
+  "notabene_network": "binance_smart_chain"
+}

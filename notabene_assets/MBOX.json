@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x3203c9e46ca618c8c1ce5dc67e7e9d75f5da2377",
+  "notabene_asset": "MBOX",
+  "notabene_description": "Mobox",
+  "decimals": "18",
+  "coingecko_id": "mobox",
+  "notabene_network": "binance_smart_chain"
+}
