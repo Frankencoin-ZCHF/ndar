@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x9813037ee2218799597d83d4a5b6f3b6778218d9",
+  "notabene_asset": "BONE",
+  "notabene_description": "Bone ShibaSwap (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "bone-shibaswap",
+  "notabene_network": "ethereum"
+}
