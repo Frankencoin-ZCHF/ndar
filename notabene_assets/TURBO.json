@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:1/erc20:0xa35923162c49cf95e6bf26623385eb431ad920d3",
+  "notabene_asset": "TURBO",
+  "notabene_description": "Turbo (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "turbo",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "24911"
+}
