@@ -1,9 +1,8 @@
 {
-  "asset_type": "eip155:10x3106a0a076bedae847652f42ef07fd58589e001f",
+  "asset_type": "eip155:1/erc20:0x3106a0a076bedae847652f42ef07fd58589e001f",
   "notabene_asset": "$ADS",
   "notabene_description": "Alkimi (ethereum)",
   "decimals": "18",
   "coingecko_id": "alkimi",
-  "notabene_network": "ethereum",
-  "coinmarketcap_id": "0"
+  "notabene_network": "ethereum"
 }
