@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:10xde30da39c46104798bb5aa3fe8b9e0e1f348163f",
+  "notabene_asset": "GTC",
+  "notabene_description": "Gitcoin (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "gitcoin",
+  "notabene_network": "ethereum",
+  "trmlabs_asset": "gitcoin",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "GTC",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "0"
+}
