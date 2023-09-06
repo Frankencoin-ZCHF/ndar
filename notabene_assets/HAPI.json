@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:10xd9c2d319cd7e6177336b0a9c93c21cb48d84fb54",
+  "notabene_asset": "HAPI",
+  "notabene_description": "HAPI (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "hapi",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "8567"
+}
