@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:10xb0c7a3ba49c7a6eaba6cd4a96c55a1391070ac9a",
+  "asset_type": "eip155:1/erc20:0xb0c7a3ba49c7a6eaba6cd4a96c55a1391070ac9a",
   "notabene_asset": "MAGIC",
   "notabene_description": "Magic (ethereum)",
   "decimals": "18",
