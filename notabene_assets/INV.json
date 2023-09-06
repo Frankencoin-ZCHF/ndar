@@ -1,11 +1,10 @@
 {
-  "asset_type": "eip155:10x41d5d79431a913c4ae7d69a668ecdfe5ff9dfb68",
+  "asset_type": "eip155:1/erc20:0x41d5d79431a913c4ae7d69a668ecdfe5ff9dfb68",
   "notabene_asset": "INV",
   "notabene_description": "Inverse Finance (ethereum)",
   "decimals": "18",
   "coingecko_id": "inverse-finance",
   "notabene_network": "ethereum",
   "trmlabs_asset": "inverse_finance",
-  "trmlabs_chain": "ethereum",
-  "coinmarketcap_id": "0"
+  "trmlabs_chain": "ethereum"
 }
