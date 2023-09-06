@@ -1,11 +1,10 @@
 {
-  "asset_type": "eip155:10xa2cd3d43c775978a96bdbf12d733d5a1ed94fb18",
+  "asset_type": "eip155:1/erc20:0xa2cd3d43c775978a96bdbf12d733d5a1ed94fb18",
   "notabene_asset": "XCN",
   "notabene_description": "Onyxcoin (ethereum)",
   "decimals": "18",
   "coingecko_id": "chain-2",
   "notabene_network": "ethereum",
   "chainalysis_asset": "XCN",
-  "chainalysis_network": "Binance_Smart_Chain",
-  "coinmarketcap_id": "0"
+  "chainalysis_network": "Binance_Smart_Chain"
 }
