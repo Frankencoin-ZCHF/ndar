@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:10xd9c2d319cd7e6177336b0a9c93c21cb48d84fb54",
+  "asset_type": "eip155:1/erc20:0xd9c2d319cd7e6177336b0a9c93c21cb48d84fb54",
   "notabene_asset": "HAPI",
   "notabene_description": "HAPI (ethereum)",
   "decimals": "18",
