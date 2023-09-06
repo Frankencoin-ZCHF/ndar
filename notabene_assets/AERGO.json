@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x91af0fbb28aba7e31403cb457106ce79397fd4e6",
+  "notabene_asset": "AERGO",
+  "notabene_description": "Aergo (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "aergo",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC 20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "AERGO",
+  "trmlabs_asset": "aergo",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "AERGO",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "3637"
+}
