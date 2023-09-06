@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:10xba41ddf06b7ffd89d1267b5a93bfef2424eb2003",
+  "notabene_asset": "MYTH",
+  "notabene_description": "Mythos (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "mythos",
+  "notabene_network": "ethereum",
+  "trmlabs_asset": "mythos",
+  "trmlabs_chain": "ethereum",
+  "coinmarketcap_id": "0"
+}
