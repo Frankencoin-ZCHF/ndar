@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0xef3a930e1ffffacd2fc13434ac81bd278b0ecc8d",
+  "notabene_asset": "FIS",
+  "notabene_description": "Stafi (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "stafi",
+  "notabene_network": "ethereum",
+  "trmlabs_asset": "stafi",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "FIS",
+  "chainalysis_network": "Ethereum"
+}
