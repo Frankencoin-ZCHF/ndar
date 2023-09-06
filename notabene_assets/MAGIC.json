@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:10xb0c7a3ba49c7a6eaba6cd4a96c55a1391070ac9a",
+  "notabene_asset": "MAGIC",
+  "notabene_description": "Magic (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "magic",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "MAGIC",
+  "chainalysis_network": "Avalanche",
+  "coinmarketcap_id": "14783"
+}
