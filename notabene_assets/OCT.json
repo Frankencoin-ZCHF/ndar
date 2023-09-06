@@ -1,9 +1,8 @@
 {
-  "asset_type": "eip155:10xf5cfbc74057c610c8ef151a439252680ac68c6dc",
+  "asset_type": "eip155:1/erc20:0xf5cfbc74057c610c8ef151a439252680ac68c6dc",
   "notabene_asset": "OCT",
   "notabene_description": "Octopus Network (ethereum)",
   "decimals": "18",
   "coingecko_id": "octopus-network",
-  "notabene_network": "ethereum",
-  "coinmarketcap_id": "0"
+  "notabene_network": "ethereum"
 }
