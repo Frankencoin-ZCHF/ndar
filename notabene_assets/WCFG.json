@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:10xc221b7e65ffc80de234bbb6667abdd46593d34f0",
+  "notabene_asset": "WCFG",
+  "notabene_description": "Wrapped Centrifuge (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "wrapped-centrifuge",
+  "notabene_network": "ethereum",
+  "trmlabs_asset": "wrapped_cetrifuge",
+  "trmlabs_chain": "ethereum",
+  "coinmarketcap_id": "0"
+}
