@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:10xd9fcd98c322942075a5c3860693e9f4f03aae07b",
+  "asset_type": "eip155:1/erc20:0xd9fcd98c322942075a5c3860693e9f4f03aae07b",
   "notabene_asset": "EUL",
   "notabene_description": "Euler (ethereum)",
   "decimals": "18",
