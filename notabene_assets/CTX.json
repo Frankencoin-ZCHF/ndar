@@ -1,11 +1,10 @@
 {
-  "asset_type": "eip155:10x321c2fe4446c7c963dc41dd58879af648838f98d",
+  "asset_type": "eip155:1/erc20:0x321c2fe4446c7c963dc41dd58879af648838f98d",
   "notabene_asset": "CTX",
   "notabene_description": "Cryptex Finance (ethereum)",
   "decimals": "18",
   "coingecko_id": "cryptex-finance",
   "notabene_network": "ethereum",
   "chainalysis_asset": "CTX",
-  "chainalysis_network": "Arbitrum",
-  "coinmarketcap_id": "0"
+  "chainalysis_network": "Arbitrum"
 }
