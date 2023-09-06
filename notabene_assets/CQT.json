@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:10xd417144312dbf50465b1c641d016962017ef6240",
+  "asset_type": "eip155:1/erc20:0xd417144312dbf50465b1c641d016962017ef6240",
   "notabene_asset": "CQT",
   "notabene_description": "Covalent (ethereum)",
   "decimals": "18",
@@ -8,6 +8,5 @@
   "trmlabs_asset": "covalent",
   "trmlabs_chain": "ethereum",
   "chainalysis_asset": "CQT",
-  "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "0"
+  "chainalysis_network": "Ethereum"
 }
