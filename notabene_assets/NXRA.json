@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x644192291cc835a93d6330b24ea5f5fedd0eef9e",
+  "notabene_asset": "NXRA",
+  "notabene_description": "AllianceBlock Nexera (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "allianceblock-nexera",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "NXRA",
+  "chainalysis_network": "Ethereum"
+}
