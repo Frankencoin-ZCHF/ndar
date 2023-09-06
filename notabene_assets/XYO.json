@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0x55296f69f40ea6d20e478533c15a6b08b654e758",
+  "notabene_asset": "XYO",
+  "notabene_description": "XYO Network (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "xyo-network",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC 20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "XYO",
+  "chainalysis_asset": "XYO",
+  "chainalysis_network": "Ethereum"
+}
