@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x464ebe77c293e473b48cfe96ddcf88fcf7bfdac0",
+  "notabene_asset": "KRL",
+  "notabene_description": "KRYLL (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "kryll",
+  "notabene_network": "ethereum"
+}
