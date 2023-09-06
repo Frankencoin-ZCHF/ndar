@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:10x626e8036deb333b408be468f951bdb42433cbf18",
+  "asset_type": "eip155:1/erc20:0x626e8036deb333b408be468f951bdb42433cbf18",
   "notabene_asset": "AIOZ",
   "notabene_description": "AIOZ Network (ethereum)",
   "decimals": "18",
