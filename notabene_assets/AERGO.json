@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:10x91af0fbb28aba7e31403cb457106ce79397fd4e6",
+  "asset_type": "eip155:1/erc20:0x91af0fbb28aba7e31403cb457106ce79397fd4e6",
   "notabene_asset": "AERGO",
   "notabene_description": "Aergo (ethereum)",
   "decimals": "18",
