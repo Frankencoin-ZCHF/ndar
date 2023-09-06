@@ -1,11 +1,10 @@
 {
-  "asset_type": "eip155:10x23894dc9da6c94ecb439911caf7d337746575a72",
+  "asset_type": "eip155:1/erc20:0x23894dc9da6c94ecb439911caf7d337746575a72",
   "notabene_asset": "JAM",
   "notabene_description": "Geojam (ethereum)",
   "decimals": "18",
   "coingecko_id": "geojam",
   "notabene_network": "ethereum",
   "trmlabs_asset": "geojam",
-  "trmlabs_chain": "ethereum",
-  "coinmarketcap_id": "0"
+  "trmlabs_chain": "ethereum"
 }
