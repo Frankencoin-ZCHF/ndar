@@ -1,11 +1,10 @@
 {
-  "asset_type": "eip155:10x30d20208d987713f46dfd34ef128bb16c404d10f",
+  "asset_type": "eip155:1/erc20:0x30d20208d987713f46dfd34ef128bb16c404d10f",
   "notabene_asset": "SD",
   "notabene_description": "Stader (ethereum)",
   "decimals": "18",
   "coingecko_id": "stader",
   "notabene_network": "ethereum",
   "trmlabs_asset": "stader",
-  "trmlabs_chain": "ethereum, polygon",
-  "coinmarketcap_id": "0"
+  "trmlabs_chain": "ethereum, polygon"
 }
