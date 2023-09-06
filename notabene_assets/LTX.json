@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:10xa393473d64d2f9f026b60b6df7859a689715d092",
+  "notabene_asset": "LTX",
+  "notabene_description": "Lattice (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "lattice-token",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "0"
+}
