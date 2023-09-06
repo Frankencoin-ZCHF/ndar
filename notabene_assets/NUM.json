@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x3496b523e5c00a4b4150d6721320cddb234c3079",
+  "notabene_asset": "NUM",
+  "notabene_description": "NUM Token (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "numbers-protocol",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "NUM",
+  "chainalysis_network": "Ethereum"
+}
