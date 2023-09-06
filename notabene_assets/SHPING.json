@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:10x7c84e62859d0715eb77d1b1c4154ecd6abb21bec",
+  "asset_type": "eip155:1/erc20:0x7c84e62859d0715eb77d1b1c4154ecd6abb21bec",
   "notabene_asset": "SHPING",
   "notabene_description": "Shping (ethereum)",
   "decimals": "18",
