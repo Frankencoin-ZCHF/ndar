@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0x467719ad09025fcc6cf6f8311755809d45a5e5f3",
+  "notabene_asset": "AXL",
+  "notabene_description": "Axelar (ethereum)",
+  "decimals": "6",
+  "coingecko_id": "axelar",
+  "notabene_network": "ethereum",
+  "trmlabs_asset": "axelar",
+  "trmlabs_chain": "binance_smart_chain, ethereum, polygon",
+  "chainalysis_asset": "AXL",
+  "chainalysis_network": "Ethereum"
+}
