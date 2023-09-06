@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:10x42bbfa2e77757c645eeaad1655e0911a7553efbc",
+  "asset_type": "eip155:1/erc20:0x42bbfa2e77757c645eeaad1655e0911a7553efbc",
   "notabene_asset": "BOBA",
   "notabene_description": "Boba Network (ethereum)",
   "decimals": "18",
