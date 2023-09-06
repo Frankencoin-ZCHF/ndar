@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:10x2565ae0385659badcada1031db704442e1b69982",
+  "notabene_asset": "ASM",
+  "notabene_description": "Assemble Protocol (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "assemble-protocol",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "0"
+}
