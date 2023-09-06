@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:10x6c3ea9036406852006290770bedfcaba0e23a0e8",
+  "notabene_asset": "PYUSD",
+  "notabene_description": "PayPal USD (ethereum)",
+  "decimals": "6",
+  "coingecko_id": "paypal-usd",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "27772"
+}
