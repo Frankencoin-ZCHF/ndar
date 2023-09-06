@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:10x42bbfa2e77757c645eeaad1655e0911a7553efbc",
+  "notabene_asset": "BOBA",
+  "notabene_description": "Boba Network (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "boba-network",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "BOBA",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "14556"
+}
