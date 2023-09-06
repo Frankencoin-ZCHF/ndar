@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:10x1ceb5cb57c4d4e2b2433641b95dd330a33185a44",
+  "notabene_asset": "KP3R",
+  "notabene_description": "Keep3rV1 (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "keep3rv1",
+  "notabene_network": "ethereum",
+  "trmlabs_asset": "keep3rv1",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "KP 3 R",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "0"
+}
