@@ -1,11 +1,10 @@
 {
-  "asset_type": "eip155:10x4123a133ae3c521fd134d7b13a2dec35b56c2463",
+  "asset_type": "eip155:1/erc20:0x4123a133ae3c521fd134d7b13a2dec35b56c2463",
   "notabene_asset": "QRDO",
   "notabene_description": "Qredo (ethereum)",
   "decimals": "8",
   "coingecko_id": "qredo",
   "notabene_network": "ethereum",
   "chainalysis_asset": "QRDO",
-  "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "0"
+  "chainalysis_network": "Ethereum"
 }
