@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:10x5f98805a4e8be255a32880fdec7f6728c6568ba0",
+  "asset_type": "eip155:1/erc20:0x5f98805a4e8be255a32880fdec7f6728c6568ba0",
   "notabene_asset": "LUSD",
   "notabene_description": "Liquity USD (ethereum)",
   "decimals": "18",
@@ -9,6 +9,5 @@
   "elliptic_blockchain": "ethereum",
   "elliptic_token": "LUSD",
   "trmlabs_asset": "liquidity_usd",
-  "trmlabs_chain": "ethereum, polygon",
-  "coinmarketcap_id": "0"
+  "trmlabs_chain": "ethereum, polygon"
 }
