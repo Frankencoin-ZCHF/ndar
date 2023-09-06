@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:10x6123b0049f904d730db3c36a31167d9d4121fa6b",
+  "asset_type": "eip155:1/erc20:0x6123b0049f904d730db3c36a31167d9d4121fa6b",
   "notabene_asset": "RBN",
   "notabene_description": "Ribbon Finance (ethereum)",
   "decimals": "18",
