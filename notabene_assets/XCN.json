@@ -6,5 +6,5 @@
   "coingecko_id": "chain-2",
   "notabene_network": "ethereum",
   "chainalysis_asset": "XCN",
-  "chainalysis_network": "Binance_Smart_Chain"
+  "chainalysis_network": "ethereum"
 }
