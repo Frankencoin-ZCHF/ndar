@@ -2,3 +2,4 @@ node_modules/
 coins.json
 coins_build.json
 networks_build.json
+junit.xml
