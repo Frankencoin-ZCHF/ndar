@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:10xfca59cd816ab1ead66534d82bc21e7515ce441cf",
+  "asset_type": "eip155:1/erc20:0xfca59cd816ab1ead66534d82bc21e7515ce441cf",
   "notabene_asset": "RARI",
   "notabene_description": "Rarible (ethereum)",
   "decimals": "18",
