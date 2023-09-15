@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:1/native:0x800003d10x7825e833D495F3d1c28872415a4aee339D26AC88",
+  "asset_type": "eip155:40/slip44:977",
   "notabene_asset": "TLOS",
   "notabene_description": "Telos (telos)",
   "decimals": "18",
