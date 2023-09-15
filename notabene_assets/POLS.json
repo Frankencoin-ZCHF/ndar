@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:1/erc20:0x83e6f1e41cdd28eaceb20cb649155049fac3d5aa",
+  "notabene_asset": "POLS",
+  "notabene_description": "Polkastarter (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "polkastarter",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "7208"
+}
