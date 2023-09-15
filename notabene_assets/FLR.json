@@ -1,0 +1,9 @@
+{
+  "asset_type": "/native:",
+  "notabene_asset": "FLR",
+  "notabene_description": "Flare (flare)",
+  "decimals": "18",
+  "coingecko_id": "flare-networks",
+  "notabene_network": "flare",
+  "crystal_currency": "FLR"
+}
