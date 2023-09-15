@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0x362bc847a3a9637d3af6624eec853618a43ed7d2",
+  "notabene_asset": "PRQ",
+  "notabene_description": "PARSIQ (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "parsiq",
+  "notabene_network": "ethereum",
+  "trmlabs_asset": "parsiq",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "PRQ",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "5410"
+}
