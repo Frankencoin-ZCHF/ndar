@@ -1,0 +1,8 @@
+{
+  "asset_type": "caspernetwork/slip44:0x800001fa",
+  "notabene_asset": "CSPR",
+  "notabene_description": "Casper Network (caspernetwork)",
+  "decimals": "18",
+  "coingecko_id": "casper-network",
+  "notabene_network": "caspernetwork"
+}
