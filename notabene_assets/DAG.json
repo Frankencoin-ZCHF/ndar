@@ -1,7 +1,8 @@
 {
-  "asset_type": "/",
+  "asset_type": "hypergraph:mainnet2/slip44:1136",
   "notabene_asset": "DAG",
   "notabene_description": "Constellation (constellationnetwork)",
   "decimals": "8",
-  "coingecko_id": "constellation-labs"
+  "coingecko_id": "constellation-labs",
+  "notabene_network": "hypergraph_mainnet2"
 }
