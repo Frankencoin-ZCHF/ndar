@@ -1,5 +1,5 @@
 {
-  "asset_type": "caspernetwork/slip44:0x800001fa",
+  "asset_type": "caspernetwork:mainnet/slip44:506",
   "notabene_asset": "CSPR",
   "notabene_description": "Casper Network (caspernetwork)",
   "decimals": "18",
