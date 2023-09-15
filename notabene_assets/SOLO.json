@@ -1,5 +1,5 @@
 {
-  "asset_type": "xrpl:0/",
+  "asset_type": "xrpl:0/token:534F4C4F00000000000000000000000000000000",
   "notabene_asset": "SOLO",
   "notabene_description": "Sologenic (ripple)",
   "decimals": "15",
