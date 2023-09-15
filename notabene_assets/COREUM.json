@@ -1,5 +1,5 @@
 {
-  "asset_type": "xrpl:0/slip44:rfpYHS1P7NGALmf4BhiNffXCcj96zJCore",
+  "asset_type": "xrpl:0/account:rfpYHS1P7NGALmf4BhiNffXCcj96zJCore",
   "notabene_asset": "COREUM",
   "notabene_description": "Coreum (ripple)",
   "decimals": "9",
