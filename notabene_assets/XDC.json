@@ -1,0 +1,10 @@
+{
+  "asset_type": "/native:0x80000226",
+  "notabene_asset": "XDC",
+  "notabene_description": "XDC Network (xinfin)",
+  "decimals": "18",
+  "coingecko_id": "xdce-crowd-sale",
+  "notabene_network": "xinfin",
+  "elliptic_asset": "XDC",
+  "elliptic_blockchain": "xdc_network"
+}
