@@ -1,5 +1,5 @@
 {
-  "asset_type": "/native:0x80004adf0x720CD16b011b987Da3518fbf38c3071d4F0D1495",
+  "asset_type": "flux:mainnet/slip44:19167",
   "notabene_asset": "FLUX",
   "notabene_description": "Flux (flux)",
   "decimals": "8",
