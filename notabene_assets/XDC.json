@@ -1,5 +1,5 @@
 {
-  "asset_type": "/native:0x80000226",
+  "asset_type": "eip155:50/slip44:550",
   "notabene_asset": "XDC",
   "notabene_description": "XDC Network (xinfin)",
   "decimals": "18",
