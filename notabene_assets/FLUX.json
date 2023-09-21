@@ -1,0 +1,8 @@
+{
+  "asset_type": "flux:mainnet/slip44:19167",
+  "notabene_asset": "FLUX",
+  "notabene_description": "Flux (flux)",
+  "decimals": "8",
+  "coingecko_id": "zelcash",
+  "notabene_network": "flux"
+}
