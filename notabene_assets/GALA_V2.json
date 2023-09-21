@@ -5,7 +5,7 @@
   "decimals": "8",
   "coingecko_id": "gala",
   "notabene_network": "ethereum",
-  "elliptic_asset": "ERC 20",
+  "elliptic_asset": "ERC20",
   "elliptic_blockchain": "ethereum",
   "elliptic_token": "GALA",
   "trmlabs_asset": "gala",
