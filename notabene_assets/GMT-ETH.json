@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xe3c408bd53c31c085a1746af401a4042954ff740",
+  "notabene_asset": "GMT-ETH",
+  "notabene_description": "STEPN (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "stepn",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "GMT",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "18069"
+}
