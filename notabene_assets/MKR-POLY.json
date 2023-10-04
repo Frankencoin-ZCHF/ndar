@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:137/erc20:0x6f7c932e7684666c9fd1d44527765433e01ff61d",
+  "notabene_asset": "MKR-POLY",
+  "notabene_description": "Maker (polygon)",
+  "decimals": "18",
+  "coingecko_id": "maker",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "MKR",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "1518"
+}
