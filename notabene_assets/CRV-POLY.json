@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x172370d5cd63279efa6d502dab29171933a610af",
+  "notabene_asset": "CRV-POLY",
+  "notabene_description": "Curve DAO (polygon)",
+  "decimals": "18",
+  "coingecko_id": "curve-dao-token",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "6538"
+}
