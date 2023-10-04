@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:137/erc20:0xe0b52e49357fd4daf2c15e02058dce6bc0057db4",
+  "notabene_asset": "AGEUR-POLY",
+  "notabene_description": "agEUR (polygon)",
+  "decimals": "18",
+  "coingecko_id": "ageur",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "Ag EUR",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "15024"
+}
