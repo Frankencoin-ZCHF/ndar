@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:137/erc20:0x2934b36ca9a4b31e633c5be670c8c8b28b6aa015",
+  "notabene_asset": "THX-POLY",
+  "notabene_description": "THX Network (polygon)",
+  "decimals": "18",
+  "coingecko_id": "thx-network",
+  "notabene_network": "polygon"
+}
