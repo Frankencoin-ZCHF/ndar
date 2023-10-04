@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0xe51e88dd08499762b8e4eb3a9f3da9b8e79608c3",
+  "notabene_asset": "SKRT-POLY",
+  "notabene_description": "Sekuritance (polygon)",
+  "decimals": "18",
+  "coingecko_id": "sekuritance",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "10554"
+}
