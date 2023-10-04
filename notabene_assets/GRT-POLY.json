@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:137/erc20:0x5fe2b58c013d7601147dcdd68c143a77499f5531",
+  "notabene_asset": "GRT-POLY",
+  "notabene_description": "The Graph (polygon)",
+  "decimals": "18",
+  "coingecko_id": "the-graph",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "GRT",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "6719"
+}
