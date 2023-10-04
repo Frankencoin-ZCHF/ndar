@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0xbfc70507384047aa74c29cdc8c5cb88d0f7213ac",
+  "notabene_asset": "ALI-POLY",
+  "notabene_description": "Artificial Liquid Intelligence (polygon)",
+  "decimals": "18",
+  "coingecko_id": "alethea-artificial-liquid-intelligence-token",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "16876"
+}
