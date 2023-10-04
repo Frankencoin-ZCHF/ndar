@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:137/erc20:0x2ab0e9e4ee70fff1fb9d67031e44f6410170d00e",
+  "notabene_asset": "MXEN",
+  "notabene_description": "Xen Crypto (MATIC) (polygon)",
+  "decimals": "18",
+  "coingecko_id": "xen-crypto-matic",
+  "notabene_network": "polygon"
+}
