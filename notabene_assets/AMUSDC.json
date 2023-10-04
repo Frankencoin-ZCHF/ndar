@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:137/erc20:0x1a13f4ca1d028320a707d99520abfefca3998b7f",
+  "notabene_asset": "AMUSDC",
+  "notabene_description": "Aave Polygon USDC (polygon)",
+  "decimals": "6",
+  "coingecko_id": "aave-polygon-usdc",
+  "notabene_network": "polygon"
+}
