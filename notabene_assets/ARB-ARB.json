@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:42161/native:0x912ce59144191c1204e64559fe8253a0e49e6548",
+  "notabene_asset": "ARB-ARB",
+  "notabene_description": "Arbitrum (Arbitrum One)",
+  "decimals": "18",
+  "coingecko_id": "arbitrum",
+  "notabene_network": "arbitrum-one",
+  "elliptic_asset": "ARB",
+  "elliptic_blockchain": "arbitrum",
+  "chainalysis_asset": "ARB",
+  "chainalysis_network": "Arbitrum",
+  "coinmarketcap_id": "11841"
+}
