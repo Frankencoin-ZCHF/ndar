@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:56/bep20:0x800003320x6FDcdfef7c496407cCb0cEC90f9C5Aaa1Cc8D888",
+  "notabene_asset": "VET-BSC",
+  "notabene_description": "VeChain (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "vechain",
+  "notabene_network": "binance_smart_chain",
+  "coinmarketcap_id": "3077"
+}
