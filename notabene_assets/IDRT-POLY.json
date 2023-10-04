@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x554cd6bdd03214b10aafa3e0d4d42de0c5d2937b",
+  "notabene_asset": "IDRT-POLY",
+  "notabene_description": "Rupiah Token (polygon)",
+  "decimals": "6",
+  "coingecko_id": "rupiah-token",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "4702"
+}
