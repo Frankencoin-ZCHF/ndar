@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:137/erc20:0xdc3326e71d45186f113a2f448984ca0e8d201995",
+  "notabene_asset": "XSGD-POLY",
+  "notabene_description": "XSGD (polygon)",
+  "decimals": "6",
+  "coingecko_id": "xsgd",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "XSGD",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "8489"
+}
