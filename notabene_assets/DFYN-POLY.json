@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0xc168e40227e4ebd8c1cae80f7a55a4f0e6d66c97",
+  "notabene_asset": "DFYN-POLY",
+  "notabene_description": "Dfyn Network (polygon)",
+  "decimals": "18",
+  "coingecko_id": "dfyn-network",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "9511"
+}
