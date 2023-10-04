@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x0e2c818fea38e7df50410f772b7d59af20589a62",
+  "notabene_asset": "DOM",
+  "notabene_description": "Dominium (polygon)",
+  "decimals": "9",
+  "coingecko_id": "dominium-2",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "19128"
+}
