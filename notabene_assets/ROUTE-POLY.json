@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:137/erc20:0x16eccfdbb4ee1a85a33f3a9b21175cd7ae753db4",
+  "notabene_asset": "ROUTE-POLY",
+  "notabene_description": "Router Protocol (polygon)",
+  "decimals": "18",
+  "coingecko_id": "route",
+  "notabene_network": "polygon",
+  "trmlabs_asset": "route",
+  "trmlabs_chain": "polygon",
+  "chainalysis_asset": "ROUTE",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "8292"
+}
