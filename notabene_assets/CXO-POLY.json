@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:137/erc20:0xf2ae0038696774d65e67892c9d301c5f2cbbda58",
+  "notabene_asset": "CXO-POLY",
+  "notabene_description": "CargoX (polygon)",
+  "decimals": "18",
+  "coingecko_id": "cargox",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "CXO",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "2490"
+}
