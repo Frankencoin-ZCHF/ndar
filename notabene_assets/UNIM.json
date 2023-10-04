@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x64060ab139feaae7f06ca4e63189d86adeb51691",
+  "notabene_asset": "UNIM",
+  "notabene_description": "Unicorn Milk (polygon)",
+  "decimals": "18",
+  "coingecko_id": "unicorn-milk",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "19387"
+}
