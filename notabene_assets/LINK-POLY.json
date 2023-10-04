@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:137/erc20:0x53e0bca35ec356bd5dddfebbd1fc0fd03fabad39",
+  "notabene_asset": "LINK-POLY",
+  "notabene_description": "Chainlink (polygon)",
+  "decimals": "18",
+  "coingecko_id": "chainlink",
+  "notabene_network": "polygon",
+  "elliptic_asset": "LINK",
+  "elliptic_blockchain": "polygon",
+  "trmlabs_asset": "chainlink",
+  "trmlabs_chain": "polygon",
+  "chainalysis_asset": "LINK",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "1975"
+}
