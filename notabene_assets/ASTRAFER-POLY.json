@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0xdfce1e99a31c4597a3f8a8945cbfa9037655e335",
+  "notabene_asset": "ASTRAFER-POLY",
+  "notabene_description": "Astrafer (polygon)",
+  "decimals": "18",
+  "coingecko_id": "astrafer",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "20886"
+}
