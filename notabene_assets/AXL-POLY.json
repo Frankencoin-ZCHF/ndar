@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:137/erc20:0x6e4e624106cb12e168e6533f8ec7c82263358940",
+  "notabene_asset": "AXL-POLY",
+  "notabene_description": "Axelar (polygon)",
+  "decimals": "6",
+  "coingecko_id": "axelar",
+  "notabene_network": "polygon",
+  "trmlabs_asset": "axelar",
+  "trmlabs_chain": "binance_smart_chain, ethereum, polygon",
+  "chainalysis_asset": "AXL",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "17799"
+}
