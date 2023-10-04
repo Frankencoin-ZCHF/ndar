@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0xbf9f916bbda29a7f990f5f55c7607d94d7c3a60b",
+  "notabene_asset": "DEFY-POLY",
+  "notabene_description": "DEFY (polygon)",
+  "decimals": "18",
+  "coingecko_id": "defy",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "21401"
+}
