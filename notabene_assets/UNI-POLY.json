@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:137/erc20:0xb33eaad8d922b1083446dc23f610c2567fb5180f",
+  "notabene_asset": "UNI-POLY",
+  "notabene_description": "Uniswap (polygon)",
+  "decimals": "18",
+  "coingecko_id": "uniswap",
+  "notabene_network": "polygon",
+  "elliptic_asset": "UNI",
+  "elliptic_blockchain": "polygon",
+  "coinmarketcap_id": "7083"
+}
