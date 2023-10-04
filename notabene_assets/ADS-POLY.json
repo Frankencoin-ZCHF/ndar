@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x800001370x598e49f01befeb1753737934a5b11fea9119c796",
+  "notabene_asset": "ADS-POLY",
+  "notabene_description": "Adshares (polygon)",
+  "decimals": "11",
+  "coingecko_id": "adshares",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "1883"
+}
