@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x385eeac5cb85a38a9a07a70c73e0a3271cfb54a7",
+  "notabene_asset": "GHST-POLY",
+  "notabene_description": "Aavegotchi (polygon)",
+  "decimals": "18",
+  "coingecko_id": "aavegotchi",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "7046"
+}
