@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0xb7b31a6bc18e48888545ce79e83e06003be70930",
+  "notabene_asset": "APE-POLY",
+  "notabene_description": "ApeCoin (polygon)",
+  "decimals": "18",
+  "coingecko_id": "apecoin",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "18876"
+}
