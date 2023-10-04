@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x0c9c7712c83b3c70e7c5e11100d33d9401bdf9dd",
+  "notabene_asset": "WOMBAT-POLY",
+  "notabene_description": "Wombat (polygon)",
+  "decimals": "18",
+  "coingecko_id": "wombat",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "20997"
+}
