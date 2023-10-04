@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:137/erc20:0xc3c7d422809852031b44ab29eec9f1eff2a58756",
+  "notabene_asset": "LDO-POLY",
+  "notabene_description": "Lido DAO (polygon)",
+  "decimals": "18",
+  "coingecko_id": "lido-dao",
+  "notabene_network": "polygon",
+  "trmlabs_asset": "lido_dao",
+  "trmlabs_chain": "solana",
+  "chainalysis_asset": "LDO",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "8000"
+}
