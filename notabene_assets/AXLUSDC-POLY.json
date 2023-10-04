@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x750e4c4984a9e0f12978ea6742bc1c5d248f40ed",
+  "notabene_asset": "AXLUSDC-POLY",
+  "notabene_description": "Bridged USD Coin (Axelar) (polygon)",
+  "decimals": "6",
+  "coingecko_id": "axlusdc",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "21420"
+}
