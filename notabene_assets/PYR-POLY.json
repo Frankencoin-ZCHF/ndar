@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:137/erc20:0x430ef9263e76dae63c84292c3409d61c598e9682",
+  "notabene_asset": "PYR-POLY",
+  "notabene_description": "Vulcan Forged (polygon)",
+  "decimals": "18",
+  "coingecko_id": "vulcan-forged",
+  "notabene_network": "polygon",
+  "trmlabs_asset": "vulcan_forged",
+  "trmlabs_chain": "polygon",
+  "chainalysis_asset": "PYR",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "9308"
+}
