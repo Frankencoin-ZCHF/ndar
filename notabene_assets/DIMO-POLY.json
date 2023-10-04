@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:137/erc20:0xe261d618a959afffd53168cd07d12e37b26761db",
+  "notabene_asset": "DIMO-POLY",
+  "notabene_description": "DIMO (polygon)",
+  "decimals": "18",
+  "coingecko_id": "dimo",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "DIMO",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "22837"
+}
