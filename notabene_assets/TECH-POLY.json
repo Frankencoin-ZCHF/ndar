@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x6286a9e6f7e745a6d884561d88f94542d6715698",
+  "notabene_asset": "TECH-POLY",
+  "notabene_description": "Cryptomeda (polygon)",
+  "decimals": "18",
+  "coingecko_id": "cryptomeda",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "11579"
+}
