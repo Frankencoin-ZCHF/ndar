@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x4e3decbb3645551b8a19f0ea1678079fcb33fb4c",
+  "notabene_asset": "JEUR-POLY",
+  "notabene_description": "Jarvis Synthetic Euro (polygon)",
+  "decimals": "18",
+  "coingecko_id": "jarvis-synthetic-euro",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "22744"
+}
