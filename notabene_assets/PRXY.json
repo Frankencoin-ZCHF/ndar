@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0xab3d689c22a2bb821f50a4ff0f21a7980dcb8591",
+  "notabene_asset": "PRXY",
+  "notabene_description": "Proxy (polygon)",
+  "decimals": "18",
+  "coingecko_id": "proxy",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "11148"
+}
