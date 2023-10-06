@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x18ec0a6e18e5bc3784fdd3a3634b31245ab704f6",
+  "notabene_asset": "EURE-POLY",
+  "notabene_description": "Monerium EUR emoney (polygon)",
+  "decimals": "18",
+  "coingecko_id": "monerium-eur-money",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "20920"
+}
