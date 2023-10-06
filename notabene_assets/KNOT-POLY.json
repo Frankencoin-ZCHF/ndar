@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0xb763f1177e9b2fb66fbe0d50372e3e2575c043e5",
+  "notabene_asset": "KNOT-POLY",
+  "notabene_description": "Karmaverse (polygon)",
+  "decimals": "18",
+  "coingecko_id": "karmaverse",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "18749"
+}
