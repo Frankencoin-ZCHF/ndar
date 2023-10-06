@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0xa486c6bc102f409180ccb8a94ba045d39f8fc7cb",
+  "notabene_asset": "NEX-POLY",
+  "notabene_description": "Nash (polygon)",
+  "decimals": "8",
+  "coingecko_id": "neon-exchange",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "3829"
+}
