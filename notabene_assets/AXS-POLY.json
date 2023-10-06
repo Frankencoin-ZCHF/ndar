@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x61bdd9c7d4df4bf47a4508c0c8245505f2af5b7b",
+  "notabene_asset": "AXS-POLY",
+  "notabene_description": "Axie Infinity (polygon)",
+  "decimals": "18",
+  "coingecko_id": "axie-infinity",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "6783"
+}
