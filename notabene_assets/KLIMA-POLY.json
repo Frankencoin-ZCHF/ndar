@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:137/erc20:0x4e78011ce80ee02d2c3e649fb657e45898257815",
+  "notabene_asset": "KLIMA-POLY",
+  "notabene_description": "KlimaDAO (polygon)",
+  "decimals": "9",
+  "coingecko_id": "klima-dao",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "KLIMA",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "12873"
+}
