@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x1379e8886a944d2d9d440b3d88df536aea08d9f3",
+  "notabene_asset": "MYST",
+  "notabene_description": "Mysterium (polygon)",
+  "decimals": "18",
+  "coingecko_id": "mysterium",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "1721"
+}
