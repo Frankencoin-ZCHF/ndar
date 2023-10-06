@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:137/erc20:0x0b3f868e0be5597d5db7feb59e1cadbb0fdda50a",
+  "notabene_asset": "SUSHI-POLY",
+  "notabene_description": "Sushi (polygon)",
+  "decimals": "18",
+  "coingecko_id": "sushi",
+  "notabene_network": "polygon"
+}
