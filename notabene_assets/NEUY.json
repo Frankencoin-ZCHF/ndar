@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:137/erc20:0x62a872d9977db171d9e213a5dc2b782e72ca0033",
+  "notabene_asset": "NEUY",
+  "notabene_description": "NEUY (polygon)",
+  "decimals": "18",
+  "coingecko_id": "neuy",
+  "notabene_network": "polygon"
+}
