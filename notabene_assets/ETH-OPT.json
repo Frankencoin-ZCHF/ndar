@@ -1,7 +1,7 @@
 {
   "asset_type": "eip155:10/slip44:60",
   "notabene_asset": "ETH-OPT",
-  "notabene_description": "Ethereum (Arbitrum)",
+  "notabene_description": "Ethereum (Optimism)",
   "decimals": "18",
   "coingecko_id": "ethereum",
   "notabene_network": "optimism"
