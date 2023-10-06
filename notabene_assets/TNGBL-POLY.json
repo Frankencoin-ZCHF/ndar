@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x49e6a20f1bbdfeec2a8222e052000bbb14ee6007",
+  "notabene_asset": "TNGBL-POLY",
+  "notabene_description": "Tangible (polygon)",
+  "decimals": "18",
+  "coingecko_id": "tangible",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "20271"
+}
