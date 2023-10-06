@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0xd1f9c58e33933a993a3891f8acfe05a68e1afc05",
+  "notabene_asset": "SFL-POLY",
+  "notabene_description": "Sunflower Land (polygon)",
+  "decimals": "18",
+  "coingecko_id": "sunflower-land",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "20077"
+}
