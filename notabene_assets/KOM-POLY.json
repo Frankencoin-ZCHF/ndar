@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:137/erc20:0xc004e2318722ea2b15499d6375905d75ee5390b8",
+  "notabene_asset": "KOM-POLY",
+  "notabene_description": "Kommunitas (polygon)",
+  "decimals": "8",
+  "coingecko_id": "kommunitas",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "KOM",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "10403"
+}
