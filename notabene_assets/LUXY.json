@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0xd4945a3d0de9923035521687d4bf18cc9b0c7c2a",
+  "notabene_asset": "LUXY",
+  "notabene_description": "Luxy (polygon)",
+  "decimals": "18",
+  "coingecko_id": "luxy",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "15476"
+}
