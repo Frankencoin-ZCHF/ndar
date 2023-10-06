@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:137/erc20:0x111111517e4929d3dcbdfa7cce55d30d4b6bc4d6",
+  "notabene_asset": "ICHI-POLY",
+  "notabene_description": "ICHI (polygon)",
+  "decimals": "18",
+  "coingecko_id": "ichi-farm",
+  "notabene_network": "polygon",
+  "trmlabs_asset": "ichi_farm",
+  "trmlabs_chain": "polygon",
+  "chainalysis_asset": "ICHI",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "7726"
+}
