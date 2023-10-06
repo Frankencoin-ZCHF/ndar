@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:137/erc20:0xd6df932a45c0f255f85145f286ea0b292b21c90b",
+  "notabene_asset": "AAVE-POLY",
+  "notabene_description": "Aave (polygon)",
+  "decimals": "18",
+  "coingecko_id": "aave",
+  "notabene_network": "polygon",
+  "elliptic_asset": "AAVE",
+  "elliptic_blockchain": "polygon",
+  "trmlabs_asset": "aave",
+  "trmlabs_chain": "polygon",
+  "coinmarketcap_id": "7278"
+}
