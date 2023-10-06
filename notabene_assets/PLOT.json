@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0xe82808eaa78339b06a691fd92e1be79671cad8d3",
+  "notabene_asset": "PLOT",
+  "notabene_description": "PlotX (polygon)",
+  "decimals": "18",
+  "coingecko_id": "plotx",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "7422"
+}
