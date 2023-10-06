@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:137/erc20:0xa3fa99a148fa48d14ed51d610c367c61876997f1",
+  "notabene_asset": "MIMATIC-POLY",
+  "notabene_description": "MAI (polygon)",
+  "decimals": "18",
+  "coingecko_id": "mimatic",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "Mi MATIC",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "10238"
+}
