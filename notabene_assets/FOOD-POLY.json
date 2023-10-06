@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x6f06e6bed64cf4c4187c06ee2a4732f6a171bc4e",
+  "notabene_asset": "FOOD-POLY",
+  "notabene_description": "FoodChain Global (polygon)",
+  "decimals": "18",
+  "coingecko_id": "foodchain-global",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "18201"
+}
