@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0xce899f26928a2b21c6a2fddd393ef37c61dba918",
+  "notabene_asset": "MOCA",
+  "notabene_description": "Museum of Crypto Art (polygon)",
+  "decimals": "18",
+  "coingecko_id": "museum-of-crypto-art",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "10220"
+}
