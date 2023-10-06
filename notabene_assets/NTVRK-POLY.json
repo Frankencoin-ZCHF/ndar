@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x73a4dc4215dc3eb6aae3c7aafd2514cb34e5d983",
+  "notabene_asset": "NTVRK-POLY",
+  "notabene_description": "Netvrk (polygon)",
+  "decimals": "18",
+  "coingecko_id": "netvrk",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "9954"
+}
