@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:137/erc20:0x580a84c73811e1839f75d86d75d88cca0c241ff4",
+  "notabene_asset": "QI-POLY",
+  "notabene_description": "Qi Dao (polygon)",
+  "decimals": "18",
+  "coingecko_id": "qi-dao",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "QI",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "10237"
+}
