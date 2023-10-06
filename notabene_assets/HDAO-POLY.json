@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x72928d5436ff65e57f72d5566dcd3baedc649a88",
+  "notabene_asset": "HDAO-POLY",
+  "notabene_description": "humanDAO (polygon)",
+  "decimals": "18",
+  "coingecko_id": "humandao",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "15492"
+}
