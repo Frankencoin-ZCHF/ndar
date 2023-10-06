@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0xc5b57e9a1e7914fda753a88f24e5703e617ee50c",
+  "notabene_asset": "POP-POLY",
+  "notabene_description": "Popcorn (polygon)",
+  "decimals": "18",
+  "coingecko_id": "popcorn",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "22629"
+}
