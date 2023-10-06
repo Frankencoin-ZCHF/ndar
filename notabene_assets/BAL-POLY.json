@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:137/erc20:0x9a71012b13ca4d3d0cdc72a177df3ef03b0e76a3",
+  "notabene_asset": "BAL-POLY",
+  "notabene_description": "Balancer (polygon)",
+  "decimals": "18",
+  "coingecko_id": "balancer",
+  "notabene_network": "polygon",
+  "trmlabs_asset": "bal",
+  "trmlabs_chain": "polygon",
+  "chainalysis_asset": "BAL",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "5728"
+}
