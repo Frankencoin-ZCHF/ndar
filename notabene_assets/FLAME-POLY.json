@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x22e3f02f86bc8ea0d73718a2ae8851854e62adc5",
+  "notabene_asset": "FLAME-POLY",
+  "notabene_description": "FireStarter (polygon)",
+  "decimals": "18",
+  "coingecko_id": "firestarter",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "12678"
+}
