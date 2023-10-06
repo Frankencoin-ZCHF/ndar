@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:137/erc20:0x45c32fa6df82ead1e2ef74d17b76547eddfaff89",
+  "notabene_asset": "FRAX-POLY",
+  "notabene_description": "Frax (polygon)",
+  "decimals": "18",
+  "coingecko_id": "frax",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "FRAX",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "6952"
+}
