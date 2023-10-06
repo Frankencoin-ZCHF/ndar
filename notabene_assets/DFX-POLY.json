@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0xe7804d91dfcde7f776c90043e03eaa6df87e6395",
+  "notabene_asset": "DFX-POLY",
+  "notabene_description": "DFX Finance (polygon)",
+  "decimals": "18",
+  "coingecko_id": "dfx-finance",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "8666"
+}
