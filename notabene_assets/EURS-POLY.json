@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:137/erc20:0xe111178a87a3bff0c8d18decba5798827539ae99",
+  "notabene_asset": "EURS-POLY",
+  "notabene_description": "STASIS EURO (polygon)",
+  "decimals": "2",
+  "coingecko_id": "stasis-eurs",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "EURS",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "2989"
+}
