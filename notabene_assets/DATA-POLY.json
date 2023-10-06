@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:137/erc20:0x3a9a81d576d83ff21f26f325066054540720fc34",
+  "notabene_asset": "DATA-POLY",
+  "notabene_description": "Streamr (polygon)",
+  "decimals": "18",
+  "coingecko_id": "streamr",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "DATA",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "2143"
+}
