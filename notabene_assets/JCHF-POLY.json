@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:137/erc20:0xbd1463f02f61676d53fd183c2b19282bff93d099",
+  "notabene_asset": "JCHF-POLY",
+  "notabene_description": "Jarvis Synthetic Swiss Franc (polygon)",
+  "decimals": "18",
+  "coingecko_id": "jarvis-synthetic-swiss-franc",
+  "notabene_network": "polygon"
+}
