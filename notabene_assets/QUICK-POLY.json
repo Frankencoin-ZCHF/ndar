@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:137/erc20:0x831753dd7087cac61ab5644b308642cc1c33dc13",
+  "notabene_asset": "QUICK-POLY",
+  "notabene_description": "Quickswap (polygon)",
+  "decimals": "18",
+  "coingecko_id": "quickswap",
+  "notabene_network": "polygon",
+  "elliptic_asset": "QUICK",
+  "elliptic_blockchain": "polygon",
+  "chainalysis_asset": "QUICK",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "19966"
+}
