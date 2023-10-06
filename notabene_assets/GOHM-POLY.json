@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0xd8ca34fd379d9ca3c6ee3b3905678320f5b45195",
+  "notabene_asset": "GOHM-POLY",
+  "notabene_description": "Governance OHM (polygon)",
+  "decimals": "18",
+  "coingecko_id": "governance-ohm",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "16388"
+}
