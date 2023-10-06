@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x7e4c577ca35913af564ee2a24d882a4946ec492b",
+  "notabene_asset": "MOONED",
+  "notabene_description": "MoonEdge (polygon)",
+  "decimals": "18",
+  "coingecko_id": "moonedge",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "10695"
+}
