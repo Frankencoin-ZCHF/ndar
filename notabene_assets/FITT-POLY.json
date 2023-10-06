@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x656bf6767fa8863ac0dd0b7d2a26602b838a2e70",
+  "notabene_asset": "FITT-POLY",
+  "notabene_description": "Fitmint (polygon)",
+  "decimals": "18",
+  "coingecko_id": "fitmint",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "19922"
+}
