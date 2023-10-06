@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:137/erc20:0x61299774020da444af134c82fa83e3810b309991",
+  "notabene_asset": "RNDR-POLY",
+  "notabene_description": "Render (polygon)",
+  "decimals": "18",
+  "coingecko_id": "render-token",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "RNDR",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "5690"
+}
