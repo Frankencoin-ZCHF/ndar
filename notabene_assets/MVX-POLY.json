@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x2760e46d9bb43dafcbecaad1f64b93207f9f0ed7",
+  "notabene_asset": "MVX-POLY",
+  "notabene_description": "Metavault Trade (polygon)",
+  "decimals": "18",
+  "coingecko_id": "metavault-trade",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "19973"
+}
