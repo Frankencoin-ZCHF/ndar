@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0xe2aa7db6da1dae97c5f5c6914d285fbfcc32a128",
+  "notabene_asset": "PAR-POLY",
+  "notabene_description": "Parallel (polygon)",
+  "decimals": "18",
+  "coingecko_id": "par-stablecoin",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "8665"
+}
