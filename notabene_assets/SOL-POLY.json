@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x800001f50x7dff46370e9ea5f0bad3c4e29711ad50062ea7a4",
+  "notabene_asset": "SOL-POLY",
+  "notabene_description": "Solana (polygon)",
+  "decimals": "18",
+  "coingecko_id": "solana",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "5426"
+}
