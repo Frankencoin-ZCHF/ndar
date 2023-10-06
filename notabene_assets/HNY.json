@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x1fa2f83ba2df61c3d370071d61b17be01e224f3a",
+  "notabene_asset": "HNY",
+  "notabene_description": "Hive.Investments HONEY (polygon)",
+  "decimals": "18",
+  "coingecko_id": "hive-investments-honey",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "19363"
+}
