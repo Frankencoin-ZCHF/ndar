@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:137/erc20:0x235737dbb56e8517391473f7c964db31fa6ef280",
+  "notabene_asset": "KASTA-POLY",
+  "notabene_description": "Kasta (polygon)",
+  "decimals": "18",
+  "coingecko_id": "kasta",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "KASTA",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "16481"
+}
