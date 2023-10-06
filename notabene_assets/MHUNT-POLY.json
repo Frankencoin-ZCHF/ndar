@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x61f95bd637e3034133335c1baa0148e518d438ad",
+  "notabene_asset": "MHUNT-POLY",
+  "notabene_description": "MetaShooter (polygon)",
+  "decimals": "18",
+  "coingecko_id": "metashooter",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "19464"
+}
