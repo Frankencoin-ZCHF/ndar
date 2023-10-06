@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:137/erc20:0x800000bc0x1bfd67037b42cf73acf2047067bd4f2c47d9bfd6",
+  "notabene_asset": "WBTC-POLY",
+  "notabene_description": "Wrapped Bitcoin (polygon)",
+  "decimals": "8",
+  "coingecko_id": "wrapped-bitcoin",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "WBTC",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "3717"
+}
