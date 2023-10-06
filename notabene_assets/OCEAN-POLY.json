@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:137/erc20:0x800001e20x282d8efce846a88b159800bd4130ad77443fa1a1",
+  "notabene_asset": "OCEAN-POLY",
+  "notabene_description": "Ocean Protocol (polygon)",
+  "decimals": "18",
+  "coingecko_id": "ocean-protocol",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "OCEAN",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "3911"
+}
