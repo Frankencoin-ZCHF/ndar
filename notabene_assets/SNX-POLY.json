@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x50b728d8d964fd00c2d0aad81718b71311fef68a",
+  "notabene_asset": "SNX-POLY",
+  "notabene_description": "Synthetix Network (polygon)",
+  "decimals": "18",
+  "coingecko_id": "havven",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "2586"
+}
