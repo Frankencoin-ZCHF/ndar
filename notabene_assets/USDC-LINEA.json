@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:59144/erc20:0x176211869ca2b568f2a7d4ee941e073a821ee1ff",
+  "notabene_asset": "USDC-LINEA",
+  "notabene_description": "Bridged USD Coin (Linea) (linea)",
+  "decimals": "6",
+  "coingecko_id": "bridged-usd-coin-linea",
+  "notabene_network": "linea"
+}
