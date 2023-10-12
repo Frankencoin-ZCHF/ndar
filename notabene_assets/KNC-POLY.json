@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x1c954e8fe737f99f68fa1ccda3e51ebdb291948c",
+  "notabene_asset": "KNC-POLY",
+  "notabene_description": "Kyber Network Crystal (polygon)",
+  "decimals": "18",
+  "coingecko_id": "kyber-network-crystal",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "9444"
+}
