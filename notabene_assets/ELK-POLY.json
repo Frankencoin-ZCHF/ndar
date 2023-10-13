@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:137/erc20:0xeeeeeb57642040be42185f49c52f7e9b38f8eeee",
+  "notabene_asset": "ELK-POLY",
+  "notabene_description": "Elk Finance (polygon)",
+  "decimals": "18",
+  "coingecko_id": "elk-finance",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "ELK",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "10095"
+}
