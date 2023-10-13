@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xd13c7342e1ef687c5ad21b27c2b65d772cab5c8c",
+  "notabene_asset": "UOS",
+  "notabene_description": "Ultra (ethereum)",
+  "decimals": "4",
+  "coingecko_id": "ultra",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "UOS",
+  "trmlabs_asset": "ultra",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "UOS",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "4189"
+}
