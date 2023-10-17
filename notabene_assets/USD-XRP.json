@@ -1,8 +1,0 @@
-{
-  "asset_type": "xrpl:0/iso4217:USD",
-  "notabene_asset": "USD-XRP",
-  "notabene_description": "USD (Ripple)",
-  "decimals": "2",
-  "iso4217": "USD",
-  "notabene_network": "ripple"
-}
