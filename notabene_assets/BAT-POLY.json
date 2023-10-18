@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:137/erc20:0x3cef98bb43d732e2f285ee605a8158cde967d219",
+  "notabene_asset": "BAT-POLY",
+  "notabene_description": "Basic Attention (polygon)",
+  "decimals": "18",
+  "coingecko_id": "basic-attention-token",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "BAT",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "1697"
+}
