@@ -1,0 +1,11 @@
+{
+  "asset_type": "bip122:0000000000000000011865af4122fe3b144e2cbeea86142e8ff2fb4107352d43/native:0x80000383",
+  "notabene_asset": "XEC",
+  "notabene_description": "eCash (bitcoin_cash)",
+  "decimals": "2",
+  "coingecko_id": "ecash",
+  "notabene_network": "bitcoin_cash",
+  "elliptic_asset": "XEC",
+  "elliptic_blockchain": "ecash",
+  "coinmarketcap_id": "10791"
+}
