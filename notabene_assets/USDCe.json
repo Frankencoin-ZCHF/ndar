@@ -1,7 +1,7 @@
 {
   "asset_type": "eip155:137/erc20:0x2791bca1f2de4661ed88a30c99a7a9449aa84174",
-  "notabene_asset": "USDCe",
-  "notabene_description": "USDC (polygon)",
+  "notabene_asset": "USDCE",
+  "notabene_description": "USD Coin (PoS)",
   "decimals": "6",
   "coingecko_id": "usd-coin",
   "notabene_network": "polygon"
