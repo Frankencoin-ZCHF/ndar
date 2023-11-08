@@ -1,5 +1,5 @@
 {
-  "asset_type": "kaspa:mainnet/slip44:0x8001b207",
+  "asset_type": "kaspa:mainnet/slip44:111111",
   "notabene_asset": "KAS",
   "notabene_description": "Kaspa (Kaspa)",
   "decimals": "9",
