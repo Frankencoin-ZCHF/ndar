@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:361/tnt20:589",
+  "notabene_asset": "TFUEL",
+  "notabene_description": "Theta Fuel (theta)",
+  "decimals": "18",
+  "coingecko_id": "theta-fuel",
+  "notabene_network": "theta",
+  "elliptic_asset": "TFUEL",
+  "elliptic_blockchain": "theta",
+  "coinmarketcap_id": "3822"
+}
