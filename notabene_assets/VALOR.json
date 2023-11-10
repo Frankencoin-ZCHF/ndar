@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:1/erc20:0x297e4e5e59ad72b1b0a2fd446929e76117be0e0a",
+  "notabene_asset": "VALOR",
+  "notabene_description": "Smart Valor (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "smart-valor",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "3875"
+}
