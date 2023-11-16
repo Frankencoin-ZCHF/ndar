@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:88/slip44:889",
+  "notabene_asset": "VIC",
+  "notabene_description": "Viction (tomochain)",
+  "decimals": "18",
+  "coingecko_id": "tomochain",
+  "notabene_network": "tomochain",
+  "coinmarketcap_id": "2570"
+}
