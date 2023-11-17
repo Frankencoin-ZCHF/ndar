@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:1/erc20:15330x62d0a8458ed7719fdaf978fe5929c6d342b0bfce",
+  "notabene_asset": "BEAMX",
+  "notabene_description": "Beam (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "beam-2",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "3702"
+}
