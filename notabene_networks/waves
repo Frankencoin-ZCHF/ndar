@@ -1,5 +1,5 @@
 {
   "notabene_network": "waves",
   "chainalysis_network": "Waves",
-  "caip2": "Waves:mainnet"
+  "caip2": "waves:mainnet"
 }
