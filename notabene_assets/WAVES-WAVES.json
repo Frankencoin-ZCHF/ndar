@@ -1,0 +1,12 @@
+{
+  "asset_type": "waves:mainnet/native:5741564",
+  "notabene_asset": "WAVES-WAVES",
+  "notabene_description": "Waves (waves)",
+  "decimals": "8",
+  "coingecko_id": "waves",
+  "notabene_network": "waves",
+  "elliptic_asset": "WAVES",
+  "elliptic_blockchain": "waves",
+  "coinfirm_asset_type": "WAVES",
+  "coinmarketcap_id": "1274"
+}
