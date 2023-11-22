@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:1/erc20:0x7448c7456a97769f6cd04f1e83a4a23ccdc46abd",
+  "notabene_asset": "MAV",
+  "notabene_description": "Maverick Protocol (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "maverick-protocol",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "18037"
+}
