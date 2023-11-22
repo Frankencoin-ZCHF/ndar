@@ -1,0 +1,11 @@
+{
+  "asset_type": "neo:mainnet3/nep17:0xd2a4cff31913016155e38e474a2c06d08be276cf",
+  "notabene_asset": "GAS",
+  "notabene_description": "Gas (neo)",
+  "decimals": "8",
+  "coingecko_id": "gas",
+  "notabene_network": "neo",
+  "elliptic_asset": "GAS",
+  "elliptic_blockchain": "neo",
+  "coinmarketcap_id": "1785"
+}
