@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:361/tnt20:589",
+  "asset_type": "eip155:361/slip44:589",
   "notabene_asset": "TFUEL",
   "notabene_description": "Theta Fuel (theta)",
   "decimals": "18",
