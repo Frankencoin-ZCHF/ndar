@@ -1,5 +1,5 @@
 {
-  "asset_type": "polymesh:mainnet/native:595",
+  "asset_type": "polymesh:mainnet/slip44:595",
   "notabene_asset": "POLYX",
   "notabene_description": "Polymesh (polymesh)",
   "decimals": "6",
@@ -7,3 +7,5 @@
   "notabene_network": "polymesh",
   "coinmarketcap_id": "20362"
 }
+
+
