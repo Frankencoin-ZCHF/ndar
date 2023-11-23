@@ -1,0 +1,11 @@
+{
+  "asset_type": "polymesh:mainnet/slip44:595",
+  "notabene_asset": "POLYX",
+  "notabene_description": "Polymesh (polymesh)",
+  "decimals": "6",
+  "coingecko_id": "polymesh",
+  "notabene_network": "polymesh",
+  "coinmarketcap_id": "20362"
+}
+
+
