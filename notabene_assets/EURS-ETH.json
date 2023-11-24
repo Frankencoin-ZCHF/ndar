@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0xdb25f211ab05b1c97d595516f45794528a807ad8",
+  "notabene_asset": "EURS-ETH",
+  "notabene_description": "STASIS EURO (ethereum)",
+  "decimals": "2",
+  "coingecko_id": "stasis-eurs",
+  "notabene_network": "ethereum",
+  "trmlabs_asset": "eurs",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "EURS",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "2989"
+}
