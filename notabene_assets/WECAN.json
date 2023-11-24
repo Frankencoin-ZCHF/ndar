@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xea60cd69f2b9fd6eb067bddbbf86a5bdeffbbc55",
+  "notabene_asset": "WECAN",
+  "notabene_description": "Wecan (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "wecan",
+  "notabene_network": "ethereum"
+}
