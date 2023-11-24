@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:1/erc20:4520xA9299C296d7830A99414d1E5546F5171fA01E9c8",
+  "notabene_asset": "DGLD",
+  "notabene_description": "SPDR Gold Shares Defichain (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "gld-tokenized-stock-defichain",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "5119"
+}
