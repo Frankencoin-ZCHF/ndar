@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:361/slip44:500",
+  "notabene_asset": "THETA-THETA",
+  "notabene_description": "Theta Network (theta)",
+  "decimals": "18",
+  "coingecko_id": "theta-token",
+  "notabene_network": "theta",
+  "coinmarketcap_id": "2416"
+}
