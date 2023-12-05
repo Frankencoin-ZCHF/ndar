@@ -1,6 +1,6 @@
 {
   "asset_type": "eip155:1/erc20:0xf7790914dc335b20aa19d7c9c9171e14e278a134",
-  "notabene_asset": "EUR-C",
+  "notabene_asset": "EURC",
   "notabene_description": "Euro Coinvertible (ethereum)",
   "decimals": "18",
   "coingecko_id": "euro-coinvertible",
