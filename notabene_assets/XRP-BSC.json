@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:56/bep20:1440x1d2f0da169ceb9fc7b3144628db156f3f6c60dbe",
+  "notabene_asset": "XRP-BSC",
+  "notabene_description": "Binance-Peg XRP (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "binance-peg-xrp",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "XRP",
+  "chainalysis_network": "Binance_Smart_Chain"
+}
