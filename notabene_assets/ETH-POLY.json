@@ -4,5 +4,7 @@
   "notabene_description": "Ethereum (Polygon)",
   "decimals": "18",
   "coingecko_id": "ethereum",
-  "notabene_network": "polygon"
+  "notabene_network": "polygon",
+  "chainalysis_asset": "ETH",
+  "chainalysis_network": "Polygon"
 }
