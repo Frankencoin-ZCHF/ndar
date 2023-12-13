@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:56/bep20:0x1af3f329e8be154074d8769d1ffa4ee058b1dbc3",
+  "notabene_asset": "DAI-BSC",
+  "notabene_description": "Dai (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "dai",
+  "notabene_network": "binance_smart_chain",
+  "trmlabs_asset": "dai",
+  "trmlabs_chain": "arbitrum, binance_smart_chain, ethereum, fantom, polygon",
+  "chainalysis_asset": "DAI",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "4943"
+}
