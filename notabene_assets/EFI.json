@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0x656c00e1bcd96f256f224ad9112ff426ef053733",
+  "notabene_asset": "EFI",
+  "notabene_description": "Efinity (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "efinity",
+  "notabene_network": "ethereum",
+  "trmlabs_asset": "efinity",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "EFI",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "8985"
+}
