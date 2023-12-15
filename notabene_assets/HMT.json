@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:1/erc20:0xd1ba9bac957322d6e8c07a160a3a8da11a0d2867",
+  "notabene_asset": "HMT",
+  "notabene_description": "HUMAN Protocol (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "human-protocol",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "10347"
+}
