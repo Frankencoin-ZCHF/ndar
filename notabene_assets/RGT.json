@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xd291e7a03283640fdc51b121ac401383a46cc623",
+  "notabene_asset": "RGT",
+  "notabene_description": "Rari Governance (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "rari-governance-token",
+  "notabene_network": "ethereum",
+  "trmlabs_asset": "rari_governance_token",
+  "trmlabs_chain": "ethereum",
+  "coinmarketcap_id": "7486"
+}
