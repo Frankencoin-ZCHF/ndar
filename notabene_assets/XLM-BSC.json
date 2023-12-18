@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:56/bep20:1480x43c934a845205f0b514417d757d7235b8f53f1b9",
+  "asset_type": "eip155:56/bep20:0x43c934a845205f0b514417d757d7235b8f53f1b9",
   "notabene_asset": "XLM-BSC",
   "notabene_description": "Stellar (binance_smart_chain)",
   "decimals": "18",
