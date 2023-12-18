@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:56/bep20:1950xce7de646e7208a4ef112cb6ed5038fa6cc6b12e3",
+  "asset_type": "eip155:56/bep20:0xce7de646e7208a4ef112cb6ed5038fa6cc6b12e3",
   "notabene_asset": "TRX-BSC",
   "notabene_description": "TRON (BSC) (binance_smart_chain)",
   "decimals": "6",
