@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:56/bep20:5010x570a5d26f7765ecb712c0924e4de545b89fd43df",
+  "asset_type": "eip155:56/bep20:0x570a5d26f7765ecb712c0924e4de545b89fd43df",
   "notabene_asset": "SOL-BSC",
   "notabene_description": "Solana (binance_smart_chain)",
   "decimals": "18",
