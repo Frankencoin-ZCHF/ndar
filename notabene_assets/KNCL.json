@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:1/erc20:0xdd974d5c2e2928dea5f71b9825b8b646686bd200",
+  "notabene_asset": "KNCL",
+  "notabene_description": "Kyber Network Crystal Legacy (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "kyber-network",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "1982"
+}
