@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:1/erc20:0xcb84d72e61e383767c4dfeb2d8ff7f4fb89abc6e",
+  "notabene_asset": "VEGA",
+  "notabene_description": "Vega Protocol (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "vega-protocol",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "10223"
+}
