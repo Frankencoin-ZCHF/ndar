@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:56/bep20:0x4338665cbb7b2485a8855a139b75d5e34ab0db94",
+  "notabene_asset": "LTC-BSC",
+  "notabene_description": "Binance-Peg Litecoin (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "binance-peg-litecoin",
+  "notabene_network": "binance_smart_chain",
+  "trmlabs_asset": "binance_peg_litecoin",
+  "trmlabs_chain": "binance, binance_smart_chain",
+  "chainalysis_asset": "LTC",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "2"
+}
