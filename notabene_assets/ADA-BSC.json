@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:56/bep20:0x3ee2200efb3400fabb9aacf31297cbdd1d435d47",
+  "notabene_asset": "ADA-BSC",
+  "notabene_description": "Binance-Peg Cardano (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "binance-peg-cardano",
+  "notabene_network": "binance_smart_chain",
+  "trmlabs_asset": "binance_peg_ada",
+  "trmlabs_chain": "binance, binance_smart_chain",
+  "chainalysis_asset": "ADA",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "2010"
+}
