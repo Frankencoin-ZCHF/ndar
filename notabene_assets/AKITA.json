@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:1/erc20:0x3301ee63fb29f863f2333bd4466acb46cd8323e6",
+  "notabene_asset": "AKITA",
+  "notabene_description": "Akita Inu (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "akita-inu",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "8378"
+}
