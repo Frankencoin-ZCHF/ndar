@@ -1,0 +1,13 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/spl:zebeczgi5fSEtbpfQKVZKCJ3WgYXxjkMUkNNx7fLKAF",
+  "notabene_asset": "ZBC-SOL",
+  "notabene_description": "Zebec Protocol (solana)",
+  "decimals": "9",
+  "coingecko_id": "zebec-protocol",
+  "notabene_network": "solana",
+  "trmlabs_asset": "zebec_protocol",
+  "trmlabs_chain": "solana",
+  "chainalysis_asset": "ZBC",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "18860"
+}
