@@ -2,7 +2,7 @@
   "asset_type": "mina:mainnet/native:0x8000312a",
   "notabene_asset": "MINA",
   "notabene_description": "Mina Protocol (mina)",
-  "decimals": "8",
+  "decimals": "9",
   "coingecko_id": "mina-protocol",
   "notabene_network": "mina",
   "coinmarketcap_id": "8646"
