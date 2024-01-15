@@ -5,8 +5,14 @@
   "decimals": "18",
   "coingecko_id": "apecoin",
   "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "APE",
+  "trmlabs_asset": "apecoin",
+  "trmlabs_chain": "ethereum",
   "chainalysis_asset": "APE",
   "chainalysis_network": "Ethereum",
-  "crystal_id": "36160",
-  "crystal_currency": "xlm"
+  "coinmarketcap_id": "18876",
+  "crystal_id": "",
+  "crystal_currency": ""
 }
