@@ -6,5 +6,10 @@
   "coingecko_id": "quickswap",
   "notabene_network": "ethereum",
   "crystal_id": "193754",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "QUICK",
+  "chainalysis_asset": "QUICK",
+  "chainalysis_network": "Ethereum"
 }
