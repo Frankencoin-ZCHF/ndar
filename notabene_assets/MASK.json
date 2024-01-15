@@ -4,5 +4,10 @@
   "notabene_description": "Mask Network",
   "decimals": "18",
   "coingecko_id": "mask-network",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "MASK",
+  "chainalysis_asset": "MASK",
+  "chainalysis_network": "Ethereum"
 }
