@@ -1,5 +1,5 @@
 {
-  "asset_type": "mina:mainnet/native:0x8000312a",
+  "asset_type": "mina:mainnet/slip44:12586",
   "notabene_asset": "MINA",
   "notabene_description": "Mina Protocol (mina)",
   "decimals": "9",
