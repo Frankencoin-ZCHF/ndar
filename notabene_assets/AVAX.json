@@ -1,12 +1,16 @@
 {
-  "asset_type": "eip155:43114/slip44:9005",
-  "notabene_asset": "AVAX",
-  "notabene_description": "Avalanche",
-  "decimals": "9",
-  "coingecko_id": "avalanche-2",
-  "notabene_network": "avalanche",
-  "chainalysis_asset": "AVAX",
-  "chainalysis_network": "Avalanche",
-  "crystal_id": "21363",
-  "crystal_currency": "bsc"
-}
+    "asset_type": "eip155:43114/slip44:9000",
+    "notabene_asset": "AVAX",
+    "notabene_description": "Avalanche (avalanche)",
+    "decimals": "18",
+    "coingecko_id": "avalanche-2",
+    "notabene_network": "avalanche",
+    "elliptic_asset": "AVAX",
+    "elliptic_blockchain": "avalanche",
+    "trmlabs_asset": "avax",
+    "trmlabs_chain": "avalanche_c_chain",
+    "chainalysis_asset": "AVAX",
+    "chainalysis_network": "Avalanche",
+    "coinfirm_asset_type": "AVAX",
+    "coinmarketcap_id": "5805"
+  }
