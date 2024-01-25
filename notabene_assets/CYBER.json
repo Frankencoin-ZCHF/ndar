@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x14778860e937f509e651192a90589de711fb88a9",
+  "notabene_asset": "CYBER",
+  "notabene_description": "CyberConnect (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "cyberconnect",
+  "notabene_network": "ethereum"
+}
