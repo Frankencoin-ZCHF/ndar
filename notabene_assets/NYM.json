@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x525a8f6f3ba4752868cde25164382bfbae3990e1",
+  "notabene_asset": "NYM",
+  "notabene_description": "Nym (ethereum)",
+  "decimals": "6",
+  "coingecko_id": "nym",
+  "notabene_network": "ethereum",
+  "trmlabs_asset": "nym",
+  "trmlabs_chain": "ethereum",
+  "coinmarketcap_id": "17591"
+}
