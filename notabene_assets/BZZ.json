@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0x19062190b1925b5b6689d7073fdfc8c2976ef8cb",
+  "notabene_asset": "BZZ",
+  "notabene_description": "Swarm (ethereum)",
+  "decimals": "16",
+  "coingecko_id": "swarm-bzz",
+  "notabene_network": "ethereum",
+  "trmlabs_asset": "swarm_bzz",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "BZZ",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "10293"
+}
