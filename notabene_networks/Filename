@@ -1,5 +1,5 @@
 {
   "notabene_network": "Cortex",
   "chainalysis_network": "Cortex",
-  "caip2": ""
+  "caip2": "cortex:mainnet"
 }
