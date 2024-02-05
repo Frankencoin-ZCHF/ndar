@@ -4,5 +4,7 @@
   "notabene_description": "Arweave ",
   "decimals": "18",
   "coingecko_id": "arweave",
-  "notabene_network": "arweave"
+  "notabene_network": "arweave",
+  "elliptic_asset": "AR",
+  "elliptic_blockchain": "arweave"
 }
