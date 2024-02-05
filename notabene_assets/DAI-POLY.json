@@ -6,5 +6,7 @@
   "coingecko_id": "dai",
   "notabene_network": "polygon",
   "chainalysis_asset": "DAI",
-  "chainalysis_network": "Polygon"
+  "chainalysis_network": "Polygon",
+  "elliptic_asset": "DAI",
+  "elliptic_blockchain": "polygon"
 }
