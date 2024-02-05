@@ -8,5 +8,7 @@
   "chainalysis_asset": "BSV",
   "chainalysis_network": "Bitcoin_Satoshi_Vision",
   "crystal_id": "0",
-  "crystal_currency": "bsv"
+  "crystal_currency": "bsv",
+  "elliptic_asset": "BSV",
+  "elliptic_blockchain": "bitcoin_sv"
 }
