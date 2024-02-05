@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x27842334c55c01ddfe81bf687425f906816c5141",
+  "notabene_asset": "VEXT-POLY",
+  "notabene_description": "Veloce (polygon)",
+  "decimals": "18",
+  "coingecko_id": "veloce-vext",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "27862"
+}
