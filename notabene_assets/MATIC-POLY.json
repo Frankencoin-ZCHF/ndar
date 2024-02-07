@@ -6,5 +6,7 @@
   "coingecko_id": "matic-network",
   "notabene_network": "polygon",
   "chainalysis_asset": "MATIC",
-  "chainalysis_network": "Polygon"
+  "chainalysis_network": "Polygon",
+  "elliptic_asset": "MATIC",
+  "elliptic_blockchain": "polygon"
 }
