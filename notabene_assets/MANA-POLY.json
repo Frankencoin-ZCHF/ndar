@@ -6,5 +6,7 @@
   "coingecko_id": "decentraland",
   "notabene_network": "polygon",
   "chainalysis_asset": "MANA",
-  "chainalysis_network": "Polygon"
+  "chainalysis_network": "Polygon",
+  "elliptic_asset": "MANA",
+  "elliptic_blockchain": "polygon"
 }
