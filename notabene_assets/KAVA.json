@@ -4,5 +4,7 @@
   "notabene_description": "Kava",
   "decimals": "18",
   "coingecko_id": "kava",
-  "notabene_network": "kava"
+  "notabene_network": "kava",
+  "elliptic_asset": "KAVA",
+  "elliptic_blockchain": "kava"
 }
