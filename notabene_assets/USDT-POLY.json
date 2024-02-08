@@ -4,5 +4,7 @@
   "notabene_description": "USDT (Polygon)",
   "decimals": "6",
   "coingecko_id": "tether",
-  "notabene_network": "polygon"
+  "notabene_network": "polygon",
+  "elliptic_asset": "USDT",
+  "elliptic_blockchain": "polygon"
 }
