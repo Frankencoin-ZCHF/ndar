@@ -4,5 +4,7 @@
   "notabene_description": "USDC (Avalanche)",
   "decimals": "6",
   "coingecko_id": "usd-coin",
-  "notabene_network": "avalanche"
+  "notabene_network": "avalanche",
+  "elliptic_asset": "USDC",
+  "elliptic_blockchain": "avalanche"
 }
