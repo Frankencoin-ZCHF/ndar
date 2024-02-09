@@ -4,5 +4,7 @@
   "notabene_description": "Stacks",
   "decimals": "8",
   "coingecko_id": "blockstack",
-  "notabene_network": "stacks"
+  "notabene_network": "stacks",
+  "elliptic_asset": "STX",
+  "elliptic_blockchain": "stacks"
 }
