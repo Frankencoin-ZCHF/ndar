@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:1/erc20:0xb2492e97a68a6e4b9e9a11b99f6c42e5accd38c7",
+  "notabene_asset": "VEXT",
+  "notabene_description": "Veloce (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "veloce-vext",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "27862"
+}
