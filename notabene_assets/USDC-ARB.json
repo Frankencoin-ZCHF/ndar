@@ -4,5 +4,7 @@
   "notabene_description": "USDC (Arbitirum One)",
   "decimals": "6",
   "coingecko_id": "usd-coin",
-  "notabene_network": "arbitrum-one"
+  "notabene_network": "arbitrum-one",
+  "elliptic_asset": "USDC",
+  "elliptic_blockchain": "arbitrum"
 }
