@@ -8,5 +8,7 @@
   "chainalysis_asset": "UTK",
   "chainalysis_network": "Ethereum",
   "crystal_id": "74933",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "elliptic_asset": "UTK",
+  "elliptic_blockchain": "ethereum"
 }
