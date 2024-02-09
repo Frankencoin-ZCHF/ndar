@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0x628a3b2e302c7e896acc432d2d0dd22b6cb9bc88",
+  "notabene_asset": "LMWR",
+  "notabene_description": "LimeWire (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "limewire-token",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "LMWR",
+  "coinmarketcap_id": "24476"
+}
