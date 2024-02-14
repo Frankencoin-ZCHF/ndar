@@ -1,5 +1,5 @@
 {
-  "notabene_network": "someNetwork",
-  "chainalysis_network": "someNetwork",
+  "notabene_network": "beam",
+  "chainalysis_network": "beam",
   "caip2": "beam:mainnet"
 }
