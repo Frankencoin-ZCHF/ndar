@@ -1,0 +1,9 @@
+{
+  "asset_type": "centrifuge:mainnet/slip44:747",
+  "notabene_asset": "CFG",
+  "notabene_description": "Centrifuge (Centrifuge)",
+  "decimals": "18",
+  "coingecko_id": "centrifuge",
+  "notabene_network": "Centrifuge",
+  "coinmarketcap_id": "6748"
+}
