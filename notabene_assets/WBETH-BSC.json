@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:56/bep20:0xa2e3356610840701bdf5611a53974510ae27e2e1",
+  "notabene_asset": "WBETH-BSC",
+  "notabene_description": "Wrapped Beacon ETH (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "wrapped-beacon-eth",
+  "notabene_network": "binance_smart_chain",
+  "coinmarketcap_id": "24760"
+}
