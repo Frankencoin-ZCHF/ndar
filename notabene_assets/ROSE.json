@@ -1,0 +1,9 @@
+{
+  "asset_type": "oasis:mainnet/slip44:474",
+  "notabene_asset": "ROSE",
+  "notabene_description": "Oasis Network (Oasis)",
+  "decimals": "9",
+  "coingecko_id": "oasis-network",
+  "notabene_network": "Oasis",
+  "coinmarketcap_id": "7653"
+}
