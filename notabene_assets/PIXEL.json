@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:1/erc20:0x3429d03c6f7521aec737a0bbf2e5ddcef2c3ae31",
+  "notabene_asset": "PIXEL",
+  "notabene_description": "Pixels (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "pixels",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "29335"
+}
