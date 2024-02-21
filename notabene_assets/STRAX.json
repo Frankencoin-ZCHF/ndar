@@ -1,0 +1,9 @@
+{
+  "asset_type": "stratis:mainnet/slip44:105105",
+  "notabene_asset": "STRAX",
+  "notabene_description": "Stratis (stratis)",
+  "decimals": "8",
+  "coingecko_id": "stratis",
+  "notabene_network": "stratis",
+  "coinmarketcap_id": "1343"
+}
