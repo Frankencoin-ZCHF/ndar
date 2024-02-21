@@ -1,0 +1,8 @@
+{
+  "asset_type": "ark:mainnet/slip44:111",
+  "notabene_asset": "ARK",
+  "notabene_description": "ARK (ark)",
+  "decimals": "8",
+  "coingecko_id": "ark",
+  "notabene_network": "ark"
+}
