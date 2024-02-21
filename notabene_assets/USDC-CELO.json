@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:42220/erc20:0xef4229c8c3250c675f21bcefa42f58efbff6002a",
+  "notabene_asset": "USDC-CELO",
+  "notabene_description": "USDC (celo)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "celo",
+  "chainalysis_asset": "USDC",
+  "chainalysis_network": "Celo",
+  "coinmarketcap_id": "3408"
+}
