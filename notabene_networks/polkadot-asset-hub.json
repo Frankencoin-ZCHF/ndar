@@ -1,5 +1,5 @@
 {
   "notabene_network": "polkadot-asset-hub",
   "chainalysis_network": "polkadot-asset-hub",
-  "caip2": "polkadot-asset-hub:mainnet"
+  "caip2": "pkdt-ast:mainnet"
 }

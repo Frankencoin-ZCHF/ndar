@@ -1,5 +1,5 @@
 {
-  "asset_type": "multiversx:mainnet/slip44:508",
+  "asset_type": "mversx:mainnet/slip44:508",
   "notabene_asset": "EGLD",
   "notabene_description": "MultiversX",
   "decimals": "18",

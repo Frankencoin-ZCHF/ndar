@@ -29,4 +29,20 @@ describe("networks", () => {
       )
     ).toStrictEqual([]);
   });
+
+  //Iterate for each network
+  describe.each(
+    networks.map((n) => {
+      return {
+        caip2: n.caip2,
+        notabene_network: n.notabene_network,
+      };
+    })
+  )("Network: $notabene_network", ({ notabene_network, caip2 }) => {
+    if (caip2) {
+      test("Follows CAIP19 format (regex)", () => {
+        expect(caip2).toMatch(/^[-a-z0-9]{3,8}:[-_a-zA-Z0-9]{1,32}$/);
+      });
+    }
+  });
 });

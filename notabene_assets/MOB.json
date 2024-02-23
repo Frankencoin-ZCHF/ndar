@@ -1,5 +1,5 @@
 {
-  "asset_type": "mobilecoin:mainnet/slip44:866",
+  "asset_type": "mobile:mainnet/slip44:866",
   "notabene_asset": "MOB",
   "notabene_description": "Mobilecoin",
   "decimals": "18",

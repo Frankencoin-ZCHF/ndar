@@ -1,5 +1,5 @@
 {
-  "asset_type": "immutable:immutablex/slip44:60",
+  "asset_type": "imm:immutablex/slip44:60",
   "notabene_asset": "ETH-IMMX",
   "notabene_description": "Ethereum (Immutablex)",
   "decimals": "18",
