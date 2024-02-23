@@ -1,5 +1,5 @@
 {
-  "asset_type": "hypergraph:mainnet2/slip44:1136",
+  "asset_type": "hyprgrph:mainnet2/slip44:1136",
   "notabene_asset": "DAG",
   "notabene_description": "Constellation (constellationnetwork)",
   "decimals": "8",

@@ -1,5 +1,5 @@
 {
-  "asset_type": "immutable:immutablex/erc20:0xccc8cb5229b0ac8069c51fd58367fd1e622afd97",
+  "asset_type": "imm:immutablex/erc20:0xccc8cb5229b0ac8069c51fd58367fd1e622afd97",
   "notabene_asset": "GODS-IMMX",
   "notabene_description": "Gods Unchained (Immutablex)",
   "decimals": "18",

@@ -1,5 +1,5 @@
 {
-  "asset_type": "cosmos:Binance-Chain-Tigris/0x77cb87b57f54667978eb1b199b28a0db8c8e1c0b",
+  "asset_type": "cosmos:Binance-Chain-Tigris/erc20:0x77cb87b57f54667978eb1b199b28a0db8c8e1c0b",
   "notabene_asset": "EBEN",
   "notabene_description": "Green Ben",
   "decimals": "18",

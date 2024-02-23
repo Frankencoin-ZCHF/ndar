@@ -1,5 +1,5 @@
 {
   "notabene_network": "internet-computer",
-  "caip2": "ic:mainnet",
+  "caip2": "icp:mainnet",
   "notabene_asset_sufix": "ICP"
 }

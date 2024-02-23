@@ -14,8 +14,8 @@ describe("asset_type field", () => {
     })
   )("Coin: $notabene_asset", ({ notabene_asset, asset }) => {
     if (asset.asset_type) {
-      test("Follows CAIP19 format", () => {
-        expect(asset.asset_type).toMatch(/^[a-z0-9]*:[a-zA-Z0-9=-]*\/.*$/);
+      test("Follows CAIP19 format (regex)", () => {
+        expect(asset.asset_type).toMatch(/^[-a-z0-9]{3,8}:[-_a-zA-Z0-9]{1,32}\/[-a-z0-9]{3,8}:[-.%a-zA-Z0-9]{1,78}$/);
       });
 
       test("CAIP2 follows notabene_network's CAIP2", () => {

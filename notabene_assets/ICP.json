@@ -1,5 +1,5 @@
 {
-  "asset_type": "ic:mainnet/slip44:223",
+  "asset_type": "icp:mainnet/slip44:223",
   "notabene_asset": "ICP",
   "notabene_description": "Internet Computer",
   "decimals": "8",

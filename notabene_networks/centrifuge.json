@@ -1,5 +1,5 @@
 {
   "notabene_network": "Centrifuge",
   "chainalysis_network": "Centrifuge",
-  "caip2": "centrifuge:mainnet"
+  "caip2": "centrifg:mainnet"
 }
