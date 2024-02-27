@@ -1,0 +1,9 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/spl:EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+  "notabene_asset": "WIF",
+  "notabene_description": "dogwifhat (solana)",
+  "decimals": "6",
+  "coingecko_id": "dogwifcoin",
+  "notabene_network": "solana",
+  "coinmarketcap_id": "28752"
+}
