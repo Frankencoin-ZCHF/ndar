@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:56/bep20:0xbc5609612b7c44bef426de600b5fd1379db2ecf1",
+  "notabene_asset": "PSG-BSC",
+  "notabene_description": "Paris Saint-Germain Fan Token (binance_smart_chain)",
+  "decimals": "2",
+  "coingecko_id": "paris-saint-germain-fan-token",
+  "notabene_network": "binance_smart_chain",
+  "coinmarketcap_id": "5226"
+}
