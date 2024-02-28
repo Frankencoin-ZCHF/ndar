@@ -1,0 +1,9 @@
+{
+  "asset_type": "tron:mainnet/trc20:TUPM7K8REVzD2UdV4R5fe5M8XbnR2DdoJ6",
+  "notabene_asset": "HTX",
+  "notabene_description": "HTX DAO (tron)",
+  "decimals": "18",
+  "coingecko_id": "htx-dao",
+  "notabene_network": "tron",
+  "coinmarketcap_id": "29160"
+}
