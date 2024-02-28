@@ -1,0 +1,9 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/spl:hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux",
+  "notabene_asset": "HNT",
+  "notabene_description": "Helium (solana)",
+  "decimals": "8",
+  "coingecko_id": "helium",
+  "notabene_network": "solana",
+  "coinmarketcap_id": "5665"
+}
