@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x2A039B1D9bBDccBb91be28691b730ca893e5e743",
+    "notabene_asset": "RNB",
+    "notabene_description": "Rentible (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "rentible",
+    "coinmarketcap_id": "9766",
+    "notabene_network": "ethereum"
+}

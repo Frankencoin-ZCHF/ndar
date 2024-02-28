@@ -1,0 +1,8 @@
+{
+    "asset_type": "eip155:1/erc20:0x315dc1b524de57AE8e809A2e97699dbc895B8a21",
+    "notabene_asset": "PIST",
+    "notabene_description": "Pist Trust (ethereum)",
+    "decimals": "9",
+    "coinmarketcap_id": "15544",
+    "notabene_network": "ethereum"
+}

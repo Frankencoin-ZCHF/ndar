@@ -1,0 +1,8 @@
+{
+    "asset_type": "eip155:1/erc20:0x3e7804c51a70ba26e904c2e0ab440c5623a8a83f",
+    "notabene_asset": "GPX",
+    "notabene_description": "GPEX (ethereum)",
+    "decimals": "8",
+    "coinmarketcap_id": "17241",
+    "notabene_network": "ethereum"
+}

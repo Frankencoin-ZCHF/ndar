@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x8DF586aa346c3d9d1c99A21316A2735d71355eC8",
+    "notabene_asset": "WSB",
+    "notabene_description": "Wallstreetbets.com (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "wall-street-baby",
+    "coinmarketcap_id": "18622",
+    "notabene_network": "ethereum"
+}

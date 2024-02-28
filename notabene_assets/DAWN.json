@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x580c8520deda0a441522aeae0f9f7a5f29629afa",
+    "notabene_asset": "DAWN",
+    "notabene_description": "Dawn (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "dawn-protocol",
+    "coinmarketcap_id": "5618",
+    "notabene_network": "ethereum"
+}

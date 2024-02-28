@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x8806926Ab68EB5a7b909DcAf6FdBe5d93271D6e2",
+    "notabene_asset": "UQC",
+    "notabene_description": "Uquid Coin (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "uquid-coin",
+    "coinmarketcap_id": "2273",
+    "notabene_network": "ethereum"
+}

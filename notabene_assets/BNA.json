@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x20910e5b5f087f6439dfcb0dda4e27d1014ac2b8",
+    "notabene_asset": "BNA",
+    "notabene_description": "Bananatok (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "bananatok",
+    "coinmarketcap_id": "5792",
+    "notabene_network": "ethereum"
+}

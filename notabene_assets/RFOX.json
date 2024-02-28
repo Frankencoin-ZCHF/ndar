@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0xa1d6Df714F91DeBF4e0802A542E13067f31b8262",
+    "notabene_asset": "RFOX",
+    "notabene_description": "RedFOX Labs (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "redfox-labs-2",
+    "coinmarketcap_id": "7654",
+    "notabene_network": "ethereum"
+}

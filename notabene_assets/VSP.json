@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x1b40183EFB4Dd766f11bDa7A7c3AD8982e998421",
+    "notabene_asset": "VSP",
+    "notabene_description": "Vesper Finance (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "vesper-finance",
+    "coinmarketcap_id": "8492",
+    "notabene_network": "ethereum"
+}

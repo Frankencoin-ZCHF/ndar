@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x799ebfABE77a6E34311eeEe9825190B9ECe32824",
+    "notabene_asset": "BTRST",
+    "notabene_description": "Braintrust (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "braintrust",
+    "coinmarketcap_id": "11584",
+    "notabene_network": "ethereum"
+}

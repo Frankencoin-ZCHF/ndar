@@ -1,0 +1,8 @@
+{
+    "asset_type": "eip155:1/erc20:0x1977bE49C33dFacF6590C16ca9a9CfA0463f663c",
+    "notabene_asset": "DRE",
+    "notabene_description": "DOREN (ethereum)",
+    "decimals": "18",
+    "coinmarketcap_id": "12317",
+    "notabene_network": "ethereum"
+}

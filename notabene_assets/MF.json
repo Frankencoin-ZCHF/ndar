@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x062203ee9f2D9078439Fca21F8e02AAaA792Fd04",
+    "notabene_asset": "MF",
+    "notabene_description": "MeiFlex (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "metafighter",
+    "coinmarketcap_id": "17544",
+    "notabene_network": "ethereum"
+}

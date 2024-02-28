@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x351cAa9045D65107b9d311D922D15887cfd634E4",
+    "notabene_asset": "ARW",
+    "notabene_description": "Arowana Token (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "arowana-token",
+    "coinmarketcap_id": "12485",
+    "notabene_network": "ethereum"
+}

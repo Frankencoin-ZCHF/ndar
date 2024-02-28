@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0xBd3de9a069648c84d27d74d701C9fa3253098B15",
+    "notabene_asset": "EQX",
+    "notabene_description": "EQIFi Token (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "eqifi",
+    "coinmarketcap_id": "10455",
+    "notabene_network": "ethereum"
+}

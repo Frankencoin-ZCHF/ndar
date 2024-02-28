@@ -30,9 +30,10 @@ describe("mandatory fields", () => {
       expect(asset.decimals).toBeDefined();
       expect(asset.decimals).not.toEqual("");
     });
-    test("check coingecko_id or iso4217", () => {
-      expect(asset.coingecko_id || asset.iso4217).toBeTruthy();
+    test("check coingecko_id or coinmarketcap_id or iso4217", () => {
+      expect(asset.coingecko_id || asset.coinmarketcap_id || asset.iso4217).toBeTruthy();
       if (asset.coingecko_id) expect(asset.coingecko_id).not.toEqual("");
+      if (asset.coinmarketcap_id) expect(asset.coinmarketcap_id).not.toEqual("");
       if (asset.iso4217) expect(asset.iso4217).not.toEqual("");
     });
     test("check notabene_network", () => {

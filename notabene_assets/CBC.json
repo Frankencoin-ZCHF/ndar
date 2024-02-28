@@ -1,0 +1,8 @@
+{
+    "asset_type": "eip155:1/erc20:0x26DB5439F651CAF491A87d48799dA81F191bDB6b",
+    "notabene_asset": "CBC",
+    "notabene_description": "CBC.Network (ethereum)",
+    "decimals": "8",
+    "coinmarketcap_id": "2855",
+    "notabene_network": "ethereum"
+}

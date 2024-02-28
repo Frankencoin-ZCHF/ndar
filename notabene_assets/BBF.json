@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0xDE075D9ADbD0240b4462F124af926452Ad0BAC91",
+    "notabene_asset": "BBF",
+    "notabene_description": "Bubblefong (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "bubblefong",
+    "coinmarketcap_id": "19134",
+    "notabene_network": "ethereum"
+}

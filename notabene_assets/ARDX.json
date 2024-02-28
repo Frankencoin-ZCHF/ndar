@@ -1,0 +1,8 @@
+{
+    "asset_type": "eip155:1/erc20:0xb8e2e2101ed11e9138803cd3e06e16dd19910647",
+    "notabene_asset": "ARDX",
+    "notabene_description": "ArdCoin (ethereum)",
+    "decimals": "2",
+    "coinmarketcap_id": "4985",
+    "notabene_network": "ethereum"
+}

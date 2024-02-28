@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x68d57c9a1C35f63E2c83eE8e49A64e9d70528D25",
+    "notabene_asset": "SRN",
+    "notabene_description": "Sirin Token (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "sirin-labs-token",
+    "coinmarketcap_id": "2313",
+    "notabene_network": "ethereum"
+}

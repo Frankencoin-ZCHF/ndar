@@ -1,0 +1,8 @@
+{
+    "asset_type": "eip155:1/erc20:0x15b543e986b8c34074dfc9901136d9355a537e7e",
+    "notabene_asset": "STCCOIN",
+    "notabene_description": "Student Coin (ethereum)",
+    "decimals": "18",
+    "coinmarketcap_id": "5966",
+    "notabene_network": "ethereum"
+}

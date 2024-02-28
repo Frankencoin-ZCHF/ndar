@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x846C66cf71C43f80403B51fE3906B3599D63336f",
+    "notabene_asset": "PMA",
+    "notabene_description": "PumaPay (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "pumapay",
+    "coinmarketcap_id": "3164",
+    "notabene_network": "ethereum"
+}

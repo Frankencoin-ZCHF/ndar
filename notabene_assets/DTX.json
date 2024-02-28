@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x765f0c16d1ddc279295c1a7c24b0883f62d33f75",
+    "notabene_asset": "DTX",
+    "notabene_description": "Data Exchange Token (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "databroker-dao",
+    "coinmarketcap_id": "2913",
+    "notabene_network": "ethereum"
+}

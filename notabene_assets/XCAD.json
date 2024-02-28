@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x7659CE147D0e714454073a5dd7003544234b6Aa0",
+    "notabene_asset": "XCAD",
+    "notabene_description": "XCAD Network (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "xcad-network",
+    "coinmarketcap_id": "9868",
+    "notabene_network": "ethereum"
+}

@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x10633216e7e8281e33c86f02bf8e565a635d9770",
+    "notabene_asset": "DVI",
+    "notabene_description": "Dvision Network (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "dvision-network",
+    "coinmarketcap_id": "7590",
+    "notabene_network": "ethereum"
+}

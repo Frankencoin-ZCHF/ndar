@@ -1,0 +1,8 @@
+{
+    "asset_type": "eip155:1/erc20:0xdf1991ae3fe031c81e359d536e96b0ab49c05cd2",
+    "notabene_asset": "CWC",
+    "notabene_description": "CrypWorldCoin (ethereum)",
+    "decimals": "18",
+    "coinmarketcap_id": "22728",
+    "notabene_network": "ethereum"
+}

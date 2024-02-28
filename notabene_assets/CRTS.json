@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x678e840c640f619e17848045d23072844224dd37",
+    "notabene_asset": "CRTS",
+    "notabene_description": "Cratos (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "cratos",
+    "coinmarketcap_id": "12064",
+    "notabene_network": "ethereum"
+}

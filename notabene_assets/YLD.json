@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0xF94b5C5651c888d928439aB6514B93944eEE6F48",
+    "notabene_asset": "YLD",
+    "notabene_description": "YIELD App (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "yield-app",
+    "coinmarketcap_id": "8066",
+    "notabene_network": "ethereum"
+}

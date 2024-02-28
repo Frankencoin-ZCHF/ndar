@@ -1,0 +1,8 @@
+{
+    "asset_type": "eip155:1/erc20:0xfaac3113cee77b4caef48ccbf60a89bcc07f333e",
+    "notabene_asset": "CADX",
+    "notabene_description": "CADX (ethereum)",
+    "decimals": "6",
+    "coinmarketcap_id": "5492",
+    "notabene_network": "ethereum"
+}

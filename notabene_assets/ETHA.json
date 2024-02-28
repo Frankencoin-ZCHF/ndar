@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x59e9261255644c411afdd00bd89162d09d862e38",
+    "notabene_asset": "ETHA",
+    "notabene_description": "ETHA Lend (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "etha-lend",
+    "coinmarketcap_id": "8709",
+    "notabene_network": "ethereum"
+}

@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x84c722e6F1363E8D5C6dB3eA600bEF9a006Da824",
+    "notabene_asset": "MSB",
+    "notabene_description": "Misbloc (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "misbloc",
+    "coinmarketcap_id": "7591",
+    "notabene_network": "ethereum"
+}

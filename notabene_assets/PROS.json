@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x306dd7cd66d964f598b4d2ec92b5a9b275d7feb3",
+    "notabene_asset": "PROS",
+    "notabene_description": "PROS (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "prosper",
+    "coinmarketcap_id": "8008",
+    "notabene_network": "ethereum"
+}

@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x01b23286ff60a543ec29366ae8d6b6274ca20541",
+    "notabene_asset": "BMP",
+    "notabene_description": "Brother Music Platform (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "brother-music-platform",
+    "coinmarketcap_id": "7732",
+    "notabene_network": "ethereum"
+}

@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x3b58c52C03ca5Eb619EBa171091c86C34d603e5f",
+    "notabene_asset": "CYCLUB",
+    "notabene_description": "CyClub Token (ethereum)",
+    "decimals": "9",
+    "coingecko_id": "mci-coin",
+    "coinmarketcap_id": "6810",
+    "notabene_network": "ethereum"
+}

@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x8a854288a5976036a725879164ca3e91d30c6a1b",
+    "notabene_asset": "GET",
+    "notabene_description": "GET Protocol (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "get-token",
+    "coinmarketcap_id": "2354",
+    "notabene_network": "ethereum"
+}

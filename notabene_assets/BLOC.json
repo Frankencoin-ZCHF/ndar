@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x6f919d67967a97ea36195a2346d9244e60fe0ddb",
+    "notabene_asset": "BLOC",
+    "notabene_description": "Blockcloud (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "bloc-money",
+    "coinmarketcap_id": "3860",
+    "notabene_network": "ethereum"
+}

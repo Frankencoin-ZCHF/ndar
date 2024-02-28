@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x0e2ef8AeCB3c01Ad5D596f1B67134e178199984D",
+    "notabene_asset": "LAND",
+    "notabene_description": "LandBox (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "landboard",
+    "coinmarketcap_id": "8752",
+    "notabene_network": "ethereum"
+}

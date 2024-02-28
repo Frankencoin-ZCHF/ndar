@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x1a3496c18d558bd9c6c8f609e1b129f67ab08163",
+    "notabene_asset": "DEP",
+    "notabene_description": "DEAPCOIN (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "deapcoin",
+    "coinmarketcap_id": "5429",
+    "notabene_network": "ethereum"
+}
