@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x5CAc718A3AE330d361e39244BF9e67AB17514CE8",
+    "notabene_asset": "COT",
+    "notabene_description": "Cosplay Token (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "cosplay-token-2",
+    "coinmarketcap_id": "19621",
+    "notabene_network": "ethereum"
+}

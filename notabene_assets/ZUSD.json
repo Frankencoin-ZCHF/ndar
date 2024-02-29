@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0xbf0f3cCB8fA385A287106FbA22e6BB722F94d686",
+    "notabene_asset": "ZUSD",
+    "notabene_description": "Zytara USD (ethereum)",
+    "decimals": "6",
+    "coingecko_id": "zasset-zusd",
+    "coinmarketcap_id": "8393",
+    "notabene_network": "ethereum"
+}

@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x19ac2659599fd01c853de846919544276ad26f50",
+    "notabene_asset": "COVN",
+    "notabene_description": "Covenant (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "covenant-child",
+    "coinmarketcap_id": "16837",
+    "notabene_network": "ethereum"
+}

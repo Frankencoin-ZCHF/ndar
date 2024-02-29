@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x74232704659ef37c08995e386A2E26cc27a8d7B1",
+    "notabene_asset": "STRK",
+    "notabene_description": "Strike Finance (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "starknet",
+    "coinmarketcap_id": "8911",
+    "notabene_network": "ethereum"
+}

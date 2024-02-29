@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x3FD8f39A962eFDA04956981C31AB89FAB5FB8bC8",
+    "notabene_asset": "RTH",
+    "notabene_description": "Rotharium (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "rotharium",
+    "coinmarketcap_id": "3279",
+    "notabene_network": "ethereum"
+}

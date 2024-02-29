@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x505b5eda5e25a67e1c24a2bf1a527ed9eb88bf04",
+    "notabene_asset": "CWEB",
+    "notabene_description": "Coinweb (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "coinweb",
+    "coinmarketcap_id": "12089",
+    "notabene_network": "ethereum"
+}

@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0xeEd4d7316a04ee59de3d301A384262FFbDbd589a",
+    "notabene_asset": "PGX",
+    "notabene_description": "Page (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "pegaxy-stone",
+    "coinmarketcap_id": "20952",
+    "notabene_network": "ethereum"
+}

@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x510975edA48A97E0cA228dD04d1217292487bea6",
+    "notabene_asset": "GXE",
+    "notabene_description": "XENO Governance Token (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "project-xeno",
+    "coinmarketcap_id": "23442",
+    "notabene_network": "ethereum"
+}

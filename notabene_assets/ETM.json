@@ -1,0 +1,8 @@
+{
+    "asset_type": "eip155:1/erc20:0xc55a34ed7f6eac0403555b6ebbdae0b55d9dd307",
+    "notabene_asset": "ETM",
+    "notabene_description": "Ethereum Mini (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "etermon",
+    "notabene_network": "ethereum"
+}

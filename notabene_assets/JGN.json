@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x73374Ea518De7adDD4c2B624C0e8B113955ee041",
+    "notabene_asset": "JGN",
+    "notabene_description": "Juggernaut (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "juggernaut",
+    "coinmarketcap_id": "6942",
+    "notabene_network": "ethereum"
+}

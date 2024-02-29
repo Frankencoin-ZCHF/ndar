@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x79c7ef95ad32dcd5ecadb231568bb03df7824815",
+    "notabene_asset": "ARV",
+    "notabene_description": "Ariva (ethereum)",
+    "decimals": "8",
+    "coingecko_id": "ariva",
+    "coinmarketcap_id": "11541",
+    "notabene_network": "ethereum"
+}

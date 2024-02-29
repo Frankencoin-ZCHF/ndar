@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x397Deb686C72384FAd502A81f4d7fDb89e1f1280",
+    "notabene_asset": "XELS",
+    "notabene_description": "XELS (ethereum)",
+    "decimals": "8",
+    "coingecko_id": "xels",
+    "coinmarketcap_id": "16962",
+    "notabene_network": "ethereum"
+}

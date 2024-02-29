@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0xa6a1cc527d48585538b137e6abc14b2a55489d11",
+    "notabene_asset": "LWC",
+    "notabene_description": "Linework Coin (ethereum)",
+    "decimals": "8",
+    "coingecko_id": "linework-coin",
+    "coinmarketcap_id": "22166",
+    "notabene_network": "ethereum"
+}

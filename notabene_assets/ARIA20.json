@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0xedf6568618a00c6f0908bf7758a16f76b6e04af9",
+    "notabene_asset": "ARIA20",
+    "notabene_description": "Arianee (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "arianee",
+    "coinmarketcap_id": "8276",
+    "notabene_network": "ethereum"
+}

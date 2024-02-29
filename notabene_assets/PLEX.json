@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x0F67A226c385500c68fFa8bb7Fbe0DB15fE65E24",
+    "notabene_asset": "PLEX",
+    "notabene_description": "MinePlex (ethereum)",
+    "decimals": "6",
+    "coingecko_id": "plex",
+    "coinmarketcap_id": "7980",
+    "notabene_network": "ethereum"
+}

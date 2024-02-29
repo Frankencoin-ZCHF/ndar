@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0xd794dd1cada4cf79c9eebaab8327a1b0507ef7d4",
+    "notabene_asset": "HYVE",
+    "notabene_description": "HYVE (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "hyve",
+    "coinmarketcap_id": "7552",
+    "notabene_network": "ethereum"
+}

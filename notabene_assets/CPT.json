@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x9b62513c8a27290cf6a7a9e29386e600245ea819",
+    "notabene_asset": "CPT",
+    "notabene_description": "Contents Protocol (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "cryptaur",
+    "coinmarketcap_id": "3847",
+    "notabene_network": "ethereum"
+}

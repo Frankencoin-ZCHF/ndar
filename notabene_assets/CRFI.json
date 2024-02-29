@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x8848812bd31aeee33313c10a840ffc3169078c5b",
+    "notabene_asset": "CRFI",
+    "notabene_description": "Crossfi (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "crossfi",
+    "coinmarketcap_id": "9535",
+    "notabene_network": "ethereum"
+}

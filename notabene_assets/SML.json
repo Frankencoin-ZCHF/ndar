@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x1A403E1c96792dFedb8232cF56400Eb72Ab95Acb",
+    "notabene_asset": "SML",
+    "notabene_description": "Saltmarble (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "saltmarble",
+    "coinmarketcap_id": "20594",
+    "notabene_network": "ethereum"
+}

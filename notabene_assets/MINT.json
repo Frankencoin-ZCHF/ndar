@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x0cdf9acd87e940837ff21bb40c9fd55f68bba059",
+    "notabene_asset": "MINT",
+    "notabene_description": "Public Mint (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "mint-club",
+    "coinmarketcap_id": "8423",
+    "notabene_network": "ethereum"
+}

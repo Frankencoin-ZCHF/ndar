@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x581911b360B6eB3a14eF295a83a91DC2bCE2D6f7",
+    "notabene_asset": "MVC",
+    "notabene_description": "MileVerse (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "mileverse",
+    "coinmarketcap_id": "7703",
+    "notabene_network": "ethereum"
+}

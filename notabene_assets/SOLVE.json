@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x446C9033E7516D820cc9a2ce2d0B7328b579406F",
+    "notabene_asset": "SOLVE",
+    "notabene_description": "Solve.Care (ethereum)",
+    "decimals": "8",
+    "coingecko_id": "solve-care",
+    "coinmarketcap_id": "3724",
+    "notabene_network": "ethereum"
+}

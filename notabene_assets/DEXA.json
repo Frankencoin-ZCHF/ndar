@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x725440512cb7b78bf56b334e50e31707418231cb",
+    "notabene_asset": "DEXA",
+    "notabene_description": "DEXA COIN (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "dexa-coin",
+    "coinmarketcap_id": "4917",
+    "notabene_network": "ethereum"
+}

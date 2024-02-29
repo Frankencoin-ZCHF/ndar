@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0xd3E4Ba569045546D09CF021ECC5dFe42b1d7f6E4",
+    "notabene_asset": "MNW",
+    "notabene_description": "Morpheus.Network (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "morpheus-network",
+    "coinmarketcap_id": "2763",
+    "notabene_network": "ethereum"
+}

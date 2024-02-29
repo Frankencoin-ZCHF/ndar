@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x970b9bb2c0444f5e81e9d0efb84c8ccdcdcaf84d",
+    "notabene_asset": "FUSE",
+    "notabene_description": "FUSE token (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "fuse-network-token",
+    "coinmarketcap_id": "5634",
+    "notabene_network": "ethereum"
+}

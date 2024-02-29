@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x305DE070488C8469dFAC957226c9c900c4BFbA22",
+    "notabene_asset": "MORE",
+    "notabene_description": "More (ethereum)",
+    "decimals": "8",
+    "coingecko_id": "more-token",
+    "coinmarketcap_id": "1722",
+    "notabene_network": "ethereum"
+}

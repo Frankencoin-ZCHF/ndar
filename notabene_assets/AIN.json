@@ -1,0 +1,9 @@
+{
+    "asset_type": "eip155:1/erc20:0x3A810ff7211b40c4fA76205a14efe161615d0385",
+    "notabene_asset": "AIN",
+    "notabene_description": "AI Network (ethereum)",
+    "decimals": "18",
+    "coingecko_id": "ai-network",
+    "coinmarketcap_id": "8230",
+    "notabene_network": "ethereum"
+}
