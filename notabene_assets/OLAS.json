@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:1/erc20:0x0001a500a6b18995b03f44bb040a5ffc28e45cb0",
+  "notabene_asset": "OLAS",
+  "notabene_description": "Autonolas (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "autonolas",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "28458"
+}
