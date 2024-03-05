@@ -2,7 +2,7 @@
   "asset_type": "kadena:mainnet/native:0x80000272",
   "notabene_asset": "KDA",
   "notabene_description": "Kadena (kadena)",
-  "decimals": "8",
+  "decimals": "12",
   "coingecko_id": "kadena",
   "notabene_network": "kadena",
   "elliptic_asset": "KDA",
