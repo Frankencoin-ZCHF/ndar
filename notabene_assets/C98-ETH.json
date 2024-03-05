@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xae12c5930881c53715b369cec7606b70d8eb229f",
+  "notabene_asset": "C98-ETH",
+  "notabene_description": "Coin98 (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "coin98",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "C98",
+  "trmlabs_asset": "coin_98",
+  "trmlabs_chain": "ethereum, solana",
+  "chainalysis_asset": "C 98",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "10903"
+}
