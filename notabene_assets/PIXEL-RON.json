@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:2020/erc20:0x7eae20d11ef8c779433eb24503def900b9d28ad7",
+  "notabene_asset": "PIXEL-RON",
+  "notabene_description": "Pixels (ronin)",
+  "decimals": "18",
+  "coingecko_id": "pixels",
+  "notabene_network": "ronin",
+  "coinmarketcap_id": "29335"
+}

@@ -1,0 +1,9 @@
+{
+  "asset_type": "pkdt-ast:mainnet/asset-id:1337",
+  "notabene_asset": "USDC-PKDTAST",
+  "notabene_description": "USDC (polkadot-asset-hub)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "polkadot-asset-hub",
+  "coinmarketcap_id": "3408"
+}

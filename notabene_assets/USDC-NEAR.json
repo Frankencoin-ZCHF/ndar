@@ -1,0 +1,9 @@
+{
+  "asset_type": "near:mainnet/erc20:17208628f84f5d6ad33f0da3bbbeb27ffcb398eac501a31bd6ad2011e36133a1",
+  "notabene_asset": "USDC-NEAR",
+  "notabene_description": "USDC (near)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "near",
+  "coinmarketcap_id": "3408"
+}
