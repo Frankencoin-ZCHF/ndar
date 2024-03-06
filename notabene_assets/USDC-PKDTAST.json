@@ -1,5 +1,5 @@
 {
-  "asset_type": "pkdt-ast:mainnet/erc20:#1337",
+  "asset_type": "pkdt-ast:mainnet/asset-id:1337",
   "notabene_asset": "USDC-PKDTAST",
   "notabene_description": "USDC (polkadot-asset-hub)",
   "decimals": "6",
