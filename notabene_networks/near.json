@@ -1,4 +1,5 @@
 {
   "notabene_network": "near",
+  "notabene_asset_sufix": "NEAR",
   "caip2": "near:mainnet"
 }

@@ -1,0 +1,9 @@
+{
+  "asset_type": "near:mainnet/erc20:usdt.tether-token.near",
+  "notabene_asset": "USDT-NEAR",
+  "notabene_description": "Tether (near)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "near",
+  "coinmarketcap_id": "825"
+}

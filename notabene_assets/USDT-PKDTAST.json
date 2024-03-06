@@ -1,0 +1,9 @@
+{
+  "asset_type": "pkdt-ast:mainnet/erc20:#1984",
+  "notabene_asset": "USDT-PKDTAST",
+  "notabene_description": "Tether (polkadot-asset-hub)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "polkadot-asset-hub",
+  "coinmarketcap_id": "825"
+}
