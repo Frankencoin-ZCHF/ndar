@@ -1,5 +1,5 @@
 {
-  "asset_type": "waves:mainnet/native:5741564",
+  "asset_type": "waves:mainnet/slip44:5741564",
   "notabene_asset": "WAVES-WAVES",
   "notabene_description": "Waves (waves)",
   "decimals": "8",

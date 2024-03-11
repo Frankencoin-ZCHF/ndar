@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:245022934/native:NEON",
+  "asset_type": "eip155:245022934/native:neon",
   "notabene_asset": "NEON",
   "notabene_description": "Neon",
   "decimals": "18",

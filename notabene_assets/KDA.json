@@ -1,5 +1,5 @@
 {
-  "asset_type": "kadena:mainnet/native:0x80000272",
+  "asset_type": "kadena:mainnet/slip44:626",
   "notabene_asset": "KDA",
   "notabene_description": "Kadena (kadena)",
   "decimals": "12",
