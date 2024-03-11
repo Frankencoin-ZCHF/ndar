@@ -8,6 +8,8 @@
   "elliptic_asset": "ERC20",
   "elliptic_blockchain": "ethereum",
   "elliptic_token": "LUSD",
+  "chainalysis_asset": "lusd",
   "trmlabs_asset": "liquidity_usd",
-  "trmlabs_chain": "ethereum, polygon"
+  "trmlabs_chain": "ethereum, polygon",
+  "chainalysis_network": "Ethereum"
 }

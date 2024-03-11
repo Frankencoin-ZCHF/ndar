@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "autonolas",
   "notabene_network": "ethereum",
-  "coinmarketcap_id": "28458"
+  "coinmarketcap_id": "28458",
+  "chainalysis_asset": "olas",
+  "chainalysis_network": "Ethereum"
 }

@@ -4,5 +4,7 @@
   "notabene_description": "dForce",
   "decimals": "18",
   "coingecko_id": "dforce-token",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "df",
+  "chainalysis_network": "Ethereum"
 }

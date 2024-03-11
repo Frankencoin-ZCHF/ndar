@@ -4,6 +4,8 @@
   "decimals": "12",
   "coingecko_id": "monero",
   "notabene_network": "monero",
+  "chainalysis_asset": "xmr",
   "crystal_id": "32614",
-  "crystal_currency": "xlm"
+  "crystal_currency": "xlm",
+  "chainalysis_network": "Monero"
 }

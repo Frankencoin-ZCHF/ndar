@@ -5,7 +5,9 @@
   "decimals": "12",
   "coingecko_id": "kadena",
   "notabene_network": "kadena",
+  "coinmarketcap_id": "5647",
   "elliptic_asset": "KDA",
   "elliptic_blockchain": "kadena",
-  "coinmarketcap_id": "5647"
+  "chainalysis_asset": "kda",
+  "chainalysis_network": "Kadena"
 }

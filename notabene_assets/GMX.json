@@ -4,5 +4,7 @@
   "notabene_description": "GMX",
   "decimals": "18",
   "coingecko_id": "gmx",
-  "notabene_network": "arbitrum-one"
+  "notabene_network": "arbitrum-one",
+  "chainalysis_asset": "gmx",
+  "chainalysis_network": "Arbitrum One"
 }

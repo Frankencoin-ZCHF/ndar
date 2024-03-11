@@ -4,5 +4,7 @@
   "notabene_description": "Mobox",
   "decimals": "18",
   "coingecko_id": "mobox",
-  "notabene_network": "binance_smart_chain"
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "mbox",
+  "chainalysis_network": "Binance_Smart_Chain"
 }

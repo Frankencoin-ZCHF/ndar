@@ -4,5 +4,7 @@
   "notabene_description": "Assemble Protocol (ethereum)",
   "decimals": "18",
   "coingecko_id": "assemble-protocol",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "asm",
+  "chainalysis_network": "Ethereum"
 }

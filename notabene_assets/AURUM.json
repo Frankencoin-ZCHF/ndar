@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "raider-aurum",
   "notabene_network": "polygon",
-  "coinmarketcap_id": "11588"
+  "coinmarketcap_id": "11588",
+  "chainalysis_asset": "aurum",
+  "chainalysis_network": "Polygon"
 }

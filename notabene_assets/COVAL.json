@@ -4,5 +4,7 @@
   "notabene_description": "Circuits of Value (ethereum)",
   "decimals": "8",
   "coingecko_id": "circuits-of-value",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "coval",
+  "chainalysis_network": "Ethereum"
 }

@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x1C98B54d673C026C8286bADCa3E840aaf72931a3",
-    "notabene_asset": "STSW",
-    "notabene_description": "Stackswap (ethereum)",
-    "decimals": "6",
-    "coingecko_id": "stackswap",
-    "coinmarketcap_id": "24333",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x1C98B54d673C026C8286bADCa3E840aaf72931a3",
+  "notabene_asset": "STSW",
+  "notabene_description": "Stackswap (ethereum)",
+  "decimals": "6",
+  "coingecko_id": "stackswap",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "24333",
+  "chainalysis_asset": "stsw",
+  "chainalysis_network": "Ethereum"
 }

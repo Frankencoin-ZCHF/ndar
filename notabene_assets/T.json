@@ -4,5 +4,7 @@
   "notabene_description": "Threshold Network",
   "decimals": "18",
   "coingecko_id": "threshold-network-token",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "t",
+  "chainalysis_network": "Ethereum"
 }

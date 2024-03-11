@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0xe65d37F18A770643CB14c8611ACa7A67244BA480",
-    "notabene_asset": "AKTIO",
-    "notabene_description": "Aktio Coin (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "aktio",
-    "coinmarketcap_id": "13141",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0xe65d37F18A770643CB14c8611ACa7A67244BA480",
+  "notabene_asset": "AKTIO",
+  "notabene_description": "Aktio Coin (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "aktio",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "13141",
+  "chainalysis_asset": "aktio",
+  "chainalysis_network": "Ethereum"
 }

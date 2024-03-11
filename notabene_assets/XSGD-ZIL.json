@@ -6,6 +6,8 @@
   "notabene_network": "zilliqa",
   "elliptic_asset": "XSGD",
   "elliptic_blockchain": "zilliqa",
+  "chainalysis_asset": "xsgd",
   "crystal_id": "155214",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "chainalysis_network": "Zilliqa"
 }

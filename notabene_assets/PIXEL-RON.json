@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "pixels",
   "notabene_network": "ronin",
-  "coinmarketcap_id": "29335"
+  "coinmarketcap_id": "29335",
+  "chainalysis_asset": "pixel",
+  "chainalysis_network": "Ronin"
 }

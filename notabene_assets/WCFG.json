@@ -5,6 +5,8 @@
   "decimals": "18",
   "coingecko_id": "wrapped-centrifuge",
   "notabene_network": "ethereum",
+  "chainalysis_asset": "wcfg",
   "trmlabs_asset": "wrapped_cetrifuge",
-  "trmlabs_chain": "ethereum"
+  "trmlabs_chain": "ethereum",
+  "chainalysis_network": "Ethereum"
 }

@@ -4,5 +4,7 @@
   "notabene_description": "Fuse Dollar",
   "decimals": "18",
   "coingecko_id": "fuse-dollar",
-  "notabene_network": "fuse"
+  "notabene_network": "fuse",
+  "chainalysis_asset": "fusd",
+  "chainalysis_network": "Fuse"
 }

@@ -4,5 +4,7 @@
   "notabene_description": "Binance Bitcoin",
   "decimals": "18",
   "coingecko_id": "binance-bitcoin",
-  "notabene_network": "binance_smart_chain"
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "btcb",
+  "chainalysis_network": "Binance_Smart_Chain"
 }

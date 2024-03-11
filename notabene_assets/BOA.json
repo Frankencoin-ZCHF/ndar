@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x746dda2ea243400d5a63e0700f190ab79f06489e",
-    "notabene_asset": "BOA",
-    "notabene_description": "BOSAGORA (ethereum)",
-    "decimals": "7",
-    "coingecko_id": "bosagora",
-    "coinmarketcap_id": "4217",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x746dda2ea243400d5a63e0700f190ab79f06489e",
+  "notabene_asset": "BOA",
+  "notabene_description": "BOSAGORA (ethereum)",
+  "decimals": "7",
+  "coingecko_id": "bosagora",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "4217",
+  "chainalysis_asset": "boa",
+  "chainalysis_network": "Ethereum"
 }

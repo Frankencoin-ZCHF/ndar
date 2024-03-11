@@ -5,5 +5,7 @@
   "decimals": "6",
   "coingecko_id": "dogwifcoin",
   "notabene_network": "solana",
-  "coinmarketcap_id": "28752"
+  "coinmarketcap_id": "28752",
+  "chainalysis_asset": "wif",
+  "chainalysis_network": "Solana"
 }

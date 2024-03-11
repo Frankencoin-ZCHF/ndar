@@ -4,5 +4,7 @@
   "notabene_description": "Aave Polygon USDC (polygon)",
   "decimals": "6",
   "coingecko_id": "aave-polygon-usdc",
-  "notabene_network": "polygon"
+  "notabene_network": "polygon",
+  "chainalysis_asset": "amusdc",
+  "chainalysis_network": "Polygon"
 }

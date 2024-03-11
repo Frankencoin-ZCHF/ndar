@@ -4,5 +4,7 @@
   "notabene_description": "Convex Finance",
   "decimals": "18",
   "coingecko_id": "convex-finance",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "cvx",
+  "chainalysis_network": "Ethereum"
 }

@@ -4,5 +4,7 @@
   "notabene_description": "Green Satoshi Token",
   "decimals": "18",
   "coingecko_id": "green-satoshi-token",
-  "notabene_network": "solana"
+  "notabene_network": "solana",
+  "chainalysis_asset": "gst-sol",
+  "chainalysis_network": "Solana"
 }

@@ -4,5 +4,7 @@
   "notabene_description": "Sui",
   "decimals": "9",
   "coingecko_id": "sui",
-  "notabene_network": "sui"
+  "notabene_network": "sui",
+  "chainalysis_asset": "sui",
+  "chainalysis_network": "Sui"
 }

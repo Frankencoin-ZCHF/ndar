@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0xcd74cf66c43e45abd5703f3642f73d0675d6aff7",
-    "notabene_asset": "EWC",
-    "notabene_description": "Erugo World Coin (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "erugo-world-coin",
-    "coinmarketcap_id": "17686",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0xcd74cf66c43e45abd5703f3642f73d0675d6aff7",
+  "notabene_asset": "EWC",
+  "notabene_description": "Erugo World Coin (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "erugo-world-coin",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "17686",
+  "chainalysis_asset": "ewc",
+  "chainalysis_network": "Ethereum"
 }

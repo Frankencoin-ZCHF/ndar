@@ -4,5 +4,7 @@
   "notabene_description": "Lazio Fan Token",
   "decimals": "8",
   "coingecko_id": "lazio-fan-token",
-  "notabene_network": "binance_smart_chain"
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "lazio",
+  "chainalysis_network": "Binance_Smart_Chain"
 }

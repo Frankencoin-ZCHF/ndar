@@ -4,5 +4,7 @@
   "notabene_description": "Ooki",
   "decimals": "18",
   "coingecko_id": "ooki",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ooki",
+  "chainalysis_network": "Ethereum"
 }

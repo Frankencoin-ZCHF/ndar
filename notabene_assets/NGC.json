@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x72dD4b6bd852A3AA172Be4d6C5a6dbEc588cf131",
-    "notabene_asset": "NGC",
-    "notabene_description": "Naga (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "naga",
-    "coinmarketcap_id": "2305",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x72dD4b6bd852A3AA172Be4d6C5a6dbEc588cf131",
+  "notabene_asset": "NGC",
+  "notabene_description": "Naga (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "naga",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "2305",
+  "chainalysis_asset": "ngc",
+  "chainalysis_network": "Ethereum"
 }

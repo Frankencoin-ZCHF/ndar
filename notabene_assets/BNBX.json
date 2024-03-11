@@ -4,5 +4,7 @@
   "notabene_description": "Stader BNBx",
   "decimals": "18",
   "coingecko_id": "stader-bnbx",
-  "notabene_network": "binance_smart_chain"
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "bnbx",
+  "chainalysis_network": "Binance_Smart_Chain"
 }

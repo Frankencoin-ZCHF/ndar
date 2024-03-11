@@ -4,5 +4,7 @@
   "notabene_description": "Friends With Benefits Pro",
   "decimals": "18",
   "coingecko_id": "friends-with-benefits-pro",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "fwb",
+  "chainalysis_network": "Ethereum"
 }

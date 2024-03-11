@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "polkastarter",
   "notabene_network": "ethereum",
-  "coinmarketcap_id": "7208"
+  "coinmarketcap_id": "7208",
+  "chainalysis_asset": "pols",
+  "chainalysis_network": "Ethereum"
 }

@@ -4,5 +4,7 @@
   "notabene_description": "Wrapped BNB",
   "decimals": "18",
   "coingecko_id": "wbnb",
-  "notabene_network": "binance_smart_chain"
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "wbnb",
+  "chainalysis_network": "Binance_Smart_Chain"
 }

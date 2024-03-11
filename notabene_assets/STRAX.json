@@ -5,5 +5,7 @@
   "decimals": "8",
   "coingecko_id": "stratis",
   "notabene_network": "stratis",
-  "coinmarketcap_id": "1343"
+  "coinmarketcap_id": "1343",
+  "chainalysis_asset": "strax",
+  "chainalysis_network": "Stratis"
 }

@@ -5,6 +5,8 @@
   "decimals": "18",
   "coingecko_id": "inverse-finance",
   "notabene_network": "ethereum",
+  "chainalysis_asset": "inv",
   "trmlabs_asset": "inverse_finance",
-  "trmlabs_chain": "ethereum"
+  "trmlabs_chain": "ethereum",
+  "chainalysis_network": "Ethereum"
 }

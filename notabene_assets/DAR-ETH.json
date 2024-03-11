@@ -4,5 +4,7 @@
   "notabene_description": "Mines of Dalarnia (ETH)",
   "decimals": "6",
   "coingecko_id": "mines-of-dalarnia",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "dar",
+  "chainalysis_network": "Ethereum"
 }

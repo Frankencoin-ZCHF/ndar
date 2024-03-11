@@ -6,5 +6,7 @@
   "coingecko_id": "blockstack",
   "notabene_network": "stacks",
   "elliptic_asset": "STX",
-  "elliptic_blockchain": "stacks"
+  "elliptic_blockchain": "stacks",
+  "chainalysis_asset": "stx",
+  "chainalysis_network": "Stacks"
 }

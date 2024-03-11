@@ -4,5 +4,7 @@
   "notabene_description": "Wrapped Bitcoin (Arbitrum One)",
   "decimals": "8",
   "coingecko_id": "wrapped-bitcoin",
-  "notabene_network": "arbitrum-one"
+  "notabene_network": "arbitrum-one",
+  "chainalysis_asset": "wbtc",
+  "chainalysis_network": "Arbitrum One"
 }

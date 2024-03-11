@@ -4,5 +4,7 @@
   "notabene_description": "Prime",
   "decimals": "18",
   "coingecko_id": "prime",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "d2d",
+  "chainalysis_network": "Ethereum"
 }

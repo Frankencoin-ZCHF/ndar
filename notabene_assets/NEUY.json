@@ -4,5 +4,7 @@
   "notabene_description": "NEUY (polygon)",
   "decimals": "18",
   "coingecko_id": "neuy",
-  "notabene_network": "polygon"
+  "notabene_network": "polygon",
+  "chainalysis_asset": "neuy",
+  "chainalysis_network": "Polygon"
 }

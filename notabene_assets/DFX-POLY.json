@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "dfx-finance",
   "notabene_network": "polygon",
-  "coinmarketcap_id": "8666"
+  "coinmarketcap_id": "8666",
+  "chainalysis_asset": "dfx",
+  "chainalysis_network": "Polygon"
 }

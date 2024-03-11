@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "sekuritance",
   "notabene_network": "polygon",
-  "coinmarketcap_id": "10554"
+  "coinmarketcap_id": "10554",
+  "chainalysis_asset": "skrt",
+  "chainalysis_network": "Polygon"
 }

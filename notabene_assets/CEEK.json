@@ -4,5 +4,7 @@
   "notabene_description": "CEEK Smart VR",
   "decimals": "18",
   "coingecko_id": "ceek",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ceek",
+  "chainalysis_network": "Ethereum"
 }

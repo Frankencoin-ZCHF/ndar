@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "affyn",
   "notabene_network": "polygon",
-  "coinmarketcap_id": "17073"
+  "coinmarketcap_id": "17073",
+  "chainalysis_asset": "fyn",
+  "chainalysis_network": "Polygon"
 }

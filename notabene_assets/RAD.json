@@ -4,5 +4,7 @@
   "notabene_description": "Radworks",
   "decimals": "18",
   "coingecko_id": "radicle",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "rad",
+  "chainalysis_network": "Ethereum"
 }

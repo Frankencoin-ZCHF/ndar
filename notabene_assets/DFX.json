@@ -5,6 +5,8 @@
   "decimals": "18",
   "coingecko_id": "dfx-finance",
   "notabene_network": "ethereum",
+  "chainalysis_asset": "dfx",
   "crystal_id": "236639",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "chainalysis_network": "Ethereum"
 }

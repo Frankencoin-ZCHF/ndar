@@ -4,5 +4,7 @@
   "notabene_description": "Travala.com",
   "decimals": "18",
   "coingecko_id": "concierge-io",
-  "notabene_network": "binance_smart_chain"
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "ava",
+  "chainalysis_network": "Binance_Smart_Chain"
 }

@@ -4,5 +4,7 @@
   "notabene_description": "Push Protocol",
   "decimals": "18",
   "coingecko_id": "ethereum-push-notification-service",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "push",
+  "chainalysis_network": "Ethereum"
 }

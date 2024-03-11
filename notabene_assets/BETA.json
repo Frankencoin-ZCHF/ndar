@@ -4,5 +4,7 @@
   "notabene_description": "Beta Finance",
   "decimals": "18",
   "coingecko_id": "beta-finance",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "beta",
+  "chainalysis_network": "Ethereum"
 }

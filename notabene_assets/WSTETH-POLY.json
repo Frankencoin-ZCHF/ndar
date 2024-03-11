@@ -4,5 +4,7 @@
   "notabene_description": "Wrapped stETH (polygon)",
   "decimals": "18",
   "coingecko_id": "wrapped-steth",
-  "notabene_network": "polygon"
+  "notabene_network": "polygon",
+  "chainalysis_asset": "wsteth",
+  "chainalysis_network": "Polygon"
 }

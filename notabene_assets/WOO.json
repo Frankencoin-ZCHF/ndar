@@ -4,5 +4,7 @@
   "notabene_description": "WOO Network",
   "decimals": "18",
   "coingecko_id": "woo-network",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "woo",
+  "chainalysis_network": "Ethereum"
 }

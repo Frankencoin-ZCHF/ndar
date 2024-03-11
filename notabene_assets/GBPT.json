@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x86B4dBE5D203e634a12364C0e428fa242A3FbA98",
-    "notabene_asset": "GBPT",
-    "notabene_description": "poundtoken (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "poundtoken",
-    "coinmarketcap_id": "21145",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x86B4dBE5D203e634a12364C0e428fa242A3FbA98",
+  "notabene_asset": "GBPT",
+  "notabene_description": "poundtoken (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "poundtoken",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "21145",
+  "chainalysis_asset": "gbpt",
+  "chainalysis_network": "Ethereum"
 }

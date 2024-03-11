@@ -4,5 +4,7 @@
   "notabene_description": "Binance-Peg Firo",
   "decimals": "8",
   "coingecko_id": "binance-peg-firo",
-  "notabene_network": "binance_smart_chain"
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "firo",
+  "chainalysis_network": "Binance_Smart_Chain"
 }

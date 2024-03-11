@@ -4,5 +4,7 @@
   "notabene_description": "Wrapped ETH (Polygon)",
   "decimals": "18",
   "coingecko_id": "weth",
-  "notabene_network": "polygon"
+  "notabene_network": "polygon",
+  "chainalysis_asset": "weth",
+  "chainalysis_network": "Polygon"
 }

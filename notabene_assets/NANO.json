@@ -4,5 +4,7 @@
   "notabene_description": "NANO",
   "decimals": "30",
   "coingecko_id": "nano",
-  "notabene_network": "nano"
+  "notabene_network": "nano",
+  "chainalysis_asset": "xno",
+  "chainalysis_network": "Nano"
 }

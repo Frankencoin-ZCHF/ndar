@@ -4,5 +4,7 @@
   "notabene_description": "Harvest Finance",
   "decimals": "18",
   "coingecko_id": "harvest-finance",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "farm",
+  "chainalysis_network": "Ethereum"
 }

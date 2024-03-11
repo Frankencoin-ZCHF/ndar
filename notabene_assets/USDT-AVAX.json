@@ -4,5 +4,7 @@
   "notabene_description": "USDT (Avalanche)",
   "decimals": "6",
   "coingecko_id": "tether",
-  "notabene_network": "avalanche"
+  "notabene_network": "avalanche",
+  "chainalysis_asset": "usdt",
+  "chainalysis_network": "Avalanche"
 }

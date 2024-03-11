@@ -5,5 +5,7 @@
   "decimals": "9",
   "coingecko_id": "oasis-network",
   "notabene_network": "Oasis",
-  "coinmarketcap_id": "7653"
+  "coinmarketcap_id": "7653",
+  "chainalysis_asset": "rose",
+  "chainalysis_network": "Oasis"
 }

@@ -4,5 +4,7 @@
   "notabene_description": "Galxe",
   "decimals": "18",
   "coingecko_id": "project-galaxy",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "gal",
+  "chainalysis_network": "Ethereum"
 }

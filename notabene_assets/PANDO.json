@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x252b9f56359901a0bde52d0675b1f1130d86f471",
-    "notabene_asset": "PANDO",
-    "notabene_description": "PANDO (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "pando",
-    "coinmarketcap_id": "8711",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x252b9f56359901a0bde52d0675b1f1130d86f471",
+  "notabene_asset": "PANDO",
+  "notabene_description": "PANDO (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "pando",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "8711",
+  "chainalysis_asset": "pando",
+  "chainalysis_network": "Ethereum"
 }

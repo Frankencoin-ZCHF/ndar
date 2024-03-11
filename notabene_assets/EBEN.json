@@ -4,5 +4,7 @@
   "notabene_description": "Green Ben",
   "decimals": "18",
   "coingecko_id": "green-ben",
-  "notabene_network": "binance_chain"
+  "notabene_network": "binance_chain",
+  "chainalysis_asset": "eben",
+  "chainalysis_network": "Binance_Chain"
 }

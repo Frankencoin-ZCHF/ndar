@@ -4,5 +4,7 @@
   "notabene_description": "Wrapped ETH (Optimism)",
   "decimals": "18",
   "coingecko_id": "weth",
-  "notabene_network": "optimism"
+  "notabene_network": "optimism",
+  "chainalysis_asset": "weth",
+  "chainalysis_network": "Optimism"
 }

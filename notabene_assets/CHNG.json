@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0xed0294dbd2a0e52a09c3f38a09f6e03de2c44fcf",
-    "notabene_asset": "CHNG",
-    "notabene_description": "ChaingeFinance (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "chainge-finance",
-    "coinmarketcap_id": "9071",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0xed0294dbd2a0e52a09c3f38a09f6e03de2c44fcf",
+  "notabene_asset": "CHNG",
+  "notabene_description": "ChaingeFinance (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "chainge-finance",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "9071",
+  "chainalysis_asset": "xchng",
+  "chainalysis_network": "Ethereum"
 }

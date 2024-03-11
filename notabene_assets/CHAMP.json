@@ -4,5 +4,7 @@
   "notabene_description": "NFT Champions",
   "decimals": "8",
   "coingecko_id": "nft-champions",
-  "notabene_network": "polygon"
+  "notabene_network": "polygon",
+  "chainalysis_asset": "champ",
+  "chainalysis_network": "Polygon"
 }

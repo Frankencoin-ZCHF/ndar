@@ -5,7 +5,9 @@
   "decimals": "2",
   "coingecko_id": "ecash",
   "notabene_network": "bitcoin_cash",
+  "coinmarketcap_id": "10791",
   "elliptic_asset": "XEC",
   "elliptic_blockchain": "ecash",
-  "coinmarketcap_id": "10791"
+  "chainalysis_asset": "xec",
+  "chainalysis_network": "Bitcoin_Cash"
 }

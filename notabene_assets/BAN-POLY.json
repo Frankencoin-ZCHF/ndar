@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "banano",
   "notabene_network": "polygon",
-  "coinmarketcap_id": "4704"
+  "coinmarketcap_id": "4704",
+  "chainalysis_asset": "ban",
+  "chainalysis_network": "Polygon"
 }

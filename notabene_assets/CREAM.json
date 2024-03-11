@@ -4,5 +4,7 @@
   "notabene_description": "Cream",
   "decimals": "18",
   "coingecko_id": "cream-2",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "cream",
+  "chainalysis_network": "Ethereum"
 }

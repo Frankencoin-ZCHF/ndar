@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0xd7c302fc3ac829c7e896a32c4bd126f3e8bd0a1f",
-    "notabene_asset": "B2M",
-    "notabene_description": "Bit2Me Token (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "bit2me",
-    "coinmarketcap_id": "13901",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0xd7c302fc3ac829c7e896a32c4bd126f3e8bd0a1f",
+  "notabene_asset": "B2M",
+  "notabene_description": "Bit2Me Token (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "bit2me",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "13901",
+  "chainalysis_asset": "b2m",
+  "chainalysis_network": "Ethereum"
 }

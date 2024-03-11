@@ -5,5 +5,7 @@
   "decimals": "9",
   "coingecko_id": "dominium-2",
   "notabene_network": "polygon",
-  "coinmarketcap_id": "19128"
+  "coinmarketcap_id": "19128",
+  "chainalysis_asset": "dom",
+  "chainalysis_network": "Polygon"
 }

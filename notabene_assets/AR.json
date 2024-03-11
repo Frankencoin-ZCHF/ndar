@@ -6,5 +6,7 @@
   "coingecko_id": "arweave",
   "notabene_network": "arweave",
   "elliptic_asset": "AR",
-  "elliptic_blockchain": "arweave"
+  "elliptic_blockchain": "arweave",
+  "chainalysis_asset": "ar",
+  "chainalysis_network": "Arweave"
 }

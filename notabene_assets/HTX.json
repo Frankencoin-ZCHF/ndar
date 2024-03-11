@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "htx-dao",
   "notabene_network": "tron",
-  "coinmarketcap_id": "29160"
+  "coinmarketcap_id": "29160",
+  "chainalysis_asset": "htx",
+  "chainalysis_network": "Tron"
 }

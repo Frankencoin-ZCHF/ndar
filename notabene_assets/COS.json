@@ -5,6 +5,8 @@
   "decimals": "18",
   "coingecko_id": "contentos",
   "notabene_network": "binance_chain",
+  "chainalysis_asset": "cos",
   "crystal_id": "12899",
-  "crystal_currency": "bsc"
+  "crystal_currency": "bsc",
+  "chainalysis_network": "Binance_Chain"
 }

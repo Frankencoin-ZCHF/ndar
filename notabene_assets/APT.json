@@ -4,5 +4,7 @@
   "notabene_description": "Aptos",
   "decimals": "8",
   "coingecko_id": "aptos",
-  "notabene_network": "aptos"
+  "notabene_network": "aptos",
+  "chainalysis_asset": "apt",
+  "chainalysis_network": "Aptos"
 }

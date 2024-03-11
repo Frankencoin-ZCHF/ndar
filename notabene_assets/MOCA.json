@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "museum-of-crypto-art",
   "notabene_network": "polygon",
-  "coinmarketcap_id": "10220"
+  "coinmarketcap_id": "10220",
+  "chainalysis_asset": "moca",
+  "chainalysis_network": "Polygon"
 }

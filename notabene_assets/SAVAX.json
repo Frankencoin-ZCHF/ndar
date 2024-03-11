@@ -4,5 +4,7 @@
   "notabene_description": "BENQI Liquid Staked AVAX",
   "decimals": "18",
   "coingecko_id": "benqi-liquid-staked-avax",
-  "notabene_network": "avalanche"
+  "notabene_network": "avalanche",
+  "chainalysis_asset": "savax",
+  "chainalysis_network": "Avalanche"
 }

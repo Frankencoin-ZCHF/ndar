@@ -4,5 +4,7 @@
   "notabene_description": "USDC (Fuse)",
   "decimals": "6",
   "coingecko_id": "usd-coin",
-  "notabene_network": "fuse"
+  "notabene_network": "fuse",
+  "chainalysis_asset": "usdc",
+  "chainalysis_network": "Fuse"
 }

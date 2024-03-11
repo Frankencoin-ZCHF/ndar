@@ -5,6 +5,8 @@
   "decimals": "2",
   "coingecko_id": "telcoin",
   "notabene_network": "ethereum",
+  "chainalysis_asset": "tel",
   "crystal_id": "142221",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "chainalysis_network": "Ethereum"
 }

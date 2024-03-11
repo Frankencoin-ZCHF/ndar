@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x0E5f00DA8AAef196a719d045DB89b5DA8F371b32",
-    "notabene_asset": "CNTM",
-    "notabene_description": "Connectome (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "connectome",
-    "coinmarketcap_id": "6039",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x0E5f00DA8AAef196a719d045DB89b5DA8F371b32",
+  "notabene_asset": "CNTM",
+  "notabene_description": "Connectome (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "connectome",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "6039",
+  "chainalysis_asset": "cntm",
+  "chainalysis_network": "Ethereum"
 }

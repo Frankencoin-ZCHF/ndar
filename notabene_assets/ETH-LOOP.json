@@ -4,5 +4,7 @@
   "notabene_description": "Ethereum (Loopring)",
   "decimals": "18",
   "coingecko_id": "ethereum",
-  "notabene_network": "loopring"
+  "notabene_network": "loopring",
+  "chainalysis_asset": "eth",
+  "chainalysis_network": "Loopring"
 }

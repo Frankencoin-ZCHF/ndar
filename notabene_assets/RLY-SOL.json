@@ -4,5 +4,7 @@
   "notabene_description": "Rally (Solana)",
   "decimals": "9",
   "coingecko_id": "rally-2",
-  "notabene_network": "solana"
+  "notabene_network": "solana",
+  "chainalysis_asset": "rly",
+  "chainalysis_network": "Solana"
 }

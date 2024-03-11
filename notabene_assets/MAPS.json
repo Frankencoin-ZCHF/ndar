@@ -4,5 +4,7 @@
   "notabene_description": "MAPS",
   "decimals": "6",
   "coingecko_id": "maps",
-  "notabene_network": "solana"
+  "notabene_network": "solana",
+  "chainalysis_asset": "maps",
+  "chainalysis_network": "Solana"
 }

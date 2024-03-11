@@ -4,5 +4,7 @@
   "notabene_description": "Wrapped ETH (Ronin)",
   "decimals": "18",
   "coingecko_id": "weth",
-  "notabene_network": "ronin"
+  "notabene_network": "ronin",
+  "chainalysis_asset": "weth",
+  "chainalysis_network": "Ronin"
 }

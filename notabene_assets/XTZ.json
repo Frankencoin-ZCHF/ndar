@@ -6,6 +6,8 @@
   "notabene_network": "tezos",
   "elliptic_asset": "XTZ",
   "elliptic_blockchain": "tezos",
+  "chainalysis_asset": "xtz",
   "crystal_id": "33013",
-  "crystal_currency": "xlm"
+  "crystal_currency": "xlm",
+  "chainalysis_network": "Tezos"
 }

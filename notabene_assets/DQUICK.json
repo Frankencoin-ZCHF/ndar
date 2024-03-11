@@ -4,5 +4,7 @@
   "notabene_description": "Dragon's Quick",
   "decimals": "18",
   "coingecko_id": "dragons-quick",
-  "notabene_network": "polygon"
+  "notabene_network": "polygon",
+  "chainalysis_asset": "dquick",
+  "chainalysis_network": "Polygon"
 }

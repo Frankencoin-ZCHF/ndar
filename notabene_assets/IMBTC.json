@@ -4,5 +4,7 @@
   "notabene_description": "The Tokenized Bitcoin",
   "decimals": "8",
   "coingecko_id": "the-tokenized-bitcoin",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "imbtc",
+  "chainalysis_network": "Ethereum"
 }

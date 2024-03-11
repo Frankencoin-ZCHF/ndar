@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x68037790A0229e9Ce6EaA8A99ea92964106C4703",
-    "notabene_asset": "PAR",
-    "notabene_description": "Parallel (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "parachute",
-    "coinmarketcap_id": "8665",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x68037790A0229e9Ce6EaA8A99ea92964106C4703",
+  "notabene_asset": "PAR",
+  "notabene_description": "Parallel (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "parachute",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "8665",
+  "chainalysis_asset": "par",
+  "chainalysis_network": "Ethereum"
 }

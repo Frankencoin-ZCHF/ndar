@@ -4,5 +4,7 @@
   "notabene_description": "JasmyCoin",
   "decimals": "18",
   "coingecko_id": "jasmycoin",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "jasmy",
+  "chainalysis_network": "Ethereum"
 }

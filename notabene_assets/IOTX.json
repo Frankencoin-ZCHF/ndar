@@ -4,5 +4,7 @@
   "notabene_description": "IoTeX",
   "decimals": "18",
   "coingecko_id": "iotex",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "iotx",
+  "chainalysis_network": "Ethereum"
 }

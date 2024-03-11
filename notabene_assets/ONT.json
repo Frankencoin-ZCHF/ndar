@@ -5,6 +5,8 @@
   "decimals": "9",
   "coingecko_id": "ontology",
   "notabene_network": "ontology",
+  "chainalysis_asset": "ont",
   "crystal_id": "92",
-  "crystal_currency": "matic"
+  "crystal_currency": "matic",
+  "chainalysis_network": "Ontology"
 }

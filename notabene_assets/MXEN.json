@@ -4,5 +4,7 @@
   "notabene_description": "Xen Crypto (MATIC) (polygon)",
   "decimals": "18",
   "coingecko_id": "xen-crypto-matic",
-  "notabene_network": "polygon"
+  "notabene_network": "polygon",
+  "chainalysis_asset": "mxen",
+  "chainalysis_network": "Polygon"
 }

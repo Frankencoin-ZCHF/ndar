@@ -6,5 +6,7 @@
   "coingecko_id": "hedera-hashgraph",
   "notabene_network": "hedera",
   "elliptic_asset": "HBAR",
-  "elliptic_blockchain": "hedera_hashgraph"
+  "elliptic_blockchain": "hedera_hashgraph",
+  "chainalysis_asset": "hbar",
+  "chainalysis_network": "Hedera"
 }

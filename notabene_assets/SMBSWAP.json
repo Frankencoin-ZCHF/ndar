@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x53Bd789F2cDb846b227d8ffc7B46eD4263231FDf",
-    "notabene_asset": "SMBSWAP",
-    "notabene_description": "SimbCoin Swap (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "simbcoin-swap",
-    "coinmarketcap_id": "7764",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x53Bd789F2cDb846b227d8ffc7B46eD4263231FDf",
+  "notabene_asset": "SMBSWAP",
+  "notabene_description": "SimbCoin Swap (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "simbcoin-swap",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "7764",
+  "chainalysis_asset": "smbswap",
+  "chainalysis_network": "Ethereum"
 }

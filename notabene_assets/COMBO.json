@@ -4,5 +4,7 @@
   "notabene_description": "COMBO",
   "decimals": "18",
   "coingecko_id": "cocos-bcx",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "combo",
+  "chainalysis_network": "Ethereum"
 }

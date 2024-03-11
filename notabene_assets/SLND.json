@@ -4,5 +4,7 @@
   "notabene_description": "Solend",
   "decimals": "6",
   "coingecko_id": "solend",
-  "notabene_network": "solana"
+  "notabene_network": "solana",
+  "chainalysis_asset": "slnd",
+  "chainalysis_network": "Solana"
 }

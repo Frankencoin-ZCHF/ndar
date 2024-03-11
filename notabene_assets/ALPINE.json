@@ -4,5 +4,7 @@
   "notabene_description": "Alpine F1 Team Fan Token",
   "decimals": "8",
   "coingecko_id": "alpine-f1-team-fan-token",
-  "notabene_network": "binance_smart_chain"
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "alpine",
+  "chainalysis_network": "Binance_Smart_Chain"
 }

@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x6368e1E18c4C419DDFC608A0BEd1ccb87b9250fc",
-    "notabene_asset": "XTP",
-    "notabene_description": "Tap (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "tap",
-    "coinmarketcap_id": "5070",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x6368e1E18c4C419DDFC608A0BEd1ccb87b9250fc",
+  "notabene_asset": "XTP",
+  "notabene_description": "Tap (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "tap",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "5070",
+  "chainalysis_asset": "xtp",
+  "chainalysis_network": "Ethereum"
 }

@@ -4,5 +4,7 @@
   "notabene_description": "BitDAO",
   "decimals": "18",
   "coingecko_id": "bitdao",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "bit",
+  "chainalysis_network": "Ethereum"
 }

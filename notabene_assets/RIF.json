@@ -4,5 +4,7 @@
   "notabene_description": "RSK Infrastructure Framework",
   "decimals": "18",
   "coingecko_id": "rif-token",
-  "notabene_network": "rsk"
+  "notabene_network": "rsk",
+  "chainalysis_asset": "rif",
+  "chainalysis_network": "RSK"
 }

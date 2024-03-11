@@ -4,5 +4,7 @@
   "notabene_description": "Tangent",
   "decimals": "6",
   "coingecko_id": "tangent",
-  "notabene_network": "cardano"
+  "notabene_network": "cardano",
+  "chainalysis_asset": "tang",
+  "chainalysis_network": "Cardano"
 }

@@ -4,5 +4,7 @@
   "notabene_description": "PowerTrade Fuel",
   "decimals": "18",
   "coingecko_id": "powertrade-fuel",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ptf",
+  "chainalysis_network": "Ethereum"
 }

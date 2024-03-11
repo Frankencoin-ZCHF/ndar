@@ -7,6 +7,8 @@
   "notabene_network": "cosmos",
   "elliptic_asset": "ATOM",
   "elliptic_blockchain": "cosmos",
+  "chainalysis_asset": "atom",
   "crystal_id": "33429",
-  "crystal_currency": "xlm"
+  "crystal_currency": "xlm",
+  "chainalysis_network": "Cosmos"
 }

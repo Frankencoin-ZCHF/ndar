@@ -4,5 +4,7 @@
   "notabene_description": "Basic Attention Token (Solana)",
   "decimals": "8",
   "coingecko_id": "basic-attention-token",
-  "notabene_network": "solana"
+  "notabene_network": "solana",
+  "chainalysis_asset": "bat",
+  "chainalysis_network": "Solana"
 }

@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "maverick-protocol",
   "notabene_network": "ethereum",
-  "coinmarketcap_id": "18037"
+  "coinmarketcap_id": "18037",
+  "chainalysis_asset": "mav",
+  "chainalysis_network": "Ethereum"
 }

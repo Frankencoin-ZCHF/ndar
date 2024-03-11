@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x91dfbee3965baaee32784c2d546b7a0c62f268c9",
-    "notabene_asset": "BONDLY",
-    "notabene_description": "Bondly (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "bondly",
-    "coinmarketcap_id": "7931",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x91dfbee3965baaee32784c2d546b7a0c62f268c9",
+  "notabene_asset": "BONDLY",
+  "notabene_description": "Bondly (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "bondly",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "7931",
+  "chainalysis_asset": "bondly",
+  "chainalysis_network": "Ethereum"
 }

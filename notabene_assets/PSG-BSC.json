@@ -5,5 +5,7 @@
   "decimals": "2",
   "coingecko_id": "paris-saint-germain-fan-token",
   "notabene_network": "binance_smart_chain",
-  "coinmarketcap_id": "5226"
+  "coinmarketcap_id": "5226",
+  "chainalysis_asset": "psg",
+  "chainalysis_network": "Binance_Smart_Chain"
 }

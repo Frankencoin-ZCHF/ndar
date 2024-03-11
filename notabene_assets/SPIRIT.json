@@ -4,5 +4,7 @@
   "notabene_description": "SpiritSwap",
   "decimals": "18",
   "coingecko_id": "spiritswap",
-  "notabene_network": "fantom"
+  "notabene_network": "fantom",
+  "chainalysis_asset": "spirit",
+  "chainalysis_network": "Fantom"
 }

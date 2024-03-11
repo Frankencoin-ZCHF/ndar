@@ -4,5 +4,7 @@
   "notabene_description": "USDC (Aptos)",
   "decimals": "6",
   "coingecko_id": "usd-coin",
-  "notabene_network": "aptos"
+  "notabene_network": "aptos",
+  "chainalysis_asset": "usdc",
+  "chainalysis_network": "Aptos"
 }

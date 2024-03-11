@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0xA9598333B99d14D90Bc81CAd8Af82C4C70625e75",
-    "notabene_asset": "MTS",
-    "notabene_description": "Metis (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "mantaswap",
-    "coinmarketcap_id": "7778",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0xA9598333B99d14D90Bc81CAd8Af82C4C70625e75",
+  "notabene_asset": "MTS",
+  "notabene_description": "Metis (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "mantaswap",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "7778",
+  "chainalysis_asset": "mts",
+  "chainalysis_network": "Ethereum"
 }

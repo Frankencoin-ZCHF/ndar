@@ -4,5 +4,7 @@
   "notabene_description": "Oxygen",
   "decimals": "6",
   "coingecko_id": "oxygen",
-  "notabene_network": "solana"
+  "notabene_network": "solana",
+  "chainalysis_asset": "oxy",
+  "chainalysis_network": "Solana"
 }

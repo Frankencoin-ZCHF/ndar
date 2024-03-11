@@ -4,5 +4,7 @@
   "notabene_description": "Wrapped Bitcoin (Polygon zkEVM)",
   "decimals": "8",
   "coingecko_id": "wrapped-bitcoin",
-  "notabene_network": "polygon_zkevm"
+  "notabene_network": "polygon_zkevm",
+  "chainalysis_asset": "wbtc",
+  "chainalysis_network": "Polygon_ZKEVM"
 }

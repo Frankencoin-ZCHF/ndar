@@ -4,5 +4,7 @@
   "notabene_description": "WAXP Token",
   "decimals": "8",
   "coingecko_id": "wax",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "waxp",
+  "chainalysis_network": "Ethereum"
 }
