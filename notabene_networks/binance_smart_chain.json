@@ -2,5 +2,8 @@
   "notabene_network": "binance_smart_chain",
   "notabene_asset_sufix": "BSC",
   "chainalysis_network": "Binance_Smart_Chain",
-  "caip2": "eip155:56"
+  "caip2": "eip155:56",
+  "caip19_asset_namespaces": [
+    "bep20"
+  ]
 }

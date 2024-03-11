@@ -2,5 +2,8 @@
   "notabene_network": "ripple",
   "notabene_asset_sufix": "XRP",
   "chainalysis_network": "XRP",
-  "caip2": "xrpl:0"
+  "caip2": "xrpl:0",
+  "caip19_asset_namespaces": [
+    "token"
+  ]
 }

@@ -2,5 +2,8 @@
   "notabene_network": "optimism",
   "notabene_asset_sufix": "OPT",
   "chainalysis_network": "Optimism",
-  "caip2": "eip155:10"
+  "caip2": "eip155:10",
+  "caip19_asset_namespaces": [
+    "erc20"
+  ]
 }

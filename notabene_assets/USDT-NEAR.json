@@ -1,5 +1,5 @@
 {
-  "asset_type": "near:mainnet/erc20:usdt.tether-token.near",
+  "asset_type": "near:mainnet/nep141:usdt.tether-token.near",
   "notabene_asset": "USDT-NEAR",
   "notabene_description": "Tether (near)",
   "decimals": "6",

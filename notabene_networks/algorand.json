@@ -4,5 +4,8 @@
   "caip2": "algorand:wGHE2Pwdvd7S12BL5FaOP20EGYesN73k",
   "sources": {
     "caip2": "https://github.com/ChainAgnostic/namespaces/blob/main/algorand/caip2.md"
-  }
+  },
+  "caip19_asset_namespaces": [
+    "asset-id"
+  ]
 }

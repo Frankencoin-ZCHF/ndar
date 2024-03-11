@@ -2,5 +2,10 @@
   "notabene_network": "base",
   "notabene_asset_sufix": "BASE",
   "caip2": "eip155:8453",
-  "blockchain_explorer": ["https://basescan.org/tokens"]
+  "blockchain_explorer": [
+    "https://basescan.org/tokens"
+  ],
+  "caip19_asset_namespaces": [
+    "erc20"
+  ]
 }

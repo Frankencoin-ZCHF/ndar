@@ -1,4 +1,7 @@
 {
   "notabene_network": "rsk",
-  "caip2": "eip155:30"
+  "caip2": "eip155:30",
+  "caip19_asset_namespaces": [
+    "erc20"
+  ]
 }

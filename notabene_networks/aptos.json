@@ -1,5 +1,8 @@
 {
   "notabene_network": "aptos",
   "notabene_asset_sufix": "APTOS",
-  "caip2": "aptos:mainnet"
+  "caip2": "aptos:mainnet",
+  "caip19_asset_namespaces": [
+    "coins"
+  ]
 }

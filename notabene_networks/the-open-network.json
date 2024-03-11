@@ -1,5 +1,8 @@
 {
   "notabene_network": "the-open-network",
   "notabene_asset_sufix": "TON",
-  "caip2": "ton:mainnet"
+  "caip2": "ton:mainnet",
+  "caip19_asset_namespaces": [
+    "erc20"
+  ]
 }

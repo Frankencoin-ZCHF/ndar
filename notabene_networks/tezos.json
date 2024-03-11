@@ -1,4 +1,7 @@
 {
   "notabene_network": "tezos",
-  "caip2": "tezos:NetXdQprcVkpaWU"
+  "caip2": "tezos:NetXdQprcVkpaWU",
+  "caip19_asset_namespaces": [
+    "tzip012"
+  ]
 }

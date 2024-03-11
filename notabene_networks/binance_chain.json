@@ -1,5 +1,8 @@
 {
   "notabene_network": "binance_chain",
   "notabene_asset_sufix": "BC",
-  "caip2": "cosmos:Binance-Chain-Tigris"
+  "caip2": "cosmos:Binance-Chain-Tigris",
+  "caip19_asset_namespaces": [
+    "erc20"
+  ]
 }
