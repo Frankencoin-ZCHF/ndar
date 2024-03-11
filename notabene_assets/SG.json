@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0xdDF7Fd345D54ff4B40079579d4C4670415DbfD0A",
-    "notabene_asset": "SG",
-    "notabene_description": "SocialGood (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "sharesgram",
-    "coinmarketcap_id": "6245",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0xdDF7Fd345D54ff4B40079579d4C4670415DbfD0A",
+  "notabene_asset": "SG",
+  "notabene_description": "SocialGood (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "sharesgram",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "6245",
+  "chainalysis_asset": "sg",
+  "chainalysis_network": "Ethereum"
 }

@@ -4,5 +4,7 @@
   "notabene_description": "Evrynet",
   "decimals": "18",
   "coingecko_id": "evrynet",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "evry",
+  "chainalysis_network": "Ethereum"
 }

@@ -1,5 +1,6 @@
 {
   "notabene_network": "palm",
+  "notabene_asset_sufix": "PALM",
   "caip2": "eip155:11297108109",
-  "notabene_asset_sufix": "PALM"
+  "chainalysis_network": "Palm"
 }

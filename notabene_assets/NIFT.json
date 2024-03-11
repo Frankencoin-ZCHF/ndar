@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x4a1d542b52a95AD01Ddc70C2e7df0c7bBAAdc56f",
-    "notabene_asset": "NIFT",
-    "notabene_description": "NIFTIFY (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "niftify",
-    "coinmarketcap_id": "15128",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x4a1d542b52a95AD01Ddc70C2e7df0c7bBAAdc56f",
+  "notabene_asset": "NIFT",
+  "notabene_description": "NIFTIFY (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "niftify",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "15128",
+  "chainalysis_asset": "nift",
+  "chainalysis_network": "Ethereum"
 }

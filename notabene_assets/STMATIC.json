@@ -4,5 +4,7 @@
   "notabene_description": "Lido Staked Matic",
   "decimals": "18",
   "coingecko_id": "lido-staked-matic",
-  "notabene_network": "polygon"
+  "notabene_network": "polygon",
+  "chainalysis_asset": "stmatic",
+  "chainalysis_network": "Polygon"
 }

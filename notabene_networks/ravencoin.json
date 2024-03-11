@@ -1,4 +1,5 @@
 {
   "notabene_network": "ravencoin",
-  "caip2": "raven:mainnet"
+  "caip2": "raven:mainnet",
+  "chainalysis_network": "Ravencoin"
 }

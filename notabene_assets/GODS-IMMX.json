@@ -4,5 +4,7 @@
   "notabene_description": "Gods Unchained (Immutablex)",
   "decimals": "18",
   "coingecko_id": "gods-unchained",
-  "notabene_network": "immutablex"
+  "notabene_network": "immutablex",
+  "chainalysis_asset": "gods",
+  "chainalysis_network": "ImmutableX"
 }

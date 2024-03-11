@@ -4,5 +4,7 @@
   "notabene_description": "ZED RUN (polygon)",
   "decimals": "18",
   "coingecko_id": "zed-run",
-  "notabene_network": "polygon"
+  "notabene_network": "polygon",
+  "chainalysis_asset": "zed",
+  "chainalysis_network": "Polygon"
 }

@@ -4,5 +4,7 @@
   "notabene_description": "ARK (ark)",
   "decimals": "8",
   "coingecko_id": "ark",
-  "notabene_network": "ark"
+  "notabene_network": "ark",
+  "chainalysis_asset": "ark",
+  "chainalysis_network": "Ark"
 }

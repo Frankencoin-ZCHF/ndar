@@ -4,5 +4,7 @@
   "notabene_description": "RealityToken (Poly)",
   "decimals": "18",
   "coingecko_id": "reality-metaverse",
-  "notabene_network": "polygon"
+  "notabene_network": "polygon",
+  "chainalysis_asset": "rmv",
+  "chainalysis_network": "Polygon"
 }

@@ -4,5 +4,7 @@
   "notabene_description": "Synapse",
   "decimals": "18",
   "coingecko_id": "synapse-2",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "syn",
+  "chainalysis_network": "Ethereum"
 }

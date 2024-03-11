@@ -5,7 +5,9 @@
   "decimals": "18",
   "coingecko_id": "games-for-a-living",
   "notabene_network": "binance_smart_chain",
+  "coinmarketcap_id": "23397",
+  "chainalysis_asset": "gfal",
   "trmlabs_asset": "games_for_a_living",
   "trmlabs_chain": "binance_smart_chain",
-  "coinmarketcap_id": "23397"
+  "chainalysis_network": "Binance_Smart_Chain"
 }

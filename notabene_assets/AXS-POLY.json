@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "axie-infinity",
   "notabene_network": "polygon",
-  "coinmarketcap_id": "6783"
+  "coinmarketcap_id": "6783",
+  "chainalysis_asset": "axs",
+  "chainalysis_network": "Polygon"
 }

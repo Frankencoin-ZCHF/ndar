@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x35e78b3982E87ecfD5b3f3265B601c046cDBe232",
-    "notabene_asset": "XAI",
-    "notabene_description": "SideShift Token (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "grok-3",
-    "coinmarketcap_id": "11726",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x35e78b3982E87ecfD5b3f3265B601c046cDBe232",
+  "notabene_asset": "XAI",
+  "notabene_description": "SideShift Token (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "grok-3",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "11726",
+  "chainalysis_asset": "xai",
+  "chainalysis_network": "Ethereum"
 }

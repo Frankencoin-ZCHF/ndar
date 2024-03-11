@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x4A8f5F96D5436e43112c2fBC6a9f70DA9e4E16D4",
-    "notabene_asset": "INXT",
-    "notabene_description": "Internxt (ethereum)",
-    "decimals": "8",
-    "coingecko_id": "internxt",
-    "coinmarketcap_id": "2022",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x4A8f5F96D5436e43112c2fBC6a9f70DA9e4E16D4",
+  "notabene_asset": "INXT",
+  "notabene_description": "Internxt (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "internxt",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "2022",
+  "chainalysis_asset": "inxt",
+  "chainalysis_network": "Ethereum"
 }

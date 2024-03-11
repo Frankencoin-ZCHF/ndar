@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "human-protocol",
   "notabene_network": "ethereum",
-  "coinmarketcap_id": "10347"
+  "coinmarketcap_id": "10347",
+  "chainalysis_asset": "hmt",
+  "chainalysis_network": "Ethereum"
 }

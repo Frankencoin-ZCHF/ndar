@@ -4,5 +4,7 @@
   "notabene_description": "Celo Real",
   "decimals": "18",
   "coingecko_id": "celo-real-creal",
-  "notabene_network": "celo"
+  "notabene_network": "celo",
+  "chainalysis_asset": "creal",
+  "chainalysis_network": "Celo"
 }

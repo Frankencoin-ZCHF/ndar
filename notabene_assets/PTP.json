@@ -4,5 +4,7 @@
   "notabene_description": "Platypus Finance",
   "decimals": "18",
   "coingecko_id": "platypus-finance",
-  "notabene_network": "avalanche"
+  "notabene_network": "avalanche",
+  "chainalysis_asset": "ptp",
+  "chainalysis_network": "Avalanche"
 }

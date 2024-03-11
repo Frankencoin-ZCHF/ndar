@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "unicorn-milk",
   "notabene_network": "polygon",
-  "coinmarketcap_id": "19387"
+  "coinmarketcap_id": "19387",
+  "chainalysis_asset": "unim",
+  "chainalysis_network": "Polygon"
 }

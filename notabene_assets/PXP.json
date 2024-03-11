@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x95aA5d2DbD3c16ee3fdea82D5C6EC3E38CE3314f",
-    "notabene_asset": "PXP",
-    "notabene_description": "PointPay (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "pirate-x-pirate",
-    "coinmarketcap_id": "5640",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x95aA5d2DbD3c16ee3fdea82D5C6EC3E38CE3314f",
+  "notabene_asset": "PXP",
+  "notabene_description": "PointPay (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "pirate-x-pirate",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "5640",
+  "chainalysis_asset": "pxp",
+  "chainalysis_network": "Ethereum"
 }

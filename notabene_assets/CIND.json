@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0xaC0968a3E2020aC8ca83e60CcF69081EBc6d3bC3",
-    "notabene_asset": "CIND",
-    "notabene_description": "Cindrum (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "cindrum",
-    "coinmarketcap_id": "14557",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0xaC0968a3E2020aC8ca83e60CcF69081EBc6d3bC3",
+  "notabene_asset": "CIND",
+  "notabene_description": "Cindrum (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "cindrum",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "14557",
+  "chainalysis_asset": "cind",
+  "chainalysis_network": "Ethereum"
 }

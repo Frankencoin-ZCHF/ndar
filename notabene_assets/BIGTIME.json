@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "big-time",
   "notabene_network": "ethereum",
-  "coinmarketcap_id": "28230"
+  "coinmarketcap_id": "28230",
+  "chainalysis_asset": "bigtime",
+  "chainalysis_network": "Ethereum"
 }

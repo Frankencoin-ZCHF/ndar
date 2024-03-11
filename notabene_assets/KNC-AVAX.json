@@ -4,5 +4,7 @@
   "notabene_description": "Kyber Network Crystal (Avalanche)",
   "decimals": "18",
   "coingecko_id": "kyber-network-crystal",
-  "notabene_network": "avalanche"
+  "notabene_network": "avalanche",
+  "chainalysis_asset": "knc",
+  "chainalysis_network": "Avalanche"
 }

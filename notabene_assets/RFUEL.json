@@ -4,5 +4,7 @@
   "notabene_description": "RioDeFi",
   "decimals": "18",
   "coingecko_id": "rio-defi",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "rfuel",
+  "chainalysis_network": "Ethereum"
 }

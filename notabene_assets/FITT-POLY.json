@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "fitmint",
   "notabene_network": "polygon",
-  "coinmarketcap_id": "19922"
+  "coinmarketcap_id": "19922",
+  "chainalysis_asset": "fitt",
+  "chainalysis_network": "Polygon"
 }

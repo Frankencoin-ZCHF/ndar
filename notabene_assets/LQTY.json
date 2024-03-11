@@ -4,5 +4,7 @@
   "notabene_description": "Liquity",
   "decimals": "18",
   "coingecko_id": "liquity",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "lqty",
+  "chainalysis_network": "Ethereum"
 }

@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "instadapp",
   "notabene_network": "polygon",
-  "coinmarketcap_id": "10508"
+  "coinmarketcap_id": "10508",
+  "chainalysis_asset": "inst",
+  "chainalysis_network": "Polygon"
 }

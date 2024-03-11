@@ -1,5 +1,6 @@
 {
   "notabene_network": "xinfin",
   "notabene_asset_sufix": "XINFIN",
-  "caip2": "eip155:50"
+  "caip2": "eip155:50",
+  "chainalysis_network": "XinFin"
 }

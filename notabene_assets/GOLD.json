@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x40d1f63b5d2048e67e9bedb1b4c2f1a9fb4b6817",
-    "notabene_asset": "GOLD",
-    "notabene_description": "Golden Goose (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "adv3nture-xyz-gold",
-    "coinmarketcap_id": "8281",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x40d1f63b5d2048e67e9bedb1b4c2f1a9fb4b6817",
+  "notabene_asset": "GOLD",
+  "notabene_description": "Golden Goose (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "adv3nture-xyz-gold",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "8281",
+  "chainalysis_asset": "gold",
+  "chainalysis_network": "Ethereum"
 }

@@ -4,5 +4,7 @@
   "notabene_description": "THX Network (polygon)",
   "decimals": "18",
   "coingecko_id": "thx-network",
-  "notabene_network": "polygon"
+  "notabene_network": "polygon",
+  "chainalysis_asset": "thx",
+  "chainalysis_network": "Polygon"
 }

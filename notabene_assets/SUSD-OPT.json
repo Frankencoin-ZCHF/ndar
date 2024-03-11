@@ -4,5 +4,7 @@
   "notabene_description": "sUSD (Optimism)",
   "decimals": "18",
   "coingecko_id": "nusd",
-  "notabene_network": "optimism"
+  "notabene_network": "optimism",
+  "chainalysis_asset": "susd",
+  "chainalysis_network": "Optimism"
 }

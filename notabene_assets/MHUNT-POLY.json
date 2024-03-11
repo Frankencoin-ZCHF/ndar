@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "metashooter",
   "notabene_network": "polygon",
-  "coinmarketcap_id": "19464"
+  "coinmarketcap_id": "19464",
+  "chainalysis_asset": "mhunt",
+  "chainalysis_network": "Polygon"
 }

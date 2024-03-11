@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "nasdex-token",
   "notabene_network": "polygon",
-  "coinmarketcap_id": "12312"
+  "coinmarketcap_id": "12312",
+  "chainalysis_asset": "nsdx",
+  "chainalysis_network": "Polygon"
 }

@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0xd1b624f07a4D9B3e3746E33cb58f42dF079b5444",
-    "notabene_asset": "NKCLC",
-    "notabene_description": "NKCL Classic (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "nkcl-classic",
-    "coinmarketcap_id": "16019",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0xd1b624f07a4D9B3e3746E33cb58f42dF079b5444",
+  "notabene_asset": "NKCLC",
+  "notabene_description": "NKCL Classic (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "nkcl-classic",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "16019",
+  "chainalysis_asset": "nkclc",
+  "chainalysis_network": "Ethereum"
 }

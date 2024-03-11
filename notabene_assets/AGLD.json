@@ -4,5 +4,7 @@
   "notabene_description": "Adventure Gold",
   "decimals": "18",
   "coingecko_id": "adventure-gold",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "agld",
+  "chainalysis_network": "Ethereum"
 }

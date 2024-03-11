@@ -4,5 +4,7 @@
   "notabene_description": "Alpaca Finance",
   "decimals": "18",
   "coingecko_id": "alpaca-finance",
-  "notabene_network": "binance_smart_chain"
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "alpaca",
+  "chainalysis_network": "Binance_Smart_Chain"
 }

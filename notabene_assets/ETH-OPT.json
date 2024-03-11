@@ -6,5 +6,7 @@
   "coingecko_id": "ethereum",
   "notabene_network": "optimism",
   "elliptic_asset": "ETH",
-  "elliptic_blockchain": "optimism"
+  "elliptic_blockchain": "optimism",
+  "chainalysis_asset": "eth",
+  "chainalysis_network": "Optimism"
 }

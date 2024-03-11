@@ -4,5 +4,7 @@
   "notabene_description": "Hifi Finance",
   "decimals": "18",
   "coingecko_id": "hifi-finance",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "hifi",
+  "chainalysis_network": "Ethereum"
 }

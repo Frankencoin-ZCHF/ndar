@@ -4,5 +4,7 @@
   "notabene_description": "Magic Internet Money",
   "decimals": "18",
   "coingecko_id": "magic-internet-money",
-  "notabene_network": "arbitrum-one"
+  "notabene_network": "arbitrum-one",
+  "chainalysis_asset": "mim",
+  "chainalysis_network": "Arbitrum One"
 }

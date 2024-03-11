@@ -5,6 +5,8 @@
   "decimals": "9",
   "coingecko_id": "genopets",
   "notabene_network": "solana",
+  "chainalysis_asset": "gene",
   "crystal_id": "199446",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "chainalysis_network": "Solana"
 }

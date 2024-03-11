@@ -4,5 +4,7 @@
   "notabene_description": "Manchester City Fan Token (BSC)",
   "decimals": "2",
   "coingecko_id": "manchester-city-fan-token",
-  "notabene_network": "binance_smart_chain"
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "city",
+  "chainalysis_network": "Binance_Smart_Chain"
 }

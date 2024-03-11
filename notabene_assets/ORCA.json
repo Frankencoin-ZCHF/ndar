@@ -4,5 +4,7 @@
   "notabene_description": "Orca",
   "decimals": "6",
   "coingecko_id": "orca",
-  "notabene_network": "solana"
+  "notabene_network": "solana",
+  "chainalysis_asset": "orca",
+  "chainalysis_network": "Solana"
 }

@@ -4,5 +4,7 @@
   "notabene_description": "Bridged USD Coin (Linea) (linea)",
   "decimals": "6",
   "coingecko_id": "bridged-usd-coin-linea",
-  "notabene_network": "linea"
+  "notabene_network": "linea",
+  "chainalysis_asset": "usdc",
+  "chainalysis_network": "Linea"
 }

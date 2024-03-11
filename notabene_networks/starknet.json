@@ -3,5 +3,8 @@
   "notabene_asset_sufix": "STARK",
   "caip2": "starknet:mainnet",
   "notes": "L2 networks for ethereum",
-  "blockchain_explorer": ["https://starkscan.co/top-tokens"]
+  "blockchain_explorer": [
+    "https://starkscan.co/top-tokens"
+  ],
+  "chainalysis_network": "Starknet"
 }

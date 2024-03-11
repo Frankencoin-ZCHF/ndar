@@ -5,6 +5,8 @@
   "decimals": "0",
   "coingecko_id": "neo",
   "notabene_network": "neo",
+  "chainalysis_asset": "neo",
   "crystal_id": "33460",
-  "crystal_currency": "xlm"
+  "crystal_currency": "xlm",
+  "chainalysis_network": "Neo"
 }

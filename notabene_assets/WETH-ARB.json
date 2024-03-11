@@ -4,5 +4,7 @@
   "notabene_description": "Wrapped ETH (Arbitrum One)",
   "decimals": "18",
   "coingecko_id": "weth",
-  "notabene_network": "arbitrum-one"
+  "notabene_network": "arbitrum-one",
+  "chainalysis_asset": "weth",
+  "chainalysis_network": "Arbitrum One"
 }

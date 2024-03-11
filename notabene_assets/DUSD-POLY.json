@@ -4,5 +4,7 @@
   "notabene_description": "Davos Protocol (polygon)",
   "decimals": "18",
   "coingecko_id": "davos-protocol",
-  "notabene_network": "polygon"
+  "notabene_network": "polygon",
+  "chainalysis_asset": "dusd",
+  "chainalysis_network": "Polygon"
 }

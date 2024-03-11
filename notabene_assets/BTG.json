@@ -5,6 +5,8 @@
   "decimals": "8",
   "coingecko_id": "bitcoin-gold",
   "notabene_network": "bitcoin_gold",
+  "chainalysis_asset": "btg",
   "crystal_id": "7477",
-  "crystal_currency": "xrp"
+  "crystal_currency": "xrp",
+  "chainalysis_network": "Bitcoin_Gold"
 }

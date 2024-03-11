@@ -1,4 +1,5 @@
 {
   "notabene_network": "iota",
-  "caip2": "iota:mainnet"
+  "caip2": "iota:mainnet",
+  "chainalysis_network": "Iota"
 }

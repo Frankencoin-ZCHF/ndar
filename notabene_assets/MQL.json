@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x428dc22668E6F3468273634067e5545ED5417A3E",
-    "notabene_asset": "MQL",
-    "notabene_description": "MiraQle (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "miraqle",
-    "coinmarketcap_id": "6804",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x428dc22668E6F3468273634067e5545ED5417A3E",
+  "notabene_asset": "MQL",
+  "notabene_description": "MiraQle (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "miraqle",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "6804",
+  "chainalysis_asset": "mql",
+  "chainalysis_network": "Ethereum"
 }

@@ -2,5 +2,6 @@
   "notabene_network": "immutablex",
   "notabene_asset_sufix": "IMMX",
   "caip2": "imm:immutablex",
-  "notes": "L2 network for ethereum"
+  "notes": "L2 network for ethereum",
+  "chainalysis_network": "ImmutableX"
 }

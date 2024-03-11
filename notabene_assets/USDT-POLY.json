@@ -6,5 +6,7 @@
   "coingecko_id": "tether",
   "notabene_network": "polygon",
   "elliptic_asset": "USDT",
-  "elliptic_blockchain": "polygon"
+  "elliptic_blockchain": "polygon",
+  "chainalysis_asset": "usdt",
+  "chainalysis_network": "Polygon"
 }

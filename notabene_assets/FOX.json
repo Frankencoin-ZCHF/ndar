@@ -5,8 +5,10 @@
   "decimals": "18",
   "coingecko_id": "shapeshift-fox-token",
   "notabene_network": "ethereum",
+  "coinmarketcap_id": "8200",
+  "chainalysis_asset": "fox",
+  "crystal_currency": "FOX",
   "trmlabs_asset": "shapeshift_fox",
   "trmlabs_chain": "ethereum",
-  "coinmarketcap_id": "8200",
-  "crystal_currency": "FOX"
+  "chainalysis_network": "Ethereum"
 }

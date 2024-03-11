@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "centrifuge",
   "notabene_network": "Centrifuge",
-  "coinmarketcap_id": "6748"
+  "coinmarketcap_id": "6748",
+  "chainalysis_asset": "cfg",
+  "chainalysis_network": "Centrifuge"
 }

@@ -4,5 +4,7 @@
   "notabene_description": "Aave USDC",
   "decimals": "6",
   "coingecko_id": "aave-usdc",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ausdc",
+  "chainalysis_network": "Ethereum"
 }

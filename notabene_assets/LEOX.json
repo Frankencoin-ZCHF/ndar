@@ -4,5 +4,7 @@
   "notabene_description": "LEOX",
   "decimals": "18",
   "coingecko_id": "leox",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "leox",
+  "chainalysis_network": "Ethereum"
 }

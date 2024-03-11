@@ -4,5 +4,7 @@
   "notabene_description": "NMKR",
   "decimals": "6",
   "coingecko_id": "nft-maker",
-  "notabene_network": "cardano"
+  "notabene_network": "cardano",
+  "chainalysis_asset": "$nmkr",
+  "chainalysis_network": "Cardano"
 }

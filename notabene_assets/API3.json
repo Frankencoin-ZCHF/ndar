@@ -4,5 +4,7 @@
   "notabene_description": "API3",
   "decimals": "18",
   "coingecko_id": "api3",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "api3",
+  "chainalysis_network": "Ethereum"
 }

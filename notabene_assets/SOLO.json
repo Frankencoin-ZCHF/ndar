@@ -4,5 +4,7 @@
   "notabene_description": "Sologenic (ripple)",
   "decimals": "15",
   "coingecko_id": "solo-coin",
-  "notabene_network": "ripple"
+  "notabene_network": "ripple",
+  "chainalysis_asset": "solo",
+  "chainalysis_network": "XRP"
 }

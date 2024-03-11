@@ -4,5 +4,7 @@
   "notabene_description": "Nexus Mutual",
   "decimals": "18",
   "coingecko_id": "nxm",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "nxm",
+  "chainalysis_network": "Ethereum"
 }

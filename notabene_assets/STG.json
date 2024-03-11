@@ -4,5 +4,7 @@
   "notabene_description": "Stargate Finance",
   "decimals": "18",
   "coingecko_id": "stargate-finance",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "stg",
+  "chainalysis_network": "Ethereum"
 }

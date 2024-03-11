@@ -4,5 +4,7 @@
   "notabene_description": "Lisk",
   "decimals": "18",
   "coingecko_id": "lisk",
-  "notabene_network": "lisk"
+  "notabene_network": "lisk",
+  "chainalysis_asset": "lsk",
+  "chainalysis_network": "Lisk"
 }

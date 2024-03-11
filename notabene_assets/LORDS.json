@@ -4,5 +4,7 @@
   "notabene_description": "LORDS",
   "decimals": "18",
   "coingecko_id": "lords",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "lords",
+  "chainalysis_network": "Ethereum"
 }

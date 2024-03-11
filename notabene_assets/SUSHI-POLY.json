@@ -4,5 +4,7 @@
   "notabene_description": "Sushi (polygon)",
   "decimals": "18",
   "coingecko_id": "sushi",
-  "notabene_network": "polygon"
+  "notabene_network": "polygon",
+  "chainalysis_asset": "sushi",
+  "chainalysis_network": "Polygon"
 }

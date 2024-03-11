@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "astrafer",
   "notabene_network": "polygon",
-  "coinmarketcap_id": "20886"
+  "coinmarketcap_id": "20886",
+  "chainalysis_asset": "astrafer",
+  "chainalysis_network": "Polygon"
 }

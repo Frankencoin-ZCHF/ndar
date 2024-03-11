@@ -4,5 +4,7 @@
   "notabene_description": "BurgerCities",
   "decimals": "18",
   "coingecko_id": "burger-swap",
-  "notabene_network": "binance_smart_chain"
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "burger",
+  "chainalysis_network": "Binance_Smart_Chain"
 }

@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x63f88A2298a5c4AEE3c216Aa6D926B184a4b2437",
-    "notabene_asset": "GAME",
-    "notabene_description": "GameCredits (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "gamecredits",
-    "coinmarketcap_id": "576",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x63f88A2298a5c4AEE3c216Aa6D926B184a4b2437",
+  "notabene_asset": "GAME",
+  "notabene_description": "GameCredits (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "gamecredits",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "576",
+  "chainalysis_asset": "game",
+  "chainalysis_network": "Ethereum"
 }

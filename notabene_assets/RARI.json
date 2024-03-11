@@ -7,5 +7,7 @@
   "notabene_network": "ethereum",
   "elliptic_asset": "ERC20",
   "elliptic_blockchain": "ethereum",
-  "elliptic_token": "RARI"
+  "elliptic_token": "RARI",
+  "chainalysis_asset": "rari",
+  "chainalysis_network": "Ethereum"
 }

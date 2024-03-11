@@ -1,4 +1,5 @@
 {
   "notabene_network": "rsk",
-  "caip2": "eip155:30"
+  "caip2": "eip155:30",
+  "chainalysis_network": "RSK"
 }

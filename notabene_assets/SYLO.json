@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0xf293d23BF2CDc05411Ca0edDD588eb1977e8dcd4",
-    "notabene_asset": "SYLO",
-    "notabene_description": "Sylo (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "sylo",
-    "coinmarketcap_id": "5662",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0xf293d23BF2CDc05411Ca0edDD588eb1977e8dcd4",
+  "notabene_asset": "SYLO",
+  "notabene_description": "Sylo (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "sylo",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "5662",
+  "chainalysis_asset": "sylo",
+  "chainalysis_network": "Ethereum"
 }

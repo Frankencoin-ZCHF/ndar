@@ -1,4 +1,5 @@
 {
   "notabene_network": "mobilecoin",
-  "caip2": "mobile:mainnet"
+  "caip2": "mobile:mainnet",
+  "chainalysis_network": "MobileCoin"
 }

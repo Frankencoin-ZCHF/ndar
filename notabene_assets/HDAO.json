@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x74faaB6986560fD1140508e4266D8a7b87274Ffd",
-    "notabene_asset": "HDAO",
-    "notabene_description": "HyperDAO (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "hic-et-nunc-dao",
-    "coinmarketcap_id": "5299",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x74faaB6986560fD1140508e4266D8a7b87274Ffd",
+  "notabene_asset": "HDAO",
+  "notabene_description": "HyperDAO (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "hic-et-nunc-dao",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "5299",
+  "chainalysis_asset": "hdao",
+  "chainalysis_network": "Ethereum"
 }

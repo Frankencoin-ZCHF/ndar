@@ -4,5 +4,7 @@
   "notabene_description": "Wrapped Matic",
   "decimals": "18",
   "coingecko_id": "wmatic",
-  "notabene_network": "polygon"
+  "notabene_network": "polygon",
+  "chainalysis_asset": "wmatic",
+  "chainalysis_network": "Polygon"
 }

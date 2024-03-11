@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x5b685863494c33f344081f75e5430c260c224a32",
-    "notabene_asset": "CMCX",
-    "notabene_description": "Core Multichain (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "core",
-    "coinmarketcap_id": "12938",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x5b685863494c33f344081f75e5430c260c224a32",
+  "notabene_asset": "CMCX",
+  "notabene_description": "Core Multichain (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "core",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "12938",
+  "chainalysis_asset": "cmcx",
+  "chainalysis_network": "Ethereum"
 }

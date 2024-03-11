@@ -4,5 +4,7 @@
   "notabene_description": "Rook",
   "decimals": "18",
   "coingecko_id": "rook",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "rook",
+  "chainalysis_network": "Ethereum"
 }

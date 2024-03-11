@@ -5,5 +5,7 @@
   "decimals": "8",
   "coingecko_id": "neon-exchange",
   "notabene_network": "polygon",
-  "coinmarketcap_id": "3829"
+  "coinmarketcap_id": "3829",
+  "chainalysis_asset": "nex",
+  "chainalysis_network": "Polygon"
 }

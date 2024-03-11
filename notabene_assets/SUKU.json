@@ -5,7 +5,9 @@
   "decimals": "18",
   "coingecko_id": "suku",
   "notabene_network": "ethereum",
+  "coinmarketcap_id": "6180",
+  "chainalysis_asset": "suku",
   "trmlabs_asset": "suku",
   "trmlabs_chain": "ethereum",
-  "coinmarketcap_id": "6180"
+  "chainalysis_network": "Ethereum"
 }

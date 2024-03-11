@@ -5,8 +5,10 @@
   "decimals": "18",
   "coingecko_id": "limewire-token",
   "notabene_network": "ethereum",
+  "coinmarketcap_id": "24476",
   "elliptic_asset": "ERC20",
   "elliptic_blockchain": "ethereum",
   "elliptic_token": "LMWR",
-  "coinmarketcap_id": "24476"
+  "chainalysis_asset": "lmwr",
+  "chainalysis_network": "Ethereum"
 }

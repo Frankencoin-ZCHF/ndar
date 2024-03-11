@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x3235B13708F178Af6F110dE7177ED5De10c1093d",
-    "notabene_asset": "MNFT",
-    "notabene_description": "MNFT (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "manufactory-2",
-    "coinmarketcap_id": "17543",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x3235B13708F178Af6F110dE7177ED5De10c1093d",
+  "notabene_asset": "MNFT",
+  "notabene_description": "MNFT (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "manufactory-2",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "17543",
+  "chainalysis_asset": "mnft",
+  "chainalysis_network": "Ethereum"
 }

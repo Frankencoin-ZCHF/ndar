@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x16CDA4028e9E872a38AcB903176719299beAed87",
-    "notabene_asset": "MARS4",
-    "notabene_description": "MARS4 (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "mars4",
-    "coinmarketcap_id": "12240",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x16CDA4028e9E872a38AcB903176719299beAed87",
+  "notabene_asset": "MARS4",
+  "notabene_description": "MARS4 (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "mars4",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "12240",
+  "chainalysis_asset": "mars4",
+  "chainalysis_network": "Ethereum"
 }

@@ -4,5 +4,7 @@
   "notabene_description": "1SAFU",
   "decimals": "0",
   "coingecko_id": "1safu",
-  "notabene_network": "solana"
+  "notabene_network": "solana",
+  "chainalysis_asset": "safu",
+  "chainalysis_network": "Solana"
 }

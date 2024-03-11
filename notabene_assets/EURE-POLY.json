@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "monerium-eur-money",
   "notabene_network": "polygon",
-  "coinmarketcap_id": "20920"
+  "coinmarketcap_id": "20920",
+  "chainalysis_asset": "eure",
+  "chainalysis_network": "Polygon"
 }

@@ -4,5 +4,7 @@
   "notabene_description": "Binance-Peg Bitcoin Cash",
   "decimals": "18",
   "coingecko_id": "binance-peg-bitcoin-cash",
-  "notabene_network": "binance_smart_chain"
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "bch",
+  "chainalysis_network": "Binance_Smart_Chain"
 }

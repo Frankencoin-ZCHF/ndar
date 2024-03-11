@@ -6,6 +6,8 @@
   "notabene_network": "zilliqa",
   "elliptic_asset": "ZIL",
   "elliptic_blockchain": "zilliqa",
+  "chainalysis_asset": "zil",
   "crystal_id": "21356",
-  "crystal_currency": "bsc"
+  "crystal_currency": "bsc",
+  "chainalysis_network": "Zilliqa"
 }

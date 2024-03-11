@@ -4,5 +4,7 @@
   "notabene_description": "IOTA",
   "decimals": "18",
   "coingecko_id": "iota",
-  "notabene_network": "iota"
+  "notabene_network": "iota",
+  "chainalysis_asset": "iota",
+  "chainalysis_network": "Iota"
 }

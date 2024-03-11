@@ -7,5 +7,7 @@
   "notabene_network": "ethereum",
   "elliptic_asset": "ERC20",
   "elliptic_blockchain": "ethereum",
-  "elliptic_token": "FRAX"
+  "elliptic_token": "FRAX",
+  "chainalysis_asset": "frax",
+  "chainalysis_network": "Ethereum"
 }

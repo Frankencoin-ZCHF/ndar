@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x3FAb0bBAa03BCEAF7C49E2b12877dB0142BE65FC",
-    "notabene_asset": "CAST",
-    "notabene_description": "Castello Coin (ethereum)",
-    "decimals": "8",
-    "coingecko_id": "castello-coin",
-    "coinmarketcap_id": "19705",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x3FAb0bBAa03BCEAF7C49E2b12877dB0142BE65FC",
+  "notabene_asset": "CAST",
+  "notabene_description": "Castello Coin (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "castello-coin",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "19705",
+  "chainalysis_asset": "cast",
+  "chainalysis_network": "Ethereum"
 }

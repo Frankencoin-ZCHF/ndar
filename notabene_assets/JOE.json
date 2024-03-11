@@ -6,5 +6,7 @@
   "coingecko_id": "joe",
   "notabene_network": "avalanche",
   "elliptic_asset": "JOE",
-  "elliptic_blockchain": "avalanche"
+  "elliptic_blockchain": "avalanche",
+  "chainalysis_asset": "joe",
+  "chainalysis_network": "Avalanche"
 }

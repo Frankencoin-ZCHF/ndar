@@ -6,5 +6,7 @@
   "coingecko_id": "xdce-crowd-sale",
   "notabene_network": "xinfin",
   "elliptic_asset": "XDC",
-  "elliptic_blockchain": "xdc_network"
+  "elliptic_blockchain": "xdc_network",
+  "chainalysis_asset": "xdc",
+  "chainalysis_network": "XinFin"
 }

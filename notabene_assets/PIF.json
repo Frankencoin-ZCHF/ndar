@@ -4,5 +4,7 @@
   "notabene_description": "Play It Forward DAO",
   "decimals": "18",
   "coingecko_id": "play-it-forward-dao",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "pif",
+  "chainalysis_network": "Ethereum"
 }

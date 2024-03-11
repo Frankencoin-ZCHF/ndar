@@ -4,5 +4,7 @@
   "notabene_description": "Sweatcoin",
   "decimals": "18",
   "coingecko_id": "sweatcoin",
-  "notabene_network": "near"
+  "notabene_network": "near",
+  "chainalysis_asset": "sweat",
+  "chainalysis_network": "Near"
 }

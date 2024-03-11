@@ -5,5 +5,7 @@
   "decimals": "8",
   "coingecko_id": "helium",
   "notabene_network": "solana",
-  "coinmarketcap_id": "5665"
+  "coinmarketcap_id": "5665",
+  "chainalysis_asset": "hnt",
+  "chainalysis_network": "Solana"
 }

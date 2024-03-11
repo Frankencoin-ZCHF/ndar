@@ -5,6 +5,8 @@
   "decimals": "18",
   "coingecko_id": "mythos",
   "notabene_network": "ethereum",
+  "chainalysis_asset": "myth",
   "trmlabs_asset": "mythos",
-  "trmlabs_chain": "ethereum"
+  "trmlabs_chain": "ethereum",
+  "chainalysis_network": "Ethereum"
 }

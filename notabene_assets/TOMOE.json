@@ -4,5 +4,7 @@
   "notabene_description": "TomoChain ERC-20 (ethereum)",
   "decimals": "18",
   "coingecko_id": "tomoe",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "tomoe",
+  "chainalysis_network": "Ethereum"
 }

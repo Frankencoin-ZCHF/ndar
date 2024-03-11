@@ -2,5 +2,8 @@
   "notabene_network": "polygon",
   "notabene_asset_sufix": "POLY",
   "caip2": "eip155:137",
-  "blockchain_explorer": ["https://polygonscan.com/tokens"]
+  "blockchain_explorer": [
+    "https://polygonscan.com/tokens"
+  ],
+  "chainalysis_network": "Polygon"
 }

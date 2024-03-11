@@ -4,5 +4,7 @@
   "notabene_description": "DigiMetaverse",
   "decimals": "18",
   "coingecko_id": "digimetaverse",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "dgmv",
+  "chainalysis_network": "Ethereum"
 }

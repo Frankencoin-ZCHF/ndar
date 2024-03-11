@@ -4,5 +4,7 @@
   "notabene_description": "League of Kingdoms",
   "decimals": "18",
   "coingecko_id": "league-of-kingdoms",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "loka",
+  "chainalysis_network": "Ethereum"
 }

@@ -4,5 +4,7 @@
   "notabene_description": "Ethereum (zkSync)",
   "decimals": "18",
   "coingecko_id": "ethereum",
-  "notabene_network": "zksync"
+  "notabene_network": "zksync",
+  "chainalysis_asset": "eth",
+  "chainalysis_network": "zkSync"
 }

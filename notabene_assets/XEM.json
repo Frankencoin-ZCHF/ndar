@@ -4,5 +4,7 @@
   "notabene_description": "NEM",
   "decimals": "6",
   "coingecko_id": "nem",
-  "notabene_network": "nem"
+  "notabene_network": "nem",
+  "chainalysis_asset": "xem",
+  "chainalysis_network": "Nem"
 }

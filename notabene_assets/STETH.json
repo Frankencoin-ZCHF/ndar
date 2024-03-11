@@ -4,5 +4,7 @@
   "notabene_description": "Lido Staked Ether",
   "decimals": "18",
   "coingecko_id": "staked-ether",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "steth",
+  "chainalysis_network": "Ethereum"
 }

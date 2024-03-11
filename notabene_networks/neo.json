@@ -1,4 +1,5 @@
 {
   "notabene_network": "neo",
-  "caip2": "neo:mainnet3"
+  "caip2": "neo:mainnet3",
+  "chainalysis_network": "Neo"
 }

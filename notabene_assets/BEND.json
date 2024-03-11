@@ -4,5 +4,7 @@
   "notabene_description": "BendDAO",
   "decimals": "18",
   "coingecko_id": "benddao",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "bend",
+  "chainalysis_network": "Ethereum"
 }

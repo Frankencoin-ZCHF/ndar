@@ -5,7 +5,9 @@
   "decimals": "5",
   "coingecko_id": "bonk",
   "notabene_network": "solana",
+  "coinmarketcap_id": "23095",
+  "chainalysis_asset": "bonk",
   "trmlabs_asset": "bonk",
   "trmlabs_chain": "solana",
-  "coinmarketcap_id": "23095"
+  "chainalysis_network": "Solana"
 }

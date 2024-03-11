@@ -1,5 +1,6 @@
 {
   "notabene_network": "fuse",
   "notabene_asset_sufix": "FUSE",
-  "caip2": "eip155:122"
+  "caip2": "eip155:122",
+  "chainalysis_network": "Fuse"
 }

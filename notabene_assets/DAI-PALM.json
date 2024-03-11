@@ -4,5 +4,7 @@
   "notabene_description": "Dai (PALM)",
   "decimals": "18",
   "coingecko_id": "dai",
-  "notabene_network": "palm"
+  "notabene_network": "palm",
+  "chainalysis_asset": "dai",
+  "chainalysis_network": "Palm"
 }

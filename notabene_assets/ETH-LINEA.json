@@ -4,5 +4,7 @@
   "notabene_description": "Ethereum (Linea)",
   "decimals": "18",
   "coingecko_id": "ethereum",
-  "notabene_network": "linea"
+  "notabene_network": "linea",
+  "chainalysis_asset": "eth",
+  "chainalysis_network": "Linea"
 }

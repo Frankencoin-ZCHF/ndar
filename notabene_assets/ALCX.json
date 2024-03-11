@@ -4,5 +4,7 @@
   "notabene_description": "Alchemix",
   "decimals": "18",
   "coingecko_id": "alchemix",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "alcx",
+  "chainalysis_network": "Ethereum"
 }

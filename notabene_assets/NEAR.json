@@ -7,6 +7,8 @@
   "notabene_network": "near",
   "elliptic_asset": "NEAR",
   "elliptic_blockchain": "near",
+  "chainalysis_asset": "near",
   "crystal_id": "1407",
-  "crystal_currency": "bsc"
+  "crystal_currency": "bsc",
+  "chainalysis_network": "Near"
 }
