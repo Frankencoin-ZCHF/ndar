@@ -1,4 +1,5 @@
 {
   "notabene_network": "horizen",
-  "caip2": "horizen:mainnet"
+  "caip2": "horizen:mainnet",
+  "chainalysis_network": "Horizen"
 }

@@ -1,4 +1,5 @@
 {
   "notabene_network": "hedera",
-  "caip2": "hedera:mainnet"
+  "caip2": "hedera:mainnet",
+  "chainalysis_network": "Hedera"
 }

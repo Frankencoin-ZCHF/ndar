@@ -1,4 +1,5 @@
 {
   "notabene_network": "cosmos",
-  "caip2": "cosmos:cosmoshub-3"
+  "caip2": "cosmos:cosmoshub-3",
+  "chainalysis_network": "Cosmos"
 }

@@ -1,4 +1,5 @@
 {
   "notabene_network": "mina",
-  "caip2": "mina:mainnet"
+  "caip2": "mina:mainnet",
+  "chainalysis_network": "Mina"
 }

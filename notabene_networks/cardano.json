@@ -1,4 +1,5 @@
 {
   "notabene_network": "cardano",
-  "caip2": "cardano:mainnet"
+  "caip2": "cardano:mainnet",
+  "chainalysis_network": "Cardano"
 }

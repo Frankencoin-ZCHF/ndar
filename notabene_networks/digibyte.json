@@ -1,4 +1,5 @@
 {
   "notabene_network": "digibyte",
-  "caip2": "digibyte:mainnet"
+  "caip2": "digibyte:mainnet",
+  "chainalysis_network": "Digibyte"
 }

@@ -1,5 +1,6 @@
 {
   "notabene_network": "ronin",
   "notabene_asset_sufix": "RON",
-  "caip2": "eip155:2020"
+  "caip2": "eip155:2020",
+  "chainalysis_network": "Ronin"
 }

@@ -1,4 +1,5 @@
 {
   "notabene_network": "kadena",
-  "caip2": "kadena:mainnet"
+  "caip2": "kadena:mainnet",
+  "chainalysis_network": "Kadena"
 }

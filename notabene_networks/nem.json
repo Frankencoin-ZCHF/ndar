@@ -1,4 +1,5 @@
 {
   "notabene_network": "nem",
-  "caip2": "nem:mainnet"
+  "caip2": "nem:mainnet",
+  "chainalysis_network": "Nem"
 }

@@ -1,4 +1,5 @@
 {
   "notabene_network": "tezos",
-  "caip2": "tezos:NetXdQprcVkpaWU"
+  "caip2": "tezos:NetXdQprcVkpaWU",
+  "chainalysis_network": "Tezos"
 }

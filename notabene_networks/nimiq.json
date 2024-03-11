@@ -1,4 +1,5 @@
 {
   "notabene_network": "nimiq",
-  "caip2": "nimiq:42"
+  "caip2": "nimiq:42",
+  "chainalysis_network": "Nimiq"
 }

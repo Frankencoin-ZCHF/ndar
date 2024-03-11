@@ -2,5 +2,8 @@
   "notabene_network": "zksync",
   "notabene_asset_sufix": "ZKSYNC",
   "caip2": "zksync:lite",
-  "blockchain_explorer": ["https://zkscan.io/explorer/tokens"]
+  "blockchain_explorer": [
+    "https://zkscan.io/explorer/tokens"
+  ],
+  "chainalysis_network": "zkSync"
 }
