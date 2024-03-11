@@ -4,5 +4,7 @@
   "notabene_description": "Wrapped Bitcoin (zkSync)",
   "decimals": "8",
   "coingecko_id": "wrapped-bitcoin",
-  "notabene_network": "zksync"
+  "notabene_network": "zksync",
+  "chainalysis_asset": "wbtc",
+  "chainalysis_network": "zkSync"
 }

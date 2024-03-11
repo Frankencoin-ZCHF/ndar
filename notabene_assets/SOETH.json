@@ -4,5 +4,7 @@
   "notabene_description": "Wrapped Ethereum (Sollet)",
   "decimals": "6",
   "coingecko_id": "wrapped-ethereum-sollet",
-  "notabene_network": "solana"
+  "notabene_network": "solana",
+  "chainalysis_asset": "soeth",
+  "chainalysis_network": "Solana"
 }

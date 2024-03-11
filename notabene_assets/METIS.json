@@ -5,7 +5,9 @@
   "decimals": "18",
   "coingecko_id": "metis-token",
   "notabene_network": "ethereum",
+  "coinmarketcap_id": "9640",
+  "chainalysis_asset": "metis",
   "trmlabs_asset": "metis_token",
   "trmlabs_chain": "ethereum",
-  "coinmarketcap_id": "9640"
+  "chainalysis_network": "Ethereum"
 }

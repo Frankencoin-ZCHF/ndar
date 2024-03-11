@@ -4,5 +4,7 @@
   "notabene_description": "Binance-Peg Dogecoin",
   "decimals": "8",
   "coingecko_id": "binance-peg-dogecoin",
-  "notabene_network": "binance_smart_chain"
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "doge",
+  "chainalysis_network": "Binance_Smart_Chain"
 }

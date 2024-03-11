@@ -1,4 +1,5 @@
 {
   "notabene_network": "zilliqa",
-  "notabene_asset_sufix": "ZIL"
+  "notabene_asset_sufix": "ZIL",
+  "chainalysis_network": "Zilliqa"
 }

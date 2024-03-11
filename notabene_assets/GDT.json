@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0xc67b12049c2d0cf6e476bc64c7f82fc6c63cffc5",
-    "notabene_asset": "GDT",
-    "notabene_description": "Globe Derivative Exchange (ethereum)",
-    "decimals": "8",
-    "coingecko_id": "globe-derivative-exchange",
-    "coinmarketcap_id": "9188",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0xc67b12049c2d0cf6e476bc64c7f82fc6c63cffc5",
+  "notabene_asset": "GDT",
+  "notabene_description": "Globe Derivative Exchange (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "globe-derivative-exchange",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "9188",
+  "chainalysis_asset": "gdt",
+  "chainalysis_network": "Ethereum"
 }

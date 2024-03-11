@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0xDDD6A0ECc3c6F6C102E5eA3d8Af7B801d1a77aC8",
-    "notabene_asset": "UNIX",
-    "notabene_description": "UniX Gaming (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "unielon",
-    "coinmarketcap_id": "14915",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0xDDD6A0ECc3c6F6C102E5eA3d8Af7B801d1a77aC8",
+  "notabene_asset": "UNIX",
+  "notabene_description": "UniX Gaming (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "unielon",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "14915",
+  "chainalysis_asset": "unix",
+  "chainalysis_network": "Ethereum"
 }

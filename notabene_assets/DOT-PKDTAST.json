@@ -5,5 +5,7 @@
   "decimals": "10",
   "coingecko_id": "polkadot",
   "notabene_network": "polkadot-asset-hub",
-  "coinmarketcap_id": "6636"
+  "coinmarketcap_id": "6636",
+  "chainalysis_asset": "dot",
+  "chainalysis_network": "polkadot-asset-hub"
 }

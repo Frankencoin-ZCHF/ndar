@@ -6,5 +6,7 @@
   "coingecko_id": "kava",
   "notabene_network": "kava",
   "elliptic_asset": "KAVA",
-  "elliptic_blockchain": "kava"
+  "elliptic_blockchain": "kava",
+  "chainalysis_asset": "kava",
+  "chainalysis_network": "Kava"
 }

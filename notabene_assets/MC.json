@@ -4,5 +4,7 @@
   "notabene_description": "Merit Circle",
   "decimals": "18",
   "coingecko_id": "merit-circle",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "mc",
+  "chainalysis_network": "Ethereum"
 }

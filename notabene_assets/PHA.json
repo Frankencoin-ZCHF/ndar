@@ -4,5 +4,7 @@
   "notabene_description": "Phala",
   "decimals": "18",
   "coingecko_id": "pha",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "pha",
+  "chainalysis_network": "Ethereum"
 }

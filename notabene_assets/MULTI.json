@@ -4,5 +4,7 @@
   "notabene_description": "Multichain",
   "decimals": "18",
   "coingecko_id": "multichain",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "multi",
+  "chainalysis_network": "Ethereum"
 }

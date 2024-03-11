@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x72e9D9038cE484EE986FEa183f8d8Df93f9aDA13",
-    "notabene_asset": "SMARTCREDIT",
-    "notabene_description": "SMARTCREDIT Token (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "smartcredit-token",
-    "coinmarketcap_id": "7596",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x72e9D9038cE484EE986FEa183f8d8Df93f9aDA13",
+  "notabene_asset": "SMARTCREDIT",
+  "notabene_description": "SMARTCREDIT Token (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "smartcredit-token",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "7596",
+  "chainalysis_asset": "smartcredit",
+  "chainalysis_network": "Ethereum"
 }

@@ -4,5 +4,7 @@
   "notabene_description": "VERSE",
   "decimals": "18",
   "coingecko_id": "verse-bitcoin",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "verse",
+  "chainalysis_network": "Ethereum"
 }

@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "luxy",
   "notabene_network": "polygon",
-  "coinmarketcap_id": "15476"
+  "coinmarketcap_id": "15476",
+  "chainalysis_asset": "luxy",
+  "chainalysis_network": "Polygon"
 }

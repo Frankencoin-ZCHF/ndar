@@ -4,5 +4,7 @@
   "notabene_description": "Ravencoin",
   "decimals": "8",
   "coingecko_id": "ravencoin",
-  "notabene_network": "ravencoin"
+  "notabene_network": "ravencoin",
+  "chainalysis_asset": "rvn",
+  "chainalysis_network": "Ravencoin"
 }

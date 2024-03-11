@@ -5,5 +5,7 @@
   "decimals": "6",
   "coingecko_id": "paypal-usd",
   "notabene_network": "ethereum",
-  "coinmarketcap_id": "27772"
+  "coinmarketcap_id": "27772",
+  "chainalysis_asset": "pyusd",
+  "chainalysis_network": "Ethereum"
 }

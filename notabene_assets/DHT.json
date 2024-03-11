@@ -4,5 +4,7 @@
   "notabene_description": "dHEDGE DAO",
   "decimals": "18",
   "coingecko_id": "dhedge-dao",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "dht",
+  "chainalysis_network": "Ethereum"
 }

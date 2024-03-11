@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "tomochain",
   "notabene_network": "ethereum",
-  "coinmarketcap_id": "2570"
+  "coinmarketcap_id": "2570",
+  "chainalysis_asset": "vic",
+  "chainalysis_network": "Ethereum"
 }

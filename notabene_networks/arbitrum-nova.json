@@ -2,7 +2,6 @@
   "notabene_network": "arbitrum-nova",
   "notabene_asset_sufix": "ARBNOVA",
   "caip2": "eip155:42170",
-  "caip19_asset_namespaces": [
-    "erc20"
-  ]
+  "caip19_asset_namespaces": ["erc20"],
+  "chainalysis_network": "Arbitrum_Nova"
 }

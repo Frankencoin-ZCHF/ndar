@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x226bb599a12C826476e3A771454697EA52E9E220",
-    "notabene_asset": "PRO",
-    "notabene_description": "Propy (ethereum)",
-    "decimals": "8",
-    "coingecko_id": "prodigy-bot",
-    "coinmarketcap_id": "1974",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x226bb599a12C826476e3A771454697EA52E9E220",
+  "notabene_asset": "PRO",
+  "notabene_description": "Propy (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "prodigy-bot",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "1974",
+  "chainalysis_asset": "pro",
+  "chainalysis_network": "Ethereum"
 }

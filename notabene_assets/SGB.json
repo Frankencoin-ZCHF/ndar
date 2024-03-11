@@ -5,7 +5,9 @@
   "decimals": "18",
   "coingecko_id": "songbird",
   "notabene_network": "songbird",
+  "coinmarketcap_id": "12186",
   "elliptic_asset": "SGB",
   "elliptic_blockchain": "flare",
-  "coinmarketcap_id": "12186"
+  "chainalysis_asset": "sgb",
+  "chainalysis_network": "Songbird"
 }

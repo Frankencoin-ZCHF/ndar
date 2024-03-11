@@ -4,5 +4,7 @@
   "notabene_description": "USDC (Base)",
   "decimals": "6",
   "coingecko_id": "usd-coin",
-  "notabene_network": "base"
+  "notabene_network": "base",
+  "chainalysis_asset": "usdc",
+  "chainalysis_network": "Base"
 }

@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0xc744df3419a8c9bd4d6b9852a503eb1c5308a326",
-    "notabene_asset": "RED",
-    "notabene_description": "RED TOKEN (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "red",
-    "coinmarketcap_id": "21690",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0xc744df3419a8c9bd4d6b9852a503eb1c5308a326",
+  "notabene_asset": "RED",
+  "notabene_description": "RED TOKEN (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "red",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "21690",
+  "chainalysis_asset": "red",
+  "chainalysis_network": "Ethereum"
 }

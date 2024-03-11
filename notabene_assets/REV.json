@@ -4,5 +4,7 @@
   "notabene_description": "Revain",
   "decimals": "6",
   "coingecko_id": "revain",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "rev",
+  "chainalysis_network": "Ethereum"
 }

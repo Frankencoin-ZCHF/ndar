@@ -4,5 +4,7 @@
   "notabene_description": "Pangolin",
   "decimals": "18",
   "coingecko_id": "pangolin",
-  "notabene_network": "avalanche"
+  "notabene_network": "avalanche",
+  "chainalysis_asset": "png",
+  "chainalysis_network": "Avalanche"
 }

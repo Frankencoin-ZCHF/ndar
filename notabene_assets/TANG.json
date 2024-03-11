@@ -1,8 +1,10 @@
 {
-  "asset_type": "cardano:mainnet/native:bf9354cba4ee83c5de05c72830c6430967a26a1656b06293541d23e1",
+  "asset_type": "cardano:mainnet/cip68:bf9354cba4ee83c5de05c72830c6430967a26a1656b06293541d23e1",
   "notabene_asset": "TANG",
   "notabene_description": "Tangent",
   "decimals": "6",
   "coingecko_id": "tangent",
-  "notabene_network": "cardano"
+  "notabene_network": "cardano",
+  "chainalysis_asset": "tang",
+  "chainalysis_network": "Cardano"
 }

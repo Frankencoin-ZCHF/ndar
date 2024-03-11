@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0xfa5B75a9e13Df9775cf5b996A049D9cc07c15731",
-    "notabene_asset": "VCK",
-    "notabene_description": "28VCK (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "28vck",
-    "coinmarketcap_id": "9435",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0xfa5B75a9e13Df9775cf5b996A049D9cc07c15731",
+  "notabene_asset": "VCK",
+  "notabene_description": "28VCK (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "28vck",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "9435",
+  "chainalysis_asset": "vck",
+  "chainalysis_network": "Ethereum"
 }

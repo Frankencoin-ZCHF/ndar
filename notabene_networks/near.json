@@ -3,5 +3,6 @@
   "notabene_asset_sufix": "NEAR",
   "caip2": "near:mainnet",
   "caip19_asset_namespaces": ["nep141"],
-  "blockchain_explorer": "https://nearblocks.io/tokens"
+  "blockchain_explorer": "https://nearblocks.io/tokens",
+  "chainalysis_network": "Near"
 }

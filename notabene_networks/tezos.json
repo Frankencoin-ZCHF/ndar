@@ -1,7 +1,6 @@
 {
   "notabene_network": "tezos",
   "caip2": "tezos:NetXdQprcVkpaWU",
-  "caip19_asset_namespaces": [
-    "tzip012"
-  ]
+  "caip19_asset_namespaces": ["tzip012"],
+  "chainalysis_network": "Tezos"
 }

@@ -4,5 +4,7 @@
   "notabene_description": "MUX Protocol",
   "decimals": "18",
   "coingecko_id": "mcdex",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "mcb",
+  "chainalysis_network": "Ethereum"
 }

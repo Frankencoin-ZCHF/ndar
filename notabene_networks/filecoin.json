@@ -1,4 +1,5 @@
 {
   "notabene_network": "filecoin",
-  "caip2": "eip155:314"
+  "caip2": "eip155:314",
+  "chainalysis_network": "Filecoin"
 }

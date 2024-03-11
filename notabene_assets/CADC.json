@@ -4,5 +4,7 @@
   "notabene_description": "CAD Coin",
   "decimals": "18",
   "coingecko_id": "cad-coin",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "cadc",
+  "chainalysis_network": "Ethereum"
 }

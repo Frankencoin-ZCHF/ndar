@@ -4,5 +4,7 @@
   "notabene_description": "Paris Saint-Germain Fan Token",
   "decimals": "0",
   "coingecko_id": "paris-saint-germain-fan-token",
-  "notabene_network": "chiliz"
+  "notabene_network": "chiliz",
+  "chainalysis_asset": "psg",
+  "chainalysis_network": "Chiliz"
 }

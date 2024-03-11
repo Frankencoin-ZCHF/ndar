@@ -5,7 +5,9 @@
   "decimals": "18",
   "coingecko_id": "rari-governance-token",
   "notabene_network": "ethereum",
+  "coinmarketcap_id": "7486",
+  "chainalysis_asset": "rgt",
   "trmlabs_asset": "rari_governance_token",
   "trmlabs_chain": "ethereum",
-  "coinmarketcap_id": "7486"
+  "chainalysis_network": "Ethereum"
 }

@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "tangible",
   "notabene_network": "polygon",
-  "coinmarketcap_id": "20271"
+  "coinmarketcap_id": "20271",
+  "chainalysis_asset": "tngbl",
+  "chainalysis_network": "Polygon"
 }

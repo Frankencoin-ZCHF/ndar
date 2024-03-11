@@ -5,7 +5,9 @@
   "decimals": "18",
   "coingecko_id": "uniswap",
   "notabene_network": "polygon",
+  "coinmarketcap_id": "7083",
   "elliptic_asset": "UNI",
   "elliptic_blockchain": "polygon",
-  "coinmarketcap_id": "7083"
+  "chainalysis_asset": "uni",
+  "chainalysis_network": "Polygon"
 }

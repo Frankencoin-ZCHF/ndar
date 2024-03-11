@@ -4,5 +4,7 @@
   "notabene_description": "Stargate Finance (Avalanche)",
   "decimals": "18",
   "coingecko_id": "stargate-finance",
-  "notabene_network": "avalanche"
+  "notabene_network": "avalanche",
+  "chainalysis_asset": "stg",
+  "chainalysis_network": "Avalanche"
 }

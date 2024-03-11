@@ -4,5 +4,7 @@
   "notabene_description": "GensoKishi Metaverse (ethereum)",
   "decimals": "18",
   "coingecko_id": "gensokishis-metaverse",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "mv",
+  "chainalysis_network": "Ethereum"
 }

@@ -5,10 +5,12 @@
   "decimals": "8",
   "coingecko_id": "gala",
   "notabene_network": "ethereum",
+  "coinmarketcap_id": "7080",
   "elliptic_asset": "ERC20",
   "elliptic_blockchain": "ethereum",
   "elliptic_token": "GALA",
+  "chainalysis_asset": "gala",
   "trmlabs_asset": "gala",
   "trmlabs_chain": "ethereum",
-  "coinmarketcap_id": "7080"
+  "chainalysis_network": "Ethereum"
 }

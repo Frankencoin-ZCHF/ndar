@@ -4,5 +4,7 @@
   "notabene_description": "DigiByte",
   "decimals": "8",
   "coingecko_id": "digibyte",
-  "notabene_network": "digibyte"
+  "notabene_network": "digibyte",
+  "chainalysis_asset": "dgb",
+  "chainalysis_network": "Digibyte"
 }

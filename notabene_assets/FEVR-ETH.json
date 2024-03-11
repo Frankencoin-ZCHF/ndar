@@ -4,5 +4,7 @@
   "notabene_description": "RealFevr (Ethereum)",
   "decimals": "18",
   "coingecko_id": "realfevr",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "fevr",
+  "chainalysis_network": "Ethereum"
 }

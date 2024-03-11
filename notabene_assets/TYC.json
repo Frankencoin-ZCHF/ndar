@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x3A82D3111aB5faF39d847D46023d9090261A658F",
-    "notabene_asset": "TYC",
-    "notabene_description": "Tycoon Token (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "tycoon",
-    "coinmarketcap_id": "9698",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x3A82D3111aB5faF39d847D46023d9090261A658F",
+  "notabene_asset": "TYC",
+  "notabene_description": "Tycoon Token (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "tycoon",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "9698",
+  "chainalysis_asset": "tyc",
+  "chainalysis_network": "Ethereum"
 }

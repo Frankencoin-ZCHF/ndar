@@ -5,7 +5,9 @@
   "decimals": "6",
   "coingecko_id": "nym",
   "notabene_network": "ethereum",
+  "coinmarketcap_id": "17591",
+  "chainalysis_asset": "nym",
   "trmlabs_asset": "nym",
   "trmlabs_chain": "ethereum",
-  "coinmarketcap_id": "17591"
+  "chainalysis_network": "Ethereum"
 }

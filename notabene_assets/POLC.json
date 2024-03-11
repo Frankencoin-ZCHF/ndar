@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0xaA8330FB2B4D5D07ABFE7A72262752a8505C6B37",
-    "notabene_asset": "POLC",
-    "notabene_description": "PolkaCity (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "polka-city",
-    "coinmarketcap_id": "8549",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0xaA8330FB2B4D5D07ABFE7A72262752a8505C6B37",
+  "notabene_asset": "POLC",
+  "notabene_description": "PolkaCity (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "polka-city",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "8549",
+  "chainalysis_asset": "polc",
+  "chainalysis_network": "Ethereum"
 }

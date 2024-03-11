@@ -4,5 +4,7 @@
   "notabene_description": "Convex CRV",
   "decimals": "18",
   "coingecko_id": "convex-crv",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "cvxcrv",
+  "chainalysis_network": "Ethereum"
 }

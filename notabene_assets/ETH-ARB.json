@@ -4,5 +4,7 @@
   "notabene_description": "Ethereum (Arbitrum)",
   "decimals": "18",
   "coingecko_id": "ethereum",
-  "notabene_network": "arbitrum-one"
+  "notabene_network": "arbitrum-one",
+  "chainalysis_asset": "eth",
+  "chainalysis_network": "Arbitrum One"
 }

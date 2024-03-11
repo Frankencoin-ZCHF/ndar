@@ -4,5 +4,7 @@
   "notabene_description": "Manchester City Fan Token",
   "decimals": "2",
   "coingecko_id": "manchester-city-fan-token",
-  "notabene_network": "chiliz"
+  "notabene_network": "chiliz",
+  "chainalysis_asset": "city",
+  "chainalysis_network": "Chiliz"
 }

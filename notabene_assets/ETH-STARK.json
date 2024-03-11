@@ -4,5 +4,7 @@
   "notabene_description": "Ethereum (Starknet)",
   "decimals": "18",
   "coingecko_id": "ethereum",
-  "notabene_network": "starknet"
+  "notabene_network": "starknet",
+  "chainalysis_asset": "eth",
+  "chainalysis_network": "Starknet"
 }

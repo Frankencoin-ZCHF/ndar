@@ -4,5 +4,7 @@
   "notabene_description": "Blur",
   "decimals": "18",
   "coingecko_id": "blur",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "blur",
+  "chainalysis_network": "Ethereum"
 }

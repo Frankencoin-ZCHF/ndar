@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x28cb7e841ee97947a86B06fA4090C8451f64c0be",
-    "notabene_asset": "YFL",
-    "notabene_description": "YFLink (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "yflink",
-    "coinmarketcap_id": "6407",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x28cb7e841ee97947a86B06fA4090C8451f64c0be",
+  "notabene_asset": "YFL",
+  "notabene_description": "YFLink (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "yflink",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "6407",
+  "chainalysis_asset": "yfl",
+  "chainalysis_network": "Ethereum"
 }

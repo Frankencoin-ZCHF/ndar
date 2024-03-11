@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x51cB253744189f11241becb29BeDd3F1b5384fdB",
-    "notabene_asset": "DMTR",
-    "notabene_description": "Dimitra (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "dimitra",
-    "coinmarketcap_id": "12041",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x51cB253744189f11241becb29BeDd3F1b5384fdB",
+  "notabene_asset": "DMTR",
+  "notabene_description": "Dimitra (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "dimitra",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "12041",
+  "chainalysis_asset": "dmtr",
+  "chainalysis_network": "Ethereum"
 }

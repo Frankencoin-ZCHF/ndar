@@ -4,5 +4,7 @@
   "notabene_description": "Tomb",
   "decimals": "18",
   "coingecko_id": "tomb",
-  "notabene_network": "fantom"
+  "notabene_network": "fantom",
+  "chainalysis_asset": "tomb",
+  "chainalysis_network": "Fantom"
 }

@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0xb683d83a532e2cb7dfa5275eed3698436371cc9f",
-    "notabene_asset": "BTU",
-    "notabene_description": "BTU Protocol (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "btu-protocol",
-    "coinmarketcap_id": "3737",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0xb683d83a532e2cb7dfa5275eed3698436371cc9f",
+  "notabene_asset": "BTU",
+  "notabene_description": "BTU Protocol (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "btu-protocol",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "3737",
+  "chainalysis_asset": "btu",
+  "chainalysis_network": "Ethereum"
 }

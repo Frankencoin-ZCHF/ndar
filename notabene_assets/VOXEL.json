@@ -4,5 +4,7 @@
   "notabene_description": "Voxies (Polygon)",
   "decimals": "18",
   "coingecko_id": "voxies",
-  "notabene_network": "polygon"
+  "notabene_network": "polygon",
+  "chainalysis_asset": "voxel",
+  "chainalysis_network": "Polygon"
 }

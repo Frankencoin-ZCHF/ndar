@@ -1,8 +1,10 @@
 {
-  "asset_type": "cardano:mainnet/native:5dac8536653edc12f6f5e1045d8164b9f59998d3bdc300fc92843489",
+  "asset_type": "cardano:mainnet/cip68:5dac8536653edc12f6f5e1045d8164b9f59998d3bdc300fc92843489",
   "notabene_asset": "NMKR",
   "notabene_description": "NMKR",
   "decimals": "6",
   "coingecko_id": "nft-maker",
-  "notabene_network": "cardano"
+  "notabene_network": "cardano",
+  "chainalysis_asset": "$nmkr",
+  "chainalysis_network": "Cardano"
 }

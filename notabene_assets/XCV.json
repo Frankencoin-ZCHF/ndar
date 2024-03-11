@@ -4,5 +4,7 @@
   "notabene_description": "XCarnival",
   "decimals": "18",
   "coingecko_id": "xcarnival",
-  "notabene_network": "binance_smart_chain"
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "xcv",
+  "chainalysis_network": "Binance_Smart_Chain"
 }

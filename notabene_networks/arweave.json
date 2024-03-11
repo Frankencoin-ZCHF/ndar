@@ -1,4 +1,5 @@
 {
   "notabene_network": "arweave",
-  "caip2": "arweave:mainnet"
+  "caip2": "arweave:mainnet",
+  "chainalysis_network": "Arweave"
 }

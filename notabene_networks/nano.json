@@ -1,4 +1,5 @@
 {
   "notabene_network": "nano",
-  "caip2": "nano:main"
+  "caip2": "nano:main",
+  "chainalysis_network": "Nano"
 }

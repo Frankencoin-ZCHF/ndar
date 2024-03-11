@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "beam-2",
   "notabene_network": "ethereum",
-  "coinmarketcap_id": "3702"
+  "coinmarketcap_id": "3702",
+  "chainalysis_asset": "beam",
+  "chainalysis_network": "Ethereum"
 }

@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "kyber-network-crystal",
   "notabene_network": "polygon",
-  "coinmarketcap_id": "9444"
+  "coinmarketcap_id": "9444",
+  "chainalysis_asset": "knc",
+  "chainalysis_network": "Polygon"
 }

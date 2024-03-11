@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0xa3ee21c306a700e682abcdfe9baa6a08f3820419",
-    "notabene_asset": "CTC",
-    "notabene_description": "Creditcoin (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "creditcoin-2",
-    "coinmarketcap_id": "5198",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0xa3ee21c306a700e682abcdfe9baa6a08f3820419",
+  "notabene_asset": "CTC",
+  "notabene_description": "Creditcoin (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "creditcoin-2",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "5198",
+  "chainalysis_asset": "ctc",
+  "chainalysis_network": "Ethereum"
 }

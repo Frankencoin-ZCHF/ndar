@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "theta-token",
   "notabene_network": "theta",
-  "coinmarketcap_id": "2416"
+  "coinmarketcap_id": "2416",
+  "chainalysis_asset": "theta",
+  "chainalysis_network": "Theta"
 }

@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "par-stablecoin",
   "notabene_network": "polygon",
-  "coinmarketcap_id": "8665"
+  "coinmarketcap_id": "8665",
+  "chainalysis_asset": "par",
+  "chainalysis_network": "Polygon"
 }

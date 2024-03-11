@@ -1,8 +1,8 @@
 {
   "notabene_network": "palm",
+  "notabene_asset_sufix": "PALM",
   "caip2": "eip155:11297108109",
   "notabene_asset_sufix": "PALM",
-  "caip19_asset_namespaces": [
-    "erc20"
-  ]
+  "caip19_asset_namespaces": ["erc20"],
+  "chainalysis_network": "Palm"
 }

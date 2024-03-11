@@ -4,5 +4,7 @@
   "notabene_description": "NAOS Finance",
   "decimals": "18",
   "coingecko_id": "naos-finance",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "naos",
+  "chainalysis_network": "Ethereum"
 }

@@ -4,5 +4,7 @@
   "notabene_description": "Mdex (BSC)",
   "decimals": "18",
   "coingecko_id": "mdex-bsc",
-  "notabene_network": "binance_smart_chain"
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "mdx",
+  "chainalysis_network": "Binance_Smart_Chain"
 }

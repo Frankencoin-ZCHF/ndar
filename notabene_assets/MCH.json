@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0xa5e262EC733051B14B38901901A82F2684637E78",
-    "notabene_asset": "MCH",
-    "notabene_description": "MeconCash (ethereum)",
-    "decimals": "8",
-    "coingecko_id": "meconcash",
-    "coinmarketcap_id": "4844",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0xa5e262EC733051B14B38901901A82F2684637E78",
+  "notabene_asset": "MCH",
+  "notabene_description": "MeconCash (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "meconcash",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "4844",
+  "chainalysis_asset": "mch",
+  "chainalysis_network": "Ethereum"
 }

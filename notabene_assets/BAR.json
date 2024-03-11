@@ -4,5 +4,7 @@
   "notabene_description": "FC Barcelona Fan Token",
   "decimals": "0",
   "coingecko_id": "fc-barcelona-fan-token",
-  "notabene_network": "chiliz"
+  "notabene_network": "chiliz",
+  "chainalysis_asset": "bar",
+  "chainalysis_network": "Chiliz"
 }

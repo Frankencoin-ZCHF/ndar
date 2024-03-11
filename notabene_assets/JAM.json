@@ -5,6 +5,8 @@
   "decimals": "18",
   "coingecko_id": "geojam",
   "notabene_network": "ethereum",
+  "chainalysis_asset": "jam",
   "trmlabs_asset": "geojam",
-  "trmlabs_chain": "ethereum"
+  "trmlabs_chain": "ethereum",
+  "chainalysis_network": "Ethereum"
 }

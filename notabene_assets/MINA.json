@@ -5,5 +5,7 @@
   "decimals": "9",
   "coingecko_id": "mina-protocol",
   "notabene_network": "mina",
-  "coinmarketcap_id": "8646"
+  "coinmarketcap_id": "8646",
+  "chainalysis_asset": "mina",
+  "chainalysis_network": "Mina"
 }

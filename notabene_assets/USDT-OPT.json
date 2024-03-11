@@ -4,5 +4,7 @@
   "notabene_description": "USDT (Optimism)",
   "decimals": "6",
   "coingecko_id": "tether",
-  "notabene_network": "optimism"
+  "notabene_network": "optimism",
+  "chainalysis_asset": "usdt",
+  "chainalysis_network": "Optimism"
 }

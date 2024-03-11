@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "masq",
   "notabene_network": "polygon",
-  "coinmarketcap_id": "8376"
+  "coinmarketcap_id": "8376",
+  "chainalysis_asset": "masq",
+  "chainalysis_network": "Polygon"
 }

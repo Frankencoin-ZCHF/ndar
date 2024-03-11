@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0xfc82bb4ba86045Af6F327323a46E80412b91b27d",
-    "notabene_asset": "PROM",
-    "notabene_description": "Prom (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "prometeus",
-    "coinmarketcap_id": "4120",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0xfc82bb4ba86045Af6F327323a46E80412b91b27d",
+  "notabene_asset": "PROM",
+  "notabene_description": "Prom (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "prometeus",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "4120",
+  "chainalysis_asset": "prom",
+  "chainalysis_network": "Ethereum"
 }

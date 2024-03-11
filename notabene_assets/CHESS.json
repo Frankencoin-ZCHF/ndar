@@ -4,5 +4,7 @@
   "notabene_description": "Tranchess",
   "decimals": "18",
   "coingecko_id": "tranchess",
-  "notabene_network": "binance_smart_chain"
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "chess",
+  "chainalysis_network": "Binance_Smart_Chain"
 }

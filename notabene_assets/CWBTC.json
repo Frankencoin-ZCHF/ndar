@@ -4,5 +4,7 @@
   "notabene_description": "cWBTC",
   "decimals": "8",
   "coingecko_id": "compound-wrapped-btc",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "cwbtc",
+  "chainalysis_network": "Ethereum"
 }

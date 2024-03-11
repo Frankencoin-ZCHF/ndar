@@ -4,5 +4,7 @@
   "notabene_description": "Tokenlon",
   "decimals": "18",
   "coingecko_id": "tokenlon",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "lon",
+  "chainalysis_network": "Ethereum"
 }

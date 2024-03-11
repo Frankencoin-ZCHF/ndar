@@ -5,9 +5,11 @@
   "decimals": "18",
   "coingecko_id": "aave",
   "notabene_network": "polygon",
+  "coinmarketcap_id": "7278",
   "elliptic_asset": "AAVE",
   "elliptic_blockchain": "polygon",
+  "chainalysis_asset": "aave",
   "trmlabs_asset": "aave",
   "trmlabs_chain": "polygon",
-  "coinmarketcap_id": "7278"
+  "chainalysis_network": "Polygon"
 }

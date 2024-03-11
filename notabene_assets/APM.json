@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0xc8c424b91d8ce0137bab4b832b7f7d154156ba6c",
-    "notabene_asset": "APM",
-    "notabene_description": "APM Coin (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "apm-coin",
-    "coinmarketcap_id": "5079",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0xc8c424b91d8ce0137bab4b832b7f7d154156ba6c",
+  "notabene_asset": "APM",
+  "notabene_description": "APM Coin (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "apm-coin",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "5079",
+  "chainalysis_asset": "apm",
+  "chainalysis_network": "Ethereum"
 }

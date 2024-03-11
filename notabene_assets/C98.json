@@ -7,6 +7,8 @@
   "notabene_network": "solana",
   "elliptic_asset": "C98",
   "elliptic_blockchain": "solana",
+  "chainalysis_asset": "c98",
   "crystal_id": "298813",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "chainalysis_network": "Solana"
 }

@@ -4,5 +4,7 @@
   "notabene_description": "STAKE",
   "decimals": "18",
   "coingecko_id": "xdai-stake",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "stake",
+  "chainalysis_network": "Ethereum"
 }

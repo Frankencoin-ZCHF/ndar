@@ -5,6 +5,8 @@
   "decimals": "18",
   "coingecko_id": "vulcan-forged",
   "notabene_network": "ethereum",
+  "chainalysis_asset": "pyr",
   "crystal_id": "335954",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "chainalysis_network": "Ethereum"
 }

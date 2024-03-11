@@ -4,5 +4,7 @@
   "notabene_description": "Spookyswap",
   "decimals": "18",
   "coingecko_id": "spookyswap",
-  "notabene_network": "fantom"
+  "notabene_network": "fantom",
+  "chainalysis_asset": "boo",
+  "chainalysis_network": "Fantom"
 }

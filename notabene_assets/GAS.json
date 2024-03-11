@@ -5,7 +5,9 @@
   "decimals": "8",
   "coingecko_id": "gas",
   "notabene_network": "neo",
+  "coinmarketcap_id": "1785",
   "elliptic_asset": "GAS",
   "elliptic_blockchain": "neo",
-  "coinmarketcap_id": "1785"
+  "chainalysis_asset": "gas",
+  "chainalysis_network": "Neo"
 }

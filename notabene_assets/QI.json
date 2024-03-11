@@ -4,5 +4,7 @@
   "notabene_description": "BENQI",
   "decimals": "18",
   "coingecko_id": "benqi",
-  "notabene_network": "avalanche"
+  "notabene_network": "avalanche",
+  "chainalysis_asset": "qi",
+  "chainalysis_network": "Avalanche"
 }

@@ -4,5 +4,7 @@
   "notabene_description": "Stargate Finance (Binance Smart Chain)",
   "decimals": "18",
   "coingecko_id": "stargate-finance",
-  "notabene_network": "binance_smart_chain"
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "stg",
+  "chainalysis_network": "Binance_Smart_Chain"
 }

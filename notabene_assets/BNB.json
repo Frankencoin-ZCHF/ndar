@@ -7,6 +7,8 @@
   "notabene_network": "binance_chain",
   "elliptic_asset": "BNB",
   "elliptic_blockchain": "binance_chain",
+  "chainalysis_asset": "bnb",
   "crystal_id": "36013",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "chainalysis_network": "Binance_Chain"
 }

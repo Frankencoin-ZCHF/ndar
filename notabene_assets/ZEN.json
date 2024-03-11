@@ -6,5 +6,7 @@
   "coingecko_id": "zencash",
   "notabene_network": "horizen",
   "elliptic_asset": "ZEN",
-  "elliptic_blockchain": "horizen"
+  "elliptic_blockchain": "horizen",
+  "chainalysis_asset": "zen",
+  "chainalysis_network": "Horizen"
 }

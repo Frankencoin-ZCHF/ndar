@@ -5,7 +5,7 @@
   "decimals": "6",
   "coingecko_id": "polymesh",
   "notabene_network": "polymesh",
-  "coinmarketcap_id": "20362"
+  "coinmarketcap_id": "20362",
+  "chainalysis_asset": "polyx",
+  "chainalysis_network": "Polymesh"
 }
-
-

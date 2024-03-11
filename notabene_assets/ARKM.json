@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "arkham",
   "notabene_network": "ethereum",
-  "coinmarketcap_id": "27565"
+  "coinmarketcap_id": "27565",
+  "chainalysis_asset": "arkm",
+  "chainalysis_network": "Ethereum"
 }

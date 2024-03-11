@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x7a2Bc711E19ba6aff6cE8246C546E8c4B4944DFD",
-    "notabene_asset": "WAXE",
-    "notabene_description": "WAXE (ethereum)",
-    "decimals": "8",
-    "coingecko_id": "waxe",
-    "coinmarketcap_id": "8136",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x7a2Bc711E19ba6aff6cE8246C546E8c4B4944DFD",
+  "notabene_asset": "WAXE",
+  "notabene_description": "WAXE (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "waxe",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "8136",
+  "chainalysis_asset": "waxe",
+  "chainalysis_network": "Ethereum"
 }

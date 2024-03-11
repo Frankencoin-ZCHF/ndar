@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x755be920943eA95e39eE2DC437b268917B580D6e",
-    "notabene_asset": "VVT",
-    "notabene_description": "VersoView (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "versoview",
-    "coinmarketcap_id": "7907",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x755be920943eA95e39eE2DC437b268917B580D6e",
+  "notabene_asset": "VVT",
+  "notabene_description": "VersoView (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "versoview",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "7907",
+  "chainalysis_asset": "vvt",
+  "chainalysis_network": "Ethereum"
 }

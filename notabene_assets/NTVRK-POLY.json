@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "netvrk",
   "notabene_network": "polygon",
-  "coinmarketcap_id": "9954"
+  "coinmarketcap_id": "9954",
+  "chainalysis_asset": "netvr",
+  "chainalysis_network": "Polygon"
 }

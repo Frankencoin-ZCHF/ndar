@@ -1,11 +1,13 @@
 {
-  "asset_type": "kadena:mainnet/native:0x80000272",
+  "asset_type": "kadena:mainnet/slip44:626",
   "notabene_asset": "KDA",
   "notabene_description": "Kadena (kadena)",
   "decimals": "12",
   "coingecko_id": "kadena",
   "notabene_network": "kadena",
+  "coinmarketcap_id": "5647",
   "elliptic_asset": "KDA",
   "elliptic_blockchain": "kadena",
-  "coinmarketcap_id": "5647"
+  "chainalysis_asset": "kda",
+  "chainalysis_network": "Kadena"
 }

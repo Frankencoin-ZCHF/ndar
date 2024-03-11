@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:42161/native:0x912ce59144191c1204e64559fe8253a0e49e6548",
+  "asset_type": "eip155:42161/native:arb",
   "notabene_asset": "ARB-ARB",
   "notabene_description": "Arbitrum (Arbitrum One)",
   "decimals": "18",

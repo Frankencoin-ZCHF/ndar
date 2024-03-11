@@ -4,5 +4,7 @@
   "notabene_description": "Pendle",
   "decimals": "18",
   "coingecko_id": "pendle",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "pendle",
+  "chainalysis_network": "Ethereum"
 }

@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x86ed939B500E121C0C5f493F399084Db596dAd20",
-    "notabene_asset": "SPC",
-    "notabene_description": "SpaceChain (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "spacechain-erc-20",
-    "coinmarketcap_id": "2410",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x86ed939B500E121C0C5f493F399084Db596dAd20",
+  "notabene_asset": "SPC",
+  "notabene_description": "SpaceChain (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "spacechain-erc-20",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "2410",
+  "chainalysis_asset": "spc",
+  "chainalysis_network": "Ethereum"
 }

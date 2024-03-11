@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x0e8d6b471e332f140e7d9dbb99e5e3822f728da6",
-    "notabene_asset": "ABYSS",
-    "notabene_description": "Abyss (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "the-abyss",
-    "coinmarketcap_id": "2847",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x0e8d6b471e332f140e7d9dbb99e5e3822f728da6",
+  "notabene_asset": "ABYSS",
+  "notabene_description": "Abyss (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "the-abyss",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "2847",
+  "chainalysis_asset": "abyss",
+  "chainalysis_network": "Ethereum"
 }

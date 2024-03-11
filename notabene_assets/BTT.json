@@ -4,5 +4,7 @@
   "notabene_description": "BitTorrent",
   "decimals": "18",
   "coingecko_id": "bittorrent",
-  "notabene_network": "tron"
+  "notabene_network": "tron",
+  "chainalysis_asset": "btt",
+  "chainalysis_network": "Tron"
 }

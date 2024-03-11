@@ -4,5 +4,7 @@
   "notabene_description": "DAI (zkSync)",
   "decimals": "6",
   "coingecko_id": "dai",
-  "notabene_network": "zksync"
+  "notabene_network": "zksync",
+  "chainalysis_asset": "dai",
+  "chainalysis_network": "zkSync"
 }

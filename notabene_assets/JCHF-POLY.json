@@ -4,5 +4,7 @@
   "notabene_description": "Jarvis Synthetic Swiss Franc (polygon)",
   "decimals": "18",
   "coingecko_id": "jarvis-synthetic-swiss-franc",
-  "notabene_network": "polygon"
+  "notabene_network": "polygon",
+  "chainalysis_asset": "jchf",
+  "chainalysis_network": "Polygon"
 }

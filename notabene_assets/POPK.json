@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0xaC12e8f6b0C17d7B736A800920b336d764b59973",
-    "notabene_asset": "POPK",
-    "notabene_description": "POPKON (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "popkon",
-    "coinmarketcap_id": "18596",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0xaC12e8f6b0C17d7B736A800920b336d764b59973",
+  "notabene_asset": "POPK",
+  "notabene_description": "POPKON (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "popkon",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "18596",
+  "chainalysis_asset": "popk",
+  "chainalysis_network": "Ethereum"
 }

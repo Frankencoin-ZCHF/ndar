@@ -5,5 +5,7 @@
   "decimals": "6",
   "coingecko_id": "usd-coin",
   "notabene_network": "near",
-  "coinmarketcap_id": "3408"
+  "coinmarketcap_id": "3408",
+  "chainalysis_asset": "usdc",
+  "chainalysis_network": "Near"
 }

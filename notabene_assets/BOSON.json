@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0xC477D038d5420C6A9e0b031712f61c5120090de9",
-    "notabene_asset": "BOSON",
-    "notabene_description": "Boson Protocol (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "boson-protocol",
-    "coinmarketcap_id": "8827",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0xC477D038d5420C6A9e0b031712f61c5120090de9",
+  "notabene_asset": "BOSON",
+  "notabene_description": "Boson Protocol (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "boson-protocol",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "8827",
+  "chainalysis_asset": "boson",
+  "chainalysis_network": "Ethereum"
 }

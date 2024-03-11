@@ -1,4 +1,5 @@
 {
   "notabene_network": "ontology",
-  "caip2": "ontology:mainnet"
+  "caip2": "ontology:mainnet",
+  "chainalysis_network": "Ontology"
 }

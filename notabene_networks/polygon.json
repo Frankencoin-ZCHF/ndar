@@ -2,10 +2,7 @@
   "notabene_network": "polygon",
   "notabene_asset_sufix": "POLY",
   "caip2": "eip155:137",
-  "blockchain_explorer": [
-    "https://polygonscan.com/tokens"
-  ],
-  "caip19_asset_namespaces": [
-    "erc20"
-  ]
+  "blockchain_explorer": ["https://polygonscan.com/tokens"],
+  "caip19_asset_namespaces": ["erc20"],
+  "chainalysis_network": "Polygon"
 }

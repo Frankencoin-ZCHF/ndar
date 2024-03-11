@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "curve-dao-token",
   "notabene_network": "polygon",
-  "coinmarketcap_id": "6538"
+  "coinmarketcap_id": "6538",
+  "chainalysis_asset": "crv",
+  "chainalysis_network": "Polygon"
 }

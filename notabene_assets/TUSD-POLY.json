@@ -4,5 +4,7 @@
   "notabene_description": "TrueUSD (Polygon)",
   "decimals": "18",
   "coingecko_id": "true-usd",
-  "notabene_network": "polygon"
+  "notabene_network": "polygon",
+  "chainalysis_asset": "tusd",
+  "chainalysis_network": "Polygon"
 }

@@ -4,5 +4,7 @@
   "notabene_description": "LP 3pool Curve",
   "decimals": "18",
   "coingecko_id": "lp-3pool-curve",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "3crv",
+  "chainalysis_network": "Ethereum"
 }

@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "moonedge",
   "notabene_network": "polygon",
-  "coinmarketcap_id": "10695"
+  "coinmarketcap_id": "10695",
+  "chainalysis_asset": "mooned",
+  "chainalysis_network": "Polygon"
 }

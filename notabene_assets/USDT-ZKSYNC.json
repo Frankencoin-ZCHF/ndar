@@ -4,5 +4,7 @@
   "notabene_description": "USDT (zkSync)",
   "decimals": "6",
   "coingecko_id": "tether",
-  "notabene_network": "zksync"
+  "notabene_network": "zksync",
+  "chainalysis_asset": "usdt",
+  "chainalysis_network": "zkSync"
 }

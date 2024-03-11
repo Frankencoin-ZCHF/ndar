@@ -4,5 +4,7 @@
   "notabene_description": "CyberConnect (ethereum)",
   "decimals": "18",
   "coingecko_id": "cyberconnect",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "cyber",
+  "chainalysis_network": "Ethereum"
 }

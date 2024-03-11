@@ -5,5 +5,7 @@
   "decimals": "6",
   "coingecko_id": "tether",
   "notabene_network": "near",
-  "coinmarketcap_id": "825"
+  "coinmarketcap_id": "825",
+  "chainalysis_asset": "usdt",
+  "chainalysis_network": "Near"
 }

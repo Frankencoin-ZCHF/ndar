@@ -4,5 +4,7 @@
   "notabene_description": "Conflux",
   "decimals": "18",
   "coingecko_id": "conflux-token",
-  "notabene_network": "conflux"
+  "notabene_network": "conflux",
+  "chainalysis_asset": "cfx",
+  "chainalysis_network": "Conflux"
 }

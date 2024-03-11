@@ -4,5 +4,7 @@
   "notabene_description": "USDC (Fantom)",
   "decimals": "6",
   "coingecko_id": "usd-coin",
-  "notabene_network": "fantom"
+  "notabene_network": "fantom",
+  "chainalysis_asset": "usdc",
+  "chainalysis_network": "Fantom"
 }

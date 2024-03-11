@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x6a4C76874e686A7d080D173987A35A9c48905583",
-    "notabene_asset": "LPNT",
-    "notabene_description": "Luxurious Pro Network Token (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "luxurious-pro-network-token",
-    "coinmarketcap_id": "8501",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x6a4C76874e686A7d080D173987A35A9c48905583",
+  "notabene_asset": "LPNT",
+  "notabene_description": "Luxurious Pro Network Token (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "luxurious-pro-network-token",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "8501",
+  "chainalysis_asset": "lpnt",
+  "chainalysis_network": "Ethereum"
 }

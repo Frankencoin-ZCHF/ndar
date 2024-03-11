@@ -4,5 +4,7 @@
   "notabene_description": "Measurable Data",
   "decimals": "18",
   "coingecko_id": "measurable-data-token",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "mdt",
+  "chainalysis_network": "Ethereum"
 }

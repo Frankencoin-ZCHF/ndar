@@ -4,5 +4,7 @@
   "notabene_description": "USDT (Arbitrum One)",
   "decimals": "6",
   "coingecko_id": "tether",
-  "notabene_network": "arbitrum-one"
+  "notabene_network": "arbitrum-one",
+  "chainalysis_asset": "usdt",
+  "chainalysis_network": "Arbitrum One"
 }

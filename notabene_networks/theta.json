@@ -1,5 +1,6 @@
 {
   "notabene_network": "theta",
   "notabene_asset_sufix": "THETA",
-  "caip2": "eip155:361"
+  "caip2": "eip155:361",
+  "chainalysis_network": "Theta"
 }

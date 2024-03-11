@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "ocavu-network",
   "notabene_network": "polygon",
-  "coinmarketcap_id": "20350"
+  "coinmarketcap_id": "20350",
+  "chainalysis_asset": "ocavu",
+  "chainalysis_network": "Polygon"
 }

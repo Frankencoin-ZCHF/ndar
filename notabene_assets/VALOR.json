@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "smart-valor",
   "notabene_network": "ethereum",
-  "coinmarketcap_id": "3875"
+  "coinmarketcap_id": "3875",
+  "chainalysis_asset": "valor",
+  "chainalysis_network": "Ethereum"
 }

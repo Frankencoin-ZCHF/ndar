@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x32E6C34Cd57087aBBD59B5A4AECC4cB495924356",
-    "notabene_asset": "BTBS",
-    "notabene_description": "BitBase Token (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "bitbase-token",
-    "coinmarketcap_id": "11085",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x32E6C34Cd57087aBBD59B5A4AECC4cB495924356",
+  "notabene_asset": "BTBS",
+  "notabene_description": "BitBase Token (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "bitbase-token",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "11085",
+  "chainalysis_asset": "btbs",
+  "chainalysis_network": "Ethereum"
 }

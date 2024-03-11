@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x2162f572B25f7358db9376AB58a947a4e45CeDE1",
-    "notabene_asset": "LBL",
-    "notabene_description": "Label Foundation (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "label-foundation",
-    "coinmarketcap_id": "12988",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x2162f572B25f7358db9376AB58a947a4e45CeDE1",
+  "notabene_asset": "LBL",
+  "notabene_description": "Label Foundation (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "label-foundation",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "12988",
+  "chainalysis_asset": "lbl",
+  "chainalysis_network": "Ethereum"
 }

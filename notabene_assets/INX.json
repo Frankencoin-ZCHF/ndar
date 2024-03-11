@@ -5,7 +5,9 @@
   "decimals": "18",
   "coingecko_id": "inx-token-2",
   "notabene_network": "ethereum",
+  "chainalysis_asset": "inx",
+  "crystal_id": "inx",
   "trmlabs_asset": "inx",
   "trmlabs_chain": "ethereum",
-  "crystal_id": "inx"
+  "chainalysis_network": "Ethereum"
 }

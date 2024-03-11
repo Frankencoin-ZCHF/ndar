@@ -4,5 +4,7 @@
   "notabene_description": "Mantle (Ethereum)",
   "decimals": "18",
   "coingecko_id": "mantle",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "mnt",
+  "chainalysis_network": "Ethereum"
 }

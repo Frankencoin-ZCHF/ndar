@@ -7,6 +7,8 @@
   "notabene_network": "polkadot",
   "elliptic_asset": "DOT",
   "elliptic_blockchain": "polkadot",
+  "chainalysis_asset": "dot",
   "crystal_id": "32608",
-  "crystal_currency": "xlm"
+  "crystal_currency": "xlm",
+  "chainalysis_network": "Polkadot"
 }

@@ -1,9 +1,11 @@
 {
-    "asset_type": "eip155:1/erc20:0x33D0568941C0C64ff7e0FB4fbA0B11BD37deEd9f",
-    "notabene_asset": "RAMP",
-    "notabene_description": "RAMP (ethereum)",
-    "decimals": "18",
-    "coingecko_id": "ramp",
-    "coinmarketcap_id": "7463",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x33D0568941C0C64ff7e0FB4fbA0B11BD37deEd9f",
+  "notabene_asset": "RAMP",
+  "notabene_description": "RAMP (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "ramp",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "7463",
+  "chainalysis_asset": "ramp",
+  "chainalysis_network": "Ethereum"
 }

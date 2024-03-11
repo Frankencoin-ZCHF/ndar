@@ -4,5 +4,7 @@
   "notabene_description": "Ethereum (Polygon zkEVM)",
   "decimals": "18",
   "coingecko_id": "ethereum",
-  "notabene_network": "polygon_zkevm"
+  "notabene_network": "polygon_zkevm",
+  "chainalysis_asset": "eth",
+  "chainalysis_network": "Polygon_ZKEVM"
 }

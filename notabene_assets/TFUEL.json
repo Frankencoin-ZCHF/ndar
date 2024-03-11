@@ -5,7 +5,9 @@
   "decimals": "18",
   "coingecko_id": "theta-fuel",
   "notabene_network": "theta",
+  "coinmarketcap_id": "3822",
   "elliptic_asset": "TFUEL",
   "elliptic_blockchain": "theta",
-  "coinmarketcap_id": "3822"
+  "chainalysis_asset": "tfuel",
+  "chainalysis_network": "Theta"
 }

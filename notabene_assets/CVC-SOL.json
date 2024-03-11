@@ -6,5 +6,7 @@
   "coingecko_id": "civic",
   "notabene_network": "solana",
   "elliptic_asset": "CVC",
-  "elliptic_blockchain": "solana"
+  "elliptic_blockchain": "solana",
+  "chainalysis_asset": "cvc",
+  "chainalysis_network": "Solana"
 }

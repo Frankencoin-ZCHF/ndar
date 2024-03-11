@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "plotx",
   "notabene_network": "polygon",
-  "coinmarketcap_id": "7422"
+  "coinmarketcap_id": "7422",
+  "chainalysis_asset": "plot",
+  "chainalysis_network": "Polygon"
 }
