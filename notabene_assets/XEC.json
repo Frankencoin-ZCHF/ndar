@@ -1,5 +1,5 @@
 {
-  "asset_type": "bip122:0000000000000000011865af4122fe3b/native:0x80000383",
+  "asset_type": "bip122:0000000000000000011865af4122fe3b/slip44:899",
   "notabene_asset": "XEC",
   "notabene_description": "eCash (bitcoin_cash)",
   "decimals": "2",
