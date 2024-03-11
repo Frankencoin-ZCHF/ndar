@@ -2,5 +2,8 @@
   "notabene_network": "tron",
   "notabene_asset_sufix": "TRON",
   "chainalysis_network": "Tron",
-  "caip2": "tron:mainnet"
+  "caip2": "tron:mainnet",
+  "caip19_asset_namespaces": [
+    "trc20"
+  ]
 }

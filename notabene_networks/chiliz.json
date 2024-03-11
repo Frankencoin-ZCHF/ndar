@@ -1,5 +1,8 @@
 {
   "notabene_network": "chiliz",
   "chainalysis_network": "Chiliz",
-  "caip2": "eip155:88888"
+  "caip2": "eip155:88888",
+  "caip19_asset_namespaces": [
+    "erc20"
+  ]
 }

@@ -2,5 +2,6 @@
   "notabene_network": "linea",
   "notabene_asset_sufix": "LINEA",
   "caip2": "eip155:59144",
+  "caip19_asset_namespaces": ["erc20"],
   "chainalysis_network": "Linea"
 }
