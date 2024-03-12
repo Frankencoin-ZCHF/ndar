@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:1/erc20:0xfaba6f8e4a5e8ab82f62fe7c39859fa577269be3",
+  "notabene_asset": "ONDO",
+  "notabene_description": "Ondo (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "ondo-finance",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "21159"
+}
