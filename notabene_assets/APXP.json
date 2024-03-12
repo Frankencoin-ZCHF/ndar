@@ -1,8 +1,10 @@
 {
-    "asset_type": "eip155:1/erc20:0x601a0eE18E9DCdc70658d8B87a748e11344D3A45",
-    "notabene_asset": "APXP",
-    "notabene_description": "APEX Protocol (ethereum)",
-    "decimals": "18",
-    "coinmarketcap_id": "16017",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x601a0eE18E9DCdc70658d8B87a748e11344D3A45",
+  "notabene_asset": "APXP",
+  "notabene_description": "APEX Protocol (ethereum)",
+  "decimals": "18",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "APXP",
+  "coinmarketcap_id": "16017",
+  "chainalysis_network": "Ethereum"
 }

@@ -1,8 +1,10 @@
 {
-    "asset_type": "eip155:1/erc20:0x8315472Bae77F9a2B856A67Eb0796480AafCd51c",
-    "notabene_asset": "MMAON",
-    "notabene_description": "MMAON (ethereum)",
-    "decimals": "18",
-    "coinmarketcap_id": "9169",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x8315472Bae77F9a2B856A67Eb0796480AafCd51c",
+  "notabene_asset": "MMAON",
+  "notabene_description": "MMAON (ethereum)",
+  "decimals": "18",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "MMAON",
+  "coinmarketcap_id": "9169",
+  "chainalysis_network": "Ethereum"
 }

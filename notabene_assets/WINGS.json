@@ -1,8 +1,10 @@
 {
-    "asset_type": "eip155:1/erc20:0x667088b212ce3d06a1b553a7221E1fD19000d9aF",
-    "notabene_asset": "WINGS",
-    "notabene_description": "Wings DAO (ethereum)",
-    "decimals": "18",
-    "coinmarketcap_id": "1500",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x667088b212ce3d06a1b553a7221E1fD19000d9aF",
+  "notabene_asset": "WINGS",
+  "notabene_description": "Wings DAO (ethereum)",
+  "decimals": "18",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "WINGS",
+  "coinmarketcap_id": "1500",
+  "chainalysis_network": "Ethereum"
 }

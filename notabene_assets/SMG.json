@@ -1,8 +1,10 @@
 {
-    "asset_type": "eip155:1/erc20:0x0d7719cc9c60fc6118211f25e2adebbe698812a4",
-    "notabene_asset": "SMG",
-    "notabene_description": "Smaugs NFT (ethereum)",
-    "decimals": "8",
-    "coinmarketcap_id": "9491",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x0d7719cc9c60fc6118211f25e2adebbe698812a4",
+  "notabene_asset": "SMG",
+  "notabene_description": "Smaugs NFT (ethereum)",
+  "decimals": "8",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "SMG",
+  "coinmarketcap_id": "9491",
+  "chainalysis_network": "Ethereum"
 }
