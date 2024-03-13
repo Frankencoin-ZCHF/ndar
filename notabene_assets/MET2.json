@@ -1,8 +1,10 @@
 {
-    "asset_type": "eip155:1/erc20:0x2Ebd53d035150f328bd754D6DC66B99B0eDB89aa",
-    "notabene_asset": "MET2",
-    "notabene_description": "Metronome (ethereum)",
-    "decimals": "18",
-    "coinmarketcap_id": "2873",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x2Ebd53d035150f328bd754D6DC66B99B0eDB89aa",
+  "notabene_asset": "MET2",
+  "notabene_description": "Metronome (ethereum)",
+  "decimals": "18",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "MET",
+  "coinmarketcap_id": "2873",
+  "chainalysis_network": "Ethereum"
 }

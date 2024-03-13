@@ -1,8 +1,10 @@
 {
-    "asset_type": "eip155:1/erc20:0x9b62ec1453cea5dde760aaf662048ca6eeb66e7f",
-    "notabene_asset": "ECELL",
-    "notabene_description": "Ethereum Cell Network (ethereum)",
-    "decimals": "2",
-    "coinmarketcap_id": "7212",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x9b62ec1453cea5dde760aaf662048ca6eeb66e7f",
+  "notabene_asset": "ECELL",
+  "notabene_description": "Ethereum Cell Network (ethereum)",
+  "decimals": "2",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ECELL",
+  "coinmarketcap_id": "7212",
+  "chainalysis_network": "Ethereum"
 }

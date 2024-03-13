@@ -1,8 +1,10 @@
 {
-    "asset_type": "eip155:1/erc20:0xd7f5CABdF696D7d1bf384D7688926A4bdB092c67",
-    "notabene_asset": "DRCM",
-    "notabene_description": "DRC Mobility (ethereum)",
-    "decimals": "18",
-    "coinmarketcap_id": "1374",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0xd7f5CABdF696D7d1bf384D7688926A4bdB092c67",
+  "notabene_asset": "DRCM",
+  "notabene_description": "DRC Mobility (ethereum)",
+  "decimals": "18",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "BLOCKPAY",
+  "coinmarketcap_id": "1374",
+  "chainalysis_network": "Ethereum"
 }

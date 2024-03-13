@@ -1,8 +1,10 @@
 {
-    "asset_type": "eip155:1/erc20:0x5e031a5bc1c6b6e86a49e0b0f2e757800f1d0fff",
-    "notabene_asset": "DAF",
-    "notabene_description": "DaFIN (ethereum)",
-    "decimals": "18",
-    "coinmarketcap_id": "17529",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x5e031a5bc1c6b6e86a49e0b0f2e757800f1d0fff",
+  "notabene_asset": "DAF",
+  "notabene_description": "DaFIN (ethereum)",
+  "decimals": "18",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "DAF",
+  "coinmarketcap_id": "17529",
+  "chainalysis_network": "Ethereum"
 }

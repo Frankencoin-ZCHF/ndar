@@ -1,8 +1,10 @@
 {
-    "asset_type": "eip155:1/erc20:0x7db5af2B9624e1b3B4Bb69D6DeBd9aD1016A58Ac",
-    "notabene_asset": "VOLTINU",
-    "notabene_description": "Volt Inu (ethereum)",
-    "decimals": "9",
-    "coinmarketcap_id": "19650",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x7db5af2B9624e1b3B4Bb69D6DeBd9aD1016A58Ac",
+  "notabene_asset": "VOLTINU",
+  "notabene_description": "Volt Inu (ethereum)",
+  "decimals": "9",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "VOLT",
+  "coinmarketcap_id": "19650",
+  "chainalysis_network": "Ethereum"
 }

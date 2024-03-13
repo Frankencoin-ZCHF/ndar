@@ -1,8 +1,10 @@
 {
-    "asset_type": "eip155:1/erc20:0x76574C7B61b07Ba14EAce42e60cc73a08038DA85",
-    "notabene_asset": "ME",
-    "notabene_description": "ALL.ME (ethereum)",
-    "decimals": "18",
-    "coinmarketcap_id": "6026",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0x76574C7B61b07Ba14EAce42e60cc73a08038DA85",
+  "notabene_asset": "ME",
+  "notabene_description": "ALL.ME (ethereum)",
+  "decimals": "18",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ME",
+  "coinmarketcap_id": "6026",
+  "chainalysis_network": "Ethereum"
 }

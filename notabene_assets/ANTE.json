@@ -1,8 +1,10 @@
 {
-    "asset_type": "eip155:1/erc20:0xbb70AdbE39408cB1E5258702ea8ADa7c81165b73",
-    "notabene_asset": "ANTE",
-    "notabene_description": "AnteDAO (ethereum)",
-    "decimals": "18",
-    "coinmarketcap_id": "20431",
-    "notabene_network": "ethereum"
+  "asset_type": "eip155:1/erc20:0xbb70AdbE39408cB1E5258702ea8ADa7c81165b73",
+  "notabene_asset": "ANTE",
+  "notabene_description": "AnteDAO (ethereum)",
+  "decimals": "18",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ANTE",
+  "coinmarketcap_id": "20431",
+  "chainalysis_network": "Ethereum"
 }
