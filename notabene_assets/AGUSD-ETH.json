@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:1/erc20:0x0000206329b97db379d5e1bf586bbdb969c63274",
+  "notabene_asset": "AGUSD-ETH",
+  "notabene_description": "Angle USD (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "angle-usd",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "AGUSD"
+}
