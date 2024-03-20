@@ -1,0 +1,9 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+  "notabene_asset": "JUP-SOL",
+  "notabene_description": "Jupiter (solana)",
+  "decimals": "6",
+  "coingecko_id": "jupiter-exchange-solana",
+  "notabene_network": "solana",
+  "chainalysis_asset": "JUP"
+}
