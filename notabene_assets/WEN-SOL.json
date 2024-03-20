@@ -1,0 +1,9 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:WENWENvqqNya429ubCdR81ZmD69brwQaaBYY6p3LCpk",
+  "notabene_asset": "WEN-SOL",
+  "notabene_description": "Wen (solana)",
+  "decimals": "5",
+  "coingecko_id": "wen-4",
+  "notabene_network": "solana",
+  "chainalysis_asset": "$WEN"
+}
