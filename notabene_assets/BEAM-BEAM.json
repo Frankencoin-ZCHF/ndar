@@ -1,0 +1,8 @@
+{
+  "asset_type": "beam:mainnet/slip44:1533",
+  "notabene_asset": "BEAM-BEAM",
+  "notabene_description": "BEAM (beam)",
+  "decimals": "8",
+  "coingecko_id": "beam",
+  "notabene_network": "beam"
+}
