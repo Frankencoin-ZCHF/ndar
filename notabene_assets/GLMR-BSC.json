@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:56/bep20:0x76f3ce6af26de7a9854dbd153acd8f46a2cf5133",
+  "notabene_asset": "GLMR-BSC",
+  "notabene_description": "Moonbeam (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "moonbeam",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "GLMR",
+  "coinmarketcap_id": "6836"
+}
