@@ -1,0 +1,10 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3",
+  "notabene_asset": "PYTH-SOL",
+  "notabene_description": "Pyth Network (solana)",
+  "decimals": "6",
+  "coingecko_id": "pyth-network",
+  "notabene_network": "solana",
+  "chainalysis_asset": "PYTH",
+  "coinmarketcap_id": "28177"
+}
