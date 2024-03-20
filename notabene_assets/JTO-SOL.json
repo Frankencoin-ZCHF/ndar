@@ -1,0 +1,9 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+  "notabene_asset": "JTO-SOL",
+  "notabene_description": "Jito (solana)",
+  "decimals": "9",
+  "coingecko_id": "jito-governance-token",
+  "notabene_network": "solana",
+  "chainalysis_asset": "JTO"
+}
