@@ -1,0 +1,8 @@
+{
+  "asset_type": "new-bts:mainnet/native:nbs",
+  "notabene_asset": "NBS",
+  "notabene_description": "New BitShares",
+  "decimals": "5",
+  "coingecko_id": "new-bitshares",
+  "notabene_network": "new_bitshares"
+}
