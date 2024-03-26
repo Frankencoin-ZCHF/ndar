@@ -1,6 +1,6 @@
 {
   "asset_type": "eip155:10/erc20:0x0000206329b97db379d5e1bf586bbdb969c63274",
-  "notabene_asset": "AGUSD-OP",
+  "notabene_asset": "AGUSD-OPT",
   "notabene_description": "Angle USD (optimism)",
   "decimals": "18",
   "coingecko_id": "angle-usd",
