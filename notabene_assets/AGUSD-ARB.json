@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:42161/0x0000206329b97db379d5e1bf586bbdb969c63274",
+  "asset_type": "eip155:42161/erc20:0x0000206329b97db379d5e1bf586bbdb969c63274",
   "notabene_asset": "AGUSD-ARB",
   "notabene_description": "Angle USD (arbitrum-one)",
   "decimals": "18",
