@@ -1,5 +1,5 @@
 {
-  "asset_type": "cosmos:pacific-1/native:",
+  "asset_type": "cosmos:pacific-1/native:sei",
   "notabene_asset": "SEI",
   "notabene_description": "Sei (sei)",
   "decimals": "6",
