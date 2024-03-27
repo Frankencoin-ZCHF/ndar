@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xed1ddc491a2c8b1f7d6e8933580a47e124ea38db",
+  "notabene_asset": "IOC-ETH",
+  "notabene_description": "Intelligence On Chain (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "intelligence-on-chain",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "IOC",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "495"
+}
