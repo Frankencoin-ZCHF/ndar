@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:56/bep20:0x735c522c20305d868f2c14654b878950f820dc50",
+  "notabene_asset": "BEE",
+  "notabene_description": "BNBEE (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "bnbee",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "BEE",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "28923"
+}
