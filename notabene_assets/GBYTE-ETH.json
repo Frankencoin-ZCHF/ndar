@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x31f69de127c8a0ff10819c0955490a4ae46fcc2a",
+  "notabene_asset": "GBYTE-ETH",
+  "notabene_description": "Obyte (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "byteball",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "GBYTE",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "1492"
+}
