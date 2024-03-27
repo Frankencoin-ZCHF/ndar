@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x2aeabde1ab736c59e9a19bed67681869eef39526",
+  "notabene_asset": "DOVU-ETH",
+  "notabene_description": "DOVU (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "dovu-2",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "DOVU",
+  "chainalysis_network": "Ethereum"
+}
