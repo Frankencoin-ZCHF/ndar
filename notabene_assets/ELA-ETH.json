@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0xe6fd75ff38adca4b97fbcd938c86b98772431867",
+  "notabene_asset": "ELA-ETH",
+  "notabene_description": "Elastos (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "elastos",
+  "notabene_network": "ethereum",
+  "trmlabs_asset": "ela",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "ELA",
+  "chainalysis_network": "Ethereum"
+}
