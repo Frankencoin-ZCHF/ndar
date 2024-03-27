@@ -1,0 +1,11 @@
+{
+  "asset_type": "cosmos:pacific-1/native:sei",
+  "notabene_asset": "SEI",
+  "notabene_description": "Sei (sei)",
+  "decimals": "6",
+  "coingecko_id": "sei-network",
+  "notabene_network": "sei",
+  "chainalysis_asset": "SEI",
+  "chainalysis_network": "Sei",
+  "coinmarketcap_id": "23149"
+}
