@@ -1,0 +1,10 @@
+{
+  "asset_type": "tezos:NetXdQprcVkpaWU/tzip012:KT1XTxpQvo7oRCqp85LikEZgAZ22uDxhbWJv",
+  "notabene_asset": "GIF",
+  "notabene_description": "GIF DAO (tezos)",
+  "decimals": "0",
+  "coingecko_id": "gif-dao",
+  "notabene_network": "tezos",
+  "chainalysis_asset": "GIF",
+  "chainalysis_network": "Tezos"
+}
