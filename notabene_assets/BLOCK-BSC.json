@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:56/bep20:0xbc7a566b85ef73f935e640a06b5a8b031cd975df",
+  "notabene_asset": "BLOCK-BSC",
+  "notabene_description": "Blockasset (binance_smart_chain)",
+  "decimals": "6",
+  "coingecko_id": "blockasset",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "BLOCK",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "15752"
+}
