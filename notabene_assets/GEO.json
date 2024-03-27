@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x147faf8de9d8d8daae129b187f0d02d819126750",
+  "notabene_asset": "GEO",
+  "notabene_description": "GeoDB (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "geodb",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "GEO",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "5590"
+}
