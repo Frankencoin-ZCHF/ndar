@@ -1,0 +1,13 @@
+{
+  "asset_type": "tron:mainnet/trc20:TCFLL5dx5ZJdKnWuesXxi1VPwjLVmWZZy9",
+  "notabene_asset": "JST",
+  "notabene_description": "JUST (tron)",
+  "decimals": "18",
+  "coingecko_id": "just",
+  "notabene_network": "tron",
+  "elliptic_asset": "JST",
+  "elliptic_blockchain": "tron",
+  "chainalysis_asset": "JST",
+  "chainalysis_network": "Tron",
+  "coinmarketcap_id": "5488"
+}
