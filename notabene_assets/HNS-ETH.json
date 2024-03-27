@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xa771b49064da011df051052848477f18dba1d2ac",
+  "notabene_asset": "HNS-ETH",
+  "notabene_description": "Handshake (ethereum)",
+  "decimals": "6",
+  "coingecko_id": "handshake",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "HNS",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "5221"
+}
