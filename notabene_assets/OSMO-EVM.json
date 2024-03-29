@@ -1,5 +1,5 @@
 {
-  "asset_type": "cosmos:evmos_9001-2/token:0xfa3c22c069b9556a4b2f7ece1ee3b467909f4864",
+  "asset_type": "cosmos:evmos_9001-2/ibc:osmo",
   "notabene_asset": "OSMO-EVM",
   "notabene_description": "Osmosis (evmos)",
   "decimals": "6",
