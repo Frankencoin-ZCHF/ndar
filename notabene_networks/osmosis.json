@@ -1,5 +1,6 @@
 {
-  "notabene_network": "Osmosis",
+  "notabene_network": "osmosis",
   "chainalysis_network": "Osmosis",
-  "caip2": "osmosis:mainnet"
+  "caip2": "cosmos:osmosis-1",
+  "notabene_asset_sufix": "OSMO"
 }
