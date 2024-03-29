@@ -1,10 +1,11 @@
 {
-  "asset_type": "cosmos:cosmoshub-3/erc20:ibc/64BA6E31FE887D66C6F8F31C7B1A80C7CA179239677B4088BB55F5EA07DBE273",
+  "asset_type": "cosmos:cosmoshub-3/ibc:inj",
   "notabene_asset": "INJ-COS",
   "notabene_description": "Injective (cosmos)",
   "decimals": "6",
   "coingecko_id": "injective-protocol",
   "notabene_network": "cosmos",
   "chainalysis_asset": "INJ",
+  "chainalysis_network": "Cosmos",
   "coinmarketcap_id": "7226"
 }
