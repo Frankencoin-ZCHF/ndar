@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:8217/erc20:0x6a6184283af9f62da739f8b309c5fca61e2f1400",
+  "notabene_asset": "TOKKI-KLAY",
+  "chainalysis_asset": "TOKKI",
+  "chainalysis_network": "Klaytn",
+  "notabene_description": "CRYPTOKKI (klay-token)",
+  "decimals": "18",
+  "coingecko_id": "cryptokki",
+  "coinmarketcap_id": "21485",
+  "notabene_network": "klay-token"
+}

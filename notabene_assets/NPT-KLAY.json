@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:8217/erc20:0xe06597d02a2c3aa7a9708de2cfa587b128bd3815",
+  "notabene_asset": "NPT-KLAY",
+  "chainalysis_asset": "NPT",
+  "chainalysis_network": "Klaytn",
+  "notabene_description": "Neopin Token (klay-token)",
+  "decimals": "18",
+  "coingecko_id": "neopin",
+  "coinmarketcap_id": "18966",
+  "notabene_network": "klay-token"
+}
