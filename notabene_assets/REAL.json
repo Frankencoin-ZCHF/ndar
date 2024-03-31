@@ -1,0 +1,11 @@
+{
+    "asset_type": "tron:mainnet/trc20:TGBfBt6Y2Dm3RHdNpZAdqywBsvfdysf834",
+    "notabene_asset": "REAL",
+    "chainalysis_asset": "REAL",
+    "chainalysis_network": "Tron",
+    "notabene_description": "RealLink (tron)",
+    "decimals": "6",
+    "coingecko_id": "reallink",
+    "coinmarketcap_id": "14721",
+    "notabene_network": "tron"
+}

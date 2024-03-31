@@ -1,0 +1,11 @@
+{
+    "asset_type": "tron:mainnet/trc20:TPYmHEhy5n8TCEfYGqW2rPxsghSfzghPDn",
+    "notabene_asset": "USDD",
+    "chainalysis_asset": "USDD",
+    "chainalysis_network": "Tron",
+    "notabene_description": "Decentralized USD (tron)",
+    "decimals": "18",
+    "coingecko_id": "usdd",
+    "coinmarketcap_id": "19891",
+    "notabene_network": "tron"
+}
