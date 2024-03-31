@@ -1,0 +1,8 @@
+{
+  "notabene_network": "moonbeam",
+  "chainalysis_network": "Moonbeam",
+  "caip2": "eip155:1284",
+  "caip19_asset_namespaces": [
+    "erc20"
+  ]
+}
