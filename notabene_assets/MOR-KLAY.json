@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:8217/erc20:0xcf87ca1efee022abdc3da10467307b3ad296ef85",
+  "notabene_asset": "MOR-KLAY",
+  "chainalysis_asset": "MOR",
+  "chainalysis_network": "Klaytn",
+  "notabene_description": "Moreal (klay-token)",
+  "decimals": "18",
+  "coinmarketcap_id": "20596",
+  "notabene_network": "klay-token"
+}
