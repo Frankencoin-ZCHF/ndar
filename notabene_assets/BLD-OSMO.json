@@ -1,0 +1,9 @@
+{
+  "asset_type": "cosmos:osmosis-1/ibc:bld",
+  "notabene_asset": "BLD-OSMO",
+  "notabene_description": "Agoric (osmosis)",
+  "decimals": "6",
+  "coingecko_id": "agoric",
+  "notabene_network": "osmosis",
+  "chainalysis_asset": "BLD"
+}
