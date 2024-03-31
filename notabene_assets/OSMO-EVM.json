@@ -1,0 +1,9 @@
+{
+  "asset_type": "cosmos:evmos_9001-2/ibc:osmo",
+  "notabene_asset": "OSMO-EVM",
+  "notabene_description": "Osmosis (evmos)",
+  "decimals": "6",
+  "coingecko_id": "osmosis",
+  "notabene_network": "evmos",
+  "chainalysis_asset": "OSMO"
+}

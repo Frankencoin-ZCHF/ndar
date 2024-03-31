@@ -1,5 +1,6 @@
 {
   "notabene_network": "evmos",
   "caip2": "cosmos:evmos_9001-2",
+  "notabene_asset_sufix": "EVM",
   "chainalysis_network": "Evmos"
 }
