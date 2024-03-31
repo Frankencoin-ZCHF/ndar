@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:42/native:lyx",
+  "notabene_asset": "LYX",
+  "notabene_description": "LYX (lukso)",
+  "decimals": "18",
+  "coingecko_id": "lukso-token-2",
+  "notabene_network": "lukso",
+  "coinmarketcap_id": "27622",
+  "chainalysis_asset": "LYX",
+  "chainalysis_network": "Lukso"
+}
