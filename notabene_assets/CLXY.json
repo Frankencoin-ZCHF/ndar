@@ -2,7 +2,7 @@
   "asset_type": "hedera:mainnet/hts:0x00000000000000000000000000000000000d1ea6",
   "notabene_asset": "CLXY",
   "notabene_description": "Calaxy (hedera)",
-  "decimals": "8",
+  "decimals": "6",
   "coingecko_id": "calaxy",
   "notabene_network": "hedera",
   "chainalysis_asset": "CLXY",

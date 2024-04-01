@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:8/erc20:0x500684CE0D4f04aBeDff3e54fCF8acC5E6CFc4bD",
+  "notabene_asset": "GEO-UBIQ",
+  "notabene_description": "GeoCoin (UBIQ)",
+  "decimals": "8",
+  "coingecko_id": "geodb",
+  "notabene_network": "ubiq",
+  "chainalysis_asset": "GEO",
+  "chainalysis_network": "Ubiq"
+}

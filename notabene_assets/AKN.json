@@ -1,0 +1,10 @@
+{
+  "asset_type": "stellar:pubnet/asset:GACSHAJ2XBNKRNJEVDAII6E2EAASIAMDBCLJ3VKSZEWK3KC7Y7DPXUFX",
+  "notabene_asset": "AKN",
+  "notabene_description": "AKoin (stellar)",
+  "decimals": "7",
+  "notabene_network": "stellar",
+  "coinmarketcap_id": "4618",
+  "chainalysis_asset": "AKN",
+  "chainalysis_network": "Stellar"
+}

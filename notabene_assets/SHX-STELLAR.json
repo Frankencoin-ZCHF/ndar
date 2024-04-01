@@ -1,0 +1,11 @@
+{
+  "asset_type": "stellar:pubnet/asset:GDSTRSHXHGJ7ZIVRBXEYE5Q74XUVCUSEKEBR7UCHEUUEK72N7I7KJ6JH",
+  "notabene_asset": "SHX-STELLAR",
+  "notabene_description": "Stronghold Token (stellar)",
+  "decimals": "7",
+  "notabene_network": "stellar",
+  "coinmarketcap_id": "3661",
+  "coingecko_id": "stronghold-token",
+  "chainalysis_asset": "SHX",
+  "chainalysis_network": "Stellar"
+}

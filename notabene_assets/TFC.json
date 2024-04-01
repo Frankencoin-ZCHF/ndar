@@ -1,0 +1,10 @@
+{
+  "asset_type": "stellar:pubnet/asset:GDS3XDJAA4VY6MJYASIGSIMPHZ7AQNZ54RKLWT7MWCOU5YKYEVCNLVS3",
+  "notabene_asset": "TFC",
+  "notabene_description": "TheFutbolCoin (stellar)",
+  "decimals": "7",
+  "notabene_network": "stellar",
+  "coinmarketcap_id": "9872",
+  "chainalysis_asset": "TFC",
+  "chainalysis_network": "Stellar"
+}

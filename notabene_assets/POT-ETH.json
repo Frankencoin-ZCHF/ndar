@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x390603f023a33c76e3a4bf7b6cc9fba5e87dd05d",
+  "notabene_asset": "POT-ETH",
+  "notabene_description": "PotCoin (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "potcoin",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "122",
+  "chainalysis_asset": "POT",
+  "chainalysis_network": "Ethereum"
+}
