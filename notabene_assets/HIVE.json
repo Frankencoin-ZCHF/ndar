@@ -1,0 +1,11 @@
+{
+  "asset_type": "hive:mainnet/native:hive",
+  "notabene_asset": "HIVE",
+  "notabene_description": "Hive (hive)",
+  "decimals": "3",
+  "coingecko_id": "hive",
+  "coinmarketcap_id": "5370",
+  "notabene_network": "hive",
+  "chainalysis_asset": "HIVE",
+  "chainalysis_network": "Hive"
+}
