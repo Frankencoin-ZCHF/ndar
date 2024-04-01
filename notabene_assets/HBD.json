@@ -1,0 +1,11 @@
+{
+  "asset_type": "hive:mainnet/native:hbd",
+  "notabene_asset": "HBD",
+  "notabene_description": "Hive Dollar (hive)",
+  "decimals": "2",
+  "coingecko_id": "hive_dollar",
+  "coinmarketcap_id": "5375",
+  "notabene_network": "hive",
+  "chainalysis_asset": "HBD",
+  "chainalysis_network": "Hive"
+}
