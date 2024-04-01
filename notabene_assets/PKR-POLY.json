@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:137/erc20:0x140a4e80dD8184536acc45F1C452D7540472e6E1",
+  "notabene_asset": "PKR-POLY",
+  "notabene_description": "Polker (polygon)",
+  "decimals": "18",
+  "notabene_network": "polygon",
+  "coingecko_id": "polker",
+  "coinmarketcap_id": "10427",
+  "chainalysis_asset": "PKR",
+  "chainalysis_network": "Polygon"
+}
