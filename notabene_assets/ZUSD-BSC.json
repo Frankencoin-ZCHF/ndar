@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:56/bep20:0xf0186490b18cb74619816cfc7feb51cdbe4ae7b9",
+  "notabene_asset": "ZUSD-BSC",
+  "notabene_description": "Zasset zUSD (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "zasset-zusd",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "ZUSD",
+  "coinmarketcap_id": "8772"
+}
