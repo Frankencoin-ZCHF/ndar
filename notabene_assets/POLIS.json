@@ -1,6 +1,6 @@
 {
-  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/spl:poLisWXnNRwC6oBu1vHiuKQzFjGL4XDSu4g9qjz9qVk",
-  "notabene_asset": "POLIS-SOL",
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:poLisWXnNRwC6oBu1vHiuKQzFjGL4XDSu4g9qjz9qVk",
+  "notabene_asset": "POLIS",
   "notabene_description": "Star Atlas DAO (solana)",
   "decimals": "8",
   "coingecko_id": "star-atlas-dao",
