@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x0d3cbed3f69ee050668adf3d9ea57241cba33a2b",
+  "notabene_asset": "PDA",
+  "notabene_description": "PlayDapp",
+  "decimals": "18",
+  "coingecko_id": "playdapp",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "PDA",
+  "chainalysis_network": "Ethereum"
+}
