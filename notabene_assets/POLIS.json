@@ -1,0 +1,13 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:poLisWXnNRwC6oBu1vHiuKQzFjGL4XDSu4g9qjz9qVk",
+  "notabene_asset": "POLIS",
+  "notabene_description": "Star Atlas DAO (solana)",
+  "decimals": "8",
+  "coingecko_id": "star-atlas-dao",
+  "notabene_network": "solana",
+  "trmlabs_asset": "star_atlas_dao",
+  "trmlabs_chain": "solana",
+  "chainalysis_asset": "POLIS",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "11213"
+}
