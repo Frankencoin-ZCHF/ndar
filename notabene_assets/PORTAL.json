@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:1/erc20:0x1bbe973bef3a977fc51cbed703e8ffdefe001fed",
+  "notabene_asset": "PORTAL",
+  "notabene_description": "Portal (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "portal-2",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "PORTAL"
+}
