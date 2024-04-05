@@ -1,0 +1,13 @@
+{
+  "asset_type": "ton:mainnet/slip44:607",
+  "notabene_asset": "TON-TON",
+  "notabene_description": "Toncoin (the-open-network)",
+  "decimals": "9",
+  "coingecko_id": "the-open-network",
+  "notabene_network": "the-open-network",
+  "elliptic_asset": "TON",
+  "elliptic_blockchain": "ton",
+  "chainalysis_asset": "TON",
+  "chainalysis_network": "TON",
+  "coinmarketcap_id": "6890"
+}
