@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:2020/token:0x1c306872bc82525d72bf3562e8f0aa3f8f26e857",
+  "asset_type": "eip155:2020/erc20:0x1c306872bc82525d72bf3562e8f0aa3f8f26e857",
   "notabene_asset": "YGG-RON",
   "notabene_description": "Yield Guild Games (ronin)",
   "decimals": "18",
