@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1284/slip44:1284",
+  "notabene_asset": "GLMR",
+  "notabene_description": "Moonbeam (moonbeam)",
+  "decimals": "18",
+  "coingecko_id": "moonbeam",
+  "notabene_network": "moonbeam",
+  "chainalysis_asset": "GLMR",
+  "coinmarketcap_id": "6836"
+}
