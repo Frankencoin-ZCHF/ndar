@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/erc20:85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ",
+  "notabene_asset": "W-SOL",
+  "notabene_description": "Wormhole (solana)",
+  "decimals": "6",
+  "coingecko_id": "wormhole",
+  "notabene_network": "solana",
+  "chainalysis_asset": "W",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "29587"
+}
