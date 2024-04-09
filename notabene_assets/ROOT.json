@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xa3d4bee77b05d4a0c943877558ce21a763c4fa29",
+  "notabene_asset": "ROOT",
+  "notabene_description": "The Root Network (ethereum)",
+  "decimals": "6",
+  "coingecko_id": "the-root-network",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ROOT",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "28479"
+}
