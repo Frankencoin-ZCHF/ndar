@@ -1,0 +1,7 @@
+{
+  "notabene_network": "persistence",
+  "caip2": "cosmos:core-1",
+  "notabene_asset_sufix": "PRST",
+  "caip19_asset_namespaces": ["slip44","ibc"],
+  "chainalysis_network": "Persistence"
+}

@@ -1,0 +1,7 @@
+{
+  "notabene_network": "agoric",
+  "caip2": "cosmos:agoric-3",
+  "notabene_asset_sufix": "AGRC",
+  "caip19_asset_namespaces": ["slip44","ibc"],
+  "chainalysis_network": "Agoric"
+}

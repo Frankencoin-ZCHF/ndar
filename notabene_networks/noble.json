@@ -1,0 +1,6 @@
+{
+  "notabene_network": "noble",
+  "caip2": "cosmos:noble-1",
+  "caip19_asset_namespaces": ["slip44","ibc"],
+  "notabene_asset_sufix": "NOBLE"
+}
