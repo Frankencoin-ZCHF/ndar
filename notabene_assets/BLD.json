@@ -1,0 +1,10 @@
+{
+  "asset_type": "cosmos:agoric-3/native:bld",
+  "notabene_asset": "BLD",
+  "notabene_description": "Agoric",
+  "decimals": "6",
+  "coingecko_id": "agoric",
+  "notabene_network": "agoric",
+  "chainalysis_asset": "BLD",
+  "chainalysis_network": "Agoric"
+}

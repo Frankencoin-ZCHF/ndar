@@ -1,0 +1,10 @@
+{
+  "asset_type": "cosmos:osmosis-1/native:osmo",
+  "notabene_asset": "OSMO",
+  "notabene_description": "Osmosis",
+  "decimals": "6",
+  "coingecko_id": "osmosis",
+  "notabene_network": "osmosis",
+  "chainalysis_asset": "OSMO",
+  "chainalysis_network": "Osmosis"
+}
