@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xf819d9cb1c2a819fd991781a822de3ca8607c3c9",
+  "notabene_asset": "UNIBOT",
+  "notabene_description": "Unibot (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "unibot",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "UNIBOT",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "27009"
+}
