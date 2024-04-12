@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0xbe9895146f7af43049ca1c1ae358b0541ea49704",
+  "notabene_asset": "CBETH",
+  "notabene_description": "Coinbase Wrapped Staked ETH (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "coinbase-wrapped-staked-eth",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "CBETH",
+  "chainalysis_network": "Ethereum"
+}

@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x6243d8cea23066d098a15582d81a598b4e8391f4",
+  "notabene_asset": "FLX",
+  "notabene_description": "Reflexer (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "reflexer-ungovernance-token",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "FLX",
+  "chainalysis_network": "Ethereum"
+}

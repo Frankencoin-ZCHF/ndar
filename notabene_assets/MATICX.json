@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0xf03a7eb46d01d9ecaa104558c732cf82f6b6b645",
+  "notabene_asset": "MATICX",
+  "notabene_description": "MATICX (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "stader-maticx",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "MATICX",
+  "chainalysis_network": "Ethereum"
+}

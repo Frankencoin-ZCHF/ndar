@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x9d65ff81a3c488d585bbfb0bfe3c7707c7917f54",
+  "notabene_asset": "SSV",
+  "notabene_description": "SSV Network (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "ssv-network",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "SSV",
+  "chainalysis_network": "Ethereum"
+}

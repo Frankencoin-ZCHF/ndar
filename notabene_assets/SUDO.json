@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x3446dd70b2d52a6bf4a5a192d9b0a161295ab7f9",
+  "notabene_asset": "SUDO",
+  "notabene_description": "Sudo (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "sudoswap",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "SUDO",
+  "chainalysis_network": "Ethereum"
+}

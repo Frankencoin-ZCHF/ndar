@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0xfe67a4450907459c3e1fff623aa927dd4e28c67a",
+  "notabene_asset": "NEXT",
+  "notabene_description": "Connext (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "connext",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "NEXT",
+  "chainalysis_network": "Ethereum"
+}

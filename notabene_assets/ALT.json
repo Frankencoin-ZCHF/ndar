@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x8457CA5040ad67fdebbCC8EdCE889A335Bc0fbFB",
+  "notabene_asset": "ALT",
+  "notabene_description": "Altlayer (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "altlayer",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ALT",
+  "chainalysis_network": "Ethereum"
+}

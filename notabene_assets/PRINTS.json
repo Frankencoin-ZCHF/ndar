@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x4dd28568d05f09b02220b09c2cb307bfd837cb95",
+  "notabene_asset": "PRINTS",
+  "notabene_description": "Fingerprints (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "fingerprints",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "PRINTS",
+  "chainalysis_network": "Ethereum"
+}

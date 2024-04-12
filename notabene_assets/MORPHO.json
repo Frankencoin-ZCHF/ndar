@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x9994e35db50125e0df82e4c2dde62496ce330999",
+  "notabene_asset": "MORPHO",
+  "notabene_description": "Morpho Token (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "morpho",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "MORPHO",
+  "chainalysis_network": "Ethereum"
+}

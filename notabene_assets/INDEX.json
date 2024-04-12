@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x0954906da0bf32d5479e25f46056d22f08464cab",
+  "notabene_asset": "INDEX",
+  "notabene_description": "Index (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "index-cooperative",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "INDEX",
+  "chainalysis_network": "Ethereum"
+}

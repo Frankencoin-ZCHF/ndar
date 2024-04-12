@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x5fab9761d60419c9eeebe3915a8fa1ed7e8d2e1b",
+  "notabene_asset": "DIMO",
+  "notabene_description": "DIMO (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "dimo",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "DIMO",
+  "chainalysis_network": "Ethereum"
+}
