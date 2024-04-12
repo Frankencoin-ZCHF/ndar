@@ -1,0 +1,10 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:JET6zMJWkCN9tpRT2v2jfAmm5VnQFDpUBCyaKojmGtz",
+  "notabene_asset": "JET",
+  "notabene_description": "Jet Protocol (Solana)",
+  "decimals": "9",
+  "coingecko_id": "jet",
+  "notabene_network": "solana",
+  "chainalysis_asset": "JET",
+  "chainalysis_network": "Solana"
+}
