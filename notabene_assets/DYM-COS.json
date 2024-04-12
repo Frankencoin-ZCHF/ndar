@@ -1,0 +1,11 @@
+{
+  "asset_type": "cosmos:cosmoshub-3/ibc:dym",
+  "notabene_asset": "DYM-COS",
+  "notabene_description": "Dymension (cosmos)",
+  "decimals": "18",
+  "coingecko_id": "dymension",
+  "notabene_network": "cosmos",
+  "chainalysis_asset": "DYM",
+  "chainalysis_network": "Cosmos",
+  "coinmarketcap_id": "28932"
+}
