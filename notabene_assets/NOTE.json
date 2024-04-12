@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0xcfeaead4947f0705a14ec42ac3d44129e1ef3ed5",
+  "notabene_asset": "NOTE",
+  "notabene_description": "Notional Finance (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "notional-finance",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "NOTE",
+  "chainalysis_network": "Ethereum"
+}

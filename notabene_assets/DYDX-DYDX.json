@@ -1,0 +1,10 @@
+{
+  "asset_type": "cosmos:dydx-mainnet-1/native:dydx",
+  "notabene_asset": "DYDX-DYDX",
+  "notabene_description": "dYdX (dYdX)",
+  "decimals": "18",
+  "coingecko_id": "dydx-chain",
+  "notabene_network": "dydx",
+  "chainalysis_asset": "DYDX",
+  "chainalysis_network": "DYDX"
+}

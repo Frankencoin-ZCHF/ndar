@@ -1,0 +1,9 @@
+{
+  "asset_type": "cosmos:noble-1/native:uusdc",
+  "notabene_asset": "USDC-NOBLE",
+  "notabene_description": "USDC (noble)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "noble",
+  "coinmarketcap_id": "3408"
+}
