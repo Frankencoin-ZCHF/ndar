@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0xfb5c6815ca3ac72ce9f5006869ae67f18bf77006",
+  "notabene_asset": "PSTAKE",
+  "notabene_description": "pSTAKE Finance (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "pstake-finance",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "PSTAKE",
+  "chainalysis_network": "Ethereum"
+}

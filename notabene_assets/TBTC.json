@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x18084fba666a33d37592fa2633fd49a74dd93a88",
+  "notabene_asset": "TBTC",
+  "notabene_description": "tBTC v2 (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "tbtc",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "TBTC",
+  "chainalysis_network": "Ethereum"
+}

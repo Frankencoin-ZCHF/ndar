@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x375abb85c329753b1ba849a601438ae77eec9893",
+  "notabene_asset": "PDT",
+  "notabene_description": "ParagonsDAO (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "paragonsdao",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "PDT",
+  "chainalysis_network": "Ethereum"
+}

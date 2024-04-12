@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0xa35b1b31ce002fbf2058d22f30f95d405200a15b",
+  "notabene_asset": "ETHX",
+  "notabene_description": "ETHx (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "stader-ethx",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ETHX",
+  "chainalysis_network": "Ethereum"
+}

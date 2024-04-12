@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x80008bcd713c38af90a9930288d446bc3bd2e684",
+  "notabene_asset": "KARATE",
+  "notabene_description": "Karate Combat DAO (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "karate-combat",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "KARATE",
+  "chainalysis_network": "Ethereum"
+}

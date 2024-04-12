@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x236501327e701692a281934230af0b6be8df3353",
+  "notabene_asset": "FLT",
+  "notabene_description": "Fluence (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "fluence-2",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "FLT",
+  "chainalysis_network": "Ethereum"
+}

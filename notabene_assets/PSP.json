@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0xcafe001067cdef266afb7eb5a286dcfd277f3de5",
+  "notabene_asset": "PSP",
+  "notabene_description": "ParaSwap (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "paraswap",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "PSP",
+  "chainalysis_network": "Ethereum"
+}

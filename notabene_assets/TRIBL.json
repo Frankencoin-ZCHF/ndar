@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x6988a804c74fd04f37da1ea4781cea68c9c00f86",
+  "notabene_asset": "TRIBL",
+  "notabene_description": "Tribal Token (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "tribal-token",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "TRIBL",
+  "chainalysis_network": "Ethereum"
+}

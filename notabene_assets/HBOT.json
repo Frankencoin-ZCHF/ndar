@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0xe5097d9baeafb89f9bcb78c9290d545db5f9e9cb",
+  "notabene_asset": "HBOT",
+  "notabene_description": "Hummingbot Governance Token (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "hummingbot",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "HBOT",
+  "chainalysis_network": "Ethereum"
+}

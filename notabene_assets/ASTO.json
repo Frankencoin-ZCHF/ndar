@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x823556202e86763853b40e9cDE725f412e294689",
+  "notabene_asset": "ASTO",
+  "notabene_description": "Altered State Token (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "altered-state-token",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ASTO",
+  "chainalysis_network": "Ethereum"
+}

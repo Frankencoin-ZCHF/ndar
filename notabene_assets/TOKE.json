@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x2e9d63788249371f1dfc918a52f8d799f4a38c94",
+  "notabene_asset": "TOKE",
+  "notabene_description": "Tokemak (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "tokemak",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "TOKE",
+  "chainalysis_network": "Ethereum"
+}

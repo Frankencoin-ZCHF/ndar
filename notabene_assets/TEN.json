@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0xdd16ec0f66e54d453e6756713e533355989040e4",
+  "notabene_asset": "TEN",
+  "notabene_description": "Tokenomy (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "tokenomy",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "TEN",
+  "chainalysis_network": "Ethereum"
+}

@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0xb23d80f5fefcddaa212212f028021b41ded428cf",
+  "notabene_asset": "PRIME",
+  "notabene_description": "Prime (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "echelon-prime",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "PRIME",
+  "chainalysis_network": "Ethereum"
+}

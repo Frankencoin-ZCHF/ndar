@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
+  "notabene_asset": "USDE",
+  "notabene_description": "Ethena USD (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "ethena-usde",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "USDE",
+  "chainalysis_network": "Ethereum"
+}

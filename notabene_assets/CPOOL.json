@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x66761fa41377003622aee3c7675fc7b5c1c2fac5",
+  "notabene_asset": "CPOOL",
+  "notabene_description": "Clearpool (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "clearpool",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "CPOOL",
+  "chainalysis_network": "Ethereum"
+}

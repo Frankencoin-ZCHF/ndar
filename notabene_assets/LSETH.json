@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x8c1bed5b9a0928467c9b1341da1d7bd5e10b6549",
+  "notabene_asset": "LSETH",
+  "notabene_description": "Liquid Collective Liquid Staked Eth (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "liquid-staked-ethereum",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "LSETH",
+  "chainalysis_network": "Ethereum"
+}

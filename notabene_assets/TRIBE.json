@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0xc7283b66eb1eb5fb86327f08e1b5816b0720212b",
+  "notabene_asset": "TRIBE",
+  "notabene_description": "Fei Protocol (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "tribe-2",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "TRIBE",
+  "chainalysis_network": "Ethereum"
+}
