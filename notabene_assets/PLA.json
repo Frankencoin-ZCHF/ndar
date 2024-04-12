@@ -1,10 +1,10 @@
 {
-  "asset_type": "eip155:1/erc20:0x3a4f40631a4f906c2bad353ed06de7a5d3fcb430",
+  "asset_type": "eip155:1/erc20:0x0198f46f520f33cd4329bd4be380a25a90536cd5",
   "notabene_asset": "PLA",
-  "notabene_description": "PlayDapp",
+  "notabene_description": "PlayChip (ethereum)",
   "decimals": "18",
-  "coingecko_id": "playdapp",
+  "coingecko_id": "playchip",
   "notabene_network": "ethereum",
-  "chainalysis_asset": "pda",
+  "chainalysis_asset": "PLA",
   "chainalysis_network": "Ethereum"
 }
