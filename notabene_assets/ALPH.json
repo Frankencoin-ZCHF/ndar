@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x590f820444fa3638e022776752c5eef34e2f89a6",
+  "notabene_asset": "ALPH",
+  "notabene_description": "Alephium (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "alephium",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ALPH",
+  "coinmarketcap_id": "14878"
+}
