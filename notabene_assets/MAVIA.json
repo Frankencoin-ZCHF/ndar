@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x24fcfc492c1393274b6bcd568ac9e225bec93584",
+  "notabene_asset": "MAVIA",
+  "notabene_description": "Heroes of Mavia (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "heroes-of-mavia",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "MAVIA",
+  "coinmarketcap_id": "28829"
+}
