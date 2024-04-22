@@ -1,0 +1,10 @@
+{
+  "asset_type": "bittensr:mainnet/slip44:1005",
+  "notabene_asset": "TAO",
+  "notabene_description": "TAO (bittensor)",
+  "decimals": "9",
+  "coingecko_id": "bittensor",
+  "notabene_network": "bittensor",
+  "chainalysis_asset": "TAO",
+  "chainalysis_network": "Bittensor"
+}
