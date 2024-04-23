@@ -1,0 +1,10 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:A1KLoBrKBde8Ty9qtNQUtq3C2ortoC3u7twggz7sEto6",
+  "notabene_asset": "USDY-SOL",
+  "notabene_description": "Ondo US Dollar Yield (solana)",
+  "decimals": "6",
+  "coingecko_id": "ondo-us-dollar-yield",
+  "notabene_network": "solana",
+  "chainalysis_asset": "USDY",
+  "coinmarketcap_id": "29256"
+}
