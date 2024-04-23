@@ -1,0 +1,5 @@
+{
+  "notabene_network": "sepolia_testnet",
+  "notabene_asset_sufix": "TEST",
+  "caip2": "eip155:11155111"
+}

@@ -1,0 +1,5 @@
+{
+  "notabene_network": "fuji_testnet",
+  "notabene_asset_sufix": "TEST",
+  "caip2": "eip155:43113"
+}
