@@ -1,0 +1,10 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:TNSRxcUxoT9xBG3de7PiJyTDYu7kskLqcpddxnEJAS6",
+  "notabene_asset": "TNSR-SOL",
+  "notabene_description": "Tensor (solana)",
+  "decimals": "9",
+  "coingecko_id": "tensor",
+  "notabene_network": "solana",
+  "chainalysis_asset": "TNSR",
+  "coinmarketcap_id": "30449"
+}
