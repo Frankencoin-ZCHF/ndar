@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x36E66fbBce51e4cD5bd3C62B637Eb411b18949D4",
+  "notabene_asset": "OMNI",
+  "notabene_description": "Omni Network (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "omni-network",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "OMNI",
+  "coinmarketcap_id": "30315"
+}
