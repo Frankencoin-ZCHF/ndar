@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x2dff88a56767223a5529ea5960da7a3f5f766406",
+  "notabene_asset": "ID-ETH",
+  "notabene_description": "SPACE ID (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "space-id",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ID",
+  "coinmarketcap_id": "21846"
+}
