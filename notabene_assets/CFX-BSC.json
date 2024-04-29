@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:56/bep20:0x045c4324039dA91c52C55DF5D785385Aab073DcF",
+  "notabene_asset": "CFX-BSC",
+  "notabene_description": "Conflux (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "conflux-token",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "CFX",
+  "elliptic_blockchain": "conflux",
+  "trmlabs_asset": "conflux",
+  "trmlabs_chain": "binance_smart_chain",
+  "chainalysis_asset": "CFX",
+  "coinmarketcap_id": "7334"
+}
