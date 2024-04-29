@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0xa6c0c097741d55ecd9a3a7def3a8253fd022ceb9",
+  "notabene_asset": "AVA-ETH",
+  "notabene_description": "AVA (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "concierge-io",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "AVA",
+  "coinmarketcap_id": "2776"
+}
