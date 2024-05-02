@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:80002/native:",
+  "notabene_asset": "MATIC-AMOY",
+  "notabene_description": "Polygon (amoy_testnet)",
+  "decimals": "18",
+  "coingecko_id": "matic-network",
+  "notabene_network": "amoy_testnet",
+  "chainalysis_asset": "MATIC",
+  "coinmarketcap_id": "3890"
+}
