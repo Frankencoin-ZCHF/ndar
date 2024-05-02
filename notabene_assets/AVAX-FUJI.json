@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:43113/native:",
+  "notabene_asset": "AVAX-FUJI",
+  "notabene_description": "Avalanche (fuji_testnet)",
+  "decimals": "18",
+  "coingecko_id": "avalanche-2",
+  "notabene_network": "fuji_testnet",
+  "chainalysis_asset": "AVAX",
+  "coinmarketcap_id": "5805"
+}
