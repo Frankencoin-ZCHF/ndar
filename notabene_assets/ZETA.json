@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0xf091867ec603a6628ed83d274e835539d82e9cc8",
+  "notabene_asset": "ZETA",
+  "notabene_description": "ZetaChain (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "zetachain",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ZETA",
+  "coinmarketcap_id": "21259"
+}
