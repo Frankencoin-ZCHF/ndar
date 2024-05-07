@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x3b50805453023a91a8bf641e279401a0b23fa6f9",
+  "notabene_asset": "REZ",
+  "notabene_description": "Renzo (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "renzo",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "REZ",
+  "coinmarketcap_id": "30843"
+}
