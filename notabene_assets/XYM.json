@@ -1,0 +1,10 @@
+{
+  "asset_type": "symbol:mainnet/slip44:4343",
+  "notabene_asset": "XYM",
+  "notabene_description": "Symbol",
+  "decimals": "6",
+  "coingecko_id": "symbol",
+  "notabene_network": "symbol",
+  "chainalysis_asset": "XYM",
+  "chainalysis_network": "Symbol"
+}
