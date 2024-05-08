@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:11155111/slip44:1",
+  "notabene_asset": "ETH-TEST",
+  "notabene_description": "Ethereum (sepolia_testnet)",
+  "decimals": "18",
+  "coingecko_id": "ethereum",
+  "notabene_network": "sepolia_testnet"
+}
