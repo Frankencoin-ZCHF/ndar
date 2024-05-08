@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:43113/slip44:1",
+  "notabene_asset": "AVAX-TEST",
+  "notabene_description": "Avalanche (fuji_testnet)",
+  "decimals": "18",
+  "coingecko_id": "avalanche-2",
+  "notabene_network": "fuji_testnet",
+  "coinmarketcap_id": "5805"
+}
