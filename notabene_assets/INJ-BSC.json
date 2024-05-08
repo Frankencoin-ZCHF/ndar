@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:56/bep20:0xa2b726b1145a4773f68593cf171187d8ebe4d495",
+  "notabene_asset": "INJ-BSC",
+  "notabene_description": "Injective (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "injective-protocol",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "INJ",
+  "elliptic_blockchain": "binance_smart_chain",
+  "chainalysis_asset": "INJ",
+  "coinmarketcap_id": "7226"
+}
