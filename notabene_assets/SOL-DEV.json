@@ -1,0 +1,9 @@
+{
+  "asset_type": "solana:8E9rvCKLFQia2Y35HXjjpWzj8weVo44K/slip44:1",
+  "notabene_asset": "SOL-TEST",
+  "notabene_description": "Solana (solana_devnet)",
+  "decimals": "9",
+  "coingecko_id": "solana",
+  "notabene_network": "solana_devnet",
+  "coinmarketcap_id": "5426"
+}
