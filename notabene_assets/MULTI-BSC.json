@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:56/bep20:0x9fb9a33956351cf4fa040f65a13b835a3c8764e3",
+  "notabene_asset": "MULTI-BSC",
+  "notabene_description": "Multichain (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "multichain",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "MULTI",
+  "chainalysis_network": "BNB_Smart_Chain"
+}
