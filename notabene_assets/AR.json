@@ -2,7 +2,7 @@
   "asset_type": "arweave:mainnet/slip44:472",
   "notabene_asset": "AR",
   "notabene_description": "Arweave ",
-  "decimals": "18",
+  "decimals": "12",
   "coingecko_id": "arweave",
   "notabene_network": "arweave",
   "elliptic_asset": "AR",
