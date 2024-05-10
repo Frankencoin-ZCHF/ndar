@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:1/erc20:0x427a03fb96d9a94a6727fbcfbba143444090dd64",
+  "notabene_asset": "PIXL",
+  "notabene_description": "PIXL (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "sappy-seals-pixl",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "PIXL"
+}
