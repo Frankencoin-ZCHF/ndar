@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x38c2a4a7330b22788374b8ff70bba513c8d848ca",
+  "notabene_asset": "TRUF",
+  "notabene_description": "Truflation",
+  "decimals": "18",
+  "coingecko_id": "truflation",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "TRUF",
+  "chainalysis_network": "Ethereum"
+}
