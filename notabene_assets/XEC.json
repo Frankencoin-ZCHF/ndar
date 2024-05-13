@@ -1,13 +1,13 @@
 {
-  "asset_type": "bip122:0000000000000000011865af4122fe3b/slip44:899",
+  "asset_type": "bip122:000000000000000004284c9d8b2c8ff7/slip44:899",
   "notabene_asset": "XEC",
-  "notabene_description": "eCash (bitcoin_cash)",
+  "notabene_description": "eCash (eCash)",
   "decimals": "2",
   "coingecko_id": "ecash",
-  "notabene_network": "bitcoin_cash",
+  "notabene_network": "ecash",
   "coinmarketcap_id": "10791",
   "elliptic_asset": "XEC",
   "elliptic_blockchain": "ecash",
-  "chainalysis_asset": "xec",
-  "chainalysis_network": "Bitcoin_Cash"
+  "chainalysis_asset": "XEC",
+  "chainalysis_network": "Ecash"
 }
