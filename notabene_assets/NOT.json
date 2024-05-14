@@ -1,0 +1,9 @@
+{
+  "asset_type": "ton:mainnet/jetton:not",
+  "notabene_asset": "NOT",
+  "notabene_description": "Notcoin (the-open-network)",
+  "decimals": "9",
+  "coingecko_id": "notcoin",
+  "notabene_network": "the-open-network",
+  "chainalysis_asset": "NOT"
+}

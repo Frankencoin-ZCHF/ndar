@@ -1,5 +1,5 @@
 {
-  "asset_type": "ton:mainnet/erc20:0x7eae20d11ef8c779433eb24503def900b9d28ad7",
+  "asset_type": "ton:mainnet/jetton:usdt",
   "notabene_asset": "USDT-TON",
   "notabene_description": "Tether (the-open-network)",
   "decimals": "6",
