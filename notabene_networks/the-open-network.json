@@ -3,6 +3,6 @@
   "notabene_asset_sufix": "TON",
   "caip2": "ton:mainnet",
   "caip19_asset_namespaces": [
-    "erc20"
+    "jetton"
   ]
 }
