@@ -1,0 +1,9 @@
+{
+  "asset_type": "ton:mainnet/erc20:EQAvlWFDxGF2lXm67y4yzC17wYKD9A0guwPkMs1gOsM__NOT",
+  "notabene_asset": "NOT",
+  "notabene_description": "Notcoin (the-open-network)",
+  "decimals": "9",
+  "coingecko_id": "notcoin",
+  "notabene_network": "the-open-network",
+  "chainalysis_asset": "NOT"
+}
