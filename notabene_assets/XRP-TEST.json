@@ -5,6 +5,6 @@
   "decimals": "6",
   "coingecko_id": "ripple",
   "notabene_network": "ripple_test",
-  "chainalysis_network": "xrp",
+  "chainalysis_network": "XRP",
   "chainalysis_asset": "XRP"
 }
