@@ -11,5 +11,7 @@
   "chainalysis_asset": "USDT",
   "chainalysis_network": "Ethereum",
   "crystal_id": "1",
-  "crystal_currency": "btc"
+  "crystal_currency": "btc",
+  "trmlabs_asset": "usdt",
+  "trmlabs_chain": "ethereum"
 }

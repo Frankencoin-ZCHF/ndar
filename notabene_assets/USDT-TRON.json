@@ -8,5 +8,7 @@
   "elliptic_asset": "USDT",
   "elliptic_blockchain": "tron",
   "chainalysis_asset": "USDT",
-  "chainalysis_network": "Tron"
+  "chainalysis_network": "Tron",
+  "trmlabs_asset": "usdt",
+  "trmlabs_chain": "tron"
 }

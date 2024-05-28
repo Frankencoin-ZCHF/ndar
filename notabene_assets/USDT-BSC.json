@@ -8,5 +8,7 @@
   "elliptic_asset": "USDT",
   "elliptic_blockchain": "binance_smart_chain",
   "chainalysis_asset": "USDT",
-  "chainalysis_network": "Binance_Smart_Chain"
+  "chainalysis_network": "Binance_Smart_Chain",
+  "trmlabs_asset": "usdt",
+  "trmlabs_chain": "binance_smart_chain"
 }
