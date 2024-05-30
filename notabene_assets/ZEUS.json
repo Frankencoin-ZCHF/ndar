@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:ZEUS1aR7aX8DFFJf5QjWj2ftDDdNTroMNGo8YoQm3Gq",
+  "notabene_asset": "ZEUS",
+  "notabene_description": "Zeus Network (solana)",
+  "decimals": "6",
+  "coingecko_id": "zeus-network",
+  "notabene_network": "solana",
+  "chainalysis_asset": "ZEUS",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "30391"
+}
