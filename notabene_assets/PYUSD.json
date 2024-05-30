@@ -7,5 +7,7 @@
   "notabene_network": "ethereum",
   "coinmarketcap_id": "27772",
   "chainalysis_asset": "pyusd",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "PYUSD",
+  "elliptic_blockchain": "ethereum"
 }
