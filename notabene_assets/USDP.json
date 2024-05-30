@@ -8,5 +8,7 @@
   "chainalysis_asset": "USDP",
   "chainalysis_network": "Ethereum",
   "crystal_id": "220883",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "elliptic_asset": "USDP",
+  "elliptic_blockchain": "ethereum"
 }
