@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:56/bep20:0xf614ba680d68f310a84a82975a609079ca629d1a",
+  "notabene_asset": "SBC",
+  "notabene_description": "SwiftBit (binance_smart_chain)",
+  "decimals": "9",
+  "coingecko_id": "swiftbit",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "SBC"
+}
