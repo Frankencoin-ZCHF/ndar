@@ -1,0 +1,10 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:4vMsoUT2BWatFweudnQM1xedRLfJgJ7hswhcpz4xgBTy",
+  "notabene_asset": "HONEY",
+  "notabene_description": "Hivemapper (solana)",
+  "decimals": "9",
+  "coingecko_id": "hivemapper",
+  "notabene_network": "solana",
+  "chainalysis_asset": "HONEY",
+  "coinmarketcap_id": "22850"
+}
