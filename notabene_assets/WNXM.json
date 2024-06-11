@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0x0d438f3b5175bebc262bf23753c1e53d03432bde",
+  "notabene_asset": "WNXM",
+  "notabene_description": "Wrapped NXM (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "wrapped-nxm",
+  "notabene_network": "ethereum",
+  "trmlabs_asset": "wrapped_nxm",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "WNXM",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "5939"
+}
