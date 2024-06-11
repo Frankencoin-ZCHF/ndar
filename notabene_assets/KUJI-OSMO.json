@@ -1,0 +1,10 @@
+{
+  "asset_type": "cosmos:osmosis-1/ibc:BB6BCDB515050BAE97516111873CCD7BCF1FD0CCB723CC12F3C4F704D6C646CE",
+  "notabene_asset": "KUJI-OSMO",
+  "notabene_description": "Kujira (osmosis)",
+  "decimals": "6",
+  "coingecko_id": "kujira",
+  "notabene_network": "osmosis",
+  "chainalysis_asset": "KUJI",
+  "coinmarketcap_id": "15185"
+}
