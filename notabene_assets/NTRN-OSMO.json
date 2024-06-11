@@ -1,0 +1,10 @@
+{
+  "asset_type": "cosmos:osmosis-1/erc20:ibc/126DA09104B71B164883842B769C0E9EC1486C0887D27A9999E395C2C8FB5682",
+  "notabene_asset": "NTRN-OSMO",
+  "notabene_description": "Neutron (osmosis)",
+  "decimals": "6",
+  "coingecko_id": "neutron-3",
+  "notabene_network": "osmosis",
+  "chainalysis_asset": "NTRN",
+  "coinmarketcap_id": "894"
+}
