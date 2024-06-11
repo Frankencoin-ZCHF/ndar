@@ -1,0 +1,10 @@
+{
+  "asset_type": "cosmos:osmosis-1/erc20:ibc/094FB70C3006906F67F5D674073D2DAFAFB41537E7033098F5C752F211E7B6C2",
+  "notabene_asset": "SAGA-OSMO",
+  "notabene_description": "Saga (osmosis)",
+  "decimals": "6",
+  "coingecko_id": "saga-2",
+  "notabene_network": "osmosis",
+  "chainalysis_asset": "SAGA",
+  "coinmarketcap_id": "30372"
+}
