@@ -1,0 +1,10 @@
+{
+  "asset_type": "starknet:mainnet/erc20:0x053c91253bc9682c04929ca02ed00b3e423f6710d2ee7e0d5ebb06f3ecf368a8",
+  "notabene_asset": "USDC-STARK",
+  "notabene_description": "USDC (starknet)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "starknet",
+  "chainalysis_asset": "USDC",
+  "coinmarketcap_id": "3408"
+}
