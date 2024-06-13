@@ -1,0 +1,10 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:DriFtupJYLTosbwoN8koMbEYSx54aFAVLddWsbksjwg7",
+  "notabene_asset": "DRIFT-SOL",
+  "notabene_description": "Drift Protocol (solana)",
+  "decimals": "6",
+  "coingecko_id": "drift-protocol",
+  "notabene_network": "solana",
+  "chainalysis_asset": "DRIFT",
+  "coinmarketcap_id": "31278"
+}
