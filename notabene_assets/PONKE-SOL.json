@@ -1,0 +1,10 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC",
+  "notabene_asset": "PONKE-SOL",
+  "notabene_description": "PONKE (solana)",
+  "decimals": "9",
+  "coingecko_id": "ponke",
+  "notabene_network": "solana",
+  "chainalysis_asset": "PONKE",
+  "coinmarketcap_id": "29150"
+}
