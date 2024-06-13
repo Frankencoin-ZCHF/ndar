@@ -1,0 +1,10 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:BZLbGTNCSFfoth2GYDtwr7e4imWzpR5jqcUuGEwr646K",
+  "notabene_asset": "IO-SOL",
+  "notabene_description": "io.net (solana)",
+  "decimals": "8",
+  "coingecko_id": "io",
+  "notabene_network": "solana",
+  "chainalysis_asset": "IO",
+  "coinmarketcap_id": "29835"
+}
