@@ -1,0 +1,9 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:GTH3wG3NErjwcf7VGCoXEXkgXSHvYhx5gtATeeM5JAS1",
+  "notabene_asset": "WHALES-SOL",
+  "notabene_description": "Whales Market (solana)",
+  "decimals": "6",
+  "coingecko_id": "whales-market",
+  "notabene_network": "solana",
+  "chainalysis_asset": "WHALES"
+}
