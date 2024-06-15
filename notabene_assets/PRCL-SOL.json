@@ -1,0 +1,10 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:4LLbsb5ReP3yEtYzmXewyGjcir5uXtKFURtaEUVC2AHs",
+  "notabene_asset": "PRCL-SOL",
+  "notabene_description": "Parcl (solana)",
+  "decimals": "6",
+  "coingecko_id": "parcl",
+  "notabene_network": "solana",
+  "chainalysis_asset": "PRCL",
+  "coinmarketcap_id": "30661"
+}
