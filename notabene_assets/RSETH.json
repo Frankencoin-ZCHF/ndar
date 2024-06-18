@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0xa1290d69c65a6fe4df752f95823fae25cb99e5a7",
+  "notabene_asset": "RSETH",
+  "notabene_description": "Kelp DAO Restaked ETH (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "kelp-dao-restaked-eth",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "RSETH",
+  "coinmarketcap_id": "29242"
+}
