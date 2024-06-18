@@ -1,0 +1,11 @@
+{
+  "asset_type": "cosmos:cosmoshub-3/erc20:0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+  "notabene_asset": "USDC-COS",
+  "notabene_description": "USDC (cosmos)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "cosmos",
+  "chainalysis_asset": "USDC",
+  "chainalysis_network": "Cosmos",
+  "coinmarketcap_id": "3408"
+}
