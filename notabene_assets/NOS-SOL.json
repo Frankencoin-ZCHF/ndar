@@ -1,0 +1,10 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:nosXBVoaCTtYdLvKY6Csb4AC8JCdQKKAaWYtx2ZMoo7",
+  "notabene_asset": "NOS-SOL",
+  "notabene_description": "Nosana (solana)",
+  "decimals": "6",
+  "coingecko_id": "nosana",
+  "notabene_network": "solana",
+  "chainalysis_asset": "NOS",
+  "coinmarketcap_id": "16612"
+}
