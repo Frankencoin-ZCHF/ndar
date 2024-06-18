@@ -1,5 +1,5 @@
 {
-  "asset_type": "cosmos:cosmoshub-3/erc20:0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+  "asset_type": "cosmos:cosmoshub-3/ibc:F663521BF1836B00F5F177680F74BFB9A8B5654A694D0D2BC249E03CF2509013",
   "notabene_asset": "USDC-COS",
   "notabene_description": "USDC (cosmos)",
   "decimals": "6",
