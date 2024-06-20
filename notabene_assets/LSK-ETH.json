@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x6033f7f88332b8db6ad452b7c6d5bb643990ae3f",
+  "notabene_asset": "LSK-ETH",
+  "notabene_description": "Lisk (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "lisk",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "LSK",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "1214"
+}
