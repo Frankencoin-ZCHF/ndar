@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:10/erc20:0x9560e827af36c94d2ac33a39bce1fe78631088db",
+  "notabene_asset": "VELO-OPT",
+  "notabene_description": "Velodrome Finance (optimism)",
+  "decimals": "18",
+  "coingecko_id": "velodrome-finance",
+  "notabene_network": "optimism",
+  "chainalysis_asset": "VELO",
+  "coinmarketcap_id": "20435"
+}
