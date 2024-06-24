@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x35f3bad2fcc8053869086885f7898a3d4309db4e",
+  "notabene_asset": "EMBER",
+  "notabene_description": "Ember Sword (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "ember-sword",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "EMBER",
+  "chainalysis_network": "Ethereum"
+}
