@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:248/slip44:685",
+  "notabene_asset": "OAS",
+  "notabene_description": "Oasys (oasys)",
+  "decimals": "5",
+  "coingecko_id": "oasys",
+  "notabene_network": "oasys",
+  "chainalysis_asset": "OAS",
+  "chainalysis_network": "Oasys"
+}
