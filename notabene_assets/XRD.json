@@ -1,0 +1,10 @@
+{
+  "asset_type": "radix:mainnet/slip44:1022",
+  "notabene_asset": "XRD",
+  "notabene_description": "XRD (Radix)",
+  "decimals": "18",
+  "coingecko_id": "radix",
+  "notabene_network": "radix",
+  "chainalysis_asset": "XRD",
+  "chainalysis_network": "Radix"
+}
