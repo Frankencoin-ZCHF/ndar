@@ -1,0 +1,10 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:ZEXy1pqteRu3n13kdyh4LwPQknkFk3GzmMYMuNadWPo",
+  "notabene_asset": "ZEX-SOL",
+  "notabene_description": "Zeta (solana)",
+  "decimals": "6",
+  "coingecko_id": "zeta",
+  "notabene_network": "solana",
+  "chainalysis_asset": "ZEX",
+  "coinmarketcap_id": "32002"
+}
