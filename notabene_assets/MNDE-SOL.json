@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:MNDEFzGvMt87ueuHvVU9VcTqsAP5b3fTGPsHuuPA5ey",
+  "notabene_asset": "MNDE-SOL",
+  "notabene_description": "Marinade (solana)",
+  "decimals": "9",
+  "coingecko_id": "marinade",
+  "notabene_network": "solana",
+  "chainalysis_asset": "MNDE",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "13803"
+}
