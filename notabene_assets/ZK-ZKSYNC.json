@@ -1,0 +1,9 @@
+{
+  "asset_type": "zksync:lite/erc20:0x5a7d6b2f92c77fad6ccabd7ee0624e64907eaf3e",
+  "notabene_asset": "ZK-ZKSYNC",
+  "notabene_description": "ZKsync (zksync)",
+  "decimals": "18",
+  "coingecko_id": "zksync",
+  "notabene_network": "zksync",
+  "chainalysis_asset": "ZK"
+}
