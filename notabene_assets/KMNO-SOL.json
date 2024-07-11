@@ -1,0 +1,10 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:KMNo3nJsBXfcpJTVhZcXLW7RmTwTt4GVFE7suUBo9sS",
+  "notabene_asset": "KMNO-SOL",
+  "notabene_description": "Kamino (solana)",
+  "decimals": "6",
+  "coingecko_id": "kamino",
+  "notabene_network": "solana",
+  "chainalysis_asset": "KMNO",
+  "coinmarketcap_id": "30986"
+}
