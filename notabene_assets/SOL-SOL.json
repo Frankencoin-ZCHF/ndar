@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:So11111111111111111111111111111111111111112",
+  "notabene_asset": "SOL-SOL",
+  "notabene_description": "Wrapped Solana (solana)",
+  "decimals": "9",
+  "coingecko_id": "wrapped-solana",
+  "notabene_network": "solana",
+  "chainalysis_asset": "SOL",
+  "coinfirm_asset_type": "SOL",
+  "coinmarketcap_id": "16116"
+}
