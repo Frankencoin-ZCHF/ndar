@@ -1,0 +1,10 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:CLoUDKc4Ane7HeQcPpE3YHnznRxhMimJ4MyaUqyHFzAu",
+  "notabene_asset": "CLOUD-SOL",
+  "notabene_description": "Sanctum (solana)",
+  "decimals": "9",
+  "coingecko_id": "sanctum-2",
+  "notabene_network": "solana",
+  "chainalysis_asset": "CLOUD",
+  "chainalysis_network": "Solana"
+}
