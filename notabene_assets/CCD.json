@@ -1,0 +1,10 @@
+{
+  "asset_type": "cncrdium:mainnet/slip44:919",
+  "notabene_asset": "CCD",
+  "notabene_description": "Concordium (concordium)",
+  "decimals": "6",
+  "notabene_network": "concordium",
+  "chainalysis_asset": "CCD",
+  "coingecko_id": "concordium",
+  "chainalysis_network": "Concordium"
+}
