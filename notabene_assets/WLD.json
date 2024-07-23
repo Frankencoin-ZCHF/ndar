@@ -3,8 +3,8 @@
   "notabene_asset": "WLD",
   "notabene_description": "Worldcoin",
   "decimals": "18",
-  "coingecko_id": "worldcoin",
+  "coingecko_id": "worldcoin-wld",
   "notabene_network": "ethereum",
-  "chainalysis_asset": "wdc",
+  "chainalysis_asset": "WLD",
   "chainalysis_network": "Ethereum"
 }
