@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x3593d125a4f7849a1b059e64f4517a86dd60c95d",
+  "notabene_asset": "OM-ETH",
+  "notabene_description": "MANTRA (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "mantra-dao",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "OM",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "6536"
+}
