@@ -1,0 +1,10 @@
+{
+  "asset_type": "cosmos:celestia/native:tia",
+  "notabene_asset": "TIA-TIA",
+  "notabene_description": "Celestia (celestia)",
+  "decimals": "6",
+  "coingecko_id": "celestia",
+  "notabene_network": "celestia",
+  "chainalysis_asset": "TIA",
+  "chainalysis_network": "Celestia"
+}
