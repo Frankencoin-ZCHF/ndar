@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x9c7beba8f6ef6643abd725e45a4e8387ef260649",
+  "notabene_asset": "G",
+  "notabene_description": "Gravity (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "g-token",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "G",
+  "coinmarketcap_id": "32120"
+}
