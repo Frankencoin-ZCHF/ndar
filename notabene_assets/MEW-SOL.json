@@ -1,0 +1,10 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/spl:MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5",
+  "notabene_asset": "MEW-SOL",
+  "notabene_description": "cat in a dogs world (solana)",
+  "decimals": "5",
+  "coingecko_id": "cat-in-a-dogs-world",
+  "notabene_network": "solana",
+  "chainalysis_asset": "MEW",
+  "coinmarketcap_id": "30126"
+}
