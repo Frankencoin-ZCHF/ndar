@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x38e68a37e401f7271568cecaac63c6b1e19130b4",
+  "notabene_asset": "BANANA",
+  "notabene_description": "Banana Gun (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "banana-gun",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "BANANA",
+  "coinmarketcap_id": "28066"
+}
