@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:42161/erc20:0x8b0e6f19ee57089f7649a455d89d7bc6314d04e8",
+  "notabene_asset": "DMT-ARB",
+  "notabene_description": "Dream Machine Token (arbitrum-one)",
+  "decimals": "18",
+  "coingecko_id": "dream-machine-token",
+  "notabene_network": "arbitrum-one",
+  "chainalysis_asset": "DMT"
+}
