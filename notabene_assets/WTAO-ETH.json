@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44",
+  "notabene_asset": "WTAO-ETH",
+  "notabene_description": "Wrapped TAO (ethereum)",
+  "decimals": "9",
+  "coingecko_id": "wrapped-tao",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "WTAO",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "23528"
+}
