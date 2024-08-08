@@ -3,7 +3,7 @@
   "notabene_asset": "WBTC-POLY",
   "notabene_description": "Wrapped Bitcoin (polygon)",
   "decimals": "8",
-  "coingecko_id": "wrapped-bitcoin",
+  "coingecko_id": "polygon-bridged-wbtc-polygon-pos",
   "notabene_network": "polygon",
   "chainalysis_asset": "WBTC",
   "chainalysis_network": "Polygon",

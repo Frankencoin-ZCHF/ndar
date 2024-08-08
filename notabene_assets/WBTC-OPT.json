@@ -3,7 +3,7 @@
   "notabene_asset": "WBTC-OPT",
   "notabene_description": "Wrapped Bitcoin (Optimism)",
   "decimals": "8",
-  "coingecko_id": "wrapped-bitcoin",
+  "coingecko_id": "optimism-bridged-wbtc-optimism",
   "notabene_network": "optimism",
   "chainalysis_asset": "wbtc",
   "chainalysis_network": "Optimism"
