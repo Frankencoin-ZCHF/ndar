@@ -1,0 +1,11 @@
+{
+  "asset_type": "near:mainnet/nep141:meta-pool.near",
+  "notabene_asset": "STNEAR",
+  "notabene_description": "Staked NEAR (near)",
+  "decimals": "24",
+  "coingecko_id": "staked-near",
+  "notabene_network": "near",
+  "coinmarketcap_id": "18754",
+  "chainalysis_asset": "STNEAR",
+  "chainalysis_network": "Near"
+}
