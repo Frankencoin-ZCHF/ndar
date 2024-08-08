@@ -1,0 +1,9 @@
+{
+  "asset_type": "cosmos:kyve-1/native:kyve",
+  "notabene_asset": "KYVE",
+  "notabene_description": "Kyve (kyve)",
+  "decimals": "6",
+  "coingecko_id": "kyve-network",
+  "notabene_network": "kyve",
+  "coinmarketcap_id": "27766"
+}

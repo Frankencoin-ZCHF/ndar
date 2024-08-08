@@ -1,0 +1,9 @@
+{
+  "asset_type": "cosmos:ssc-1/native:saga",
+  "notabene_asset": "SAGA",
+  "notabene_description": "Saga (saga)",
+  "decimals": "6",
+  "coingecko_id": "saga-2",
+  "notabene_network": "saga",
+  "coinmarketcap_id": "30372"
+}
