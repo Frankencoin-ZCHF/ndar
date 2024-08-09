@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x1b19c19393e2d034d8ff31ff34c81252fcbbee92",
+  "notabene_asset": "OUSG",
+  "notabene_description": "OUSG (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "ousg",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "OUSG",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "23463"
+}
