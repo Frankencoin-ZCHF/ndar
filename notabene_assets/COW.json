@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xdef1ca1fb7fbcdc777520aa7f396b4e015f497ab",
+  "notabene_asset": "COW",
+  "notabene_description": "CoW Protocol (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "cow-protocol",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "COW",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "19269"
+}
