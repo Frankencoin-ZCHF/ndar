@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xbf5495Efe5DB9ce00f80364C8B423567e58d2110",
+  "notabene_asset": "EZETH",
+  "notabene_description": "Renzo Restaked ETH (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "renzo-restaked-eth",
+  "coinmarketcap_id": "29520.0",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "EZETH",
+  "chainalysis_network": "Ethereum"
+}

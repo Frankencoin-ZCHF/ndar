@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0xe477292f1b3268687a29376116b0ed27a9c76170",
+  "notabene_asset": "PLAY",
+  "notabene_description": "HEROcoin (ethereum)",
+  "decimals": "18",
+  "coinmarketcap_id": "2323.0",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "PLAY",
+  "chainalysis_network": "Ethereum"
+}

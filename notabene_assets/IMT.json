@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x13119E34E140097a507B07a5564bDe1bC375D9e6",
+  "notabene_asset": "IMT",
+  "notabene_description": "Money Token (ethereum)",
+  "decimals": "18",
+  "coinmarketcap_id": "3243.0",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "IMT",
+  "chainalysis_network": "Ethereum"
+}

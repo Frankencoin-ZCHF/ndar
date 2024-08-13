@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x08f5a9235B08173b7569F83645d2c7fB55e8cCD8",
+  "notabene_asset": "TNT",
+  "notabene_description": "Tierion (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "tierion",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "TNT",
+  "chainalysis_network": "Ethereum"
+}

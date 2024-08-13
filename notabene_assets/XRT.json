@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x7de91b204c1c737bcee6f000aaa6569cf7061cb7",
+  "notabene_asset": "XRT",
+  "notabene_description": "Robonomics Network (ethereum)",
+  "decimals": "9",
+  "coingecko_id": "robonomics-network",
+  "coinmarketcap_id": "4757.0",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "XRT",
+  "chainalysis_network": "Ethereum"
+}

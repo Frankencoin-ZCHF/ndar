@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0xd67b1Db49801b6F4c96a01a4F7964233150dc58b",
+  "notabene_asset": "KBC",
+  "notabene_description": "KaratBank (ethereum)",
+  "decimals": "7",
+  "coinmarketcap_id": "2907.0",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "KBC",
+  "chainalysis_network": "Ethereum"
+}

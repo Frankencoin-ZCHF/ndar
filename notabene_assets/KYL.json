@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x5d07F52aE5f779422447C2A32F58c93A15E7d6F2",
+  "notabene_asset": "KYL",
+  "notabene_description": "Kylin (ethereum)",
+  "decimals": "18",
+  "coinmarketcap_id": "8644.0",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "KYL",
+  "chainalysis_network": "Ethereum"
+}

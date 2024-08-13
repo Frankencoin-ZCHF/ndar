@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x86772b1409b61c639EaAc9Ba0AcfBb6E238e5F83",
+  "notabene_asset": "NDX",
+  "notabene_description": "Indexed (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "indexed-finance",
+  "coinmarketcap_id": "8260.0",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "NDX",
+  "chainalysis_network": "Ethereum"
+}

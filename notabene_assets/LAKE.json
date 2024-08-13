@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xf9ca9523e5b5a42c3018c62b084db8543478c400",
+  "notabene_asset": "LAKE",
+  "notabene_description": "Data Lake (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "data-lake",
+  "coinmarketcap_id": "23157.0",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "LAKE",
+  "chainalysis_network": "Ethereum"
+}

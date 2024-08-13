@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xe0c8b298db4cffe05d1bea0bb1ba414522b33c1b",
+  "notabene_asset": "NCDT",
+  "notabene_description": "Nuco.cloud (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "nuco-cloud",
+  "coinmarketcap_id": "6933.0",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "NCDT",
+  "chainalysis_network": "Ethereum"
+}

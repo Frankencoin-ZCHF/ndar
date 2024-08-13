@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0xad22f63404f7305e4713ccbd4f296f34770513f4",
+  "notabene_asset": "AWC",
+  "notabene_description": "Atomic Wallet Coin (ethereum)",
+  "decimals": "8",
+  "coinmarketcap_id": "3667.0",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "AWC",
+  "chainalysis_network": "Ethereum"
+}
