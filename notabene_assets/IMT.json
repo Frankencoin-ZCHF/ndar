@@ -3,7 +3,7 @@
   "notabene_asset": "IMT",
   "notabene_description": "Money Token (ethereum)",
   "decimals": "18",
-  "coinmarketcap_id": "3243.0",
+  "coinmarketcap_id": "3243",
   "notabene_network": "ethereum",
   "chainalysis_asset": "IMT",
   "chainalysis_network": "Ethereum"

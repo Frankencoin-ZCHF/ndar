@@ -4,7 +4,7 @@
   "notabene_description": "Refereum (ethereum)",
   "decimals": "4",
   "coingecko_id": "refereum",
-  "coinmarketcap_id": "2553.0",
+  "coinmarketcap_id": "2553",
   "notabene_network": "ethereum",
   "chainalysis_asset": "RFR",
   "chainalysis_network": "Ethereum"

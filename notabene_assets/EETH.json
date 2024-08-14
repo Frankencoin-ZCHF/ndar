@@ -4,7 +4,7 @@
   "notabene_description": "ether.fi Staked ETH (ethereum)",
   "decimals": "18",
   "coingecko_id": "ether-fi-staked-eth",
-  "coinmarketcap_id": "28568.0",
+  "coinmarketcap_id": "28568",
   "notabene_network": "ethereum",
   "chainalysis_asset": "EETH",
   "chainalysis_network": "Ethereum"

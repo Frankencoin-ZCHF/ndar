@@ -4,7 +4,7 @@
   "notabene_description": "Taxa Network (ethereum)",
   "decimals": "18",
   "coingecko_id": "taxa-token",
-  "coinmarketcap_id": "12208.0",
+  "coinmarketcap_id": "12208",
   "notabene_network": "ethereum",
   "chainalysis_asset": "TXT",
   "chainalysis_network": "Ethereum"

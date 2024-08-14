@@ -3,7 +3,7 @@
   "notabene_asset": "AWC",
   "notabene_description": "Atomic Wallet Coin (ethereum)",
   "decimals": "8",
-  "coinmarketcap_id": "3667.0",
+  "coinmarketcap_id": "3667",
   "notabene_network": "ethereum",
   "chainalysis_asset": "AWC",
   "chainalysis_network": "Ethereum"

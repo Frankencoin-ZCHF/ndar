@@ -4,7 +4,7 @@
   "notabene_description": "Kick Token (ethereum)",
   "decimals": "10",
   "coingecko_id": "kick",
-  "coinmarketcap_id": "10700.0",
+  "coinmarketcap_id": "10700",
   "notabene_network": "ethereum",
   "chainalysis_asset": "KICK",
   "chainalysis_network": "Ethereum"

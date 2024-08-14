@@ -4,7 +4,7 @@
   "notabene_description": "QASH (ethereum)",
   "decimals": "6",
   "coingecko_id": "qash",
-  "coinmarketcap_id": "2213.0",
+  "coinmarketcap_id": "2213",
   "notabene_network": "ethereum",
   "chainalysis_asset": "QASH",
   "chainalysis_network": "Ethereum"

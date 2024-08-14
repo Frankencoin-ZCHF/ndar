@@ -4,7 +4,7 @@
   "notabene_description": "Nuco.cloud (ethereum)",
   "decimals": "18",
   "coingecko_id": "nuco-cloud",
-  "coinmarketcap_id": "6933.0",
+  "coinmarketcap_id": "6933",
   "notabene_network": "ethereum",
   "chainalysis_asset": "NCDT",
   "chainalysis_network": "Ethereum"
