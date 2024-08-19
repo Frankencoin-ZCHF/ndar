@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x08d967bb0134f2d07f7cfb6e246680c53927dd30",
+  "notabene_asset": "MATH",
+  "notabene_description": "MATH (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "math",
+  "coinmarketcap_id": "5616",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "MATH",
+  "chainalysis_network": "Ethereum"
+}

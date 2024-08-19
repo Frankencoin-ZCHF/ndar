@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x08d32b0da63e2C3bcF8019c9c5d849d7a9d791e6",
+  "notabene_asset": "DCN",
+  "notabene_description": "Dentacoin (ethereum)",
+  "decimals": "0",
+  "coingecko_id": "dentacoin",
+  "coinmarketcap_id": "1876",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "DCN",
+  "chainalysis_network": "Ethereum"
+}

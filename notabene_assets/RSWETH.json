@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xFAe103DC9cf190eD75350761e95403b7b8aFa6c0",
+  "notabene_asset": "RSWETH",
+  "notabene_description": "Restaked Swell ETH (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "restaked-swell-eth",
+  "coinmarketcap_id": "29974",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "RSWETH",
+  "chainalysis_network": "Ethereum"
+}

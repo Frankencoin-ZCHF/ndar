@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x824a50dF33AC1B41Afc52f4194E2e8356C17C3aC",
+  "notabene_asset": "KICK",
+  "notabene_description": "Kick Token (ethereum)",
+  "decimals": "10",
+  "coingecko_id": "kick",
+  "coinmarketcap_id": "10700",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "KICK",
+  "chainalysis_network": "Ethereum"
+}

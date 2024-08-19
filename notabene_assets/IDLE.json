@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x875773784Af8135eA0ef43b5a374AaD105c5D39e",
+  "notabene_asset": "IDLE",
+  "notabene_description": "IDLE (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "idle",
+  "coinmarketcap_id": "7841",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "IDLE",
+  "chainalysis_network": "Ethereum"
+}
