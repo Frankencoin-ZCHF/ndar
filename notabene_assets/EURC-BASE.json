@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:8453/erc20:0x60a3e35cc302bfa44cb288bc5a4f316fdb1adb42",
+  "notabene_asset": "EURC-BASE",
+  "notabene_description": "EURC (base)",
+  "decimals": "6",
+  "coingecko_id": "euro-coin",
+  "notabene_network": "base",
+  "chainalysis_asset": "EURC",
+  "chainalysis_network": "Base",
+  "coinmarketcap_id": "20641"
+}
