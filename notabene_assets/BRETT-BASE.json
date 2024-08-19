@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:8453/erc20:0x532f27101965dd16442e59d40670faf5ebb142e4",
+  "notabene_asset": "BRETT-BASE",
+  "notabene_description": "Brett (base)",
+  "decimals": "18",
+  "coingecko_id": "based-brett",
+  "notabene_network": "base",
+  "chainalysis_asset": "BRETT"
+}
