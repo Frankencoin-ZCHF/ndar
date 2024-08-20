@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo",
+  "notabene_asset": "PYUSD-SOL",
+  "notabene_description": "PayPal USD (solana)",
+  "decimals": "6",
+  "coingecko_id": "paypal-usd",
+  "notabene_network": "solana",
+  "chainalysis_asset": "PYUSD",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "27772"
+}
