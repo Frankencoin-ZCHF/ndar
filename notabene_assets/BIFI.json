@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xb1f1ee126e9c96231cc3d3fad7c08b4cf873b1f1",
+  "notabene_asset": "BIFI",
+  "notabene_description": "Beefy (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "beefy-finance",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "BIFI",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "7311"
+}
