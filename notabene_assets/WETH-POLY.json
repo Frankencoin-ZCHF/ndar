@@ -3,7 +3,7 @@
   "notabene_asset": "WETH-POLY",
   "notabene_description": "Wrapped ETH (Polygon)",
   "decimals": "18",
-  "coingecko_id": "l2-standard-bridged-weth-optimism",
+  "coingecko_id": "polygon-pos-bridged-weth-polygon-pos",
   "notabene_network": "polygon",
   "chainalysis_asset": "WETH",
   "chainalysis_network": "Polygon"
