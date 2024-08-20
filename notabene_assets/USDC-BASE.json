@@ -1,10 +1,10 @@
 {
-  "asset_type": "eip155:8453/erc20:0xd9aAEc86B65D86f6A7B5B1b0c42FFA531710b6CA",
+  "asset_type": "eip155:8453/erc20:0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
   "notabene_asset": "USDC-BASE",
   "notabene_description": "USDC (Base)",
   "decimals": "6",
   "coingecko_id": "usd-coin",
   "notabene_network": "base",
-  "chainalysis_asset": "usdc",
+  "chainalysis_asset": "USDC",
   "chainalysis_network": "Base"
 }
