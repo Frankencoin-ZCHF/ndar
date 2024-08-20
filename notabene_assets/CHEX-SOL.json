@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:6dKCoWjpj5MFU5gWDEFdpUUeBasBLK3wLEwhUzQPAa1e",
+  "notabene_asset": "CHEX-SOL",
+  "notabene_description": "CHEX Token (solana)",
+  "decimals": "8",
+  "coingecko_id": "chex-token",
+  "notabene_network": "solana",
+  "chainalysis_asset": "CHEX",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "2962"
+}
