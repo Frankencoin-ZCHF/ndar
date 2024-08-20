@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:8453/erc20:0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+  "notabene_asset": "AERO-BASE",
+  "notabene_description": "Aerodrome Finance (base)",
+  "decimals": "18",
+  "coingecko_id": "aerodrome-finance",
+  "notabene_network": "base",
+  "chainalysis_asset": "AERO"
+}
