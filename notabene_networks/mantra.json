@@ -1,0 +1,6 @@
+{
+  "notabene_network": "mantra",
+  "caip2": "mantra:mainnet",
+  "caip19_asset_namespaces": ["ibc"],
+  "notabene_asset_sufix": "MANTRA"
+}
