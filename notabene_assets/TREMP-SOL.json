@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/spl:FU1q8vJpZNUrmqsciSjp8bAKKidGsLmouB8CBdf8TKQv",
+  "notabene_asset": "TREMP-SOL",
+  "notabene_description": "Doland Tremp (solana)",
+  "decimals": "9",
+  "coingecko_id": "donald-tremp",
+  "notabene_network": "solana",
+  "chainalysis_asset": "TREMP",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "29717"
+}
