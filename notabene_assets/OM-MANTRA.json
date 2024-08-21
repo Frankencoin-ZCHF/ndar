@@ -1,0 +1,9 @@
+{
+  "asset_type": "mantra:mainnet/native:mantra",
+  "notabene_asset": "OM-MANTRA",
+  "notabene_description": "MANTRA (mantra)",
+  "decimals": "18",
+  "coingecko_id": "mantra-dao",
+  "notabene_network": "mantra",
+  "coinmarketcap_id": "6536"
+}
