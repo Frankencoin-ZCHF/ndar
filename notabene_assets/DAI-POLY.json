@@ -3,7 +3,7 @@
   "notabene_asset": "DAI-POLY",
   "notabene_description": "Dai (Polygon)",
   "decimals": "18",
-  "coingecko_id": "dai",
+  "coingecko_id": "polygon-pos-bridged-dai-polygon-pos",
   "notabene_network": "polygon",
   "chainalysis_asset": "DAI",
   "chainalysis_network": "Polygon",

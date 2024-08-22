@@ -3,8 +3,8 @@
   "notabene_asset": "DAI-ARB",
   "notabene_description": "Dai (Arbitrum One)",
   "decimals": "18",
-  "coingecko_id": "dai",
+  "coingecko_id": "makerdao-arbitrum-bridged-dai-arbitrum-one",
   "notabene_network": "arbitrum-one",
-  "chainalysis_asset": "dai",
+  "chainalysis_asset": "DAI",
   "chainalysis_network": "Arbitrum One"
 }

@@ -1,9 +1,9 @@
 {
-  "asset_type": "zksync:lite/erc20:0x6b175474e89094c44da98b954eedeac495271d0f",
+  "asset_type": "zksync:lite/erc20:0x4b9eb6c0b6ea15176bbf62841c6b2a8a398cb656",
   "notabene_asset": "DAI-ZKSYNC",
   "notabene_description": "DAI (zkSync)",
   "decimals": "6",
-  "coingecko_id": "dai",
+  "coingecko_id": "zksync-erc20-bridged-dai-zksync",
   "notabene_network": "zksync",
   "chainalysis_asset": "dai",
   "chainalysis_network": "zkSync"

@@ -3,7 +3,7 @@
   "notabene_asset": "DAI-BSC",
   "notabene_description": "Dai (binance_smart_chain)",
   "decimals": "18",
-  "coingecko_id": "dai",
+  "coingecko_id": "binance-peg-dai",
   "notabene_network": "binance_smart_chain",
   "trmlabs_asset": "dai",
   "trmlabs_chain": "arbitrum, binance_smart_chain, ethereum, fantom, polygon",
