@@ -3,8 +3,8 @@
   "notabene_asset": "DAI-OPT",
   "notabene_description": "Dai (Optimism)",
   "decimals": "18",
-  "coingecko_id": "dai",
+  "coingecko_id": "makerdao-optimism-bridged-dai-optimism",
   "notabene_network": "optimism",
-  "chainalysis_asset": "dai",
+  "chainalysis_asset": "DAI",
   "chainalysis_network": "Optimism"
 }
