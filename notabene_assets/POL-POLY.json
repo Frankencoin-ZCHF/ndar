@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:137/native:pol",
+  "notabene_asset": "POL-POLY",
+  "notabene_description": "Polygon Ecosystem Token (polygon)",
+  "decimals": "18",
+  "coingecko_id": "polygon-ecosystem-token",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "POL",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "28321"
+}

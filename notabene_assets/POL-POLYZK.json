@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1101/erc20:pol",
+  "notabene_asset": "POL-POLYZK",
+  "notabene_description": "Polygon Ecosystem Token (polygon_zkevm)",
+  "decimals": "18",
+  "coingecko_id": "polygon-ecosystem-token",
+  "notabene_network": "polygon_zkevm",
+  "chainalysis_asset": "POL",
+  "chainalysis_network": "Polygon_ZKEVM",
+  "coinmarketcap_id": "28321"
+}
