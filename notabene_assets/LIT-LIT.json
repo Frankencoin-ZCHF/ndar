@@ -1,0 +1,9 @@
+{
+  "asset_type": "polkadot:2fc8bb6ed7c0051bdcf4866c322ed32b/native:litentry",
+  "notabene_asset": "LIT-LIT",
+  "notabene_description": "Litentry (litentry)",
+  "decimals": "18",
+  "coingecko_id": "litentry",
+  "notabene_network": "litentry",
+  "coinmarketcap_id": "6833"
+}
