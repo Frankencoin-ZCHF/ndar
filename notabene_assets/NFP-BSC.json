@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:56/bep20:0x551897f8203bd131b350601d3ac0679ba0fc0136",
+  "notabene_asset": "NFP-BSC",
+  "notabene_description": "NFPrompt (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "nfprompt-token",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "NFP"
+}
