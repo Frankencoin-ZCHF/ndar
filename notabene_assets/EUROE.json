@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x820802fa8a99901f52e39acd21177b0be6ee2974",
+  "notabene_asset": "EUROE",
+  "notabene_description": "EUROe Stablecoin (ethereum)",
+  "decimals": "6",
+  "coingecko_id": "euroe-stablecoin",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "EUROE",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "23800"
+}
