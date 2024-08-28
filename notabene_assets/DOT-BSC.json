@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:56/bep20:0x7083609fce4d1d8dc0c979aab8c869ea2c873402",
+  "notabene_asset": "DOT-BSC",
+  "notabene_description": "Binance-Peg Polkadot (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "binance-peg-polkadot",
+  "notabene_network": "binance_smart_chain",
+  "trmlabs_asset": "binance_peg_polkadot",
+  "trmlabs_chain": "binance_smart_chain",
+  "chainalysis_asset": "DOT",
+  "coinfirm_asset_type": "DOT",
+  "coinmarketcap_id": "6636"
+}
