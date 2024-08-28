@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x3330bfb7332ca23cd071631837dc289b09c33333",
+  "notabene_asset": "RBC",
+  "notabene_description": "Rubic (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "rubic",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "RBC",
+  "coinmarketcap_id": "7219"
+}
