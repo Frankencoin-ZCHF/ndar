@@ -1,0 +1,14 @@
+{
+  "asset_type": "tron:mainnet/trc20:TUpMhErZL2fhh4sVNULAbNKLokS4GjC1F4",
+  "notabene_asset": "TUSD-TRON",
+  "notabene_description": "TrueUSD (tron)",
+  "decimals": "18",
+  "coingecko_id": "true-usd",
+  "notabene_network": "tron",
+  "elliptic_asset": "TUSD",
+  "elliptic_blockchain": "tron",
+  "trmlabs_asset": "tusd",
+  "trmlabs_chain": "arbitrum, avalanche_c_chain, binance, ethereum, fantom, polygon, tron",
+  "chainalysis_asset": "TUSD",
+  "coinmarketcap_id": "2563"
+}
