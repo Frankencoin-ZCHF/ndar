@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:CKaKtYvz6dKPyMvYq9Rh3UBrnNqYZAyd7iF4hJtjUvks",
+  "notabene_asset": "GARI",
+  "notabene_description": "Gari Network (solana)",
+  "decimals": "9",
+  "coingecko_id": "gari-network",
+  "notabene_network": "solana",
+  "chainalysis_asset": "GARI",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "12969"
+}
