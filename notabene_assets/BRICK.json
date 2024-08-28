@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:42170/erc20:0x6dcb98f460457fe4952e12779ba852f82ecc62c1",
+  "notabene_asset": "BRICK",
+  "notabene_description": "r/FortNiteBR Bricks (arbitrum-nova)",
+  "decimals": "18",
+  "coingecko_id": "brick",
+  "notabene_network": "arbitrum-nova",
+  "chainalysis_asset": "BRICK",
+  "coinmarketcap_id": "27615"
+}
