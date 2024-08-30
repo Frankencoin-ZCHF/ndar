@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:42161/erc20:0x539bde0d7dbd336b79148aa742883198bbf60342",
+  "notabene_asset": "MAGIC-ARB",
+  "notabene_description": "Magic (arbitrum-one)",
+  "decimals": "18",
+  "coingecko_id": "magic",
+  "notabene_network": "arbitrum-one",
+  "elliptic_asset": "MAGIC",
+  "elliptic_blockchain": "arbitrum",
+  "chainalysis_asset": "MAGIC",
+  "coinmarketcap_id": "365"
+}
