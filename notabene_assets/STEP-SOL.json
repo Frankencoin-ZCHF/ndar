@@ -1,0 +1,10 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:StepAscQoEioFxxWGnh2sLBDFp9d8rvKz2Yp39iDpyT",
+  "notabene_asset": "STEP-SOL",
+  "notabene_description": "Step Finance (solana)",
+  "decimals": "9",
+  "coingecko_id": "step-finance",
+  "notabene_network": "solana",
+  "chainalysis_asset": "STEP",
+  "coinmarketcap_id": "9443"
+}
