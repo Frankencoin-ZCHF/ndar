@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:10/erc20:0x14778860e937f509e651192a90589de711fb88a9",
+  "notabene_asset": "CYBER-OPT",
+  "notabene_description": "CYBER (optimism)",
+  "decimals": "18",
+  "coingecko_id": "cyberconnect",
+  "notabene_network": "optimism",
+  "chainalysis_asset": "CYBER"
+}
