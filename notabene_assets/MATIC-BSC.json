@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:56/bep20:0xcc42724c6683b7e57334c4e856f4c9965ed682bd",
+  "notabene_asset": "MATIC-BSC",
+  "notabene_description": "Polygon (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "matic-network",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "MATIC",
+  "elliptic_blockchain": "polygon",
+  "chainalysis_asset": "MATIC",
+  "coinfirm_asset_type": "MATIC",
+  "coinmarketcap_id": "3890"
+}
