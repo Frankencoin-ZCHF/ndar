@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:56/bep20:0xf8a0bf9cf54bb92f17374d9e9a321e6a111a51bd",
+  "notabene_asset": "LINK-BSC",
+  "notabene_description": "Chainlink (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "chainlink",
+  "notabene_network": "binance_smart_chain",
+  "trmlabs_asset": "chainlink",
+  "trmlabs_chain": "arbitrum, binance, binance_smart_chain, ethereum, fantom, polygon",
+  "chainalysis_asset": "LINK",
+  "coinmarketcap_id": "1975"
+}
