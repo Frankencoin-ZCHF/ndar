@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:56/bep20:0xf9cec8d50f6c8ad3fb6dccec577e05aa32b224fe",
+  "notabene_asset": "CHR-BSC",
+  "notabene_description": "Chromia (binance_smart_chain)",
+  "decimals": "6",
+  "coingecko_id": "chromaway",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "CHR",
+  "elliptic_blockchain": "binance_smart_chain",
+  "trmlabs_asset": "chromaway",
+  "trmlabs_chain": "binance_smart_chain, ethereum",
+  "chainalysis_asset": "CHR",
+  "coinmarketcap_id": "3978"
+}
