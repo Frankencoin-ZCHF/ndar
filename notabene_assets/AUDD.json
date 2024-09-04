@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x4cce605ed955295432958d8951d0b176c10720d5",
+  "notabene_asset": "AUDD",
+  "notabene_description": "Novatti Australian Digital Dollar (ethereum)",
+  "decimals": "6",
+  "coingecko_id": "novatti-australian-digital-dollar",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "AUDD",
+  "chainalysis_network": "Ethereum"
+}
