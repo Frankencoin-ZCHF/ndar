@@ -6,5 +6,6 @@
   "coingecko_id": "radiant-capital",
   "notabene_network": "arbitrum-one",
   "chainalysis_asset": "RDNT",
+  "chainalysis_network": "Arbitrum",
   "coinmarketcap_id": "21106"
 }
