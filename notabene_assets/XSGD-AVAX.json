@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:43114/erc20:0xb2f85b7ab3c2b6f62df06de6ae7d09c010a5096e",
+  "notabene_asset": "XSGD-AVAX",
+  "notabene_description": "XSGD (avalanche)",
+  "decimals": "6",
+  "coingecko_id": "xsgd",
+  "notabene_network": "avalanche",
+  "trmlabs_asset": "xsgd",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "XSGD",
+  "chainalysis_network": "Avalanche",
+  "coinmarketcap_id": "8489"
+}
