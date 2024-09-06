@@ -8,5 +8,5 @@
   "elliptic_asset": "USDC",
   "elliptic_blockchain": "arbitrum",
   "chainalysis_asset": "usdc",
-  "chainalysis_network": "Arbitrum One"
+  "chainalysis_network": "Arbitrum"
 }

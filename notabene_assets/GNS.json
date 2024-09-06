@@ -6,5 +6,6 @@
   "coingecko_id": "gains-network",
   "notabene_network": "arbitrum-one",
   "chainalysis_asset": "GNS",
+  "chainalysis_network": "Arbitrum",
   "coinmarketcap_id": "13663"
 }

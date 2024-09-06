@@ -8,5 +8,6 @@
   "elliptic_asset": "MAGIC",
   "elliptic_blockchain": "arbitrum",
   "chainalysis_asset": "MAGIC",
+  "chainalysis_network": "Arbitrum",
   "coinmarketcap_id": "365"
 }
