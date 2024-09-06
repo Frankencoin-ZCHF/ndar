@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:7700/native:canto",
+  "notabene_asset": "CANTO",
+  "notabene_description": "Canto (canto)",
+  "decimals": "18",
+  "coingecko_id": "canto",
+  "notabene_network": "canto",
+  "chainalysis_asset": "CANTO",
+  "chainalysis_network": "Canto",
+  "coinmarketcap_id": "21516"
+}
