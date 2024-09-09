@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1284/xc20:0xFfFFfFff1FcaCBd218EDc0EbA20Fc2308C778080",
+  "notabene_asset": "XCDOT-MOONBEAM",
+  "notabene_description": "xcDOT (moonbeam)",
+  "decimals": "10",
+  "coingecko_id": "xcdot",
+  "notabene_network": "moonbeam",
+  "chainalysis_asset": "XCDOT",
+  "chainalysis_network": "Moonbeam",
+  "coinmarketcap_id": "20658"
+}
