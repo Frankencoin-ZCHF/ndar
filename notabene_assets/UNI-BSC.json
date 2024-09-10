@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:56/bep20:0xbf5140a22578168fd562dccf235e5d43a02ce9b1",
+  "notabene_asset": "UNI-BSC",
+  "notabene_description": "Uniswap (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "uniswap",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "UNI",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "7083"
+}
