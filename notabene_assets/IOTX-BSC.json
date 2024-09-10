@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:56/bep20:0x9678e42cebeb63f23197d726b29b1cb20d0064e5",
+  "notabene_asset": "IOTX-BSC",
+  "notabene_description": "Binance-Peg IoTeX (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "binance-peg-iotex",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "IOTX",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinfirm_asset_type": "IOTX",
+  "coinmarketcap_id": "2777"
+}
