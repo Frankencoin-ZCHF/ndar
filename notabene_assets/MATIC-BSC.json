@@ -8,6 +8,7 @@
   "elliptic_asset": "MATIC",
   "elliptic_blockchain": "polygon",
   "chainalysis_asset": "MATIC",
+  "chainalysis_network": "Binance_Smart_Chain",
   "coinfirm_asset_type": "MATIC",
   "coinmarketcap_id": "3890"
 }
