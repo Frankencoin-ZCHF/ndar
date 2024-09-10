@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:56/bep20:0x66e4d38b20173F509A1fF5d82866949e4fE898da",
+  "notabene_asset": "LRC-BSC",
+  "notabene_description": "Loopring (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "loopring",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "LRC",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "1934"
+}
