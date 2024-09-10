@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:56/bep20:0xc27a719105a987b4c34116223cae8bd8f4b5def4",
+  "notabene_asset": "ACE-BSC",
+  "notabene_description": "Fusionist (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "endurance",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "ACE",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "28674"
+}
