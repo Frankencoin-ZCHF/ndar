@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:169/erc20:0x95cef13441be50d20ca4558cc0a27b601ac544e5",
+  "notabene_asset": "MANTA-MANTA",
+  "notabene_description": "Manta Network (manta)",
+  "decimals": "18",
+  "coingecko_id": "manta-network",
+  "notabene_network": "manta",
+  "coinmarketcap_id": "13631"
+}
