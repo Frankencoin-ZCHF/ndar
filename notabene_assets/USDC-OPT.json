@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:10/erc20:0x7f5c764cbc14f9669b88837ca1490cca17c31607",
+  "asset_type": "eip155:10/erc20:0x0b2c639c533813f4aa9d7837caf62653d097ff85",
   "notabene_asset": "USDC-OPT",
   "notabene_description": "USDC (Optimism)",
   "decimals": "6",
