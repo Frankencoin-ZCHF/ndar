@@ -6,6 +6,7 @@
   "coingecko_id": "binance-peg-iotex",
   "notabene_network": "binance_smart_chain",
   "chainalysis_asset": "IOTX",
+  "chainalysis_network": "Binance_Smart_Chain",
   "coinfirm_asset_type": "IOTX",
   "coinmarketcap_id": "2777"
 }
