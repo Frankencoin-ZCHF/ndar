@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:56/bep20:0xAdBAF88B39D37Dc68775eD1541F1bf83A5A45feB",
+  "notabene_asset": "COTI-BSC",
+  "notabene_description": "COTI (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "coti",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "COTI",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "3992"
+}
