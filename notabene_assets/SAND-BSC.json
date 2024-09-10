@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:56/bep20:0x67b725d7e342d7B611fa85e859Df9697D9378B2e",
+  "notabene_asset": "SAND-BSC",
+  "notabene_description": "The Sandbox (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "the-sandbox",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "SAND",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "6210"
+}
