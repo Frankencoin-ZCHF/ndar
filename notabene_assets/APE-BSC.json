@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:56/bep20:0xa9eA4b786ee5b7A733c035564Bfd9341A4c9FC1e",
+  "notabene_asset": "APE-BSC",
+  "notabene_description": "ApeCoin (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "apecoin",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "APE",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "18876"
+}
