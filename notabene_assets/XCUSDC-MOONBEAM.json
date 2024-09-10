@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1284/xc20:0xFFfffffF7D2B0B761Af01Ca8e25242976ac0aD7D",
+  "notabene_asset": "XCUSDC-MOONBEAM",
+  "notabene_description": "xcUSDC (moonbeam)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "moonbeam",
+  "chainalysis_asset": "XCUSDC",
+  "chainalysis_network": "Moonbeam"
+}
