@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:56/bep20:0xbdeae1ca48894a1759a8374d63925f21f2ee2639",
+  "notabene_asset": "EDU-BSC",
+  "notabene_description": "Open Campus (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "edu-coin",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "EDU",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "24613"
+}
