@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:ZBCNpuD7YMXzTHB2fhGkGi78MNsHGLRXUhRewNRm9RU",
+  "notabene_asset": "ZBCN-SOL",
+  "notabene_description": "Zebec Network (solana)",
+  "decimals": "6",
+  "coingecko_id": "zebec-network",
+  "notabene_network": "solana",
+  "chainalysis_asset": "ZBCN",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "30636"
+}
