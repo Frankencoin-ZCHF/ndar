@@ -1,0 +1,11 @@
+{
+  "asset_type": "cosmos:nyx/native:nym",
+  "notabene_asset": "NYM-NYM",
+  "notabene_description": "Nym (nym)",
+  "decimals": "6",
+  "coingecko_id": "nym",
+  "notabene_network": "nym",
+  "coinmarketcap_id": "17591",
+  "chainalysis_asset": "NYM",
+  "chainalysis_network": "Nym"
+}
