@@ -6,6 +6,6 @@
   "coingecko_id": "altair",
   "notabene_network": "altair_kusama",
   "coinmarketcap_id": "12209",
-  "chainalysis_asset": "Altair",
-  "chainalysis_network": "AIR"
+  "chainalysis_asset": "AIR",
+  "chainalysis_network": "Altair"
 }
