@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:baf5aabe40646d11f0ee8abbdc64f4a4/slip44:686",
+  "notabene_asset": "KAR-KAR",
+  "notabene_description": "Karura (karura_kusama)",
+  "decimals": "12",
+  "coingecko_id": "karura",
+  "notabene_network": "karura_kusama",
+  "coinmarketcap_id": "10042",
+  "chainalysis_asset": "KAR",
+  "chainalysis_network": "Karura"
+}

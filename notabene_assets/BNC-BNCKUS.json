@@ -1,0 +1,9 @@
+{
+  "asset_type": "polkadot:9f28c6a68e0fc9646eff64935684f6ee/slip44:788",
+  "notabene_asset": "BNC-BNCKUS",
+  "notabene_description": "Bifrost (bifrost_kusama)",
+  "decimals": "12",
+  "coingecko_id": "bifrost-native-coin",
+  "notabene_network": "bifrost_kusama",
+  "coinmarketcap_id": "8705"
+}

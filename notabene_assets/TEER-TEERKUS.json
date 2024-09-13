@@ -1,0 +1,9 @@
+{
+  "asset_type": "polkadot:cdedc8eadbfa209d3f207bba541e57c3/slip44:2015",
+  "notabene_asset": "TEER-TEERKUS",
+  "notabene_description": "Integritee (integritee_kusama)",
+  "decimals": "12",
+  "coingecko_id": "integritee",
+  "notabene_network": "integritee_kusama",
+  "coinmarketcap_id": "13323"
+}

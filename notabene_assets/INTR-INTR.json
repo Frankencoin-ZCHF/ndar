@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:bf88efe70e9e0e916416e8bed61f2b45/slip44:794",
+  "notabene_asset": "INTR-INTR",
+  "notabene_description": "Interlay (interlay)",
+  "decimals": "10",
+  "coingecko_id": "interlay",
+  "notabene_network": "interlay",
+  "coinmarketcap_id": "20366",
+  "chainalysis_asset": "INTR",
+  "chainalysis_network": "Interlay"
+}

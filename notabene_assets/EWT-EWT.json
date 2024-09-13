@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:5a51e04b88a4784d205091aa7bada002/slip44:246",
+  "notabene_asset": "EWT-EWT",
+  "notabene_description": "Energy Web (energy_web)",
+  "decimals": "18",
+  "coingecko_id": "energy-web-token",
+  "notabene_network": "energy_web",
+  "coinmarketcap_id": "5268",
+  "chainalysis_asset": "EWT",
+  "chainalysis_network": "Energy_Web"
+}

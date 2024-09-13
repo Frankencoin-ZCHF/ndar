@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:d43540ba6d3eb4897c28a77d48cb5b72/native:pha",
+  "notabene_asset": "PHA-KHALA",
+  "notabene_description": "Phala (khala_kusama)",
+  "decimals": "12",
+  "coingecko_id": "pha",
+  "notabene_network": "khala_kusama",
+  "coinmarketcap_id": "6841",
+  "chainalysis_asset": "PHA",
+  "chainalysis_network": "Khala"
+}

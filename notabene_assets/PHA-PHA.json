@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:1bb969d85965e4bb5a651abbedf21a54/native:pha",
+  "notabene_asset": "PHA-PHA",
+  "notabene_description": "Phala (phala)",
+  "decimals": "12",
+  "coingecko_id": "pha",
+  "notabene_network": "phala",
+  "coinmarketcap_id": "6841",
+  "chainalysis_asset": "PHA",
+  "chainalysis_network": "Phala"
+}
