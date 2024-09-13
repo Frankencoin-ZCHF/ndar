@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:42170/erc20:0x0057ac2d777797d31cd3f8f13bf5e927571d6ad0",
+  "notabene_asset": "MOON-ARBNOVA",
+  "notabene_description": "CryptoCurrency Moons (arbitrum-nova)",
+  "decimals": "18",
+  "coingecko_id": "moon",
+  "notabene_network": "arbitrum-nova",
+  "chainalysis_asset": "MOON",
+  "chainalysis_network": "Arbitrum_Nova",
+  "coinmarketcap_id": "7396"
+}
