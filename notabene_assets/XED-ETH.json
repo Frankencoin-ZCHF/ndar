@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xee573a945b01b788b9287ce062a0cfc15be9fd86",
+  "notabene_asset": "XED-ETH",
+  "notabene_description": "Exeedme (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "exeedme",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "XED",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "8163"
+}
