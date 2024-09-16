@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:411f057b9107718c9624d6aa4a3f23c1/slip44:2086",
+  "notabene_asset": "KILT-KILT",
+  "notabene_description": "Kilt (kilt)",
+  "decimals": "15",
+  "coingecko_id": "kilt-protocol",
+  "notabene_network": "kilt",
+  "coinmarketcap_id": "6830",
+  "chainalysis_asset": "KILT",
+  "chainalysis_network": "Kilt"
+}

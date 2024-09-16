@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:9af9a64e6e4da8e3073901c3ff0cc4c3/slip44:795",
+  "notabene_asset": "KINT-KINT",
+  "notabene_description": "Kintsugi (kintsugi_kusama)",
+  "decimals": "12",
+  "coingecko_id": "kintsugi",
+  "notabene_network": "kintsugi_kusama",
+  "coinmarketcap_id": "13675",
+  "chainalysis_asset": "KINT",
+  "chainalysis_network": "Kintsugi"
+}

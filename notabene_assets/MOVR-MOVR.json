@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:401a1f9dca3da46f5c4091016c8a2f26/slip44:1285",
+  "notabene_asset": "MOVR-MOVR",
+  "notabene_description": "Moonriver (moonriver_kusama)",
+  "decimals": "18",
+  "coingecko_id": "moonriver",
+  "notabene_network": "moonriver_kusama",
+  "coinmarketcap_id": "9285",
+  "chainalysis_asset": "MOVR",
+  "chainalysis_network": "Moonriver"
+}

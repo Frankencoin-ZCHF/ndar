@@ -1,0 +1,9 @@
+{
+  "asset_type": "polkadot:d4c0c08ca49dc7c680c3dac71a7c0703/native:csm",
+  "notabene_asset": "CSM-CSM",
+  "notabene_description": "Crust Shadow (crust_shadow_kusama)",
+  "decimals": "12",
+  "coingecko_id": "crust-storage-market",
+  "notabene_network": "crust_shadow_kusama",
+  "coinmarketcap_id": "10055"
+}

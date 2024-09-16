@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:d8761d3c88f26dc12875c00d3165f7d6/slip44:115",
+  "notabene_asset": "ENJ-ENJRLY",
+  "notabene_description": "Enjin Coin (enjin_relay)",
+  "decimals": "18",
+  "coingecko_id": "enjincoin",
+  "notabene_network": "enjin_relay",
+  "coinmarketcap_id": "2130",
+  "chainalysis_asset": "ENJ",
+  "chainalysis_network": "Enjin_Relaychain"
+}

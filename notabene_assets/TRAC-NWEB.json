@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:e7e0962324a3b86c83404dbea483f25f/asset-id:1",
+  "notabene_asset": "TRAC-NWEB",
+  "notabene_description": "OriginTrail (neuroweb)",
+  "decimals": "18",
+  "coingecko_id": "origintrail",
+  "notabene_network": "neuroweb",
+  "chainalysis_asset": "TRAC",
+  "chainalysis_network": "Neuroweb",
+  "coinmarketcap_id": "2467"
+}

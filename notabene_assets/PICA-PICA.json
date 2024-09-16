@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:6811a339673c9daa897944dcdac99c6e/native:pica",
+  "notabene_asset": "PICA-PICA",
+  "notabene_description": "Picasso (picasso_kusama)",
+  "decimals": "12",
+  "coingecko_id": "picasso",
+  "notabene_network": "picasso_kusama",
+  "coinmarketcap_id": "13678",
+  "chainalysis_asset": "PICA",
+  "chainalysis_network": "Picasso"
+}
