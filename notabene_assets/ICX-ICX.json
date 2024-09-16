@@ -1,0 +1,11 @@
+{
+  "asset_type": "icon:mainnet/slip44:74",
+  "notabene_asset": "ICX-ICX",
+  "notabene_description": "Icon (icon)",
+  "decimals": "18",
+  "coingecko_id": "icon",
+  "notabene_network": "icon",
+  "coinmarketcap_id": "2099",
+  "chainalysis_asset": "ICX",
+  "chainalysis_network": "Icon"
+}

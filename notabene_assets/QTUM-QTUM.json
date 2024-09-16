@@ -1,0 +1,11 @@
+{
+  "asset_type": "qtum:mainnet/slip44:2301",
+  "notabene_asset": "QTUM-QTUM",
+  "notabene_description": "Qtum (qtum)",
+  "decimals": "8",
+  "coingecko_id": "qtum",
+  "notabene_network": "qtum",
+  "coinmarketcap_id": "1684",
+  "chainalysis_asset": "QTUM",
+  "chainalysis_network": "Qtum"
+}

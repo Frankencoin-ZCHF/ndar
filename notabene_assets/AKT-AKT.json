@@ -1,0 +1,11 @@
+{
+  "asset_type": "cosmos:akashnet-2/native:akt",
+  "notabene_asset": "AKT-AKT",
+  "notabene_description": "Akash (akash)",
+  "decimals": "6",
+  "coingecko_id": "akash-network",
+  "notabene_network": "akash",
+  "coinmarketcap_id": "7431",
+  "chainalysis_asset": "AKT",
+  "chainalysis_network": "Akash"
+}

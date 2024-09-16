@@ -1,0 +1,11 @@
+{
+  "asset_type": "cosmos:juno-1/native:juno",
+  "notabene_asset": "JUNO-JUNO",
+  "notabene_description": "Juno (juno)",
+  "decimals": "6",
+  "coingecko_id": "juno-network",
+  "notabene_network": "juno",
+  "coinmarketcap_id": "14299",
+  "chainalysis_asset": "JUNO",
+  "chainalysis_network": "Juno"
+}
