@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:fc41b9bd8ef8fe53d58c7ea67c794c7e/slip44:787",
+  "notabene_asset": "ACA-ACA",
+  "notabene_description": "Acala (acala)",
+  "decimals": "12",
+  "coingecko_id": "acala",
+  "notabene_network": "acala",
+  "coinmarketcap_id": "6756",
+  "chainalysis_asset": "ACA",
+  "chainalysis_network": "Acala"
+}

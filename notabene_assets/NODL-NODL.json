@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:97da7ede98d7bad4e36b4d734b605542/slip44:1003",
+  "notabene_asset": "NODL-NODL",
+  "notabene_description": "Nodle (nodle)",
+  "decimals": "11",
+  "coingecko_id": "nodle-network",
+  "notabene_network": "nodle",
+  "coinmarketcap_id": "6837",
+  "chainalysis_asset": "NODL",
+  "chainalysis_network": "Nodle"
+}

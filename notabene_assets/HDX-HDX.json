@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:afdc188f45c71dacbaa0b62e16a91f72/native:hdx",
+  "notabene_asset": "HDX-HDX",
+  "notabene_description": "Hydration, previously hydraDX (hydration)",
+  "decimals": "12",
+  "coingecko_id": "hydradx",
+  "notabene_network": "hydration",
+  "coinmarketcap_id": "6753",
+  "chainalysis_asset": "HDX",
+  "chainalysis_network": "Hydradx"
+}

@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:9eb76c5184c4ab8679d2d5d819fdf90b/slip44:810",
+  "notabene_asset": "ASTR-ASTR",
+  "notabene_description": "Astar (astar)",
+  "decimals": "18",
+  "coingecko_id": "astar",
+  "notabene_network": "astar",
+  "coinmarketcap_id": "12885",
+  "chainalysis_asset": "ASTR",
+  "chainalysis_network": "Astar"
+}
