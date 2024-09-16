@@ -1,0 +1,8 @@
+{
+  "notabene_network": "blast",
+  "caip2": "eip155:81457",
+  "notabene_asset_sufix": "BLAST",
+  "caip19_asset_namespaces": [
+    "erc20"
+  ]
+}

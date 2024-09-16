@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:81457/erc20:0xb1a5700fA2358173Fe465e6eA4Ff52E36e88E2ad",
+  "notabene_asset": "BLAST-BLAST",
+  "notabene_description": "BLAST (blast)",
+  "decimals": "18",
+  "coingecko_id": "blast",
+  "notabene_network": "blast",
+  "coinmarketcap_id": "28480",
+  "chainalysis_asset": "BLAST",
+  "chainalysis_network": "Blast"
+}
