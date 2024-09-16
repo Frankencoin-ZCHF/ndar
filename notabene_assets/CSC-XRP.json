@@ -1,0 +1,9 @@
+{
+  "asset_type": "xrpl:0/erc20:rCSCManTZ8ME9EoLrSHHYKW8PPwWMgkwr",
+  "notabene_asset": "CSC-XRP",
+  "notabene_description": "Casinocoin (ripple)",
+  "decimals": "6",
+  "coingecko_id": "casinocoin",
+  "notabene_network": "ripple",
+  "chainalysis_asset": "CSC"
+}
