@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xaedf386b755465871ff874e3e37af5976e247064",
+  "notabene_asset": "FTN-ETH",
+  "notabene_description": "Fasttoken (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "fasttoken",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "FTN",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "22615"
+}
