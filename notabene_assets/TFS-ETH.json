@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xc2A81eb482cB4677136D8812cC6Db6E0cB580883",
+  "notabene_asset": "TFS-ETH",
+  "notabene_description": "FairSpin (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "fairspin",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "TFS",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "15135"
+}
