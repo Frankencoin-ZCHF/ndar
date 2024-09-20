@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xc9e503562d0db0a2629288a5d3b1c94ea7741869",
+  "notabene_asset": "MCG-ETH",
+  "notabene_description": "MetalCore (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "metalcore",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "MCG",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "31165"
+}
