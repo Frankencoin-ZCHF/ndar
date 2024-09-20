@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:f1cf9022c7ebb34b162d5b5e34e705a5/slip44:809",
+  "notabene_asset": "SDN-SDN",
+  "notabene_description": "Shiden (shiden_kusama)",
+  "decimals": "18",
+  "coingecko_id": "shiden",
+  "notabene_network": "shiden_kusama",
+  "coinmarketcap_id": "11451",
+  "chainalysis_asset": "SDN",
+  "chainalysis_network": "Shiden"
+}

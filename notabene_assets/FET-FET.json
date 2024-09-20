@@ -1,0 +1,11 @@
+{
+  "asset_type": "cosmos:fetchhub-4/asset:fetch1qxxlalvsdjd07p07y3rc5fu6ll8k4tmetpha8n",
+  "notabene_asset": "FET-FET",
+  "notabene_description": "Artificial Superintelligence Alliance, previously Fetch.ai (fetchai)",
+  "decimals": "18",
+  "coingecko_id": "fetch-ai",
+  "notabene_network": "fetchai",
+  "coinmarketcap_id": "3773",
+  "chainalysis_asset": "FET",
+  "chainalysis_network": "Fetch_AI"
+}

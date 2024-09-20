@@ -1,0 +1,11 @@
+{
+  "asset_type": "sia:mainnet/slip44:1991",
+  "notabene_asset": "SC-SC",
+  "notabene_description": "Siacoin (sia)",
+  "decimals": "24",
+  "coingecko_id": "siacoin",
+  "notabene_network": "sia",
+  "coinmarketcap_id": "1042",
+  "chainalysis_asset": "SC",
+  "chainalysis_network": "Sia"
+}

@@ -1,4 +1,5 @@
 {
   "notabene_network": "terra_classic",
-  "caip2": "cosmos:columbus-5"
+  "caip2": "cosmos:columbus-5",
+  "notabene_asset_sufix": "LUNC"
 }

@@ -1,0 +1,11 @@
+{
+  "asset_type": "cosmos:secret-4/slip44:529",
+  "notabene_asset": "SCRT-SCRT",
+  "notabene_description": "Secret (secret)",
+  "decimals": "6",
+  "coingecko_id": "secret",
+  "notabene_network": "secret",
+  "coinmarketcap_id": "5604",
+  "chainalysis_asset": "SCRT",
+  "chainalysis_network": "Secret"
+}

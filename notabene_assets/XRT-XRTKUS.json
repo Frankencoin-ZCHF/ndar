@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:631ccc82a078481584041656af292834/native:xrt",
+  "notabene_asset": "XRT-XRTKUS",
+  "notabene_description": "Robonomics (robonomics_kusama)",
+  "decimals": "9",
+  "coingecko_id": "robonomics-network",
+  "notabene_network": "robonomics_kusama",
+  "coinmarketcap_id": "4757",
+  "chainalysis_asset": "XRT",
+  "chainalysis_network": "Robonomics"
+}

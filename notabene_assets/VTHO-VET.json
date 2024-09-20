@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:100009/vip180:0x0000000000000000000000000000456E65726779",
+  "notabene_asset": "VTHO-VET",
+  "notabene_description": "VeThor (vechain)",
+  "decimals": "18",
+  "coingecko_id": "vethor-token",
+  "notabene_network": "vechain",
+  "coinmarketcap_id": "3012",
+  "chainalysis_asset": "VTHO",
+  "chainalysis_network": "Vechain"
+}
