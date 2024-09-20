@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9",
+  "notabene_asset": "GIGA-SOL",
+  "notabene_description": "Gigachad (solana)",
+  "decimals": "5",
+  "coingecko_id": "gigachad-2",
+  "notabene_network": "solana",
+  "chainalysis_asset": "GIGA",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "30063"
+}
