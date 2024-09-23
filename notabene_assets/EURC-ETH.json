@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x1abaea1f7c830bd89acc67ec4af516284b1bc33c",
+  "notabene_asset": "EURC-ETH",
+  "notabene_description": "EURC (ethereum)",
+  "decimals": "6",
+  "coingecko_id": "euro-coin",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "EURC",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "20641"
+}
