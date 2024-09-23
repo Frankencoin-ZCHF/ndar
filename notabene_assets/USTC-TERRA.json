@@ -1,0 +1,11 @@
+{
+  "asset_type": "cosmos:columbus-5/token:uusd",
+  "notabene_asset": "USTC-LUNC",
+  "notabene_description": "TerraClassicUSD (terra_classic)",
+  "decimals": "6",
+  "coingecko_id": "terrausd",
+  "notabene_network": "terra_classic",
+  "coinmarketcap_id": "7129",
+  "chainalysis_asset": "USTC",
+  "chainalysis_network": "Terra"
+}

@@ -1,5 +1,6 @@
 {
   "notabene_network": "terra",
   "caip2": "cosmos:phoenix-1",
-  "chainalysis_network": "Terra"
+  "chainalysis_network": "Terra",
+  "notabene_asset_sufix": "LUNA"
 }

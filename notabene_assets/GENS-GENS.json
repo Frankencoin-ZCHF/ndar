@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:genshiro/slip44:99999996",
+  "notabene_asset": "GENS-GENS",
+  "notabene_description": "Genshiro (genshiro_kusama)",
+  "decimals": "9",
+  "coingecko_id": "genshiro",
+  "notabene_network": "genshiro_kusama",
+  "coinmarketcap_id": "10278",
+  "chainalysis_asset": "GENS",
+  "chainalysis_network": "Genshiro"
+}

@@ -1,0 +1,11 @@
+{
+  "asset_type": "cosmos:thorchain-1/slip44:931",
+  "notabene_asset": "RUNE-RUNE",
+  "notabene_description": "Rune (thorchain)",
+  "decimals": "8",
+  "coingecko_id": "thorchain",
+  "notabene_network": "thorchain",
+  "coinmarketcap_id": "4157",
+  "chainalysis_asset": "RUNE",
+  "chainalysis_network": "Thorchain"
+}
