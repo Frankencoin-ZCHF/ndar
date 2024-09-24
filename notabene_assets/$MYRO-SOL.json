@@ -1,0 +1,10 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:HhJpBhRRn4g56VsyLuT8DL5Bv31HkXqsrahTTUCZeZg4",
+  "notabene_asset": "$MYRO-SOL",
+  "notabene_description": "Myro (solana)",
+  "decimals": "9",
+  "coingecko_id": "myro",
+  "notabene_network": "solana",
+  "chainalysis_asset": "$MYRO",
+  "chainalysis_network": "Solana"
+}
