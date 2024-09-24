@@ -1,0 +1,10 @@
+{
+  "asset_type": "ton:mainnet/erc20:EQCvxJy4eG8hyHBFsZ7eePxrRsUQSFE_jpptRAYBmcG_DOGS",
+  "notabene_asset": "DOGS-TON",
+  "notabene_description": "Dogs (the-open-network)",
+  "decimals": "9",
+  "coingecko_id": "dogs-2",
+  "notabene_network": "the-open-network",
+  "chainalysis_asset": "DOGS",
+  "coinmarketcap_id": "32698"
+}
