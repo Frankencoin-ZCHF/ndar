@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:5165/native:ftn",
+  "notabene_asset": "FTN-FTN",
+  "notabene_description": "Fasttoken (bahamut)",
+  "decimals": "18",
+  "coingecko_id": "fasttoken",
+  "notabene_network": "bahamut",
+  "chainalysis_asset": "FTN",
+  "chainalysis_network": "Bahamut",
+  "coinmarketcap_id": "22615"
+}
