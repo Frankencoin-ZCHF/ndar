@@ -8,5 +8,6 @@
   "elliptic_asset": "FLOKI",
   "elliptic_blockchain": "binance_smart_chain",
   "chainalysis_asset": "FLOKI",
+  "chainalysis_network": "Binance_Smart_Chain",
   "coinmarketcap_id": "10804"
 }
