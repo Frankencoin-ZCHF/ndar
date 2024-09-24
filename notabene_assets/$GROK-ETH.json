@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x8390a1da07e376ef7add4be859ba74fb83aa02d5",
+  "notabene_asset": "$GROK-ETH",
+  "notabene_description": "Grok (ethereum)",
+  "decimals": "9",
+  "coingecko_id": "grok-2",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "$GROK",
+  "chainalysis_network": "Ethereum"
+}
