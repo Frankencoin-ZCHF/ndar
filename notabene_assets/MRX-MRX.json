@@ -1,0 +1,8 @@
+{
+  "asset_type": "metrix:mainnet/slip44:326",
+  "notabene_asset": "MRX-MRX",
+  "notabene_description": "Metrixcoin (metrixcoin)",
+  "decimals": "8",
+  "notabene_network": "metrixcoin",
+  "coinmarketcap_id": "1814"
+}
