@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:56/bep20:0xfb5b838b6cfeedc2873ab27866079ac55363d37e",
+  "notabene_asset": "FLOKI-BSC",
+  "notabene_description": "FLOKI (binance_smart_chain)",
+  "decimals": "9",
+  "coingecko_id": "floki",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "FLOKI",
+  "elliptic_blockchain": "binance_smart_chain",
+  "chainalysis_asset": "FLOKI",
+  "coinmarketcap_id": "10804"
+}
