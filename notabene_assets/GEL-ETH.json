@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0x15b7c0c907e4c6b9adaaaabc300c08991d6cea05",
+  "notabene_asset": "GEL-ETH",
+  "notabene_description": "Gelato (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "gelato",
+  "notabene_network": "ethereum",
+  "trmlabs_asset": "gelato",
+  "trmlabs_chain": "ethereum, polygon",
+  "chainalysis_asset": "GEL",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "7229"
+}
