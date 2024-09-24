@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x01d33FD36ec67c6Ada32cf36b31e88EE190B1839",
+  "notabene_asset": "BRZ-ETH",
+  "notabene_description": "Brazilian Digital (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "brz",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "BRZ",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "4139"
+}
