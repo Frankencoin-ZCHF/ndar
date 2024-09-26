@@ -3,7 +3,6 @@
   "notabene_asset": "SKY-ETH",
   "notabene_description": "Sky (ethereum)",
   "decimals": "18",
-  "coingecko_id": "sky",
   "notabene_network": "ethereum",
   "chainalysis_asset": "SKY",
   "chainalysis_network": "Ethereum",
