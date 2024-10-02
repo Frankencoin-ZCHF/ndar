@@ -1,10 +1,11 @@
 {
-  "asset_type": "ton:mainnet/erc20:EQAJ8uWd7EBqsmpSWaRdf_I-8R8-XHwh3gsNKhy-UrdrPcUo",
+  "asset_type": "ton:mainnet/jetton:hmstr",
   "notabene_asset": "HMSTR-TON",
   "notabene_description": "Hamster Kombat (the-open-network)",
   "decimals": "9",
   "coingecko_id": "hamster-kombat",
   "notabene_network": "the-open-network",
   "chainalysis_asset": "HMSTR",
+  "chainalysis_network": "TON",
   "coinmarketcap_id": "32195"
 }
