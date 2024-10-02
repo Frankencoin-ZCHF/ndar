@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xda987c655ebc38c801db64a8608bc1aa56cd9a31",
+  "notabene_asset": "SYNT-ETH",
+  "notabene_description": "Synternet (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "synternet-synt",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "SYNT",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "32108"
+}
