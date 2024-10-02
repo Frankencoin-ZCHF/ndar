@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xbdc7c08592ee4aa51d06c27ee23d5087d65adbcd",
+  "notabene_asset": "USDL-ETH",
+  "notabene_description": "Lift Dollar (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "lift-dollar",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "USDL",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "32454"
+}
