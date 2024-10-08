@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:480/erc20:0x2cFc85d8E48F8EAB294be644d9E25C3030863003",
+  "notabene_asset": "WLD-WLD",
+  "notabene_description": "Worldcoin (Worldchain)",
+  "decimals": "18",
+  "coingecko_id": "worldcoin-wld",
+  "notabene_network": "worldchain"
+}
