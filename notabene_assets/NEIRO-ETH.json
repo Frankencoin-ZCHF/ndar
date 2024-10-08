@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x812ba41e071c7b7fa4ebcfb62df5f45f6fa853ee",
+  "notabene_asset": "NEIRO-ETH",
+  "notabene_description": "Neiro (ethereum)",
+  "decimals": "9",
+  "coingecko_id": "neiro-3",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "NEIRO",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "32461"
+}
