@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x43415eb6ff9db7e26a15b704e7a3edce97d31c4e",
+  "notabene_asset": "USTB-ETH",
+  "notabene_description": "Superstate Short Duration U.S. Government Securities Fund (USTB) (ethereum)",
+  "decimals": "6",
+  "coingecko_id": "superstate-short-duration-us-government-securities-fund-ustb",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "USTB",
+  "chainalysis_network": "Ethereum"
+}
