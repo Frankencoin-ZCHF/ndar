@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0xcfd748b9de538c9f5b1805e8db9e1d4671f7f2ec",
+  "notabene_asset": "RLUSD-ETH",
+  "notabene_description": "Ripple USD (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "ripple-usd",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "RLUSD",
+  "chainalysis_network": "Ethereum"
+}
