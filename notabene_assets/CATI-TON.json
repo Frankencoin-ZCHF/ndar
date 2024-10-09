@@ -1,0 +1,10 @@
+{
+  "asset_type": "ton:mainnet/erc20:EQD-cvR0Nz6XAyRBvbhz-abTrRC6sI5tvHvvpeQraV9UAAD7",
+  "notabene_asset": "CATI-TON",
+  "notabene_description": "Catizen (the-open-network)",
+  "decimals": "9",
+  "coingecko_id": "catizen",
+  "notabene_network": "the-open-network",
+  "chainalysis_asset": "CATI",
+  "coinmarketcap_id": "32966"
+}
