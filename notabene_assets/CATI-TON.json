@@ -1,0 +1,11 @@
+{
+  "asset_type": "ton:mainnet/jetton:cati",
+  "notabene_asset": "CATI-TON",
+  "notabene_description": "Catizen (the-open-network)",
+  "decimals": "9",
+  "coingecko_id": "catizen",
+  "notabene_network": "the-open-network",
+  "chainalysis_asset": "CATI",
+  "chainalysis_network": "TON",
+  "coinmarketcap_id": "32966"
+}
