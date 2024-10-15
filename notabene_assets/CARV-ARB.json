@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:42161/erc20:0xc08cd26474722ce93f4d0c34d16201461c10aa8c",
+  "notabene_asset": "CARV-ARB",
+  "notabene_description": "CARV (arbitrum-one)",
+  "decimals": "18",
+  "coingecko_id": "carv",
+  "notabene_network": "arbitrum-one",
+  "chainalysis_asset": "CARV",
+  "coinmarketcap_id": "33372"
+}
