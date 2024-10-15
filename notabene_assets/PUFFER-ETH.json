@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x4d1c297d39c5c1277964d0e3f8aa901493664530",
+  "notabene_asset": "PUFFER-ETH",
+  "notabene_description": "Puffer Finance (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "puffer-finance",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "PUFFER",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "32325"
+}
