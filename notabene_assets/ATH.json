@@ -6,5 +6,6 @@
   "coingecko_id": "aethir",
   "notabene_network": "ethereum",
   "chainalysis_asset": "ATH",
+  "chainalysis_network": "Ethereum",
   "coinmarketcap_id": "30083"
 }
