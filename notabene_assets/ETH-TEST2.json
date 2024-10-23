@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:17000/slip44:1",
+  "notabene_asset": "ETH-TEST2",
+  "notabene_description": "Ethereum (holesky_testnet)",
+  "decimals": "18",
+  "coingecko_id": "ethereum",
+  "notabene_network": "holesky_testnet"
+}
