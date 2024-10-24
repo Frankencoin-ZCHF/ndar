@@ -8,5 +8,6 @@
   "trmlabs_asset": "winklink_bsc",
   "trmlabs_chain": "binance_smart_chain",
   "chainalysis_asset": "WIN",
+  "chainalysis_network":"Binance_Smart_Chain",
   "coinmarketcap_id": "4206"
 }
