@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:AujTJJ7aMS8LDo3bFzoyXDwT3jBALUbu4VZhzZdTZLmG",
+  "notabene_asset": "BEER-SOL",
+  "notabene_description": "Beercoin (solana)",
+  "decimals": "6",
+  "coingecko_id": "beercoin-2",
+  "notabene_network": "solana",
+  "chainalysis_asset": "BEER",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "31337"
+}
