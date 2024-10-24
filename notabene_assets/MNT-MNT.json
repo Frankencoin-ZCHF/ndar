@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:5000/erc20:0xDeadDeAddeAddEAddeadDEaDDEAdDeaDDeAD0000",
+  "notabene_asset": "MNT-MNT",
+  "notabene_description": "Mantle (mantle)",
+  "decimals": "18",
+  "coingecko_id": "mantle",
+  "notabene_network": "mantle",
+  "chainalysis_asset": "MNT",
+  "chainalysis_network": "Mantle",
+  "coinmarketcap_id": "27075"
+}

@@ -1,0 +1,11 @@
+{
+  "asset_type": "cosmos:axelar-dojo-1/native:axl",
+  "notabene_asset": "AXL-AXL",
+  "notabene_description": "Axelar (axelar)",
+  "decimals": "6",
+  "coingecko_id": "axelar",
+  "notabene_network": "axelar",
+  "chainalysis_asset": "AXL",
+  "chainalysis_network": "Axelar",
+  "coinmarketcap_id": "17799"
+}
