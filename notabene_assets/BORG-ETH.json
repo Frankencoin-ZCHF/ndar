@@ -1,6 +1,6 @@
 {
   "asset_type": "eip155:1/erc20:0x64d0f55cd8c7133a9d7102b13987235f486f2224",
-  "notabene_asset": "BORG",
+  "notabene_asset": "BORG-ETH",
   "notabene_description": "SwissBorg (ethereum)",
   "decimals": "18",
   "coingecko_id": "swissborg",
