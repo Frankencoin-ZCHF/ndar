@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:56/bep20:0xaef0d72a118ce24fee3cd1d43d383897d05b4e99",
+  "notabene_asset": "WIN-BSC",
+  "notabene_description": "WINkLink BSC (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "winklink-bsc",
+  "notabene_network": "binance_smart_chain",
+  "trmlabs_asset": "winklink_bsc",
+  "trmlabs_chain": "binance_smart_chain",
+  "chainalysis_asset": "WIN",
+  "coinmarketcap_id": "4206"
+}
