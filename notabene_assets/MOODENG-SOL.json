@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:ED5nyyWEzpPPiWimP8vYm7sD7TD3LAt3Q3gRTWHzPJBY",
+  "notabene_asset": "MOODENG-SOL",
+  "notabene_description": "Moo Deng (solana)",
+  "decimals": "6",
+  "coingecko_id": "moo-deng",
+  "notabene_network": "solana",
+  "chainalysis_asset": "MOODENG",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "33093"
+}
