@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:56/bep20:0xc748673057861a797275cd8a068abb95a902e8de",
+  "notabene_asset": "BABYDOGE-BSC",
+  "notabene_description": "Baby Doge Coin (binance_smart_chain)",
+  "decimals": "9",
+  "coingecko_id": "baby-doge-coin",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "BABYDOGE",
+  "coinmarketcap_id": "10407"
+}
