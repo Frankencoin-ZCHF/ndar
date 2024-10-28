@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:56/bep20:0x25d887ce7a35172c62febfd67a1856f20faebb00",
+  "notabene_asset": "PEPE-BSC",
+  "notabene_description": "Pepe (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "pepe",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "PEPE",
+  "coinmarketcap_id": "24478"
+}
