@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x136471a34f6ef19fe571effc1ca711fdb8e49f2b",
+  "notabene_asset": "USYC-ETH",
+  "notabene_description": "Hashnote USYC (ethereum)",
+  "decimals": "6",
+  "coingecko_id": "hashnote-usyc",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "USYC",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "28558"
+}
