@@ -6,5 +6,6 @@
   "coingecko_id": "phoenix-global",
   "notabene_network": "binance_smart_chain",
   "chainalysis_asset": "PHB",
+  "chainalysis_network": "Binance_Smart_Chain",
   "coinmarketcap_id": "13969"
 }
