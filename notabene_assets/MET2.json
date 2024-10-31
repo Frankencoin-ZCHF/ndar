@@ -6,5 +6,6 @@
   "notabene_network": "ethereum",
   "chainalysis_asset": "MET",
   "coinmarketcap_id": "2873",
+  "coingecko_id": "metronome",
   "chainalysis_network": "Ethereum"
 }
