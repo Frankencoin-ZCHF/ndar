@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:Grass7B4RdKfBCjTKgSqnXkqjwiGvQyFbuSCUJr3XXjs",
+  "notabene_asset": "GRASS-SOL",
+  "notabene_description": "Grass (solana)",
+  "decimals": "9",
+  "coingecko_id": "grass",
+  "notabene_network": "solana",
+  "chainalysis_asset": "GRASS",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "32956"
+}
