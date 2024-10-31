@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x8ed97a637a790be1feff5e888d43629dc05408f6",
+  "notabene_asset": "NPC-ETH",
+  "notabene_description": "Non-Playable Coin (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "non-playable-coin",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "NPC",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "27960"
+}
