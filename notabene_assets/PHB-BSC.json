@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:56/bep20:0x0409633a72d846fc5bbe2f98d88564d35987904d",
+  "notabene_asset": "PHB-BSC",
+  "notabene_description": "Phoenix (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "phoenix-global",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "PHB",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "13969"
+}
