@@ -1,14 +1,14 @@
 {
-  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/slip44:501",
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/slip44:501",
   "notabene_asset": "SOL",
   "notabene_description": "Solana",
   "decimals": "9",
   "coingecko_id": "solana",
   "notabene_network": "solana",
-  "elliptic_asset": "SOL",
-  "elliptic_blockchain": "solana",
   "chainalysis_asset": "SOL",
   "chainalysis_network": "Solana",
+  "elliptic_asset": "SOL",
+  "elliptic_blockchain": "solana",
   "crystal_id": "0",
   "crystal_currency": "sol"
 }

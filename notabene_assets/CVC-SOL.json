@@ -1,12 +1,12 @@
 {
-  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:7B3tU3tWEs5ApW6audcT9MUDttP6kiV2XLfrdoVBeyQt",
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:7B3tU3tWEs5ApW6audcT9MUDttP6kiV2XLfrdoVBeyQt",
   "notabene_asset": "CVC-SOL",
   "notabene_description": "Civic (Solana)",
   "decimals": "8",
   "coingecko_id": "civic",
   "notabene_network": "solana",
-  "elliptic_asset": "CVC",
-  "elliptic_blockchain": "solana",
   "chainalysis_asset": "cvc",
-  "chainalysis_network": "Solana"
+  "chainalysis_network": "Solana",
+  "elliptic_asset": "CVC",
+  "elliptic_blockchain": "solana"
 }

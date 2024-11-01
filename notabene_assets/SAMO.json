@@ -1,12 +1,12 @@
 {
-  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:7xKXtg2CW87d97TXJSDpbD5jBkheTqA83TZRuJosgAsU",
   "notabene_asset": "SAMO",
   "notabene_description": "Samoyedcoin",
   "decimals": "9",
   "coingecko_id": "samoyedcoin",
   "notabene_network": "solana",
-  "elliptic_asset": "SAMO",
-  "elliptic_blockchain": "solana",
   "chainalysis_asset": "samo",
-  "chainalysis_network": "Solana"
+  "chainalysis_network": "Solana",
+  "elliptic_asset": "SAMO",
+  "elliptic_blockchain": "solana"
 }
