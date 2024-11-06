@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x2d8ea194902bc55431420bd26be92b0782dce91d",
+  "notabene_asset": "ZND-ETH",
+  "notabene_description": "ZND Token (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "znd-token",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ZND",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "33585"
+}
