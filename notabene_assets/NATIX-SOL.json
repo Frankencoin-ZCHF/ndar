@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:FRySi8LPkuByB7VPSCCggxpewFUeeJiwEGRKKuhwpKcX",
+  "notabene_asset": "NATIX-SOL",
+  "notabene_description": "NATIX Network (solana)",
+  "decimals": "6",
+  "coingecko_id": "natix-network",
+  "notabene_network": "solana",
+  "chainalysis_asset": "NATIX",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "31342"
+}
