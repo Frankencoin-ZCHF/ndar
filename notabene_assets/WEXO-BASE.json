@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:8453/erc20:0xac12f930318be4f9d37f602cbf89cd33e99aa9d4",
+  "notabene_asset": "WEXO-BASE",
+  "notabene_description": "Wexo (base)",
+  "decimals": "18",
+  "coingecko_id": "wexo",
+  "notabene_network": "base",
+  "chainalysis_asset": "WEXO",
+  "chainalysis_network": "Base",
+  "coinmarketcap_id": "28975"
+}
