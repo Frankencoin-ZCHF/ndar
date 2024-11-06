@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xd0a6053f087e87a25dc60701ba6e663b1a548e85",
+  "notabene_asset": "LRDS-ETH",
+  "notabene_description": "BLOCKLORDS (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "blocklords",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "LRDS",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "29203"
+}
