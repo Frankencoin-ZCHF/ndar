@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:42161/erc20:0x6985884c4392d348587b19cb9eaaf157f13271cd",
+  "notabene_asset": "ZRO-ARB",
+  "notabene_description": "LayerZero (arbitrum-one)",
+  "decimals": "18",
+  "coingecko_id": "layerzero",
+  "notabene_network": "arbitrum-one",
+  "chainalysis_asset": "ZRO",
+  "coinmarketcap_id": "26997"
+}
