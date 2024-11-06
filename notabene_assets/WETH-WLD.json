@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:480/erc20:0x4200000000000000000000000000000000000006",
+  "notabene_asset": "WETH-WLD",
+  "notabene_description": "Wrapped ETH (World Chain) (worldchain)",
+  "decimals": "18",
+  "coingecko_id": "wrapped-eth-world-chain",
+  "notabene_network": "worldchain",
+  "chainalysis_asset": "WETH",
+  "coinmarketcap_id": "2396"
+}
