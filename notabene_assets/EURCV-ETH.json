@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x5f7827fdeb7c20b443265fc2f40845b715385ff2",
+  "notabene_asset": "EURCV-ETH",
+  "notabene_description": "EUR CoinVertible (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "societe-generale-forge-eurcv",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "EURCV",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "32796"
+}
