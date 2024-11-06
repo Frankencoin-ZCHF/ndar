@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x643c4e15d7d62ad0abec4a9bd4b001aa3ef52d66",
+  "notabene_asset": "SYRUP-ETH",
+  "notabene_description": "Syrup (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "syrup",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "SYRUP",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "32320"
+}
