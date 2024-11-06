@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xc328a59e7321747aebbc49fd28d1b32c1af8d3b2",
+  "notabene_asset": "PHIL-ETH",
+  "notabene_description": "Phil (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "phil",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "PHIL",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "32940"
+}
