@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:43114/erc20:0xa25eaf2906fa1a3a13edac9b9657108af7b703e3",
+  "notabene_asset": "GGAVAX-AVAX",
+  "notabene_description": "GoGoPool ggAVAX (avalanche)",
+  "decimals": "18",
+  "coingecko_id": "gogopool-ggavax",
+  "notabene_network": "avalanche",
+  "chainalysis_asset": "GGAVAX",
+  "chainalysis_network": "Avalanche",
+  "coinmarketcap_id": "29688"
+}
