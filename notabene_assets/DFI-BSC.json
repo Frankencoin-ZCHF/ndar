@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:56/bep20:0x361c60b7c2828fcab80988d00d1d542c83387b50",
+  "notabene_asset": "DFI-BSC",
+  "notabene_description": "DeFiChain (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "defichain",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "DFI",
+  "coinmarketcap_id": "5804"
+}
