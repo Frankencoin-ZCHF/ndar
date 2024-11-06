@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xd9a442856c234a39a81a089c06451ebaa4306a72",
+  "notabene_asset": "PUFETH-ETH",
+  "notabene_description": "pufETH (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "pufeth",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "PUFETH",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "29325"
+}
