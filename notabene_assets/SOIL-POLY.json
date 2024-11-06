@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:137/erc20:0x43c73b90e0c2a355784dcf0da12f477729b31e77",
+  "notabene_asset": "SOIL-POLY",
+  "notabene_description": "Soil (polygon)",
+  "decimals": "18",
+  "coingecko_id": "soil",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "SOIL",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "28220"
+}
