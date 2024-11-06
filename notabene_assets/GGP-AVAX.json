@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:43114/erc20:0x69260b9483f9871ca57f81a90d91e2f96c2cd11d",
+  "notabene_asset": "GGP-AVAX",
+  "notabene_description": "GoGoPool (avalanche)",
+  "decimals": "18",
+  "coingecko_id": "gogopool",
+  "notabene_network": "avalanche",
+  "chainalysis_asset": "GGP",
+  "chainalysis_network": "Avalanche",
+  "coinmarketcap_id": "25042"
+}
