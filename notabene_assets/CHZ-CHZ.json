@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:88888/",
+  "notabene_asset": "CHZ-CHZ",
+  "notabene_description": "Chiliz (chiliz)",
+  "decimals": "18",
+  "coingecko_id": "chiliz",
+  "notabene_network": "chiliz",
+  "elliptic_asset": "ERC20",
+  "elliptic_blockchain": "ethereum",
+  "elliptic_token": "CHZ",
+  "chainalysis_asset": "CHZ",
+  "chainalysis_network": "Chiliz",
+  "coinfirm_asset_type": "CHZ",
+  "coinmarketcap_id": "4066"
+}
