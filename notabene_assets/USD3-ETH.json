@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x0d86883faf4ffd7aeb116390af37746f45b6f378",
+  "notabene_asset": "USD3-ETH",
+  "notabene_description": "Web 3 Dollar (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "web-3-dollar",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "USD3",
+  "chainalysis_network": "Ethereum"
+}
