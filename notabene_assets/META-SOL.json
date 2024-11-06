@@ -1,0 +1,10 @@
+{
+  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:METADDFL6wWMWEoKTFJwcThTbUmtarRJZjRpzUvkxhr",
+  "notabene_asset": "META-SOL",
+  "notabene_description": "META (solana)",
+  "decimals": "9",
+  "coingecko_id": "meta-2",
+  "notabene_network": "solana",
+  "chainalysis_asset": "META",
+  "chainalysis_network": "Solana"
+}
