@@ -1,0 +1,13 @@
+{
+  "asset_type": "tezos:NetXdQprcVkpaWU/erc20:KT1Ha4yFVeyzw6KRAdkzq6TxDHB97KG4pZe8",
+  "notabene_asset": "DOGA-XTZ",
+  "notabene_description": "Dogami (tezos)",
+  "decimals": "5",
+  "coingecko_id": "dogami",
+  "notabene_network": "tezos",
+  "trmlabs_asset": "dogami",
+  "trmlabs_chain": "tezos",
+  "chainalysis_asset": "DOGA",
+  "chainalysis_network": "Tezos",
+  "coinmarketcap_id": "14722"
+}
