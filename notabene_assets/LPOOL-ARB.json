@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:42161/erc20:0xf6dae0d2be4993b00a2673360820af6bafd53887",
+  "notabene_asset": "LPOOL-ARB",
+  "notabene_description": "Launchpool (arbitrum-one)",
+  "decimals": "18",
+  "coingecko_id": "launchpool",
+  "notabene_network": "arbitrum-one",
+  "chainalysis_asset": "LPOOL",
+  "coinmarketcap_id": "8545"
+}
