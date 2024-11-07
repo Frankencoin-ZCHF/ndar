@@ -1,0 +1,10 @@
+{
+  "asset_type": "aptos:mainnet/erc20:0xf22bede237a07e121b56d91a491eb7bcdfd1f5907926a9e58338f964a01b17fa::asset::USDT",
+  "notabene_asset": "ZUSDT-APT",
+  "notabene_description": "LayerZero Bridged USDT (Aptos) (aptos)",
+  "decimals": "6",
+  "coingecko_id": "layerzero-bridged-usdt-aptos",
+  "notabene_network": "aptos",
+  "chainalysis_asset": "ZUSDT",
+  "chainalysis_network": "Aptos"
+}
