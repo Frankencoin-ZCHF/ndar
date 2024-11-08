@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:56/bep20:0xA8c2B8eec3d368C0253ad3dae65a5F2BBB89c929",
+  "notabene_asset": "CTK-BSC",
+  "notabene_description": "Shentu (binance_smart_chain)",
+  "decimals": "6",
+  "coingecko_id": "certik",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "CTK",
+  "chainalysis_network":"Binance_Smart_Chain",
+  "coinmarketcap_id": "4807"
+}
