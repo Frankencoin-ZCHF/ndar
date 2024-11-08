@@ -1,12 +1,12 @@
 {
-  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:C6oFsE8nXRDThzrMEQ5SxaNFGKoyyfWDDVPw37JKvPTe",
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:C6oFsE8nXRDThzrMEQ5SxaNFGKoyyfWDDVPw37JKvPTe",
   "notabene_asset": "PAXG-SOL",
   "notabene_description": "Paxos Gold (Solana)",
   "decimals": "8",
   "coingecko_id": "pax-gold",
   "notabene_network": "solana",
-  "elliptic_asset": "PAXG",
-  "elliptic_blockchain": "solana",
   "chainalysis_asset": "paxg",
-  "chainalysis_network": "Solana"
+  "chainalysis_network": "Solana",
+  "elliptic_asset": "PAXG",
+  "elliptic_blockchain": "solana"
 }

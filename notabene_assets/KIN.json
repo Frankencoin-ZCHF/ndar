@@ -1,14 +1,14 @@
 {
-  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:kinXdEcpDQeHPEuQnqmUgtYykqKGVFq6CeVX5iAHJq6",
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:kinXdEcpDQeHPEuQnqmUgtYykqKGVFq6CeVX5iAHJq6",
   "notabene_asset": "KIN",
   "notabene_description": "Kin",
   "decimals": "5",
   "coingecko_id": "kin",
   "notabene_network": "solana",
+  "chainalysis_asset": "kin",
+  "chainalysis_network": "Solana",
   "elliptic_asset": "KIN",
   "elliptic_blockchain": "solana",
-  "chainalysis_asset": "kin",
   "crystal_id": "194",
-  "crystal_currency": "xlm",
-  "chainalysis_network": "Solana"
+  "crystal_currency": "xlm"
 }

@@ -1,14 +1,14 @@
 {
-  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:C98A4nkJXhpVZNAZdHUA95RpTF3T4whtQubL3YobiUX9",
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:C98A4nkJXhpVZNAZdHUA95RpTF3T4whtQubL3YobiUX9",
   "notabene_asset": "C98",
   "notabene_description": "Coin98 ",
   "decimals": "6",
   "coingecko_id": "coin98",
   "notabene_network": "solana",
+  "chainalysis_asset": "c98",
+  "chainalysis_network": "Solana",
   "elliptic_asset": "C98",
   "elliptic_blockchain": "solana",
-  "chainalysis_asset": "c98",
   "crystal_id": "298813",
-  "crystal_currency": "eth",
-  "chainalysis_network": "Solana"
+  "crystal_currency": "eth"
 }

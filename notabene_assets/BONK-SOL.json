@@ -1,13 +1,13 @@
 {
-  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
   "notabene_asset": "BONK-SOL",
   "notabene_description": "Bonk (solana)",
   "decimals": "5",
   "coingecko_id": "bonk",
   "notabene_network": "solana",
-  "coinmarketcap_id": "23095",
   "chainalysis_asset": "bonk",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "23095",
   "trmlabs_asset": "bonk",
-  "trmlabs_chain": "solana",
-  "chainalysis_network": "Solana"
+  "trmlabs_chain": "solana"
 }

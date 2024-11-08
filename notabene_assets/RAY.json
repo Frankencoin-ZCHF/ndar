@@ -1,14 +1,14 @@
 {
-  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
   "notabene_asset": "RAY",
   "notabene_description": "Raydium",
   "decimals": "6",
   "coingecko_id": "raydium",
   "notabene_network": "solana",
-  "elliptic_asset": "RAY",
-  "elliptic_blockchain": "solana",
   "chainalysis_asset": "RAY",
   "chainalysis_network": "Solana",
+  "elliptic_asset": "RAY",
+  "elliptic_blockchain": "solana",
   "crystal_id": "314130",
   "crystal_currency": "eth"
 }

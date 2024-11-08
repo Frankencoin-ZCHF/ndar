@@ -1,11 +1,11 @@
 {
-  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:6y8W5YwAuzostqrS4YDJufBvksosfSi47Pd8U4A5vrBC",
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:6y8W5YwAuzostqrS4YDJufBvksosfSi47Pd8U4A5vrBC",
   "notabene_asset": "WEC",
   "notabene_description": "Whole Earth Coin (solana)",
   "decimals": "9",
   "coingecko_id": "whole-earth-coin",
   "notabene_network": "solana",
-  "coinmarketcap_id": "9247",
   "chainalysis_asset": "WEC",
-  "chainalysis_network": "Solana"
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "9247"
 }

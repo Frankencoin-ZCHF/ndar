@@ -1,12 +1,12 @@
 {
-  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
   "notabene_asset": "USDT-SOL",
   "notabene_description": "USDT (Solana)",
   "decimals": "6",
   "coingecko_id": "tether",
   "notabene_network": "solana",
-  "elliptic_asset": "USDT",
-  "elliptic_blockchain": "solana",
   "chainalysis_asset": "USDT",
-  "chainalysis_network": "Solana"
+  "chainalysis_network": "Solana",
+  "elliptic_asset": "USDT",
+  "elliptic_blockchain": "solana"
 }

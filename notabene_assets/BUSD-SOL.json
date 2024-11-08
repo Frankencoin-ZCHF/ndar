@@ -1,12 +1,12 @@
 {
-  "asset_type": "solana:4sGjMW1sUnHzSxGspuhpqLDx6wiyjNtZ/token:5RpUwQ8wtdPCZHhu6MERp2RGrpobsbZ6MH5dDHkUjs2",
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:5RpUwQ8wtdPCZHhu6MERp2RGrpobsbZ6MH5dDHkUjs2",
   "notabene_asset": "BUSD-SOL",
   "notabene_description": "Binance USD (Solana)",
   "decimals": "8",
   "coingecko_id": "binance-usd",
   "notabene_network": "solana",
-  "elliptic_asset": "BUSD",
-  "elliptic_blockchain": "solana",
   "chainalysis_asset": "busd",
-  "chainalysis_network": "Solana"
+  "chainalysis_network": "Solana",
+  "elliptic_asset": "BUSD",
+  "elliptic_blockchain": "solana"
 }
