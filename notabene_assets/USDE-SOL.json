@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:DEkqHyPN7GMRJ5cArtQFAWefqbZb33Hyf6s5iCwjEonT",
+  "notabene_asset": "USDE-SOL",
+  "notabene_description": "Ethena USDe (solana)",
+  "decimals": "9",
+  "coingecko_id": "ethena-usde",
+  "notabene_network": "solana",
+  "chainalysis_asset": "USDE",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "29470"
+}
