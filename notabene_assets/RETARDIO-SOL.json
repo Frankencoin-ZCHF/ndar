@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:6ogzHhzdrQr9Pgv6hZ2MNze7UrzBMAFyBBWUYp1Fhitx",
+  "notabene_asset": "RETARDIO-SOL",
+  "notabene_description": "RETARDIO (solana)",
+  "decimals": "6",
+  "coingecko_id": "retardio",
+  "notabene_network": "solana",
+  "chainalysis_asset": "RETARDIO",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "31921"
+}
