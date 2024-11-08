@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump",
+  "notabene_asset": "GOAT-SOL",
+  "notabene_description": "Goatseus Maximus (solana)",
+  "decimals": "6",
+  "coingecko_id": "goatseus-maximus",
+  "notabene_network": "solana",
+  "chainalysis_asset": "GOAT",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "33440"
+}
