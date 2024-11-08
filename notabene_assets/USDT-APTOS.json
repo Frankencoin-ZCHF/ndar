@@ -1,5 +1,5 @@
 {
-  "asset_type": "aptos:mainnet/erc20:0xf73e887a8754f540ee6e1a93bdc6dde2af69fc7ca5de32013e89dd44244473cb",
+  "asset_type": "aptos:mainnet/coins:0xf73e887a8754f540ee6e1a93bdc6dde2af69fc7ca5de32013e89dd44244473cb",
   "notabene_asset": "USDT-APTOS",
   "notabene_description": "Tether (aptos)",
   "decimals": "6",
