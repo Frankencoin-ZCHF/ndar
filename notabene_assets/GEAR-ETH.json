@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0xba3335588d9403515223f109edc4eb7269a9ab5d",
+  "notabene_asset": "GEAR-ETH",
+  "notabene_description": "Gearbox (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "gearbox",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "GEAR",
+  "chainalysis_network": "Ethereum"
+}
