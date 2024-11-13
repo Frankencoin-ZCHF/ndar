@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:43114/erc20:0xc891eb4cbdeff6e073e859e987815ed1505c2acd",
+  "notabene_asset": "EURC-AVAX",
+  "notabene_description": "EURC (avalanche)",
+  "decimals": "6",
+  "coingecko_id": "euro-coin",
+  "notabene_network": "avalanche",
+  "chainalysis_asset": "EURC",
+  "chainalysis_network": "Avalanche",
+  "coinmarketcap_id": "20641"
+}
