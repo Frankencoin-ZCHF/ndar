@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0xe343167631d89B6Ffc58B88d6b7fB0228795491D",
+  "notabene_asset": "USDG-ETH",
+  "notabene_description": "Global Dollar (ethereum)",
+  "decimals": "6",
+  "coingecko_id": "global-dollar",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "USDG",
+  "chainalysis_network": "Ethereum"
+}
