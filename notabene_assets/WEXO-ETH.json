@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xf31698ddad0d11160fe85c500397a470cd3d492e",
+  "notabene_asset": "WEXO-ETH",
+  "notabene_description": "Wexo (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "wexo",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "WEXO",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "28975"
+}
