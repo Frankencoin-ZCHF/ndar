@@ -6,6 +6,7 @@
   "coingecko_id": "binance-peg-tezos-token",
   "notabene_network": "binance_smart_chain",
   "chainalysis_asset": "XTZ",
+  "chainalysis_network":"Binance_Smart_Chain",
   "coinfirm_asset_type": "XTZ",
   "coinmarketcap_id": "2011"
 }
