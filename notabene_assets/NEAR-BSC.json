@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:56/bep20:0x1fa4a73a3f0133f0025378af00236f3abdee5d63",
+  "notabene_asset": "NEAR-BSC",
+  "notabene_description": "Binance-Peg NEAR Protocol (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "binance-peg-near-protocol",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "NEAR",
+  "chainalysis_network":"Binance_Smart_Chain",
+  "coinfirm_asset_type": "NEAR",
+  "coinmarketcap_id": "6535"
+}
