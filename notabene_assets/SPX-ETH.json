@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xe0f63a424a4439cbe457d80e4f4b51ad25b2c56c",
+  "notabene_asset": "SPX-ETH",
+  "notabene_description": "SPX6900 (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "spx6900",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "SPX",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "28081"
+}
