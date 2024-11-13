@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:56/bep20:0x16939ef78684453bfdfb47825f8a5f714f12623a",
+  "notabene_asset": "XTZ-BSC",
+  "notabene_description": "Binance-Peg Tezos Token (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "binance-peg-tezos-token",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "XTZ",
+  "chainalysis_network":"Binance_Smart_Chain",
+  "coinfirm_asset_type": "XTZ",
+  "coinmarketcap_id": "2011"
+}
