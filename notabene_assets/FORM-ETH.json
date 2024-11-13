@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x21381e026ad6d8266244f2a583b35f9e4413fa2a",
+  "notabene_asset": "FORM-ETH",
+  "notabene_description": "Formation FI (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "formation-fi",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "FORM",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "10408"
+}
