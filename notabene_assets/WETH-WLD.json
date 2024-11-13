@@ -5,6 +5,5 @@
   "decimals": "18",
   "coingecko_id": "wrapped-eth-world-chain",
   "notabene_network": "worldchain",
-  "chainalysis_asset": "WETH",
   "coinmarketcap_id": "2396"
 }
