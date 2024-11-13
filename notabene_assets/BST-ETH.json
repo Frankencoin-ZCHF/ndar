@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x509a38b7a1cc0dcd83aa9d06214663d9ec7c7f4a",
+  "notabene_asset": "BST-ETH",
+  "notabene_description": "Blocksquare (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "blocksquare",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "BST",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "3035"
+}
