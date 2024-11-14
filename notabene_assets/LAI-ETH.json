@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x168e209d7b2f58f1f24b8ae7b7d35e662bbf11cc",
+  "notabene_asset": "LAI-ETH",
+  "notabene_description": "LayerAI (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "cryptogpt-token",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "LAI",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "23846"
+}
