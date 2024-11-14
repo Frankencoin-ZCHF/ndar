@@ -5,5 +5,7 @@
   "decimals": "12",
   "coingecko_id": "integritee",
   "notabene_network": "integritee_kusama",
-  "coinmarketcap_id": "13323"
+  "coinmarketcap_id": "13323",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

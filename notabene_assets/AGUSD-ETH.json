@@ -5,5 +5,8 @@
   "decimals": "18",
   "coingecko_id": "angle-usd",
   "notabene_network": "ethereum",
-  "chainalysis_asset": "AGUSD"
+  "chainalysis_asset": "AGUSD",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }
