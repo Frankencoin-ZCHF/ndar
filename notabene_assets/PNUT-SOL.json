@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
+  "notabene_asset": "PNUT-SOL",
+  "notabene_description": "Peanut the Squirrel (solana)",
+  "decimals": "6",
+  "coingecko_id": "peanut-the-squirrel",
+  "notabene_network": "solana",
+  "chainalysis_asset": "PNUT",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "33788"
+}
