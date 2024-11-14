@@ -1,6 +1,6 @@
 {
-  "asset_type": "hedera:mainnet/erc20:0.0.2283230",
-  "notabene_asset": "KARATE-HDR",
+  "asset_type": "hedera:mainnet/hts:0.0.2283230",
+  "notabene_asset": "KARATE-HBAR",
   "notabene_description": "Karate Combat (hedera)",
   "decimals": "8",
   "coingecko_id": "karate-combat",
