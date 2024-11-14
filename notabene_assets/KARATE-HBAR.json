@@ -1,0 +1,11 @@
+{
+  "asset_type": "hedera:mainnet/hts:0.0.2283230",
+  "notabene_asset": "KARATE-HBAR",
+  "notabene_description": "Karate Combat (hedera)",
+  "decimals": "8",
+  "coingecko_id": "karate-combat",
+  "notabene_network": "hedera",
+  "chainalysis_asset": "KARATE",
+  "chainalysis_network": "Hedera",
+  "coinmarketcap_id": "25224"
+}
