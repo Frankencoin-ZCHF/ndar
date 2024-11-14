@@ -6,5 +6,7 @@
   "coingecko_id": "saga-2",
   "notabene_network": "osmosis",
   "chainalysis_asset": "SAGA",
-  "coinmarketcap_id": "30372"
+  "coinmarketcap_id": "30372",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }
