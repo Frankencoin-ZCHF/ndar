@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:42161/erc20:0x1a6b3a62391eccaaa992ade44cd4afe6bec8cff1",
+  "notabene_asset": "UXLINK-ARB",
+  "notabene_description": "UXLINK (arbitrum-one)",
+  "decimals": "18",
+  "coingecko_id": "uxlink",
+  "notabene_network": "arbitrum-one",
+  "chainalysis_asset": "UXLINK",
+  "coinmarketcap_id": "32257"
+}
