@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:Hax9LTgsQkze1YFychnBLtFH8gYbQKtKfWKKg2SP6gdD",
+  "notabene_asset": "TAI-SOL",
+  "notabene_description": "TARS AI (solana)",
+  "decimals": "9",
+  "coingecko_id": "tars-protocol",
+  "notabene_network": "solana",
+  "chainalysis_asset": "TAI",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "20605"
+}
