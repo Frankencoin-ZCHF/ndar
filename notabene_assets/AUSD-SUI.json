@@ -1,5 +1,5 @@
 {
-  "asset_type": "sui:mainnet/erc20:0x2053d08c1e2bd02791056171aab0fd12bd7cd7efad2ab8f6b9c8902f14df2ff2::ausd::",
+  "asset_type": "sui:mainnet/coin:0x2053d08c1e2bd02791056171aab0fd12bd7cd7efad2ab8f6b9c8902f14df2ff2",
   "notabene_asset": "AUSD-SUI",
   "notabene_description": "AUSD (sui)",
   "decimals": "6",

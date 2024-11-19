@@ -1,5 +1,6 @@
 {
   "notabene_network": "sui",
   "caip2": "sui:mainnet",
-  "chainalysis_network": "Sui"
+  "chainalysis_network": "Sui",
+  "notabene_asset_sufix": "SUI"
 }
