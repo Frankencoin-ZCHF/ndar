@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:42161/erc20:0xF197FFC28c23E0309B5559e7a166f2c6164C80aA",
+  "notabene_asset": "MXNB-ARB",
+  "notabene_description": "MXNB (arbitrum-one)",
+  "decimals": "6",
+  "coingecko_id": "mxnb",
+  "notabene_network": "arbitrum-one",
+  "elliptic_asset": "MXNB",
+  "chainalysis_asset": "MXNB"
+}
