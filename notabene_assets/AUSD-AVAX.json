@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:43114/erc20:0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
+  "notabene_asset": "AUSD-AVAX",
+  "notabene_description": "AUSD (avalanche)",
+  "decimals": "6",
+  "coingecko_id": "agora-dollar",
+  "notabene_network": "avalanche",
+  "chainalysis_asset": "AUSD",
+  "chainalysis_network": "Avalanche",
+  "coinmarketcap_id": "32864"
+}
