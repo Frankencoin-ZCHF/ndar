@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
+  "notabene_asset": "AUSD-ETH",
+  "notabene_description": "AUSD (ethereum)",
+  "decimals": "6",
+  "coingecko_id": "agora-dollar",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "AUSD",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "32864"
+}
