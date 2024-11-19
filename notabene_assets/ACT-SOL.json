@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump",
+  "notabene_asset": "ACT-SOL",
+  "notabene_description": "Act I The AI Prophecy (solana)",
+  "decimals": "6",
+  "coingecko_id": "act-i-the-ai-prophecy",
+  "notabene_network": "solana",
+  "chainalysis_asset": "ACT",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "33566"
+}
