@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "ondo-finance",
   "notabene_network": "ethereum",
-  "coinmarketcap_id": "21159"
+  "coinmarketcap_id": "21159",
+  "chainalysis_asset": "ONDO",
+  "chainalysis_network": "Ethereum"
 }
