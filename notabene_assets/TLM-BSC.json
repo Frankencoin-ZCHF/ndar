@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:56/bep20:0x2222227e22102fe3322098e4cbfe18cfebd57c95",
+  "notabene_asset": "TLM-BSC",
+  "notabene_description": "Alien Worlds (binance_smart_chain)",
+  "decimals": "4",
+  "coingecko_id": "alien-worlds",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "TLM",
+  "elliptic_blockchain": "binance_smart_chain",
+  "chainalysis_asset": "TLM",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "9119"
+}
