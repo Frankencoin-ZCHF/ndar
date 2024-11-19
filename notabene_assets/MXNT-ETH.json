@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xed03ed872159e199065401b6d0d487d78d9464aa",
+  "notabene_asset": "MXNT-ETH",
+  "notabene_description": "Mexican Peso Tether (ethereum)",
+  "decimals": "6",
+  "coingecko_id": "mexican-peso-tether",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "MXNT",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "20322"
+}
