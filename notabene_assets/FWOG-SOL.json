@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:A8C3xuqscfmyLrte3VmTqrAq8kgMASius9AFNANwpump",
+  "notabene_asset": "FWOG-SOL",
+  "notabene_description": "Fwog (solana)",
+  "decimals": "6",
+  "coingecko_id": "fwog",
+  "notabene_network": "solana",
+  "chainalysis_asset": "FWOG",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "33291"
+}
