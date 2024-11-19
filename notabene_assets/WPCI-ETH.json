@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0x3c2a309d9005433c1bc2c92ef1be06489e5bf258",
+  "notabene_asset": "WPCI-ETH",
+  "notabene_description": "Wrapped Paycoin (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "wrapped-paycoin",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "WPCI",
+  "elliptic_blockchain": "holistic",
+  "elliptic_token": "holistic",
+  "chainalysis_asset": "WPCI",
+  "chainalysis_network": "Ethereum"
+}
