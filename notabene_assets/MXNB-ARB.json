@@ -5,6 +5,6 @@
   "decimals": "6",
   "coingecko_id": "mxnb",
   "notabene_network": "arbitrum-one",
-  "elliptic_asset": "MXNB",
-  "chainalysis_asset": "MXNB"
+  "chainalysis_asset": "MXNB",
+  "chainalysis_network": "Arbitrum"
 }
