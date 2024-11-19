@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:Faf89929Ni9fbg4gmVZTca7eW6NFg877Jqn6MizT3Gvw",
+  "notabene_asset": "WOLF-SOL",
+  "notabene_description": "LandWolf (solana)",
+  "decimals": "8",
+  "coingecko_id": "the-real-landwolf",
+  "notabene_network": "solana",
+  "chainalysis_asset": "WOLF",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "31847"
+}
