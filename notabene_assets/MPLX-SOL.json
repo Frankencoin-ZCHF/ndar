@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m",
+  "notabene_asset": "MPLX-SOL",
+  "notabene_description": "Metaplex (solana)",
+  "decimals": "6",
+  "coingecko_id": "metaplex",
+  "notabene_network": "solana",
+  "chainalysis_asset": "MPLX",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "21870"
+}
