@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x50739bd5b6aff093ba2371365727c48a420a060d",
+  "notabene_asset": "CRGPT-ETH",
+  "notabene_description": "CryptoGPT (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "cryptogpt",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "CRGPT",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "30245"
+}
