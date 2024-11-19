@@ -8,5 +8,6 @@
   "elliptic_asset": "AAVE",
   "elliptic_blockchain": "binance_smart_chain",
   "chainalysis_asset": "AAVE",
+  "chainalysis_network": "Binance_Smart_Chain",
   "coinmarketcap_id": "7278"
 }
