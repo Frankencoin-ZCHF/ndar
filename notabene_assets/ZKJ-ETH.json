@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xc71b5f631354be6853efe9c3ab6b9590f8302e81",
+  "notabene_asset": "ZKJ-ETH",
+  "notabene_description": "Polyhedra Network (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "polyhedra-network",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ZKJ",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "29779"
+}
