@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:56/bep20:0x1ce0c2827e2ef14d5c4f29a091d735a204794041",
+  "notabene_asset": "AVAX-BSC",
+  "notabene_description": "Avalanche (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "avalanche-2",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "AVAX",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "5805"
+}
