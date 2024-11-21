@@ -1,0 +1,12 @@
+{
+  "asset_type": "hedera:mainnet/hts0.0.127877",
+  "notabene_asset": "JAM-HBAR",
+  "notabene_description": "Tune.Fm (hedera)",
+  "decimals": "8",
+  "coingecko_id": "tune-fm",
+  "notabene_network": "hedera",
+  "elliptic_asset": "JAM",
+  "elliptic_blockchain": "holistic",
+  "elliptic_token": "holistic",
+  "chainalysis_asset": "JAM"
+}
