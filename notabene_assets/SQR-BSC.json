@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:56/bep20:0x2b72867c32cf673f7b02d208b26889fed353b1f8",
+  "notabene_asset": "SQR-BSC",
+  "notabene_description": "Magic Square (binance_smart_chain)",
+  "decimals": "8",
+  "coingecko_id": "magic-square",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "SQR",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "16882"
+}
