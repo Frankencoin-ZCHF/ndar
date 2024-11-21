@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:56/bep20:0xb96d0f29a0ac9af4a32835e90ec6531389765089",
+  "notabene_asset": "VPR-BSC",
+  "notabene_description": "VaporFund (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "vapor-wallet",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "VPR",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "28756"
+}
