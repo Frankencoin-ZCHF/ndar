@@ -1,0 +1,13 @@
+{
+  "asset_type": "starknet:mainnet/erc20:0x068f5c6a61780768455de69077e07e89787839bf8166decfbf92b645209c0fb8",
+  "notabene_asset": "USDT-STARK",
+  "notabene_description": "Tether (starknet)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "starknet",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "USDT",
+  "chainalysis_network": "Starknet",
+  "coinmarketcap_id": "825"
+}
