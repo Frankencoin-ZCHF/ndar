@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0x60be1e1fe41c1370adaf5d8e66f07cf1c2df2268",
+  "notabene_asset": "PERC-ETH",
+  "notabene_description": "Perion (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "perion",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "PERC",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "17837"
+}
