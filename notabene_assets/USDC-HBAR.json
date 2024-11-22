@@ -1,0 +1,13 @@
+{
+  "asset_type": "hedera:mainnet/hts:0.0.456858",
+  "notabene_asset": "USDC-HBAR",
+  "notabene_description": "USDC (hedera)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "hedera",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "USDC",
+  "chainalysis_network": "Hedera",
+  "coinmarketcap_id": "3408"
+}
