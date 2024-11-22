@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0x313cae7ad4454aac7b208c1f089da2b0e5825e46",
+  "notabene_asset": "RPK-ETH",
+  "notabene_description": "RepubliK (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "republik",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "RPK",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "28396"
+}
