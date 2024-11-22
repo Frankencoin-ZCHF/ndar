@@ -1,0 +1,13 @@
+{
+  "asset_type": "cosmos:Binance-Chain-Tigris/BEP2:TWT-8C2",
+  "notabene_asset": "TWT-BNB",
+  "notabene_description": "Trust Wallet (binance_chain)",
+  "decimals": "8",
+  "coingecko_id": "trust-wallet-token",
+  "notabene_network": "binance_chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "TWT",
+  "chainalysis_network": "Binance_Chain",
+  "coinmarketcap_id": "5964"
+}
