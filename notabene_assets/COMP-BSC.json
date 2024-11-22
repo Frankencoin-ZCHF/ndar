@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:56/bep20:0x52ce071bd9b1c4b00a0b92d298c512478cad67e8",
+  "notabene_asset": "COMP-BSC",
+  "notabene_description": "Compound (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "compound-governance-token",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "COMP",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "5692"
+}
