@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:42220/erc20:0x765de816845861e75a25fca122bb6898b8b1282a",
+  "notabene_asset": "CUSD-CELO",
+  "notabene_description": "Celo Dollar (celo)",
+  "decimals": "18",
+  "coingecko_id": "celo-dollar",
+  "notabene_network": "celo",
+  "chainalysis_asset": "CUSD",
+  "chainalysis_network": "Celo",
+  "coinmarketcap_id": "7236"
+}
