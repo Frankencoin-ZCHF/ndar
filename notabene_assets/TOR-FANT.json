@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:250/erc20:0x74E23dF9110Aa9eA0b6ff2fAEE01e740CA1c642e",
+  "notabene_asset": "TOR-FANT",
+  "notabene_description": "TOR (fantom)",
+  "decimals": "18",
+  "notabene_network": "fantom",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "TOR",
+  "chainalysis_network": "Fantom",
+  "coinmarketcap_id": "18105"
+}
