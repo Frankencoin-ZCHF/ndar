@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:56/erc20:0x3d6545b08693dae087e957cb1180ee38b9e3c25e",
+  "asset_type": "eip155:56/bep20:0x3d6545b08693dae087e957cb1180ee38b9e3c25e",
   "notabene_asset": "ETC-BSC",
   "notabene_description": "Binance Peg Ethereum Classic (binance_smart_chain)",
   "decimals": "18",
