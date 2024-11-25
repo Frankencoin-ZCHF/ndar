@@ -1,5 +1,5 @@
 {
-  "asset_type": "cosmos:Binance-Chain-Tigris/BEP2:TWT-8C2",
+  "asset_type": "cosmos:Binance-Chain-Tigris/bep2:TWT-8C2",
   "notabene_asset": "TWT-BC",
   "notabene_description": "Trust Wallet (binance_chain)",
   "decimals": "8",
