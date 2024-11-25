@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:56/bep20:0x0808bf94d57c905f1236212654268ef82e1e594e",
+  "notabene_asset": "RITE-BSC",
+  "notabene_description": "ritestream (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "ritestream",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "RITE",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "18353"
+}
