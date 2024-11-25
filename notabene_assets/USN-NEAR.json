@@ -1,0 +1,12 @@
+{
+  "asset_type": "near:mainnet/nep141:usn",
+  "notabene_asset": "USN-NEAR",
+  "notabene_description": "USN (near)",
+  "decimals": "18",
+  "notabene_network": "near",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "USN",
+  "chainalysis_network": "Near",
+  "coinmarketcap_id": "19682"
+}
