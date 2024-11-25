@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:56/bep20:0xdebd6e2da378784a69dc6ec99fe254223b312287",
+  "notabene_asset": "EXIT-BSC",
+  "notabene_description": "EXIT Designer Token (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "exit-designer-token",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "EXIT",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "29983"
+}
