@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:56/bep20:0x3d6545b08693dae087e957cb1180ee38b9e3c25e",
+  "notabene_asset": "ETC-BSC",
+  "notabene_description": "Binance Peg Ethereum Classic (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "ethereum-classic",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "ETC",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "1321"
+}
