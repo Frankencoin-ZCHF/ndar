@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:137/erc20:0xc708d6f2153933daa50b2d0758955be0a93a8fec",
+  "notabene_asset": "VERSE-POLY",
+  "notabene_description": "Verse (polygon)",
+  "decimals": "18",
+  "coingecko_id": "verse-bitcoin",
+  "notabene_network": "polygon",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "VERSE",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "22929"
+}
