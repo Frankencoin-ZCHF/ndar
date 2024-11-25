@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0xd3043d66afe00344c115f7f81d18277c5c718ff8",
+  "notabene_asset": "OMUSD-ETH",
+  "notabene_description": "OpenMoney USD (ethereum)",
+  "decimals": "6",
+  "coingecko_id": "openmoney-usd",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "OMUSD",
+  "chainalysis_network": "Ethereum"
+}
