@@ -1,6 +1,7 @@
 {
   "notabene_network": "algorand",
   "chainalysis_network": "Algorand",
+  "notabene_asset_sufix": "ALGO",
   "caip2": "algorand:wGHE2Pwdvd7S12BL5FaOP20EGYesN73k",
   "sources": {
     "caip2": "https://github.com/ChainAgnostic/namespaces/blob/main/algorand/caip2.md"

@@ -1,0 +1,13 @@
+{
+  "asset_type": "algorand:wGHE2Pwdvd7S12BL5FaOP20EGYesN73k/asset-id:31566704",
+  "notabene_asset": "USDC-ALGO",
+  "notabene_description": "USDC (algorand)",
+  "decimals": "5",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "algorand",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "USDC",
+  "chainalysis_network": "Algorand",
+  "coinmarketcap_id": "3408"
+}
