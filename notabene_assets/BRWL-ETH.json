@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0x4086e77c5e993fdb90a406285d00111a974f877a",
+  "notabene_asset": "BRWL-ETH",
+  "notabene_description": "Blockchain Brawlers (ethereum)",
+  "decimals": "4",
+  "coingecko_id": "blockchain-brawlers",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "BRWL",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "19216"
+}
