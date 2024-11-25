@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:56/bep20:0x4d3dc895a9edb234dfa3e303a196c009dc918f84",
+  "notabene_asset": "ZBU-BSC",
+  "notabene_description": "Zeebu (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "zeebu",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "ZBU",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "27765"
+}
