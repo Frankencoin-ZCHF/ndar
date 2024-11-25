@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:56/bep20:0x101d82428437127bf1608f699cd651e6abf9766e",
+  "notabene_asset": "BAT-BSC",
+  "notabene_description": "Basic Attention (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "basic-attention-token",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "BAT",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "1697"
+}
