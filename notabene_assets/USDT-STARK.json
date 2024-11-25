@@ -5,8 +5,6 @@
   "decimals": "6",
   "coingecko_id": "tether",
   "notabene_network": "starknet",
-  "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "USDT",
   "chainalysis_network": "Starknet",
   "coinmarketcap_id": "825"
