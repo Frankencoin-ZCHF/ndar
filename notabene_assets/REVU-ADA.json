@@ -1,0 +1,13 @@
+{
+  "asset_type": "cardano:mainnet/cip68:94cbb4fcbcaa2975779f273b263eb3b5f24a9951e446d6dc4c13586452455655",
+  "notabene_asset": "REVU-ADA",
+  "notabene_description": "Revuto (cardano)",
+  "decimals": "8",
+  "coingecko_id": "revuto",
+  "notabene_network": "cardano",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "REVU",
+  "chainalysis_network": "Cardano",
+  "coinmarketcap_id": "12173"
+}
