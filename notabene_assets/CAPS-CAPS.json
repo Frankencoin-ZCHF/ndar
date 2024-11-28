@@ -1,0 +1,10 @@
+{
+  "asset_type": "polkadot:6859c81ca95ef624c9dfe4dc6e3381c3/slip44:995",
+  "notabene_asset": "CAPS-CAPS",
+  "notabene_description": "Ternoa (ternoa)",
+  "decimals": "18",
+  "coingecko_id": "coin-capsule",
+  "notabene_network": "ternoa",
+  "chainalysis_asset": "CAPS",
+  "chainalysis_network": "Ternoa"
+}
