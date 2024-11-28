@@ -1,0 +1,11 @@
+{
+  "asset_type": "alephium:0_mainnet/slip44:1234",
+  "notabene_asset": "ALPH-ALPH",
+  "notabene_description": "Alephium (alephium)",
+  "decimals": "18",
+  "coingecko_id": "alephium",
+  "notabene_network": "alephium",
+  "chainalysis_asset": "ALPH",
+  "chainalysis_network": "Alephium",
+  "coinmarketcap_id": "14878"
+}
