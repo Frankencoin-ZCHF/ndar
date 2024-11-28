@@ -1,0 +1,11 @@
+{
+  "asset_type": "avax:imji8papUf2EhV3le337w1vgFauqkJg-/slip44:9000",
+  "notabene_asset": "AVAX-AVAXX",
+  "notabene_description": "Avalanche (avalanche_x)",
+  "decimals": "9",
+  "coingecko_id": "avalanche-2",
+  "notabene_network": "avalanche_x",
+  "chainalysis_asset": "AVAX",
+  "chainalysis_network": "Avalanche_x_chain",
+  "coinmarketcap_id": "5805"
+}
