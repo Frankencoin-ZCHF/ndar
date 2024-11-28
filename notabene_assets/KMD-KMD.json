@@ -1,0 +1,11 @@
+{
+  "asset_type": "komodo:mainnet/slip44:141",
+  "notabene_asset": "KMD-KMD",
+  "notabene_description": "Komodo (komodo)",
+  "decimals": "8",
+  "coingecko_id": "komodo",
+  "notabene_network": "komodo",
+  "chainalysis_asset": "KMD",
+  "chainalysis_network": "Komodo",
+  "coinmarketcap_id": "1521"
+}
