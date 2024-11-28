@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1088/erc20:0xEA32A96608495e54156Ae48931A7c20f0dcc1a21",
+  "notabene_asset": "MUSDC-METIS",
+  "notabene_description": "USDC (metis_andromeda)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "metis_andromeda",
+  "chainalysis_asset": "M.USDC",
+  "chainalysis_network": "Metis",
+  "coinmarketcap_id": "3408"
+}
