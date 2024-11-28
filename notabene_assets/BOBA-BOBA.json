@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:288/slip44:9002",
+  "notabene_asset": "BOBA-BOBA",
+  "notabene_description": "Boba Network (boba)",
+  "decimals": "18",
+  "coingecko_id": "boba-network",
+  "notabene_network": "boba",
+  "chainalysis_asset": "BOBA",
+  "chainalysis_network": "Boba",
+  "coinmarketcap_id": "14556"
+}
