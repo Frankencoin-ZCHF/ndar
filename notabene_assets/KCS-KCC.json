@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:321/slip44:641",
+  "notabene_asset": "KCS-KCC",
+  "notabene_description": "KuCoin (kcc)",
+  "decimals": "6",
+  "coingecko_id": "kucoin-shares",
+  "notabene_network": "kcc",
+  "chainalysis_asset": "KCS",
+  "chainalysis_network": "KCC",
+  "coinmarketcap_id": "2087"
+}
