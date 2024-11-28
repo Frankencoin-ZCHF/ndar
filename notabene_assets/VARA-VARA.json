@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:fe1b4c55fd4d668101126434206571a7/slip44:913",
+  "notabene_asset": "VARA-VARA",
+  "notabene_description": "Vara Network (vara)",
+  "decimals": "12",
+  "coingecko_id": "vara-network",
+  "notabene_network": "vara",
+  "chainalysis_asset": "VARA",
+  "chainalysis_network": "Vara",
+  "coinmarketcap_id": "28067"
+}
