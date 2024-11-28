@@ -1,0 +1,9 @@
+{
+  "asset_type": "polkadot:35a06bfec2edf0ff4be89a6428ccd9ff/native:baju",
+  "notabene_asset": "BAJU-BAJU",
+  "notabene_description": "Bajun Network (bajun_kusama)",
+  "decimals": "12",
+  "coingecko_id": "ajuna-network",
+  "notabene_network": "bajun_kusama",
+  "coinmarketcap_id": "21375"
+}
