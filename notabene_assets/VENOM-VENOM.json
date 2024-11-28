@@ -1,0 +1,11 @@
+{
+  "asset_type": "venom:mainnet/native:venom",
+  "notabene_asset": "VENOM-VENOM",
+  "notabene_description": "Venom (venom)",
+  "decimals": "9",
+  "coingecko_id": "venom",
+  "notabene_network": "venom",
+  "chainalysis_asset": "VENOM",
+  "chainalysis_network": "Venom",
+  "coinmarketcap_id": "22059"
+}
