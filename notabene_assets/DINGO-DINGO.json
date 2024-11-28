@@ -1,0 +1,11 @@
+{
+  "asset_type": "dingo:mainnet/native:dingo",
+  "notabene_asset": "DINGO-DINGO",
+  "notabene_description": "Dingocoin (dingocoin)",
+  "decimals": "8",
+  "coingecko_id": "dingocoin",
+  "notabene_network": "dingocoin",
+  "chainalysis_asset": "DINGO",
+  "chainalysis_network": "Dingocoin",
+  "coinmarketcap_id": "16185"
+}
