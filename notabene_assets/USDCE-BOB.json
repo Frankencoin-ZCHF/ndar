@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:60808/erc20:0xe75d0fb2c24a55ca1e3f96781a2bcc7bdba058f0",
+  "notabene_asset": "USDCE-BOB",
+  "notabene_description": "BOB Network Bridged USDC.E (bob)",
+  "decimals": "6",
+  "coingecko_id": "bob-network-bridged-usdce-bob-network",
+  "notabene_network": "bob",
+  "chainalysis_asset": "USDC.E",
+  "chainalysis_network": "Bob",
+  "coinmarketcap_id": "18852"
+}
