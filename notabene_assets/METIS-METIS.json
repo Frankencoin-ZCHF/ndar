@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1088/erc20:0xdeaddeaddeaddeaddeaddeaddeaddeaddead0000",
+  "notabene_asset": "METIS-METIS",
+  "notabene_description": "Metis (metis_andromeda)",
+  "decimals": "18",
+  "coingecko_id": "metis-token",
+  "notabene_network": "metis_andromeda",
+  "chainalysis_asset": "METIS",
+  "chainalysis_network": "Metis",
+  "coinmarketcap_id": "9640"
+}
