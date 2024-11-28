@@ -1,0 +1,9 @@
+{
+  "asset_type": "rbx:mainnet/native:rbx",
+  "notabene_asset": "RBX-RBX",
+  "notabene_description": "ReserveBlock (reserve_block)",
+  "decimals": "8",
+  "coingecko_id": "reserveblock",
+  "notabene_network": "reserve_block",
+  "coinmarketcap_id": "23464"
+}
