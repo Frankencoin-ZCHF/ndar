@@ -1,6 +1,6 @@
 {
   "asset_type": "chia:ccd5bb71183532bff220ba46c268991a/slip44:15",
-  "notabene_asset": "XCH-XCH",
+  "notabene_asset": "XCH-CHIA",
   "notabene_description": "Chia (chia)",
   "decimals": "12",
   "coingecko_id": "chia",
