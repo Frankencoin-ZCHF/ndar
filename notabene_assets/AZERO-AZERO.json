@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:70255b4d28de0fc4e1a193d7e175ad1c/slip44:643",
+  "notabene_asset": "AZERO-AZERO",
+  "notabene_description": "Aleph Zero (aleph_zero)",
+  "decimals": "12",
+  "coingecko_id": "aleph-zero",
+  "notabene_network": "aleph_zero",
+  "chainalysis_asset": "AZERO",
+  "chainalysis_network": "Aleph_Zero",
+  "coinmarketcap_id": "11976"
+}
