@@ -1,0 +1,11 @@
+{
+  "asset_type": "cosmos:coreum-mainnet-1/slip44:990",
+  "notabene_asset": "COREUM-COREUM",
+  "notabene_description": "Coreum (coreum)",
+  "decimals": "6",
+  "coingecko_id": "coreum",
+  "notabene_network": "coreum",
+  "chainalysis_asset": "COREUM",
+  "chainalysis_network": "Coreum",
+  "coinmarketcap_id": "16399"
+}
