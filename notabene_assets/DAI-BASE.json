@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:8453/erc20:0x50c5725949A6F0c72E6C4a641F24049A917DB0Cb",
+  "notabene_asset": "DAI-BASE",
+  "notabene_description": "Dai (base)",
+  "decimals": "18",
+  "coingecko_id": "dai",
+  "notabene_network": "base",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "DAI",
+  "chainalysis_network": "Base",
+  "coinmarketcap_id": "4943"
+}
