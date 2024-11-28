@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:5d3c298622d5634ed019bf61ea4b7165/native:pen",
+  "notabene_asset": "PEN-PEN",
+  "notabene_description": "Pendulum (pendulum)",
+  "decimals": "12",
+  "coingecko_id": "pendulum-chain",
+  "notabene_network": "pendulum",
+  "chainalysis_asset": "PEN",
+  "chainalysis_network": "Pendulum",
+  "coinmarketcap_id": "23476"
+}
