@@ -1,0 +1,11 @@
+{
+  "asset_type": "antelope:1064487b3cd1a897ce03ae5b6a865651/eosio:BRWL-wax-brawlertoken",
+  "notabene_asset": "BRWL-WAX",
+  "notabene_description": "Blockchain Brawlers (wax)",
+  "decimals": "4",
+  "coingecko_id": "blockchain-brawlers",
+  "notabene_network": "wax",
+  "chainalysis_asset": "BRWL",
+  "chainalysis_network": "Wax",
+  "coinmarketcap_id": "19216"
+}
