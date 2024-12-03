@@ -1,0 +1,11 @@
+{
+  "asset_type": "loopring:mainnet/erc20:0xdac17f958d2ee523a2206206994597c13d831ec7",
+  "notabene_asset": "USDT-LOOP",
+  "notabene_description": "Tether (loopring)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "loopring",
+  "chainalysis_asset": "USDT",
+  "chainalysis_network": "Loopring",
+  "coinmarketcap_id": "825"
+}
