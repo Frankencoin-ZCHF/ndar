@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0x986ee2b944c42d017f52af21c4c69b84dbea35d8",
+  "notabene_asset": "BMX-ETH",
+  "notabene_description": "BitMart (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "bitmart-token",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "BMX",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "2933"
+}
