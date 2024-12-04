@@ -1,0 +1,12 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:5mbK36SZ7J19An8jFochhQS4of8g6BwUjbeCSxBSoWdp",
+  "notabene_asset": "$MICHI-SOL",
+  "notabene_description": "michi (solana)",
+  "decimals": "6",
+  "coingecko_id": "michicoin",
+  "notabene_network": "solana",
+  "elliptic_asset": "$MICHI",
+  "chainalysis_asset": "$MICHI",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "30943"
+}
