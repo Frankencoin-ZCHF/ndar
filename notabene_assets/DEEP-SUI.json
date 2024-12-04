@@ -1,0 +1,12 @@
+{
+  "asset_type": "sui:mainnet/erc20:0xdeeb7a4662eec9f2f3def03fb937a663dddaa2e215b8078a284d026b7946c270::deep::DEEP",
+  "notabene_asset": "DEEP-SUI",
+  "notabene_description": "DeepBook (sui)",
+  "decimals": "6",
+  "coingecko_id": "deep",
+  "notabene_network": "sui",
+  "elliptic_asset": "DEEP",
+  "chainalysis_asset": "DEEP",
+  "chainalysis_network": "Sui",
+  "coinmarketcap_id": "33391"
+}
