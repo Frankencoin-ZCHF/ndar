@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0x8df723295214ea6f21026eeeb4382d475f146f9f",
+  "notabene_asset": "EURQ-ETH",
+  "notabene_description": "Quantoz EURQ (ethereum)",
+  "decimals": "6",
+  "coingecko_id": "quantoz-eurq",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "EURQ",
+  "chainalysis_asset": "EURQ",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "34176"
+}
