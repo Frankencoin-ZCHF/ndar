@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:8Ki8DpuWNxu9VsS3kQbarsCWMcFGWkzzA8pUPto9zBd5",
+  "notabene_asset": "LOCKIN-SOL",
+  "notabene_description": "LOCK IN (solana)",
+  "decimals": "9",
+  "coingecko_id": "lock-in",
+  "notabene_network": "solana",
+  "elliptic_asset": "LOCKIN",
+  "chainalysis_asset": "LOCKIN",
+  "chainalysis_network": "Solana"
+}
