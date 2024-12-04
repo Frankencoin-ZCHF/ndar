@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0xc83e27f270cce0a3a3a29521173a83f402c1768b",
+  "notabene_asset": "USDQ-ETH",
+  "notabene_description": "Quantoz USDQ (ethereum)",
+  "decimals": "6",
+  "coingecko_id": "quantoz-usdq",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "USDQ",
+  "chainalysis_asset": "USDQ",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "34177"
+}
