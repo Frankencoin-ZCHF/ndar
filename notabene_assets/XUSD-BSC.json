@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "elliptic_token": "holistic",
   "chainalysis_asset": "XUSD",
+  "chainalysis_network": "Binance_Smart_Chain",
   "coinmarketcap_id": "32372"
 }
