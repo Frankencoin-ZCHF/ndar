@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:56/bep20:0xF81aC2E1A0373ddE1BcE01E2Fe694a9b7E3bfcB9",
+  "notabene_asset": "XUSD-BSC",
+  "notabene_description": "StraitsX XUSD (binance_smart_chain)",
+  "decimals": "6",
+  "coingecko_id": "straitsx-xusd",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "XUSD",
+  "elliptic_blockchain": "holistic",
+  "elliptic_token": "holistic",
+  "chainalysis_asset": "XUSD",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "32372"
+}
