@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:88888/erc20:0x454038003a93cf44766af352f74bad6b745616d0",
+  "notabene_asset": "JUV-CHZ",
+  "notabene_description": "Juventus Fan Token (chiliz)",
+  "decimals": "0",
+  "coingecko_id": "juventus-fan-token",
+  "notabene_network": "chiliz",
+  "elliptic_asset": "JUV",
+  "chainalysis_asset": "JUV",
+  "chainalysis_network": "Chiliz",
+  "coinmarketcap_id": "5224"
+}
