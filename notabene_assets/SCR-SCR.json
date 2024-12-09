@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:534351/native:0xd29687c813d741e2f938f4ac377128810e217b1b",
+  "notabene_asset": "SCR-SCR",
+  "notabene_description": "Scroll (scroll)",
+  "decimals": "18",
+  "coingecko_id": "scroll",
+  "notabene_network": "scroll",
+  "elliptic_asset": "SCR",
+  "elliptic_blockchain": "holistic",
+  "elliptic_token": "holistic",
+  "chainalysis_asset": "SCR",
+  "chainalysis_network": "Scroll",
+  "coinmarketcap_id": "26998"
+}
