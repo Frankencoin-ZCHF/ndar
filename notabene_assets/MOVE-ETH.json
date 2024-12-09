@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0x3073f7aaa4db83f95e9fff17424f71d4751a3073",
+  "notabene_asset": "MOVE-ETH",
+  "notabene_description": "Movement (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "movement",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "MOVE",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "32452"
+}
