@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "elliptic_token": "holistic",
   "chainalysis_asset": "SCR",
+  "chainalysis_network": "Scroll",
   "coinmarketcap_id": "26998"
 }
