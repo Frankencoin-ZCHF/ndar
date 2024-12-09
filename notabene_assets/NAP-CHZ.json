@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:88888/erc20:0xbe7f1ebb1fd6246844e093b04991ae0e66d12c77",
+  "notabene_asset": "NAP-CHZ",
+  "notabene_description": "Napoli Fan Token (chiliz)",
+  "decimals": "0",
+  "coingecko_id": "napoli-fan-token",
+  "notabene_network": "chiliz",
+  "elliptic_asset": "NAP",
+  "chainalysis_asset": "NAP",
+  "chainalysis_network": "Chiliz",
+  "coinmarketcap_id": "15137"
+}
