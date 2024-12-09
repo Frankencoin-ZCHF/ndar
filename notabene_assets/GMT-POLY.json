@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:137/erc20:0x714db550b574b3e927af3d93e26127d15721d4c2",
+  "notabene_asset": "GMT-POLY",
+  "notabene_description": "GMT (polygon)",
+  "decimals": "8",
+  "coingecko_id": "stepn",
+  "notabene_network": "polygon",
+  "elliptic_asset": "GMT",
+  "elliptic_blockchain": "holistic",
+  "elliptic_token": "holistic",
+  "chainalysis_asset": "GMT",
+  "chainalysis_network": "Polygon"
+}
