@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:88888/erc20:0x3ce3946a68eb044c59afe77dfdfdc71f19eb4328",
+  "notabene_asset": "LEG-CHZ",
+  "notabene_description": "Legia Warsaw Fan Token (chiliz)",
+  "decimals": "0",
+  "coingecko_id": "legia-warsaw-fan-token",
+  "notabene_network": "chiliz",
+  "elliptic_asset": "LEG",
+  "chainalysis_asset": "LEG",
+  "chainalysis_network": "Chiliz",
+  "coinmarketcap_id": "9509"
+}
