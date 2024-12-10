@@ -5,7 +5,8 @@
   "decimals": "9",
   "coingecko_id": "lock-in",
   "notabene_network": "solana",
-  "elliptic_asset": "LOCKIN",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "LOCKIN",
   "chainalysis_network": "Solana"
 }
