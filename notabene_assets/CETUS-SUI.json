@@ -1,0 +1,14 @@
+{
+  "asset_type": "sui:mainnet/coin:0x6864a6f921804860930db6ddbe2e16acdf8504495ea7481637a1c8b9a8fe54b",
+  "notabene_asset": "CETUS-SUI",
+  "notabene_description": "Cetus Protocol (sui)",
+  "decimals": "9",
+  "coingecko_id": "cetus-protocol",
+  "notabene_network": "sui",
+  "elliptic_asset": "CETUS",
+  "elliptic_blockchain": "holistic",
+  "elliptic_token": "holistic",
+  "chainalysis_asset": "CETUS",
+  "chainalysis_network": "Sui",
+  "coinmarketcap_id": "25114"
+}
