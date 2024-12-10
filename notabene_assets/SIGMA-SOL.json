@@ -1,11 +1,12 @@
 {
-  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/spl:5SVG3T9CNQsm2kEwzbRq6hASqh1oGfjqTtLXYUibpump",
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:5SVG3T9CNQsm2kEwzbRq6hASqh1oGfjqTtLXYUibpump",
   "notabene_asset": "SIGMA-SOL",
   "notabene_description": "Sigma (solana)",
   "decimals": "6",
   "coingecko_id": "sigma",
   "notabene_network": "solana",
-  "elliptic_asset": "SIGMA",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "SIGMA",
   "chainalysis_network": "Solana",
   "coinmarketcap_id": "32498"
