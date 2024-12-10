@@ -5,9 +5,11 @@
   "decimals": "5",
   "coingecko_id": "bonk",
   "notabene_network": "binance_smart_chain",
-  "elliptic_asset": "BONK",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "trmlabs_asset": "bonk",
   "trmlabs_chain": "solana",
   "chainalysis_asset": "BONK",
+  "chainalysis_network": "Binance_Smart_Chain",
   "coinmarketcap_id": "23095"
 }
