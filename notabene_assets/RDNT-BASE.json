@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:8453/erc20:0xd722e55c1d9d9fa0021a5215cbb904b92b3dc5d4",
+  "notabene_asset": "RDNT-BASE",
+  "notabene_description": "Radiant Capital (base)",
+  "decimals": "17",
+  "coingecko_id": "radiant-capital",
+  "notabene_network": "base",
+  "elliptic_asset": "RDNT",
+  "elliptic_blockchain": "holistic",
+  "elliptic_token": "holistic",
+  "chainalysis_asset": "RDNT",
+  "chainalysis_network": "Base",
+  "coinmarketcap_id": "21106"
+}
