@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:56/bep20:0x031b41e504677879370e9dbcf937283a8691fa7f",
+  "notabene_asset": "FET-BSC",
+  "notabene_description": "Artificial Superintelligence Alliance (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "fetch-ai",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "FET",
+  "elliptic_blockchain": "holistic",
+  "elliptic_token": "holistic",
+  "chainalysis_asset": "FET",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinfirm_asset_type": "FET",
+  "coinmarketcap_id": "3773"
+}
