@@ -1,0 +1,12 @@
+{
+  "asset_type": "icp:mainnet/icrc1:qbizb-wiaaa-aaaaq-aabwq-cai",
+  "notabene_asset": "SONIC-ICP",
+  "notabene_description": "Sonic (internet-computer)",
+  "decimals": "8",
+  "coingecko_id": "sonic-2",
+  "notabene_network": "internet-computer",
+  "elliptic_asset": "SONIC",
+  "elliptic_blockchain": "holistic",
+  "elliptic_token": "holistic",
+  "coinmarketcap_id": "29005"
+}
