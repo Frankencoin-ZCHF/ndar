@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:43114/erc20:0xd586e7f844cea2f87f50152665bcbc2c279d8d70",
+  "notabene_asset": "DAI-AVAX",
+  "notabene_description": "Avalanche Bridged DAI (Avalanche) (avalanche)",
+  "decimals": "18",
+  "coingecko_id": "avalanche-bridged-dai-avalanche",
+  "notabene_network": "avalanche",
+  "elliptic_asset": "DAI",
+  "elliptic_blockchain": "holistic",
+  "elliptic_token": "holistic",
+  "chainalysis_asset": "DAI",
+  "chainalysis_network": "Avalanche",
+  "coinmarketcap_id": "4943"
+}
