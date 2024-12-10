@@ -9,6 +9,7 @@
   "elliptic_blockchain": "holistic",
   "elliptic_token": "holistic",
   "chainalysis_asset": "FET",
+  "chainalysis_network": "Binance_Smart_Chain",
   "coinfirm_asset_type": "FET",
   "coinmarketcap_id": "3773"
 }
