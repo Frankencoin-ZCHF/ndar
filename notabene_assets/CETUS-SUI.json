@@ -1,5 +1,5 @@
 {
-  "asset_type": "sui:mainnet/erc20:0x6864a6f921804860930db6ddbe2e16acdf8504495ea7481637a1c8b9a8fe54b::cetus::CETUS",
+  "asset_type": "sui:mainnet/coin:0x6864a6f921804860930db6ddbe2e16acdf8504495ea7481637a1c8b9a8fe54b",
   "notabene_asset": "CETUS-SUI",
   "notabene_description": "Cetus Protocol (sui)",
   "decimals": "9",
