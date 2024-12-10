@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:11155111/erc20:0x1c7D4B196Cb0C7B01d743Fbc6116a902379C7238",
+  "notabene_asset": "USDC-TEST",
+  "notabene_description": "USDC (sepolia_testnet)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "sepolia_testnet",
+  "coinmarketcap_id": "3408"
+}
