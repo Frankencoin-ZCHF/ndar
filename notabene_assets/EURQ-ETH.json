@@ -5,7 +5,8 @@
   "decimals": "6",
   "coingecko_id": "quantoz-eurq",
   "notabene_network": "ethereum",
-  "elliptic_asset": "EURQ",
+  "elliptic_asset": "holistic",
+  "elliptic_network": "holistic",
   "chainalysis_asset": "EURQ",
   "chainalysis_network": "Ethereum",
   "coinmarketcap_id": "34176"
