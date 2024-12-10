@@ -1,5 +1,5 @@
 {
-  "asset_type": "icp:mainnet/erc20:qbizb-wiaaa-aaaaq-aabwq-cai",
+  "asset_type": "icp:mainnet/icrc1:qbizb-wiaaa-aaaaq-aabwq-cai",
   "notabene_asset": "SONIC-ICP",
   "notabene_description": "Sonic (internet-computer)",
   "decimals": "8",
@@ -8,6 +8,5 @@
   "elliptic_asset": "SONIC",
   "elliptic_blockchain": "holistic",
   "elliptic_token": "holistic",
-  "chainalysis_asset": "SONIC",
   "coinmarketcap_id": "29005"
 }
