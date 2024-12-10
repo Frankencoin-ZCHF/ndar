@@ -1,11 +1,12 @@
 {
-  "asset_type": "near:mainnet/erc20:6b175474e89094c44da98b954eedeac495271d0f.factory.bridge.near",
+  "asset_type": "near:mainnet/nep141:6b175474e89094c44da98b954eedeac495271d0f.factory.bridge.near",
   "notabene_asset": "DAI-NEAR",
   "notabene_description": "Rainbow Bridged DAI (Near Protocol) (near)",
   "decimals": "18",
   "coingecko_id": "rainbow-bridged-dai-near-protocol",
   "notabene_network": "near",
-  "elliptic_asset": "DAI",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "DAI",
   "chainalysis_network": "Near",
   "coinmarketcap_id": "4943"
