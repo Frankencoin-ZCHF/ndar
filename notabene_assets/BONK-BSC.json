@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:56/bep20:0xa697e272a73744b343528c3bc4702f2565b2f422",
+  "notabene_asset": "BONK-BSC",
+  "notabene_description": "Bonk (binance_smart_chain)",
+  "decimals": "5",
+  "coingecko_id": "bonk",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "trmlabs_asset": "bonk",
+  "trmlabs_chain": "solana",
+  "chainalysis_asset": "BONK",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "23095"
+}
