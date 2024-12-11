@@ -1,0 +1,13 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn",
+  "notabene_asset": "ZEREBRO-SOL",
+  "notabene_description": "Zerebro (solana)",
+  "decimals": "6",
+  "coingecko_id": "zerebro",
+  "notabene_network": "solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "ZEREBRO",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "34083"
+}
