@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:56/bep20:0xf4c8e32eadec4bfe97e0f595add0f4450a863a11",
+  "notabene_asset": "THE-BSC",
+  "notabene_description": "Thena (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "thena",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "THE",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "23335"
+}
