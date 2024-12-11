@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0x8236a87084f8b84306f72007f36f2618a5634494",
+  "notabene_asset": "LBTC-ETH",
+  "notabene_description": "Lombard Staked BTC (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "lombard-staked-btc",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "LBTC",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "33652"
+}
