@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:56/bep20:0xc5f0f7b66764f6ec8c8dff7ba683102295e16409",
+  "notabene_asset": "FDUSD-BSC",
+  "notabene_description": "First Digital USD (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "first-digital-usd",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "FDUSD",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "26081"
+}
