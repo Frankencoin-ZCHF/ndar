@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/spl:MEFNBXixkEbait3xn9bkm8WsJzXtVsaJEn4c8Sam21u",
+  "notabene_asset": "ME-SOL",
+  "notabene_description": "Magic Eden (solana)",
+  "decimals": "6",
+  "coingecko_id": "magic-eden",
+  "notabene_network": "solana",
+  "chainalysis_asset": "ME",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "32197"
+}
