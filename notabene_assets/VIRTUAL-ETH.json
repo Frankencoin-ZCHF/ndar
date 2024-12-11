@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x44ff8620b8ca30902395a7bd3f2407e1a091bf73",
+  "notabene_asset": "VIRTUAL-ETH",
+  "notabene_description": "Virtuals Protocol (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "virtual-protocol",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "VIRTUAL",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "29420"
+}
