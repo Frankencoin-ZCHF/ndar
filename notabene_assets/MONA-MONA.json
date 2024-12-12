@@ -1,0 +1,11 @@
+{
+  "asset_type": "bip122:ff9f1c0116d19de7c9963845e129f9ed/slip44:22",
+  "notabene_asset": "MONA-MONA",
+  "notabene_description": "MonaCoin (monacoin)",
+  "decimals": "8",
+  "coingecko_id": "monacoin",
+  "notabene_network": "monacoin",
+  "chainalysis_asset": "MONA",
+  "chainalysis_network": "Monacoin",
+  "coinmarketcap_id": "213"
+}
