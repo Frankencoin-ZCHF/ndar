@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:8217/kip7:0x618fc4bb03d1300d7318481c6841e8f77ab20484",
+  "asset_type": "klaytn:mainnet/kip7:0x618fc4bb03d1300d7318481c6841e8f77ab20484",
   "notabene_asset": "BEE-KLAY",
   "chainalysis_asset": "BEE",
   "chainalysis_network": "Klaytn",

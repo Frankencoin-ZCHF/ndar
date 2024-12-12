@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:8217/erc20:0x8177ac20455f31d8cb777923f0c632436568c719",
+  "asset_type": "klaytn:mainnet/erc20:0x8177ac20455f31d8cb777923f0c632436568c719",
   "notabene_asset": "DTA-KLAY",
   "chainalysis_asset": "DTA",
   "chainalysis_network": "Klaytn",

@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:8217/erc20:0xdcd62c57182e780e23d2313c4782709da85b9d6c",
+  "asset_type": "klaytn:mainnet/erc20:0xdcd62c57182e780e23d2313c4782709da85b9d6c",
   "notabene_asset": "SSX-KLAY",
   "chainalysis_asset": "SSX",
   "chainalysis_network": "Klaytn",

@@ -1,6 +1,6 @@
 {
   "notabene_network": "klay-token",
-  "caip2": "eip155:8217",
+  "caip2": "klaytn:mainnet",
   "chainalysis_network": "Klaytn",
   "notabene_asset_sufix": "KLAY",
   "caip19_asset_namespaces": [
