@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:8217/erc20:0x6a6184283af9f62da739f8b309c5fca61e2f1400",
+  "asset_type": "klaytn:mainnet/erc20:0x6a6184283af9f62da739f8b309c5fca61e2f1400",
   "notabene_asset": "TOKKI-KLAY",
   "chainalysis_asset": "TOKKI",
   "chainalysis_network": "Klaytn",

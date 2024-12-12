@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:8217/kip7:0x5fff3a6c16c2208103f318f4713d4d90601a7313",
+  "asset_type": "klaytn:mainnet/kip7:0x5fff3a6c16c2208103f318f4713d4d90601a7313",
   "notabene_asset": "KLEVA-KLAY",
   "chainalysis_asset": "KLEVA",
   "chainalysis_network": "Klaytn",

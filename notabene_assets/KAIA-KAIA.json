@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:8217/slip44:8217",
+  "notabene_asset": "KAIA-KAIA",
+  "chainalysis_asset": "KAIA",
+  "chainalysis_network": "Kaia",
+  "notabene_description": "Kaia (kaia)",
+  "decimals": "18",
+  "coingecko_id": "kaia",
+  "notabene_network": "kaia",
+  "coinmarketcap_id": "32880"
+}

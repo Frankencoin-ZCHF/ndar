@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:8217/slip44:8217",
+  "asset_type": "klaytn:mainnet/slip44:8217",
   "notabene_asset": "KLAY",
   "notabene_description": "Klaytn",
   "decimals": "18",
