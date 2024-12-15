@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x44108f0223a3c3028f5fe7aec7f9bb2e66bef82f",
+  "notabene_asset": "ACX-ETH",
+  "notabene_description": "Across Protocol (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "across-protocol",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ACX",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "22620"
+}
