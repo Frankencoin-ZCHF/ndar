@@ -1,0 +1,13 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:HAPPYwgFcjEJDzRtfWE6tiHE9zGdzpNky2FvjPHsvvGZ",
+  "notabene_asset": "HAPPY-SOL",
+  "notabene_description": "Happy Cat (solana)",
+  "decimals": "9",
+  "coingecko_id": "happycat-2",
+  "notabene_network": "solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "HAPPY",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "33892"
+}
