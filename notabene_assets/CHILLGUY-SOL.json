@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump",
+  "notabene_asset": "CHILLGUY-SOL",
+  "notabene_description": "Just a chill guy (solana)",
+  "decimals": "6",
+  "coingecko_id": "chill-guy",
+  "notabene_network": "solana",
+  "chainalysis_asset": "CHILLGUY",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "34125"
+}
