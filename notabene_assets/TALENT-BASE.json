@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:8453/erc20:0x9a33406165f562e16c3abd82fd1185482e01b49a",
+  "notabene_asset": "TALENT-BASE",
+  "notabene_description": "Talent Protocol (base)",
+  "decimals": "18",
+  "coingecko_id": "talent-protocol",
+  "notabene_network": "base",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "TALENT",
+  "chainalysis_network": "Base",
+  "coinmarketcap_id": "33500"
+}
