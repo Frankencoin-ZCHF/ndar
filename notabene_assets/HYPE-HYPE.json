@@ -1,0 +1,13 @@
+{
+  "asset_type": "hyperlqd:mainnet/hip1:0x0d01dc56dcaaca66ad901c959b4011ec",
+  "notabene_asset": "HYPE-HYPE",
+  "notabene_description": "Hyperliquid (hyperliquid)",
+  "decimals": "8",
+  "coingecko_id": "hyperliquid",
+  "notabene_network": "hyperliquid",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "HYPE",
+  "chainalysis_network": "Hyperliquid",
+  "coinmarketcap_id": "32196"
+}

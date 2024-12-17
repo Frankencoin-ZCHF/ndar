@@ -1,0 +1,6 @@
+{
+  "notabene_network": "peaq",
+  "notabene_asset_sufix": "PEAQ",
+  "caip2": "eip155:3338",
+  "caip19_asset_namespaces": ["erc20"]
+}

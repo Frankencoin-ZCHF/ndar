@@ -1,0 +1,13 @@
+{
+  "asset_type": "polkadot:1bf2a2ecb4a868de66ea8610f2ce7c8c/native:ztg",
+  "notabene_asset": "ZTG-ZTG",
+  "notabene_description": "Zeitgeist (zeitgeist)",
+  "decimals": "10",
+  "coingecko_id": "zeitgeist",
+  "notabene_network": "zeitgeist",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "ZTG",
+  "chainalysis_network": "Zeitgeist",
+  "coinmarketcap_id": "13628"
+}
