@@ -1,0 +1,13 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+  "notabene_asset": "PENGU-SOL",
+  "notabene_description": "Pudgy Penguins (solana)",
+  "decimals": "6",
+  "coingecko_id": "pudgy-penguins",
+  "notabene_network": "solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "PENGU",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "34466"
+}
