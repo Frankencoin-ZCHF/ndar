@@ -1,0 +1,13 @@
+{
+  "asset_type": "cosmos:injective-1/native:inj",
+  "notabene_asset": "INJ-INJ",
+  "notabene_description": "Injective (injective)",
+  "decimals": "18",
+  "coingecko_id": "injective-protocol",
+  "notabene_network": "injective",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "INJ",
+  "chainalysis_network": "Injective",
+  "coinmarketcap_id": "7226"
+}

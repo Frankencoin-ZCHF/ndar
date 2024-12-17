@@ -1,0 +1,6 @@
+{
+  "notabene_network": "hyperliquid",
+  "caip2": "hyperlqd:mainnet",
+  "notabene_asset_sufix": "HYPE",
+  "caip19_asset_namespaces": ["hip1"]
+}

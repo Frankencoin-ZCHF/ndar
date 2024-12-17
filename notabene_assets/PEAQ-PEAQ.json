@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:3338/slip44:3338",
+  "notabene_asset": "PEAQ-PEAQ",
+  "notabene_description": "Peaq (peaq)",
+  "decimals": "10",
+  "coingecko_id": "peaq-2",
+  "notabene_network": "peaq",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "PEAQ",
+  "chainalysis_network": "Peaq",
+  "coinmarketcap_id": "14588"
+}
