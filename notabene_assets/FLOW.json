@@ -1,10 +1,10 @@
 {
-  "asset_type": "flow:mainnet/slip44:539",
+  "asset_type": "eip155:747/slip44:539",
   "notabene_asset": "FLOW",
   "notabene_description": "Flow",
   "decimals": "8",
   "coingecko_id": "flow",
   "notabene_network": "flow",
-  "chainalysis_asset": "FLOWDEP",
+  "chainalysis_asset": "FLOW",
   "chainalysis_network": "Flow"
 }
