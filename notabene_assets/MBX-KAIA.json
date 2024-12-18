@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:8217/kip7:0xd068c52d81f4409b9502da926ace3301cc41f623",
+  "notabene_asset": "MBX-KAIA",
+  "notabene_description": "Marblex (kaia)",
+  "decimals": "18",
+  "coingecko_id": "marblex",
+  "notabene_network": "kaia",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "MBX",
+  "chainalysis_network": "Kaia",
+  "coinmarketcap_id": "18895"
+}
