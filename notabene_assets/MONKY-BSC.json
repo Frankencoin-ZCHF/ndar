@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:56/bep20:0x59e69094398afbea632f8bd63033bdd2443a3be1",
+  "notabene_asset": "MONKY-BSC",
+  "notabene_description": "Wise Monkey (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "wise-monkey",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "MONKY",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "34610"
+}
