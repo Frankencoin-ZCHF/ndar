@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xc4441c2be5d8fa8126822b9929ca0b81ea0de38e",
+  "notabene_asset": "USUAL-ETH",
+  "notabene_description": "Usual (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "usual",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "USUAL",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "33979"
+}
