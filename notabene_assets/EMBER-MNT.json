@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:5000/erc20:0x056D4A69D243F176F6d1668722BE386c3D50e27b",
+  "notabene_asset": "EMBER-MNT",
+  "notabene_description": "Ember Sword (mantle)",
+  "decimals": "18",
+  "coingecko_id": "ember-sword",
+  "notabene_network": "mantle",
+  "chainalysis_asset": "EMBER",
+  "chainalysis_network": "Mantle"
+}
