@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x3797c46db697c24a983222c335f17ba28e8c5b69",
+  "notabene_asset": "UMINT-ETH",
+  "notabene_description": "UBS USD Money Market Investment Fund Token (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "ubs_umint_eth",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "UMINT",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "19060"
+}
