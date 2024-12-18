@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:56/bep20:0xc9de725a4be9ab74b136c29d4731d6bebd7122e8",
+  "notabene_asset": "HTP-BSC",
+  "notabene_description": "HowToPay (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "howtopay",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "HTP",
+  "chainalysis_network": "Binance_Smart_Chain"
+}
