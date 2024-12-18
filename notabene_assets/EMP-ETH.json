@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x39d5313c3750140e5042887413ba8aa6145a9bd2",
+  "notabene_asset": "EMP-ETH",
+  "notabene_description": "Empyreal (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "empyreal",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "EMP",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "25446"
+}
