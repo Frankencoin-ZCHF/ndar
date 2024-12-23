@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0x866A2BF4E572CbcF37D5071A7a58503Bfb36be1b",
+  "notabene_asset": "M-ETH",
+  "notabene_description": "M by M^0 (ethereum)",
+  "decimals": "6",
+  "coingecko_id": "m-2",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "M",
+  "chainalysis_network": "Ethereum"
+}
