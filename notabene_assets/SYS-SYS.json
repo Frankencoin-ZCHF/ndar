@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:570/slip44:57",
+  "notabene_asset": "SYS-SYS",
+  "notabene_description": "Syscoin (rollux)",
+  "decimals": "18",
+  "coingecko_id": "syscoin",
+  "coinmarketcap_id": "541",
+  "notabene_network": "rollux",
+  "chainalysis_asset": "SYS",
+  "chainalysis_network": "Rollux"
+}

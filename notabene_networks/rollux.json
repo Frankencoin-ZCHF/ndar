@@ -1,0 +1,6 @@
+{
+  "notabene_network": "rollux",
+  "caip2": "eip155:570",
+  "caip19_asset_namespaces": ["erc20"],
+  "notabene_asset_sufix": "SYS"
+}
