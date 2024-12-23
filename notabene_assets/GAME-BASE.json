@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:8453/erc20:0x1c4cca7c5db003824208adda61bd749e55f463a3",
+  "notabene_asset": "GAME-BASE",
+  "notabene_description": "GAME by Virtuals (base)",
+  "decimals": "18",
+  "coingecko_id": "game-by-virtuals",
+  "notabene_network": "base",
+  "chainalysis_asset": "GAME",
+  "chainalysis_network": "Base",
+  "coinmarketcap_id": "34647"
+}
