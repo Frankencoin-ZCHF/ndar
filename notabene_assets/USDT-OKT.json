@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:66/kip20:0x382bB369d343125BfB2117af9c149795C6C65C50",
+  "notabene_asset": "USDT-OKT",
+  "notabene_description": "Tether (okxchain)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "okxchain",
+  "chainalysis_asset": "USDT",
+  "chainalysis_network": "Okexchain",
+  "coinmarketcap_id": "825"
+}
