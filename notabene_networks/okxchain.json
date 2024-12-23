@@ -1,5 +1,5 @@
 {
   "notabene_network": "okxchain",
-  "chainalysis_network": "Okexchain",
-  "caip2": "eip155:66"
+  "caip2": "eip155:66",
+  "notabene_asset_sufix": "OKT"
 }
