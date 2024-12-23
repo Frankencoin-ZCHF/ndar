@@ -1,0 +1,13 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:7ZqzGzTNg5tjK1CHTBdGFHyKjBtXdfvAobuGgdt4pump",
+  "notabene_asset": "BARSIK-SOL",
+  "notabene_description": "Hasbulla's Cat (solana)",
+  "decimals": "6",
+  "coingecko_id": "hasbulla-s-cat",
+  "notabene_network": "solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "BARSIK",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "34007"
+}
