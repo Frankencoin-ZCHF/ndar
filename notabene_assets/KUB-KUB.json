@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:96/native:kub",
+  "notabene_asset": "KUB-KUB",
+  "notabene_description": "Bitkub (bitkub)",
+  "decimals": "18",
+  "coingecko_id": "bitkub-coin",
+  "coinmarketcap_id": "16093",
+  "notabene_network": "bitkub",
+  "chainalysis_asset": "KUB",
+  "chainalysis_network": "Bitkub"
+}

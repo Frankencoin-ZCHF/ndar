@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:570/erc20:0x9Ce31FF4c2ccFcc2aE8708C0178fC021a86Ac18e",
+  "notabene_asset": "SUPR-SYS",
+  "notabene_description": "SuperDapp (rollux)",
+  "decimals": "18",
+  "coingecko_id": "superdapp",
+  "coinmarketcap_id": "30720",
+  "notabene_network": "rollux",
+  "chainalysis_asset": "SUPR",
+  "chainalysis_network": "Rollux"
+}

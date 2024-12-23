@@ -1,0 +1,9 @@
+{
+  "asset_type": "polimec:mainnet/slip44:3344",
+  "notabene_asset": "PLMC-PLMC",
+  "notabene_description": "Polimec (polimec)",
+  "decimals": "10",
+  "coingecko_id": "polimec",
+  "coinmarketcap_id": "28501",
+  "notabene_network": "polimec"
+}
