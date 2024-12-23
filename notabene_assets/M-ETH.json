@@ -3,7 +3,7 @@
   "notabene_asset": "M-ETH",
   "notabene_description": "M by M^0 (ethereum)",
   "decimals": "6",
-  "coingecko_id": "ethereum",
+  "coingecko_id": "m-2",
   "notabene_network": "ethereum",
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
