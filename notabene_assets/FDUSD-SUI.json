@@ -1,0 +1,11 @@
+{
+  "asset_type": "sui:mainnet/coin:0xf16e6b723f242ec745dfd7634ad072c42d5c1d9ac9d62a39c381303eaa57693a",
+  "notabene_asset": "FDUSD-SUI",
+  "notabene_description": "First Digital USD (sui)",
+  "decimals": "6",
+  "coingecko_id": "first-digital-usd",
+  "notabene_network": "sui",
+  "chainalysis_asset": "FDUSD",
+  "chainalysis_network": "Sui",
+  "coinmarketcap_id": "26081"
+}
