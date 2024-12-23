@@ -5,13 +5,12 @@
   "decimals": "6",
   "coingecko_id": "tether",
   "notabene_network": "ethereum",
-  "elliptic_asset": "ERC20",
-  "elliptic_blockchain": "ethereum",
-  "elliptic_token": "USDT",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "USDT",
   "chainalysis_network": "Ethereum",
-  "crystal_id": "1",
-  "crystal_currency": "btc",
+  "crystal_id": "94252",
+  "crystal_currency": "eth",
   "trmlabs_asset": "usdt",
   "trmlabs_chain": "ethereum"
 }
