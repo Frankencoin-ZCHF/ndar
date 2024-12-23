@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0xc139190f447e929f090edeb554d95abb8b18ac1c",
+  "notabene_asset": "USDTB-ETH",
+  "notabene_description": "USDtb (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "usdtb",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "USDTB",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "34691"
+}
