@@ -5,5 +5,6 @@
   "caip2": "eip155:56",
   "caip19_asset_namespaces": [
     "bep20"
-  ]
+  ],
+  "elliptic_blockchain": "holistic"
 }

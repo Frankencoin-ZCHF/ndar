@@ -3,5 +3,6 @@
   "notabene_asset_sufix": "BC",
   "caip2": "cosmos:Binance-Chain-Tigris",
   "caip19_asset_namespaces": ["erc20","bep2"],
-  "chainalysis_network": "Binance_Chain"
+  "chainalysis_network": "Binance_Chain",
+  "elliptic_blockchain": "holistic"
 }

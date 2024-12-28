@@ -3,5 +3,6 @@
   "caip2": "cosmos:dydx-mainnet-1",
   "notabene_asset_sufix": "DYDX",
   "caip19_asset_namespaces": ["slip44","ibc"],
-  "chainalysis_network": "DYDX"
+  "chainalysis_network": "DYDX",
+  "elliptic_blockchain": "holistic"
 }

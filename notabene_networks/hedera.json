@@ -2,5 +2,6 @@
   "notabene_network": "hedera",
   "caip2": "hedera:mainnet",
   "chainalysis_network": "Hedera",
-  "notabene_asset_sufix": "HBAR"
+  "notabene_asset_sufix": "HBAR",
+  "elliptic_blockchain": "holistic"
 }

@@ -4,5 +4,6 @@
   "caip2": "ton:mainnet",
   "caip19_asset_namespaces": [
     "jetton"
-  ]
+  ],
+  "elliptic_blockchain": "holistic"
 }

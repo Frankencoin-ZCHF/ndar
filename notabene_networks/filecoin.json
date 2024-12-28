@@ -1,5 +1,6 @@
 {
   "notabene_network": "filecoin",
   "caip2": "eip155:314",
-  "chainalysis_network": "Filecoin"
+  "chainalysis_network": "Filecoin",
+  "elliptic_blockchain": "holistic"
 }

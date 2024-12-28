@@ -2,5 +2,6 @@
   "notabene_network": "sui",
   "caip2": "sui:mainnet",
   "chainalysis_network": "Sui",
-  "notabene_asset_sufix": "SUI"
+  "notabene_asset_sufix": "SUI",
+  "elliptic_blockchain": "holistic"
 }

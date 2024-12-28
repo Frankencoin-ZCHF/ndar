@@ -3,5 +3,6 @@
   "notabene_asset_sufix": "FANT",
   "caip2": "eip155:250",
   "caip19_asset_namespaces": ["erc20"],
-  "chainalysis_network": "Fantom"
+  "chainalysis_network": "Fantom",
+  "elliptic_blockchain": "holistic"
 }
