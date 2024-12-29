@@ -6,7 +6,9 @@
   "coingecko_id": "binance-peg-near-protocol",
   "notabene_network": "binance_smart_chain",
   "chainalysis_asset": "NEAR",
-  "chainalysis_network":"Binance_Smart_Chain",
+  "chainalysis_network": "Binance_Smart_Chain",
   "coinfirm_asset_type": "NEAR",
-  "coinmarketcap_id": "6535"
+  "coinmarketcap_id": "6535",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

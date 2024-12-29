@@ -9,5 +9,7 @@
   "trmlabs_chain": "polygon",
   "chainalysis_asset": "ROUTE",
   "chainalysis_network": "Polygon",
-  "coinmarketcap_id": "8292"
+  "coinmarketcap_id": "8292",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

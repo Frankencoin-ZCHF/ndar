@@ -6,5 +6,7 @@
   "coingecko_id": "ethena-staked-usde",
   "notabene_network": "ethereum",
   "chainalysis_asset": "SUSDE",
-  "coinmarketcap_id": "29471"
+  "coinmarketcap_id": "29471",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

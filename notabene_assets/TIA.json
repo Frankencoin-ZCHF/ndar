@@ -5,9 +5,8 @@
   "decimals": "9",
   "coingecko_id": "tia",
   "notabene_network": "ethereum",
-  "elliptic_asset": "ERC20",
-  "elliptic_blockchain": "ethereum",
-  "elliptic_token": "TIA",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "TIA",
   "chainalysis_network": "ethereum",
   "coinfirm_asset_type": "TIA"

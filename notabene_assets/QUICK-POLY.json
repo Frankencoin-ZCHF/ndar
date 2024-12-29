@@ -5,8 +5,8 @@
   "decimals": "18",
   "coingecko_id": "quickswap",
   "notabene_network": "polygon",
-  "elliptic_asset": "QUICK",
-  "elliptic_blockchain": "polygon",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "QUICK",
   "chainalysis_network": "Polygon",
   "coinmarketcap_id": "19966"

@@ -1,11 +1,13 @@
 {
-    "asset_type": "tron:mainnet/trc20:TPQB8bnyVWsmY3hYXwBha83mvMe5NdVdWQ",
-    "notabene_asset": "R1",
-    "chainalysis_asset": "R1",
-    "chainalysis_network": "Tron",
-    "notabene_description": "Recast1 (tron)",
-    "decimals": "8",
-    "coingecko_id": "recast1",
-    "coinmarketcap_id": "15837",
-    "notabene_network": "tron"
+  "asset_type": "tron:mainnet/trc20:TPQB8bnyVWsmY3hYXwBha83mvMe5NdVdWQ",
+  "notabene_asset": "R1",
+  "chainalysis_asset": "R1",
+  "chainalysis_network": "Tron",
+  "notabene_description": "Recast1 (tron)",
+  "decimals": "8",
+  "coingecko_id": "recast1",
+  "coinmarketcap_id": "15837",
+  "notabene_network": "tron",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

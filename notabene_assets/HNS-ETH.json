@@ -7,5 +7,7 @@
   "notabene_network": "ethereum",
   "chainalysis_asset": "HNS",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "5221"
+  "coinmarketcap_id": "5221",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

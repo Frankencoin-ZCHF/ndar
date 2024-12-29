@@ -6,5 +6,7 @@
   "coingecko_id": "nusd",
   "notabene_network": "optimism",
   "chainalysis_asset": "susd",
-  "chainalysis_network": "Optimism"
+  "chainalysis_network": "Optimism",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

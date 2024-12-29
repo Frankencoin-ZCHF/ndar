@@ -6,5 +6,7 @@
   "coingecko_id": "aptos",
   "notabene_network": "aptos",
   "chainalysis_asset": "apt",
-  "chainalysis_network": "Aptos"
+  "chainalysis_network": "Aptos",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

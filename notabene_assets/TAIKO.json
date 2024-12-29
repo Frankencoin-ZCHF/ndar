@@ -7,5 +7,7 @@
   "coinmarketcap_id": "31525",
   "notabene_network": "ethereum",
   "chainalysis_asset": "TAIKO",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

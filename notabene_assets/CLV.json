@@ -5,9 +5,8 @@
   "decimals": "18",
   "coingecko_id": "clover-finance",
   "notabene_network": "ethereum",
-  "elliptic_asset": "ERC20",
-  "elliptic_blockchain": "ethereum",
-  "elliptic_token": "CLV",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "CLV",
   "chainalysis_network": "Ethereum"
 }

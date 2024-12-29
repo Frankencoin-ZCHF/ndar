@@ -6,5 +6,7 @@
   "coingecko_id": "lp-3pool-curve",
   "notabene_network": "ethereum",
   "chainalysis_asset": "3crv",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

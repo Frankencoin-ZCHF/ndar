@@ -5,8 +5,8 @@
   "decimals": "12",
   "coingecko_id": "zilliqa",
   "notabene_network": "binance_smart_chain",
-  "elliptic_asset": "ZIL",
-  "elliptic_blockchain": "binance_smart_chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "ZIL",
   "chainalysis_network": "Binance_Smart_Chain"
 }

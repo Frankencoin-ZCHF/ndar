@@ -6,5 +6,7 @@
   "coingecko_id": "zetachain",
   "notabene_network": "ethereum",
   "chainalysis_asset": "ZETA",
-  "coinmarketcap_id": "21259"
+  "coinmarketcap_id": "21259",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

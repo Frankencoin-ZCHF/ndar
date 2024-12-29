@@ -9,5 +9,7 @@
   "trmlabs_chain": "arbitrum, binance, binance_smart_chain, ethereum, fantom, polygon",
   "chainalysis_asset": "LINK",
   "chainalysis_network": "Binance_Smart_Chain",
-  "coinmarketcap_id": "1975"
+  "coinmarketcap_id": "1975",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

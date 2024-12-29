@@ -6,5 +6,7 @@
   "coingecko_id": "stakewise",
   "notabene_network": "ethereum",
   "chainalysis_asset": "SWISE",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

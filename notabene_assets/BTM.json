@@ -5,9 +5,8 @@
   "decimals": "8",
   "coingecko_id": "bytom",
   "notabene_network": "ethereum",
-  "elliptic_asset": "ERC20",
-  "elliptic_blockchain": "ethereum",
-  "elliptic_token": "BTM",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "BTM",
   "chainalysis_network": "Ethereum"
 }

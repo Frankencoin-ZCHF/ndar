@@ -6,5 +6,7 @@
   "coingecko_id": "coinbase-wrapped-staked-eth",
   "notabene_network": "ethereum",
   "chainalysis_asset": "CBETH",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

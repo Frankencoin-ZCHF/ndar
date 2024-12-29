@@ -7,5 +7,7 @@
   "notabene_network": "ethereum",
   "chainalysis_asset": "WTAO",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "23528"
+  "coinmarketcap_id": "23528",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

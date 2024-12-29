@@ -9,5 +9,7 @@
   "trmlabs_chain": "tezos",
   "chainalysis_asset": "DOGA",
   "chainalysis_network": "Tezos",
-  "coinmarketcap_id": "14722"
+  "coinmarketcap_id": "14722",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

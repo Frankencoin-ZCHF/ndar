@@ -4,5 +4,7 @@
   "notabene_description": "USD Coin (PoS)",
   "decimals": "6",
   "coingecko_id": "usd-coin",
-  "notabene_network": "polygon"
+  "notabene_network": "polygon",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

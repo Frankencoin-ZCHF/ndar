@@ -5,9 +5,8 @@
   "decimals": "6",
   "coingecko_id": "straitsx-indonesia-rupiah",
   "notabene_network": "ethereum",
-  "elliptic_asset": "ERC20",
-  "elliptic_blockchain": "ethereum",
-  "elliptic_token": "XIDR",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "XIDR",
   "chainalysis_network": "Ethereum"
 }

@@ -8,5 +8,7 @@
   "trmlabs_asset": "forta",
   "trmlabs_chain": "ethereum",
   "chainalysis_asset": "FORT",
-  "coinmarketcap_id": "20622"
+  "coinmarketcap_id": "20622",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

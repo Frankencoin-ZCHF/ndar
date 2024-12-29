@@ -7,5 +7,7 @@
   "notabene_network": "ethereum",
   "chainalysis_asset": "PUFETH",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "29325"
+  "coinmarketcap_id": "29325",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

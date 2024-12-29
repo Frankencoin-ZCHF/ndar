@@ -6,5 +6,7 @@
   "coingecko_id": "cat-in-a-dogs-world",
   "notabene_network": "solana",
   "chainalysis_asset": "MEW",
-  "coinmarketcap_id": "30126"
+  "coinmarketcap_id": "30126",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

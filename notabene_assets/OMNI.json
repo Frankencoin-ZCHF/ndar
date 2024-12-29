@@ -6,5 +6,7 @@
   "coingecko_id": "omni-network",
   "notabene_network": "ethereum",
   "chainalysis_asset": "OMNI",
-  "coinmarketcap_id": "30315"
+  "coinmarketcap_id": "30315",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

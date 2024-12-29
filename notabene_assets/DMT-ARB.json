@@ -6,5 +6,7 @@
   "coingecko_id": "dream-machine-token",
   "notabene_network": "arbitrum-one",
   "chainalysis_asset": "DMT",
-  "chainalysis_network": "Arbitrum"
+  "chainalysis_network": "Arbitrum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

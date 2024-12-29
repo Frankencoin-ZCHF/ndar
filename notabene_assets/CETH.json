@@ -5,8 +5,8 @@
   "decimals": "8",
   "coingecko_id": "compound-ether",
   "notabene_network": "ethereum",
-  "elliptic_asset": "cETH",
-  "elliptic_blockchain": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "CETH",
   "chainalysis_network": "Ethereum"
 }

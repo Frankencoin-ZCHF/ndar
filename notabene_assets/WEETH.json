@@ -6,5 +6,7 @@
   "coingecko_id": "wrapped-eeth",
   "notabene_network": "ethereum",
   "chainalysis_asset": "WEETH",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

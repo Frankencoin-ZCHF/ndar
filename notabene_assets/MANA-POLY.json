@@ -7,6 +7,6 @@
   "notabene_network": "polygon",
   "chainalysis_asset": "MANA",
   "chainalysis_network": "Polygon",
-  "elliptic_asset": "MANA",
-  "elliptic_blockchain": "polygon"
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

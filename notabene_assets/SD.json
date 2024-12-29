@@ -8,5 +8,7 @@
   "chainalysis_asset": "sd",
   "trmlabs_asset": "stader",
   "trmlabs_chain": "ethereum, polygon",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

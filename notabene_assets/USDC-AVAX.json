@@ -5,8 +5,8 @@
   "decimals": "6",
   "coingecko_id": "usd-coin",
   "notabene_network": "avalanche",
-  "elliptic_asset": "USDC",
-  "elliptic_blockchain": "avalanche",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "usdc",
   "chainalysis_network": "Avalanche"
 }

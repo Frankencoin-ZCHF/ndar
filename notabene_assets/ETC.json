@@ -10,6 +10,6 @@
   "coinfirm_asset_type": "ETC",
   "crystal_id": "0",
   "crystal_currency": "etc",
-  "elliptic_asset": "ETC",
-  "elliptic_blockchain": "ethereum_classic"
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

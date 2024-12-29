@@ -7,5 +7,7 @@
   "notabene_network": "sui",
   "chainalysis_asset": "FDUSD",
   "chainalysis_network": "Sui",
-  "coinmarketcap_id": "26081"
+  "coinmarketcap_id": "26081",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

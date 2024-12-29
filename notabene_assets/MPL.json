@@ -6,9 +6,8 @@
   "coingecko_id": "maple",
   "notabene_network": "ethereum",
   "coinmarketcap_id": "9417",
-  "elliptic_asset": "ERC20",
-  "elliptic_blockchain": "ethereum",
-  "elliptic_token": "MPL",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "mpl",
   "chainalysis_network": "Ethereum"
 }

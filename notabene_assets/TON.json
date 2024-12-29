@@ -5,9 +5,8 @@
   "decimals": "9",
   "coingecko_id": "the-open-network",
   "notabene_network": "ethereum",
-  "elliptic_asset": "ERC20",
-  "elliptic_blockchain": "ethereum",
-  "elliptic_token": "TON",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "ton",
   "chainalysis_network": "Ethereum"
 }

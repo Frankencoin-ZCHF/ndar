@@ -7,5 +7,7 @@
   "notabene_network": "solana",
   "chainalysis_asset": "GARI",
   "chainalysis_network": "Solana",
-  "coinmarketcap_id": "12969"
+  "coinmarketcap_id": "12969",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

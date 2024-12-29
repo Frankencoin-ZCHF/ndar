@@ -6,5 +6,7 @@
   "coingecko_id": "ripple-usd",
   "notabene_network": "ripple",
   "chainalysis_asset": "RLUSD",
-  "chainalysis_network": "XRP"
+  "chainalysis_network": "XRP",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

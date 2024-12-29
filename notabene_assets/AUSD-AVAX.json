@@ -7,5 +7,7 @@
   "notabene_network": "avalanche",
   "chainalysis_asset": "AUSD",
   "chainalysis_network": "Avalanche",
-  "coinmarketcap_id": "32864"
+  "coinmarketcap_id": "32864",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

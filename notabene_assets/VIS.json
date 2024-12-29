@@ -5,9 +5,8 @@
   "decimals": "18",
   "coingecko_id": "envision",
   "notabene_network": "ethereum",
-  "elliptic_asset": "ERC20",
-  "elliptic_blockchain": "ethereum",
-  "elliptic_token": "VIS",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "VIS",
   "chainalysis_network": "ethereum",
   "coinfirm_asset_type": "VIS"

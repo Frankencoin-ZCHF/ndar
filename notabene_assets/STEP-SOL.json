@@ -6,5 +6,7 @@
   "coingecko_id": "step-finance",
   "notabene_network": "solana",
   "chainalysis_asset": "STEP",
-  "coinmarketcap_id": "9443"
+  "coinmarketcap_id": "9443",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

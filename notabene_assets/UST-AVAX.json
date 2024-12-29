@@ -6,5 +6,7 @@
   "coingecko_id": "terrausd-wormhole",
   "notabene_network": "avalanche",
   "chainalysis_asset": "ust",
-  "chainalysis_network": "Avalanche"
+  "chainalysis_network": "Avalanche",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

@@ -7,5 +7,7 @@
   "notabene_network": "solana",
   "chainalysis_asset": "TAI",
   "chainalysis_network": "Solana",
-  "coinmarketcap_id": "20605"
+  "coinmarketcap_id": "20605",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

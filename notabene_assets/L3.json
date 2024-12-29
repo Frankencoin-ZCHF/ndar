@@ -6,5 +6,7 @@
   "coingecko_id": "layer3",
   "notabene_network": "ethereum",
   "chainalysis_asset": "L3",
-  "coinmarketcap_id": "27339"
+  "coinmarketcap_id": "27339",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

@@ -5,5 +5,7 @@
   "decimals": "9",
   "coingecko_id": "notcoin",
   "notabene_network": "the-open-network",
-  "chainalysis_asset": "NOT"
+  "chainalysis_asset": "NOT",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

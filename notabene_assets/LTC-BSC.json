@@ -9,5 +9,7 @@
   "trmlabs_chain": "binance, binance_smart_chain",
   "chainalysis_asset": "LTC",
   "chainalysis_network": "Binance_Smart_Chain",
-  "coinmarketcap_id": "2"
+  "coinmarketcap_id": "2",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

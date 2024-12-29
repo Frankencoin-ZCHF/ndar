@@ -5,8 +5,8 @@
   "decimals": "18",
   "coingecko_id": "flare-networks",
   "notabene_network": "flare",
-  "elliptic_asset": "FLR",
-  "elliptic_blockchain": "flare",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "flr",
   "crystal_currency": "FLR",
   "chainalysis_network": "Flare"

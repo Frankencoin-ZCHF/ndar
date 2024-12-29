@@ -6,5 +6,7 @@
   "coingecko_id": "vanar-chain",
   "notabene_network": "ethereum",
   "chainalysis_asset": "VANRY",
-  "coinmarketcap_id": "8037"
+  "coinmarketcap_id": "8037",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

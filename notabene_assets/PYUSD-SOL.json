@@ -7,5 +7,7 @@
   "notabene_network": "solana",
   "chainalysis_asset": "PYUSD",
   "chainalysis_network": "Solana",
-  "coinmarketcap_id": "27772"
+  "coinmarketcap_id": "27772",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

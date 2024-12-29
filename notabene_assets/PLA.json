@@ -6,5 +6,7 @@
   "coingecko_id": "playchip",
   "notabene_network": "ethereum",
   "chainalysis_asset": "PLA",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

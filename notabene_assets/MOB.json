@@ -6,5 +6,7 @@
   "coingecko_id": "mobilecoin",
   "notabene_network": "mobilecoin",
   "chainalysis_asset": "mob",
-  "chainalysis_network": "MobileCoin"
+  "chainalysis_network": "MobileCoin",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

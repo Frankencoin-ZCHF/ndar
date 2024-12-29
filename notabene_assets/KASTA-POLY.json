@@ -7,5 +7,7 @@
   "notabene_network": "polygon",
   "chainalysis_asset": "KASTA",
   "chainalysis_network": "Polygon",
-  "coinmarketcap_id": "16481"
+  "coinmarketcap_id": "16481",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

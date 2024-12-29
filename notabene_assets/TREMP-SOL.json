@@ -7,5 +7,7 @@
   "notabene_network": "solana",
   "chainalysis_asset": "TREMP",
   "chainalysis_network": "Solana",
-  "coinmarketcap_id": "29717"
+  "coinmarketcap_id": "29717",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

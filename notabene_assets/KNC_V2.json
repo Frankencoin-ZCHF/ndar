@@ -5,9 +5,8 @@
   "decimals": "18",
   "coingecko_id": "kyber-network-crystal",
   "notabene_network": "ethereum",
-  "elliptic_asset": "ERC20",
-  "elliptic_blockchain": "ethereum",
-  "elliptic_token": "KNCv2",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "KNC_V2",
   "chainalysis_network": "Ethereum"
 }

@@ -5,8 +5,8 @@
   "decimals": "6",
   "coingecko_id": "usd-coin",
   "notabene_network": "stellar",
-  "elliptic_asset": "USDC",
-  "elliptic_blockchain": "stellar",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "usdc",
   "chainalysis_network": "Stellar"
 }

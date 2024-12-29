@@ -6,5 +6,7 @@
   "coingecko_id": "io",
   "notabene_network": "solana",
   "chainalysis_asset": "IO",
-  "coinmarketcap_id": "29835"
+  "coinmarketcap_id": "29835",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

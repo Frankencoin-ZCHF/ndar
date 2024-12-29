@@ -6,5 +6,7 @@
   "notabene_network": "stellar",
   "coinmarketcap_id": "9872",
   "chainalysis_asset": "TFC",
-  "chainalysis_network": "Stellar"
+  "chainalysis_network": "Stellar",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

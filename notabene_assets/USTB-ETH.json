@@ -6,5 +6,7 @@
   "coingecko_id": "superstate-short-duration-us-government-securities-fund-ustb",
   "notabene_network": "ethereum",
   "chainalysis_asset": "USTB",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

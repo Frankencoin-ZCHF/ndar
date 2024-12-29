@@ -5,8 +5,8 @@
   "decimals": "18",
   "coingecko_id": "just",
   "notabene_network": "tron",
-  "elliptic_asset": "JST",
-  "elliptic_blockchain": "tron",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "JST",
   "chainalysis_network": "Tron",
   "coinmarketcap_id": "5488"

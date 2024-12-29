@@ -1,11 +1,13 @@
 {
-    "asset_type": "tron:mainnet/trc20:TLa2f6VPqDgRE67v1736s7bJ8Ray5wYjU7",
-    "notabene_asset": "WIN",
-    "chainalysis_asset": "WIN",
-    "chainalysis_network": "Tron",
-    "notabene_description": "WINkLink (tron)",
-    "decimals": "6",
-    "coingecko_id": "wink",
-    "coinmarketcap_id": "4206",
-    "notabene_network": "tron"
+  "asset_type": "tron:mainnet/trc20:TLa2f6VPqDgRE67v1736s7bJ8Ray5wYjU7",
+  "notabene_asset": "WIN",
+  "chainalysis_asset": "WIN",
+  "chainalysis_network": "Tron",
+  "notabene_description": "WINkLink (tron)",
+  "decimals": "6",
+  "coingecko_id": "wink",
+  "coinmarketcap_id": "4206",
+  "notabene_network": "tron",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

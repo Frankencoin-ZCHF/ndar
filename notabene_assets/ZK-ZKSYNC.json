@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "zksync",
   "notabene_network": "zksync",
-  "chainalysis_asset": "ZK"
+  "chainalysis_asset": "ZK",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

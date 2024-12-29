@@ -6,5 +6,7 @@
   "notabene_network": "ethereum",
   "chainalysis_asset": "MTRA",
   "coinmarketcap_id": "18896",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

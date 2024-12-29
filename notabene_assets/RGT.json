@@ -9,5 +9,7 @@
   "chainalysis_asset": "rgt",
   "trmlabs_asset": "rari_governance_token",
   "trmlabs_chain": "ethereum",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

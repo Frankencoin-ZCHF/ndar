@@ -8,5 +8,7 @@
   "chainalysis_asset": "WAVES",
   "chainalysis_network": "Ethereum",
   "crystal_id": "33463",
-  "crystal_currency": "xlm"
+  "crystal_currency": "xlm",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

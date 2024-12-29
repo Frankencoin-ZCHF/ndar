@@ -6,5 +6,7 @@
   "coingecko_id": "usd-coin",
   "notabene_network": "arbitrum-one",
   "chainalysis_asset": "USDC",
-  "chainalysis_network": "Arbitrum"
+  "chainalysis_network": "Arbitrum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

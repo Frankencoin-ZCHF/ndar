@@ -6,5 +6,7 @@
   "coingecko_id": "verse-bitcoin",
   "notabene_network": "ethereum",
   "chainalysis_asset": "verse",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

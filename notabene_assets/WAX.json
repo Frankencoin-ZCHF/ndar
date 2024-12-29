@@ -5,9 +5,8 @@
   "decimals": "8",
   "coingecko_id": "wax",
   "notabene_network": "ethereum",
-  "elliptic_asset": "ERC20",
-  "elliptic_blockchain": "ethereum",
-  "elliptic_token": "WAX",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "WAX",
   "chainalysis_network": "Ethereum"
 }

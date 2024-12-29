@@ -7,5 +7,7 @@
   "notabene_network": "ethereum",
   "chainalysis_asset": "BST",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "3035"
+  "coinmarketcap_id": "3035",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

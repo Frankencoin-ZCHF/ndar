@@ -6,5 +6,7 @@
   "coingecko_id": "bittorrent",
   "notabene_network": "tron",
   "chainalysis_asset": "btt",
-  "chainalysis_network": "Tron"
+  "chainalysis_network": "Tron",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

@@ -6,5 +6,7 @@
   "coingecko_id": "nft-maker",
   "notabene_network": "cardano",
   "chainalysis_asset": "$nmkr",
-  "chainalysis_network": "Cardano"
+  "chainalysis_network": "Cardano",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

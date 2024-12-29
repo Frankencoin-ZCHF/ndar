@@ -4,5 +4,7 @@
   "notabene_description": "MAYC Vault (NFTX)",
   "decimals": "18",
   "coingecko_id": "mayc-vault-nftx",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

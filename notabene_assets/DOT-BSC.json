@@ -9,5 +9,7 @@
   "trmlabs_chain": "binance_smart_chain",
   "chainalysis_asset": "DOT",
   "coinfirm_asset_type": "DOT",
-  "coinmarketcap_id": "6636"
+  "coinmarketcap_id": "6636",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

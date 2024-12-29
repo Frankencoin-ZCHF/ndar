@@ -5,5 +5,7 @@
   "decimals": "6",
   "coingecko_id": "whales-market",
   "notabene_network": "solana",
-  "chainalysis_asset": "WHALES"
+  "chainalysis_asset": "WHALES",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

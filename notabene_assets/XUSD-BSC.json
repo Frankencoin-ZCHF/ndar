@@ -5,9 +5,8 @@
   "decimals": "6",
   "coingecko_id": "straitsx-xusd",
   "notabene_network": "binance_smart_chain",
-  "elliptic_asset": "XUSD",
+  "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
-  "elliptic_token": "holistic",
   "chainalysis_asset": "XUSD",
   "chainalysis_network": "Binance_Smart_Chain",
   "coinmarketcap_id": "32372"

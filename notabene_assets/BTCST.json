@@ -8,5 +8,7 @@
   "chainalysis_asset": "BTCST",
   "chainalysis_network": "Binance_Smart_Chain",
   "crystal_id": "4940",
-  "crystal_currency": "bsc"
+  "crystal_currency": "bsc",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

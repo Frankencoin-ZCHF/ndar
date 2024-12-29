@@ -6,5 +6,7 @@
   "coingecko_id": "spookyswap",
   "notabene_network": "fantom",
   "chainalysis_asset": "boo",
-  "chainalysis_network": "Fantom"
+  "chainalysis_network": "Fantom",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

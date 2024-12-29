@@ -8,5 +8,7 @@
   "chainalysis_asset": "tel",
   "crystal_id": "142221",
   "crystal_currency": "eth",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

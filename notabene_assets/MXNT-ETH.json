@@ -7,5 +7,7 @@
   "notabene_network": "ethereum",
   "chainalysis_asset": "MXNT",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "20322"
+  "coinmarketcap_id": "20322",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

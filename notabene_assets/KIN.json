@@ -7,8 +7,8 @@
   "notabene_network": "solana",
   "chainalysis_asset": "kin",
   "chainalysis_network": "Solana",
-  "elliptic_asset": "KIN",
-  "elliptic_blockchain": "solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "crystal_id": "194",
   "crystal_currency": "xlm"
 }

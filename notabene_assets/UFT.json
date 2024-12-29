@@ -8,5 +8,7 @@
   "chainalysis_asset": "UFT",
   "chainalysis_network": "Ethereum",
   "crystal_id": "194316",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

@@ -9,5 +9,7 @@
   "chainalysis_asset": "coreum",
   "trmlabs_asset": "coreum",
   "trmlabs_chain": "ripple",
-  "chainalysis_network": "XRP"
+  "chainalysis_network": "XRP",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

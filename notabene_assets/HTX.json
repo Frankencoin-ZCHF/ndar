@@ -7,5 +7,7 @@
   "notabene_network": "tron",
   "coinmarketcap_id": "29160",
   "chainalysis_asset": "htx",
-  "chainalysis_network": "Tron"
+  "chainalysis_network": "Tron",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

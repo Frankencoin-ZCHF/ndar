@@ -6,5 +6,7 @@
   "coingecko_id": "tether",
   "notabene_network": "zksync",
   "chainalysis_asset": "usdt",
-  "chainalysis_network": "zkSync"
+  "chainalysis_network": "zkSync",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

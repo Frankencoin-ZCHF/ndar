@@ -6,5 +6,7 @@
   "coingecko_id": "zasset-zusd",
   "notabene_network": "binance_smart_chain",
   "chainalysis_asset": "ZUSD",
-  "coinmarketcap_id": "8772"
+  "coinmarketcap_id": "8772",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

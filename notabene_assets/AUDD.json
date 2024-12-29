@@ -6,5 +6,7 @@
   "coingecko_id": "novatti-australian-digital-dollar",
   "notabene_network": "ethereum",
   "chainalysis_asset": "AUDD",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

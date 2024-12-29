@@ -7,5 +7,7 @@
   "notabene_network": "the-open-network",
   "chainalysis_asset": "HMSTR",
   "chainalysis_network": "TON",
-  "coinmarketcap_id": "32195"
+  "coinmarketcap_id": "32195",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

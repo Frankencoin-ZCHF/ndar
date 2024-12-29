@@ -8,5 +8,7 @@
   "chainalysis_asset": "KAMPAY",
   "chainalysis_network": "Binance_Smart_Chain",
   "crystal_id": "309779",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

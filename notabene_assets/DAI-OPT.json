@@ -6,5 +6,7 @@
   "coingecko_id": "makerdao-optimism-bridged-dai-optimism",
   "notabene_network": "optimism",
   "chainalysis_asset": "DAI",
-  "chainalysis_network": "Optimism"
+  "chainalysis_network": "Optimism",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

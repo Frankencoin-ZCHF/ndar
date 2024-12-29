@@ -7,5 +7,7 @@
   "notabene_network": "binance_smart_chain",
   "coinmarketcap_id": "5226",
   "chainalysis_asset": "psg",
-  "chainalysis_network": "Binance_Smart_Chain"
+  "chainalysis_network": "Binance_Smart_Chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

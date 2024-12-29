@@ -5,8 +5,8 @@
   "decimals": "9",
   "coingecko_id": "the-open-network",
   "notabene_network": "the-open-network",
-  "elliptic_asset": "TON",
-  "elliptic_blockchain": "ton",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "TON",
   "chainalysis_network": "TON",
   "coinmarketcap_id": "6890"

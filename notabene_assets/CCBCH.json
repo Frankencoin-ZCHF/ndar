@@ -4,5 +4,7 @@
   "notabene_description": "Cross-Chain BCH",
   "decimals": "8",
   "coingecko_id": "cross-chain-bch",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

@@ -7,5 +7,7 @@
   "notabene_network": "polygon",
   "chainalysis_asset": "MKR",
   "chainalysis_network": "Polygon",
-  "coinmarketcap_id": "1518"
+  "coinmarketcap_id": "1518",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

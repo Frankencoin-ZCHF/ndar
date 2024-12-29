@@ -5,9 +5,8 @@
   "decimals": "17",
   "coingecko_id": "radiant-capital",
   "notabene_network": "base",
-  "elliptic_asset": "RDNT",
+  "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
-  "elliptic_token": "holistic",
   "chainalysis_asset": "RDNT",
   "chainalysis_network": "Base",
   "coinmarketcap_id": "21106"

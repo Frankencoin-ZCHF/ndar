@@ -6,5 +6,7 @@
   "coingecko_id": "delysium",
   "notabene_network": "ethereum",
   "chainalysis_asset": "AGI",
-  "coinmarketcap_id": "24007"
+  "coinmarketcap_id": "24007",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

@@ -6,5 +6,7 @@
   "coingecko_id": "sushi",
   "notabene_network": "binance_smart_chain",
   "chainalysis_asset": "sushi",
-  "chainalysis_network": "Binance_Smart_Chain"
+  "chainalysis_network": "Binance_Smart_Chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

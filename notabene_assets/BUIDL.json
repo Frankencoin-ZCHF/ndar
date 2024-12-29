@@ -5,5 +5,7 @@
   "decimals": "6",
   "coingecko_id": "blackrock-usd-institutional-digital-liquidity-fund",
   "notabene_network": "ethereum",
-  "chainalysis_asset": "BUIDL"
+  "chainalysis_asset": "BUIDL",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

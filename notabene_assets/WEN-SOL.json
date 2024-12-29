@@ -5,5 +5,7 @@
   "decimals": "5",
   "coingecko_id": "wen-4",
   "notabene_network": "solana",
-  "chainalysis_asset": "$WEN"
+  "chainalysis_asset": "$WEN",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

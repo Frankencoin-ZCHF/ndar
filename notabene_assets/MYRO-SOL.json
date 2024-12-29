@@ -5,5 +5,7 @@
   "decimals": "9",
   "coingecko_id": "myro",
   "notabene_network": "solana",
-  "chainalysis_asset": "$MYRO"
+  "chainalysis_asset": "$MYRO",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

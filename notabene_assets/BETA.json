@@ -6,5 +6,7 @@
   "coingecko_id": "beta-finance",
   "notabene_network": "ethereum",
   "chainalysis_asset": "beta",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

@@ -6,5 +6,7 @@
   "coingecko_id": "drift-protocol",
   "notabene_network": "solana",
   "chainalysis_asset": "DRIFT",
-  "coinmarketcap_id": "31278"
+  "coinmarketcap_id": "31278",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

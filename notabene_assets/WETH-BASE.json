@@ -7,5 +7,7 @@
   "notabene_network": "base",
   "coinmarketcap_id": "2396",
   "chainalysis_asset": "weth",
-  "chainalysis_network": "Base"
+  "chainalysis_network": "Base",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

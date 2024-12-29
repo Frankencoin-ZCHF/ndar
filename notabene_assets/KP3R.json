@@ -8,5 +8,7 @@
   "trmlabs_asset": "keep3rv1",
   "trmlabs_chain": "ethereum",
   "chainalysis_asset": "KP 3 R",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

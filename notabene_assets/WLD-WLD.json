@@ -4,5 +4,7 @@
   "notabene_description": "Worldcoin (Worldchain)",
   "decimals": "18",
   "coingecko_id": "worldcoin-wld",
-  "notabene_network": "worldchain"
+  "notabene_network": "worldchain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

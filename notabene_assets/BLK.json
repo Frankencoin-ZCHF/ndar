@@ -7,5 +7,7 @@
   "notabene_network": "binance_smart_chain",
   "chainalysis_asset": "BLK",
   "chainalysis_network": "Binance_Smart_Chain",
-  "coinmarketcap_id": "170"
+  "coinmarketcap_id": "170",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

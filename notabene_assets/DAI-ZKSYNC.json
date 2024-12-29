@@ -6,5 +6,7 @@
   "coingecko_id": "zksync-erc20-bridged-dai-zksync",
   "notabene_network": "zksync",
   "chainalysis_asset": "dai",
-  "chainalysis_network": "zkSync"
+  "chainalysis_network": "zkSync",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

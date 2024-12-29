@@ -4,5 +4,7 @@
   "notabene_description": "AvocadoCoin",
   "decimals": "8",
   "coingecko_id": "avocadocoin",
-  "notabene_network": "solana"
+  "notabene_network": "solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

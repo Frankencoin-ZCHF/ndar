@@ -6,5 +6,7 @@
   "coingecko_id": "benddao",
   "notabene_network": "ethereum",
   "chainalysis_asset": "bend",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

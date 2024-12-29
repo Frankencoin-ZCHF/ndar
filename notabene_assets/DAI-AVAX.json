@@ -5,9 +5,8 @@
   "decimals": "18",
   "coingecko_id": "avalanche-bridged-dai-avalanche",
   "notabene_network": "avalanche",
-  "elliptic_asset": "DAI",
+  "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
-  "elliptic_token": "holistic",
   "chainalysis_asset": "DAI",
   "chainalysis_network": "Avalanche",
   "coinmarketcap_id": "4943"

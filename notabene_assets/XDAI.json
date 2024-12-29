@@ -4,5 +4,7 @@
   "notabene_description": "XDAI",
   "decimals": "18",
   "coingecko_id": "xdai",
-  "notabene_network": "gnosischain"
+  "notabene_network": "gnosischain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

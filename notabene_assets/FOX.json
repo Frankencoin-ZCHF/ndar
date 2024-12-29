@@ -10,5 +10,7 @@
   "crystal_currency": "FOX",
   "trmlabs_asset": "shapeshift_fox",
   "trmlabs_chain": "ethereum",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

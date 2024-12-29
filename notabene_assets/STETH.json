@@ -6,5 +6,7 @@
   "coingecko_id": "staked-ether",
   "notabene_network": "ethereum",
   "chainalysis_asset": "steth",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

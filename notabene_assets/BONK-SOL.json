@@ -9,5 +9,7 @@
   "chainalysis_network": "Solana",
   "coinmarketcap_id": "23095",
   "trmlabs_asset": "bonk",
-  "trmlabs_chain": "solana"
+  "trmlabs_chain": "solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

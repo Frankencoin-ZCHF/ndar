@@ -5,5 +5,7 @@
   "decimals": "6",
   "coingecko_id": "mxnb",
   "notabene_network": "ethereum",
-  "chainalysis_asset": "MXNB"
+  "chainalysis_asset": "MXNB",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

@@ -8,5 +8,7 @@
   "chainalysis_asset": "SFP",
   "chainalysis_network": "Binance_Smart_Chain",
   "crystal_id": "4587",
-  "crystal_currency": "bsc"
+  "crystal_currency": "bsc",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

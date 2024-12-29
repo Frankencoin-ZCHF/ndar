@@ -5,8 +5,8 @@
   "decimals": "18",
   "coingecko_id": "magic",
   "notabene_network": "arbitrum-one",
-  "elliptic_asset": "MAGIC",
-  "elliptic_blockchain": "arbitrum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "MAGIC",
   "chainalysis_network": "Arbitrum",
   "coinmarketcap_id": "365"

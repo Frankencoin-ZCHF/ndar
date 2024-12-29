@@ -6,5 +6,7 @@
   "coingecko_id": "zksync-bridged-wbtc-zksync",
   "notabene_network": "zksync",
   "chainalysis_asset": "wbtc",
-  "chainalysis_network": "zkSync"
+  "chainalysis_network": "zkSync",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

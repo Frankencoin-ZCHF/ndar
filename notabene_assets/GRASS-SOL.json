@@ -7,5 +7,7 @@
   "notabene_network": "solana",
   "chainalysis_asset": "GRASS",
   "chainalysis_network": "Solana",
-  "coinmarketcap_id": "32956"
+  "coinmarketcap_id": "32956",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

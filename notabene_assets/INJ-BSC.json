@@ -5,8 +5,8 @@
   "decimals": "18",
   "coingecko_id": "injective-protocol",
   "notabene_network": "binance_smart_chain",
-  "elliptic_asset": "INJ",
-  "elliptic_blockchain": "binance_smart_chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "INJ",
   "coinmarketcap_id": "7226"
 }

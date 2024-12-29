@@ -7,5 +7,7 @@
   "notabene_network": "ethereum",
   "chainalysis_asset": "BIFI",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "7311"
+  "coinmarketcap_id": "7311",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

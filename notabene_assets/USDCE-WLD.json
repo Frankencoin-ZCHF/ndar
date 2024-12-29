@@ -4,5 +4,7 @@
   "notabene_description": "Bridged USDC (Worldchain)",
   "decimals": "6",
   "coingecko_id": "usd-coin",
-  "notabene_network": "worldchain"
+  "notabene_network": "worldchain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

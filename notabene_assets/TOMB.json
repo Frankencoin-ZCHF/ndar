@@ -6,5 +6,7 @@
   "coingecko_id": "tomb",
   "notabene_network": "fantom",
   "chainalysis_asset": "tomb",
-  "chainalysis_network": "Fantom"
+  "chainalysis_network": "Fantom",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

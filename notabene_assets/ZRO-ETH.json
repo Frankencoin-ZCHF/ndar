@@ -6,5 +6,7 @@
   "coingecko_id": "layerzero",
   "notabene_network": "ethereum",
   "chainalysis_asset": "ZRO",
-  "coinmarketcap_id": "26997"
+  "coinmarketcap_id": "26997",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

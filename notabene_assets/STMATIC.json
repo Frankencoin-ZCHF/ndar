@@ -6,5 +6,7 @@
   "coingecko_id": "lido-staked-matic",
   "notabene_network": "polygon",
   "chainalysis_asset": "stmatic",
-  "chainalysis_network": "Polygon"
+  "chainalysis_network": "Polygon",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

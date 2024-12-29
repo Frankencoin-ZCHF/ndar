@@ -7,5 +7,7 @@
   "notabene_network": "ethereum",
   "chainalysis_asset": "MAGIC",
   "chainalysis_network": "Avalanche",
-  "coinmarketcap_id": "14783"
+  "coinmarketcap_id": "14783",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

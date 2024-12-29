@@ -7,5 +7,7 @@
   "coinmarketcap_id": "3661",
   "coingecko_id": "stronghold-token",
   "chainalysis_asset": "SHX",
-  "chainalysis_network": "Stellar"
+  "chainalysis_network": "Stellar",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

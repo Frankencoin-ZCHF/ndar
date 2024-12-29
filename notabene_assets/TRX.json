@@ -9,6 +9,6 @@
   "chainalysis_network": "Tron",
   "crystal_id": "1584",
   "crystal_currency": "trx",
-  "elliptic_asset": "TRX",
-  "elliptic_blockchain": "tron"
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

@@ -5,8 +5,8 @@
   "decimals": "9",
   "coingecko_id": "floki",
   "notabene_network": "binance_smart_chain",
-  "elliptic_asset": "FLOKI",
-  "elliptic_blockchain": "binance_smart_chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "FLOKI",
   "chainalysis_network": "Binance_Smart_Chain",
   "coinmarketcap_id": "10804"

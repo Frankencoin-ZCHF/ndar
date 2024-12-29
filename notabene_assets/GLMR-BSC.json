@@ -6,5 +6,7 @@
   "coingecko_id": "moonbeam",
   "notabene_network": "binance_smart_chain",
   "chainalysis_asset": "GLMR",
-  "coinmarketcap_id": "6836"
+  "coinmarketcap_id": "6836",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

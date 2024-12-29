@@ -9,5 +9,7 @@
   "crystal_id": "inx",
   "trmlabs_asset": "inx",
   "trmlabs_chain": "ethereum",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

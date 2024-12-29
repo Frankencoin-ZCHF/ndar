@@ -5,8 +5,8 @@
   "decimals": "8",
   "coingecko_id": "renbtc",
   "notabene_network": "polygon",
-  "elliptic_asset": "RENBTC",
-  "elliptic_blockchain": "polygon",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "Ren BTC",
   "chainalysis_network": "Polygon",
   "coinmarketcap_id": "5777"

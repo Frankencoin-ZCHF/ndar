@@ -7,6 +7,6 @@
   "notabene_network": "solana",
   "chainalysis_asset": "cvc",
   "chainalysis_network": "Solana",
-  "elliptic_asset": "CVC",
-  "elliptic_blockchain": "solana"
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

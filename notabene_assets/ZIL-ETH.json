@@ -5,9 +5,8 @@
   "decimals": "12",
   "coingecko_id": "zilliqa",
   "notabene_network": "ethereum",
-  "elliptic_asset": "ERC20",
-  "elliptic_blockchain": "ethereum",
-  "elliptic_token": "ZIL",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "ZIL",
   "chainalysis_network": "Ethereum"
 }

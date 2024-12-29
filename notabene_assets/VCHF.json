@@ -6,5 +6,7 @@
   "coingecko_id": "vnx-swiss-franc",
   "notabene_network": "ethereum",
   "chainalysis_asset": "VCHF",
-  "coinmarketcap_id": "24130"
+  "coinmarketcap_id": "24130",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

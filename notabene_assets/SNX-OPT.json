@@ -6,5 +6,7 @@
   "coingecko_id": "havven",
   "notabene_network": "optimism",
   "chainalysis_asset": "snx",
-  "chainalysis_network": "Optimism"
+  "chainalysis_network": "Optimism",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

@@ -5,9 +5,8 @@
   "decimals": "18",
   "coingecko_id": "revv",
   "notabene_network": "ethereum",
-  "elliptic_asset": "ERC20",
-  "elliptic_blockchain": "Ethereum",
-  "elliptic_token": "REVV",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "REVV",
   "chainalysis_network": "Ethereum",
   "coinfirm_asset_type": "REVV"

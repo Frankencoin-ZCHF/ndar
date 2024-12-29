@@ -6,5 +6,7 @@
   "coingecko_id": "parcl",
   "notabene_network": "solana",
   "chainalysis_asset": "PRCL",
-  "coinmarketcap_id": "30661"
+  "coinmarketcap_id": "30661",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

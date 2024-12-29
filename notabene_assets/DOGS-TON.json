@@ -7,5 +7,7 @@
   "notabene_network": "the-open-network",
   "chainalysis_asset": "DOGS",
   "chainalysis_network": "TON",
-  "coinmarketcap_id": "32698"
+  "coinmarketcap_id": "32698",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

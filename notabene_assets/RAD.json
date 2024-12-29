@@ -6,5 +6,7 @@
   "coingecko_id": "radicle",
   "notabene_network": "ethereum",
   "chainalysis_asset": "rad",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

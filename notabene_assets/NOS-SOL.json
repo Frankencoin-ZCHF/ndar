@@ -6,5 +6,7 @@
   "coingecko_id": "nosana",
   "notabene_network": "solana",
   "chainalysis_asset": "NOS",
-  "coinmarketcap_id": "16612"
+  "coinmarketcap_id": "16612",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }
