@@ -6,5 +6,7 @@
   "coingecko_id": "stableusd",
   "notabene_network": "tezos",
   "chainalysis_asset": "USDS",
-  "chainalysis_network": "Tezos"
+  "chainalysis_network": "Tezos",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

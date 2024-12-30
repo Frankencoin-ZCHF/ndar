@@ -9,5 +9,7 @@
   "trmlabs_chain": "ethereum",
   "chainalysis_asset": "WNXM",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "5939"
+  "coinmarketcap_id": "5939",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

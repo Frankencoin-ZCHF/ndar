@@ -7,5 +7,7 @@
   "notabene_network": "solana",
   "chainalysis_asset": "RETARDIO",
   "chainalysis_network": "Solana",
-  "coinmarketcap_id": "31921"
+  "coinmarketcap_id": "31921",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

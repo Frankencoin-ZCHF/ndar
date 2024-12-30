@@ -8,6 +8,6 @@
   "chainalysis_asset": "ATLAS",
   "chainalysis_network": "Solana",
   "coinmarketcap_id": "11212",
-  "elliptic_asset": "ATLAS",
-  "elliptic_blockchain": "solana"
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

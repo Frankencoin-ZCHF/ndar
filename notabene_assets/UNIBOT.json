@@ -7,5 +7,7 @@
   "notabene_network": "ethereum",
   "chainalysis_asset": "UNIBOT",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "27009"
+  "coinmarketcap_id": "27009",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

@@ -7,5 +7,7 @@
   "notabene_network": "ethereum",
   "chainalysis_asset": "LRDS",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "29203"
+  "coinmarketcap_id": "29203",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

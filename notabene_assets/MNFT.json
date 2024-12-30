@@ -7,5 +7,7 @@
   "notabene_network": "ethereum",
   "coinmarketcap_id": "17543",
   "chainalysis_asset": "mnft",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

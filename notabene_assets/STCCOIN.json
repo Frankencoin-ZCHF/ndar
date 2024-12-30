@@ -6,5 +6,7 @@
   "notabene_network": "ethereum",
   "chainalysis_asset": "STC",
   "coinmarketcap_id": "5966",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

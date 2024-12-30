@@ -6,5 +6,7 @@
   "coingecko_id": "kelp-dao-restaked-eth",
   "notabene_network": "ethereum",
   "chainalysis_asset": "RSETH",
-  "coinmarketcap_id": "29242"
+  "coinmarketcap_id": "29242",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

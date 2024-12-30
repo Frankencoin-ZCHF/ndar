@@ -5,9 +5,8 @@
   "decimals": "9",
   "coingecko_id": "cetus-protocol",
   "notabene_network": "sui",
-  "elliptic_asset": "CETUS",
+  "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
-  "elliptic_token": "holistic",
   "chainalysis_asset": "CETUS",
   "chainalysis_network": "Sui",
   "coinmarketcap_id": "25114"

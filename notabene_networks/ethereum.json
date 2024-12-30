@@ -6,5 +6,6 @@
   "caip19_asset_namespaces": [
     "erc20",
     "erc777"
-  ]
+  ],
+  "elliptic_blockchain": "holistic"
 }

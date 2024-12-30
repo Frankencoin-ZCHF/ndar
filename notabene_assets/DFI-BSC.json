@@ -6,6 +6,8 @@
   "coingecko_id": "defichain",
   "notabene_network": "binance_smart_chain",
   "chainalysis_asset": "DFI",
-  "chainalysis_network":"Binance_Smart_Chain",
-  "coinmarketcap_id": "5804"
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "5804",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

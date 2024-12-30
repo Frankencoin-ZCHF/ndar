@@ -7,5 +7,7 @@
   "notabene_network": "ethereum",
   "chainalysis_asset": "XED",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "8163"
+  "coinmarketcap_id": "8163",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

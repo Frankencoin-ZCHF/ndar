@@ -5,8 +5,8 @@
   "decimals": "6",
   "coingecko_id": "usd-coin",
   "notabene_network": "arbitrum-one",
-  "elliptic_asset": "USDC",
-  "elliptic_blockchain": "arbitrum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "usdc",
   "chainalysis_network": "Arbitrum"
 }

@@ -7,5 +7,7 @@
   "notabene_network": "aptos",
   "chainalysis_asset": "USDT",
   "chainalysis_network": "Aptos",
-  "coinmarketcap_id": "825"
+  "coinmarketcap_id": "825",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

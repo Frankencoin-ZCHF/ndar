@@ -6,5 +6,7 @@
   "coingecko_id": "celo-euro",
   "notabene_network": "celo",
   "chainalysis_asset": "CEUR",
-  "chainalysis_network": "Celo"
+  "chainalysis_network": "Celo",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

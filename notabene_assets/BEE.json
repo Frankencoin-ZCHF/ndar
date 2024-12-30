@@ -7,5 +7,7 @@
   "notabene_network": "binance_smart_chain",
   "chainalysis_asset": "BEE",
   "chainalysis_network": "Binance_Smart_Chain",
-  "coinmarketcap_id": "28923"
+  "coinmarketcap_id": "28923",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

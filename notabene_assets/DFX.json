@@ -8,5 +8,7 @@
   "chainalysis_asset": "dfx",
   "crystal_id": "236639",
   "crystal_currency": "eth",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

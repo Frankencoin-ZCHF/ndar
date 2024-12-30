@@ -9,5 +9,7 @@
   "trmlabs_chain": "ethereum",
   "chainalysis_asset": "EFI",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "8985"
+  "coinmarketcap_id": "8985",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

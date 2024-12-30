@@ -6,5 +6,7 @@
   "coingecko_id": "index-cooperative",
   "notabene_network": "ethereum",
   "chainalysis_asset": "INDEX",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

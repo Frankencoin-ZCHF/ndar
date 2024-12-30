@@ -6,5 +6,7 @@
   "coingecko_id": "friends-with-benefits-pro",
   "notabene_network": "ethereum",
   "chainalysis_asset": "fwb",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

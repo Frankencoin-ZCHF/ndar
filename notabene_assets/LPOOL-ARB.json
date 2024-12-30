@@ -6,5 +6,7 @@
   "coingecko_id": "launchpool",
   "notabene_network": "arbitrum-one",
   "chainalysis_asset": "LPOOL",
-  "coinmarketcap_id": "8545"
+  "coinmarketcap_id": "8545",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

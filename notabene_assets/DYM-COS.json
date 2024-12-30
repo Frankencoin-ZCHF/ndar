@@ -7,5 +7,7 @@
   "notabene_network": "cosmos",
   "chainalysis_asset": "DYM",
   "chainalysis_network": "Cosmos",
-  "coinmarketcap_id": "28932"
+  "coinmarketcap_id": "28932",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

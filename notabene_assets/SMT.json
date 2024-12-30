@@ -8,5 +8,7 @@
   "trmlabs_asset": "swarm_markets",
   "trmlabs_chain": "ethereum",
   "chainalysis_asset": "SMT",
-  "coinmarketcap_id": "11821"
+  "coinmarketcap_id": "11821",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

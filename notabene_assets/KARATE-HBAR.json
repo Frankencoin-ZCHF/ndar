@@ -7,5 +7,7 @@
   "notabene_network": "hedera",
   "chainalysis_asset": "KARATE",
   "chainalysis_network": "Hedera",
-  "coinmarketcap_id": "25224"
+  "coinmarketcap_id": "25224",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

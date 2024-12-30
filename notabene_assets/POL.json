@@ -7,5 +7,7 @@
   "notabene_network": "ethereum",
   "chainalysis_asset": "POL",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "28321"
+  "coinmarketcap_id": "28321",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

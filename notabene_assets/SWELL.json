@@ -6,5 +6,7 @@
   "coingecko_id": "swell-network",
   "notabene_network": "ethereum",
   "chainalysis_asset": "SWELL",
-  "coinmarketcap_id": "24924"
+  "coinmarketcap_id": "24924",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

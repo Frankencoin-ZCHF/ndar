@@ -6,5 +6,7 @@
   "coingecko_id": "dydx-chain",
   "notabene_network": "dydx",
   "chainalysis_asset": "DYDX",
-  "chainalysis_network": "DYDX"
+  "chainalysis_network": "DYDX",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

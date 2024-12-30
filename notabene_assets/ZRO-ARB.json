@@ -6,6 +6,8 @@
   "coingecko_id": "layerzero",
   "notabene_network": "arbitrum-one",
   "chainalysis_asset": "ZRO",
-  "chainalysis_network":"Arbitrum",
-  "coinmarketcap_id": "26997"
+  "chainalysis_network": "Arbitrum",
+  "coinmarketcap_id": "26997",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

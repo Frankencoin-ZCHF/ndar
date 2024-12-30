@@ -7,5 +7,7 @@
   "notabene_network": "polygon",
   "chainalysis_asset": "WBTC",
   "chainalysis_network": "Polygon",
-  "coinmarketcap_id": "3717"
+  "coinmarketcap_id": "3717",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

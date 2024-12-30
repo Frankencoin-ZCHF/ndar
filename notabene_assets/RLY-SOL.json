@@ -6,5 +6,7 @@
   "coingecko_id": "rally-2",
   "notabene_network": "solana",
   "chainalysis_asset": "rly",
-  "chainalysis_network": "Solana"
+  "chainalysis_network": "Solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

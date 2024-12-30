@@ -7,6 +7,6 @@
   "notabene_network": "solana",
   "chainalysis_asset": "SBR",
   "chainalysis_network": "Solana",
-  "elliptic_asset": "SBR",
-  "elliptic_blockchain": "solana"
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

@@ -9,5 +9,7 @@
   "trmlabs_chain": "ethereum",
   "chainalysis_asset": "GOG",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "10630"
+  "coinmarketcap_id": "10630",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

@@ -6,6 +6,8 @@
   "coingecko_id": "certik",
   "notabene_network": "binance_smart_chain",
   "chainalysis_asset": "CTK",
-  "chainalysis_network":"Binance_Smart_Chain",
-  "coinmarketcap_id": "4807"
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "4807",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

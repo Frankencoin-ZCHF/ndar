@@ -6,5 +6,7 @@
   "coingecko_id": "l2-standard-bridged-weth-optimism",
   "notabene_network": "optimism",
   "chainalysis_asset": "WETH",
-  "chainalysis_network": "Optimism"
+  "chainalysis_network": "Optimism",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

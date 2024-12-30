@@ -7,5 +7,7 @@
   "notabene_network": "ethereum",
   "coinmarketcap_id": "23442",
   "chainalysis_asset": "gxe",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

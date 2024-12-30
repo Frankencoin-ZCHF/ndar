@@ -6,5 +6,7 @@
   "coingecko_id": "jarvis-synthetic-swiss-franc",
   "notabene_network": "polygon",
   "chainalysis_asset": "jchf",
-  "chainalysis_network": "Polygon"
+  "chainalysis_network": "Polygon",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

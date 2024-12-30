@@ -8,5 +8,7 @@
   "chainalysis_asset": "ALICE",
   "chainalysis_network": "Ethereum",
   "crystal_id": "244921",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

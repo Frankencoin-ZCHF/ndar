@@ -7,5 +7,7 @@
   "notabene_network": "polygon",
   "chainalysis_asset": "DERC",
   "chainalysis_network": "Polygon",
-  "coinmarketcap_id": "10744"
+  "coinmarketcap_id": "10744",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

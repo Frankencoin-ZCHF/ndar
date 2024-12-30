@@ -5,8 +5,8 @@
   "decimals": "18",
   "coingecko_id": "velo",
   "notabene_network": "stellar",
-  "elliptic_asset": "VELO",
-  "elliptic_blockchain": "stellar",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "VELO",
   "chainalysis_network": "Stellar",
   "coinmarketcap_id": "7127"

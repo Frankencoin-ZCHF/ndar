@@ -7,5 +7,7 @@
   "notabene_network": "near",
   "coinmarketcap_id": "18754",
   "chainalysis_asset": "STNEAR",
-  "chainalysis_network": "Near"
+  "chainalysis_network": "Near",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

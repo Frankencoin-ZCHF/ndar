@@ -7,5 +7,7 @@
   "notabene_network": "solana",
   "chainalysis_asset": "MPLX",
   "chainalysis_network": "Solana",
-  "coinmarketcap_id": "21870"
+  "coinmarketcap_id": "21870",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

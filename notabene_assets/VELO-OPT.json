@@ -6,5 +6,7 @@
   "coingecko_id": "velodrome-finance",
   "notabene_network": "optimism",
   "chainalysis_asset": "VELO",
-  "coinmarketcap_id": "20435"
+  "coinmarketcap_id": "20435",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

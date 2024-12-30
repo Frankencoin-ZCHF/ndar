@@ -9,5 +9,7 @@
   "trmlabs_chain": "ethereum, polygon",
   "chainalysis_asset": "GEL",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "7229"
+  "coinmarketcap_id": "7229",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

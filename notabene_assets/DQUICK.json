@@ -6,5 +6,7 @@
   "coingecko_id": "dragons-quick",
   "notabene_network": "polygon",
   "chainalysis_asset": "dquick",
-  "chainalysis_network": "Polygon"
+  "chainalysis_network": "Polygon",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

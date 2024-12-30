@@ -6,5 +6,7 @@
   "coingecko_id": "usd-coin",
   "notabene_network": "base",
   "chainalysis_asset": "USDC",
-  "chainalysis_network": "Base"
+  "chainalysis_network": "Base",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

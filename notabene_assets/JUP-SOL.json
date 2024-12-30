@@ -5,5 +5,7 @@
   "decimals": "6",
   "coingecko_id": "jupiter-exchange-solana",
   "notabene_network": "solana",
-  "chainalysis_asset": "JUP"
+  "chainalysis_asset": "JUP",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

@@ -7,5 +7,7 @@
   "notabene_network": "polygon",
   "coinmarketcap_id": "20886",
   "chainalysis_asset": "astrafer",
-  "chainalysis_network": "Polygon"
+  "chainalysis_network": "Polygon",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

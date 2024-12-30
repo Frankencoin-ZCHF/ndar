@@ -8,5 +8,7 @@
   "chainalysis_asset": "YGG",
   "chainalysis_network": "Ethereum",
   "crystal_id": "302412",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

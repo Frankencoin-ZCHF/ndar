@@ -6,5 +6,7 @@
   "coingecko_id": "green-satoshi-token",
   "notabene_network": "solana",
   "chainalysis_asset": "gst-sol",
-  "chainalysis_network": "Solana"
+  "chainalysis_network": "Solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

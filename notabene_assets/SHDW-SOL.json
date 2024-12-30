@@ -6,5 +6,7 @@
   "coingecko_id": "genesysgo-shadow",
   "notabene_network": "solana",
   "chainalysis_asset": "SHDW",
-  "coinmarketcap_id": "16868"
+  "coinmarketcap_id": "16868",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

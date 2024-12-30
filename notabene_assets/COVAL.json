@@ -6,5 +6,7 @@
   "coingecko_id": "circuits-of-value",
   "notabene_network": "ethereum",
   "chainalysis_asset": "coval",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

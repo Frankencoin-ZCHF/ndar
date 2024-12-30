@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "based-brett",
   "notabene_network": "base",
-  "chainalysis_asset": "BRETT"
+  "chainalysis_asset": "BRETT",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

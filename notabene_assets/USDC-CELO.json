@@ -7,5 +7,7 @@
   "notabene_network": "celo",
   "chainalysis_asset": "USDC",
   "chainalysis_network": "Celo",
-  "coinmarketcap_id": "3408"
+  "coinmarketcap_id": "3408",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

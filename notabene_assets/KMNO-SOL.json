@@ -6,5 +6,7 @@
   "coingecko_id": "kamino",
   "notabene_network": "solana",
   "chainalysis_asset": "KMNO",
-  "coinmarketcap_id": "30986"
+  "coinmarketcap_id": "30986",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

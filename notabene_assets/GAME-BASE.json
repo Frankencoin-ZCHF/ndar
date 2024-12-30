@@ -7,5 +7,7 @@
   "notabene_network": "base",
   "chainalysis_asset": "GAME",
   "chainalysis_network": "Base",
-  "coinmarketcap_id": "34647"
+  "coinmarketcap_id": "34647",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

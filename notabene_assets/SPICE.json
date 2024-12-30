@@ -5,8 +5,8 @@
   "decimals": "18",
   "coingecko_id": "spice-finance",
   "notabene_network": "ethereum",
-  "elliptic_asset": "SPiCE",
-  "elliptic_blockchain": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "SPICE",
   "chainalysis_network": "Ethereum"
 }

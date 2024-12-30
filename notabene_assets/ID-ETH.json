@@ -6,5 +6,7 @@
   "coingecko_id": "space-id",
   "notabene_network": "ethereum",
   "chainalysis_asset": "ID",
-  "coinmarketcap_id": "21846"
+  "coinmarketcap_id": "21846",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

@@ -9,5 +9,7 @@
   "chainalysis_network": "Solana",
   "coinmarketcap_id": "11213",
   "trmlabs_asset": "star_atlas_dao",
-  "trmlabs_chain": "solana"
+  "trmlabs_chain": "solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

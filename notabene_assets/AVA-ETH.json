@@ -6,5 +6,7 @@
   "coingecko_id": "concierge-io",
   "notabene_network": "ethereum",
   "chainalysis_asset": "AVA",
-  "coinmarketcap_id": "2776"
+  "coinmarketcap_id": "2776",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

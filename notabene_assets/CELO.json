@@ -7,6 +7,6 @@
   "notabene_network": "celo",
   "chainalysis_asset": "CELO",
   "chainalysis_network": "Celo",
-  "elliptic_asset": "CELO",
-  "elliptic_blockchain": "celo"
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

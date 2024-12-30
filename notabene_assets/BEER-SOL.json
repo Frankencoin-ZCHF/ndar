@@ -7,5 +7,7 @@
   "notabene_network": "solana",
   "chainalysis_asset": "BEER",
   "chainalysis_network": "Solana",
-  "coinmarketcap_id": "31337"
+  "coinmarketcap_id": "31337",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

@@ -5,9 +5,8 @@
   "decimals": "8",
   "coingecko_id": "stepn",
   "notabene_network": "polygon",
-  "elliptic_asset": "GMT",
+  "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
-  "elliptic_token": "holistic",
   "chainalysis_asset": "GMT",
   "chainalysis_network": "Polygon"
 }

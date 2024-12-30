@@ -5,5 +5,6 @@
   "caip2": "tron:mainnet",
   "caip19_asset_namespaces": [
     "trc20"
-  ]
+  ],
+  "elliptic_blockchain": "holistic"
 }

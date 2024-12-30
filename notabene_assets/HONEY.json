@@ -6,5 +6,7 @@
   "coingecko_id": "hivemapper",
   "notabene_network": "solana",
   "chainalysis_asset": "HONEY",
-  "coinmarketcap_id": "22850"
+  "coinmarketcap_id": "22850",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

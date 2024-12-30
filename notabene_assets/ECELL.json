@@ -6,5 +6,7 @@
   "notabene_network": "ethereum",
   "chainalysis_asset": "ECELL",
   "coinmarketcap_id": "7212",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

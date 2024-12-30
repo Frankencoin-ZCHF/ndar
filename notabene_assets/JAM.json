@@ -8,5 +8,7 @@
   "chainalysis_asset": "jam",
   "trmlabs_asset": "geojam",
   "trmlabs_chain": "ethereum",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

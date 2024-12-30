@@ -6,5 +6,7 @@
   "coingecko_id": "renzo",
   "notabene_network": "ethereum",
   "chainalysis_asset": "REZ",
-  "coinmarketcap_id": "30843"
+  "coinmarketcap_id": "30843",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

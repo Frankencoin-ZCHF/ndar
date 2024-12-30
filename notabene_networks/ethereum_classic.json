@@ -1,5 +1,6 @@
 {
   "notabene_network": "ethereum_classic",
   "chainalysis_network": "Ethereum_Classic",
-  "caip2": "eip155:61"
+  "caip2": "eip155:61",
+  "elliptic_blockchain": "holistic"
 }

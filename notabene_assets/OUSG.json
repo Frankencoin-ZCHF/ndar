@@ -7,5 +7,7 @@
   "notabene_network": "ethereum",
   "chainalysis_asset": "OUSG",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "23463"
+  "coinmarketcap_id": "23463",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

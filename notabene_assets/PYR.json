@@ -8,5 +8,7 @@
   "chainalysis_asset": "pyr",
   "crystal_id": "335954",
   "crystal_currency": "eth",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

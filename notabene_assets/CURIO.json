@@ -6,5 +6,7 @@
   "coingecko_id": "curio-governance",
   "notabene_network": "ethereum",
   "chainalysis_asset": "CURIO",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

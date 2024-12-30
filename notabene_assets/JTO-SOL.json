@@ -5,5 +5,7 @@
   "decimals": "9",
   "coingecko_id": "jito-governance-token",
   "notabene_network": "solana",
-  "chainalysis_asset": "JTO"
+  "chainalysis_asset": "JTO",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

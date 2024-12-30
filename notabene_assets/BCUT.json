@@ -6,5 +6,7 @@
   "coingecko_id": "bitscrunch-token",
   "notabene_network": "ethereum",
   "chainalysis_asset": "BCUT",
-  "coinmarketcap_id": "28559"
+  "coinmarketcap_id": "28559",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

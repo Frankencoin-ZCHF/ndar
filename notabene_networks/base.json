@@ -4,5 +4,6 @@
   "caip2": "eip155:8453",
   "blockchain_explorer": ["https://basescan.org/tokens"],
   "caip19_asset_namespaces": ["erc20"],
-  "chainalysis_network": "Base"
+  "chainalysis_network": "Base",
+  "elliptic_blockchain": "holistic"
 }

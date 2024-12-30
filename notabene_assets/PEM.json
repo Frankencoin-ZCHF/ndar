@@ -6,5 +6,7 @@
   "coingecko_id": "pembrock",
   "notabene_network": "near",
   "chainalysis_asset": "PEM",
-  "chainalysis_network": "Near"
+  "chainalysis_network": "Near",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

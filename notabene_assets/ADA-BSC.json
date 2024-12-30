@@ -9,5 +9,7 @@
   "trmlabs_chain": "binance, binance_smart_chain",
   "chainalysis_asset": "ADA",
   "chainalysis_network": "Binance_Smart_Chain",
-  "coinmarketcap_id": "2010"
+  "coinmarketcap_id": "2010",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

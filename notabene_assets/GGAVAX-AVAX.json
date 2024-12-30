@@ -7,5 +7,7 @@
   "notabene_network": "avalanche",
   "chainalysis_asset": "GGAVAX",
   "chainalysis_network": "Avalanche",
-  "coinmarketcap_id": "29688"
+  "coinmarketcap_id": "29688",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

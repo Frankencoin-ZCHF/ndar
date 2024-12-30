@@ -7,5 +7,7 @@
   "notabene_network": "ethereum",
   "chainalysis_asset": "PICKLE",
   "chainalysis_network": "Arbitrum",
-  "coinmarketcap_id": "7022"
+  "coinmarketcap_id": "7022",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

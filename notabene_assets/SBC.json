@@ -5,5 +5,7 @@
   "decimals": "9",
   "coingecko_id": "swiftbit",
   "notabene_network": "binance_smart_chain",
-  "chainalysis_asset": "SBC"
+  "chainalysis_asset": "SBC",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

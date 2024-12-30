@@ -6,5 +6,7 @@
   "coingecko_id": "pangolin",
   "notabene_network": "avalanche",
   "chainalysis_asset": "png",
-  "chainalysis_network": "Avalanche"
+  "chainalysis_network": "Avalanche",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

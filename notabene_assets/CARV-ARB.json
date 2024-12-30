@@ -6,6 +6,8 @@
   "coingecko_id": "carv",
   "notabene_network": "arbitrum-one",
   "chainalysis_asset": "CARV",
-  "chainalysis_network":"Arbitrum",
-  "coinmarketcap_id": "33372"
+  "chainalysis_network": "Arbitrum",
+  "coinmarketcap_id": "33372",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

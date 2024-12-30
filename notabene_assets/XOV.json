@@ -6,5 +6,7 @@
   "coinmarketcap_id": "3097",
   "notabene_network": "ethereum",
   "chainalysis_asset": "XOV",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

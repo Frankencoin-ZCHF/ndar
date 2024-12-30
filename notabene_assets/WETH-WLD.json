@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "wrapped-eth-world-chain",
   "notabene_network": "worldchain",
-  "coinmarketcap_id": "2396"
+  "coinmarketcap_id": "2396",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

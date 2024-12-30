@@ -5,8 +5,8 @@
   "decimals": "18",
   "coingecko_id": "ethereum",
   "notabene_network": "optimism",
-  "elliptic_asset": "ETH",
-  "elliptic_blockchain": "optimism",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "eth",
   "chainalysis_network": "Optimism"
 }

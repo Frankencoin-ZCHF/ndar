@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "sappy-seals-pixl",
   "notabene_network": "ethereum",
-  "chainalysis_asset": "PIXL"
+  "chainalysis_asset": "PIXL",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

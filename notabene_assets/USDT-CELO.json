@@ -6,5 +6,7 @@
   "coingecko_id": "tether",
   "notabene_network": "celo",
   "chainalysis_asset": "USDT",
-  "coinmarketcap_id": "825"
+  "coinmarketcap_id": "825",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

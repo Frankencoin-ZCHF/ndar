@@ -7,5 +7,7 @@
   "notabene_network": "solana",
   "chainalysis_asset": "SOL",
   "coinmarketcap_id": "16116",
-  "coinfirm_asset_type": "SOL"
+  "coinfirm_asset_type": "SOL",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

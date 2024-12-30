@@ -9,5 +9,7 @@
   "trmlabs_chain": "solana",
   "chainalysis_asset": "LDO",
   "chainalysis_network": "Solana",
-  "coinmarketcap_id": "8000"
+  "coinmarketcap_id": "8000",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

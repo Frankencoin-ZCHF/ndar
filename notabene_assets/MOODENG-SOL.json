@@ -7,5 +7,7 @@
   "notabene_network": "solana",
   "chainalysis_asset": "MOODENG",
   "chainalysis_network": "Solana",
-  "coinmarketcap_id": "33093"
+  "coinmarketcap_id": "33093",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

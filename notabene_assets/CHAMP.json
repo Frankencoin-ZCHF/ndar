@@ -6,5 +6,7 @@
   "coingecko_id": "nft-champions",
   "notabene_network": "polygon",
   "chainalysis_asset": "champ",
-  "chainalysis_network": "Polygon"
+  "chainalysis_network": "Polygon",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

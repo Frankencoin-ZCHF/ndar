@@ -8,5 +8,7 @@
   "chainalysis_asset": "wcfg",
   "trmlabs_asset": "wrapped_cetrifuge",
   "trmlabs_chain": "ethereum",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

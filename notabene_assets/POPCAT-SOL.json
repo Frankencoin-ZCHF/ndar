@@ -6,5 +6,7 @@
   "coingecko_id": "popcat",
   "notabene_network": "solana",
   "chainalysis_asset": "POPCAT",
-  "coinmarketcap_id": "28782"
+  "coinmarketcap_id": "28782",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

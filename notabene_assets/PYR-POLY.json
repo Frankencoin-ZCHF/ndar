@@ -9,5 +9,7 @@
   "trmlabs_chain": "polygon",
   "chainalysis_asset": "PYR",
   "chainalysis_network": "Polygon",
-  "coinmarketcap_id": "9308"
+  "coinmarketcap_id": "9308",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

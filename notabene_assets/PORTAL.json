@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "portal-2",
   "notabene_network": "ethereum",
-  "chainalysis_asset": "PORTAL"
+  "chainalysis_asset": "PORTAL",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

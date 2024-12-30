@@ -7,8 +7,8 @@
   "notabene_network": "solana",
   "chainalysis_asset": "FIDA",
   "coinmarketcap_id": "7978",
-  "elliptic_asset": "FIDA",
-  "elliptic_blockchain": "solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "trmlabs_asset": "bonfida",
   "trmlabs_chain": "solana"
 }

@@ -7,5 +7,7 @@
   "notabene_network": "ethereum",
   "chainalysis_asset": "WVENOM",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "22093"
+  "coinmarketcap_id": "22093",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

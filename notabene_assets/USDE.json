@@ -6,5 +6,7 @@
   "coingecko_id": "ethena-usde",
   "notabene_network": "ethereum",
   "chainalysis_asset": "USDE",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

@@ -6,5 +6,7 @@
   "notabene_network": "ethereum",
   "chainalysis_asset": "ICA",
   "coinmarketcap_id": "9415",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

@@ -5,7 +5,8 @@
   "decimals": "18",
   "coingecko_id": "dream-machine-token",
   "notabene_network": "ethereum",
-  "elliptic_asset": "DMT",
+  "elliptic_asset": "holistic",
   "chainalysis_asset": "DMT",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_blockchain": "holistic"
 }

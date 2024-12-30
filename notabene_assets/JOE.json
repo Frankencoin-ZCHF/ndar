@@ -5,8 +5,8 @@
   "decimals": "18",
   "coingecko_id": "joe",
   "notabene_network": "avalanche",
-  "elliptic_asset": "JOE",
-  "elliptic_blockchain": "avalanche",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "joe",
   "chainalysis_network": "Avalanche"
 }

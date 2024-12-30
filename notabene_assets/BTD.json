@@ -1,10 +1,12 @@
 {
-    "asset_type": "tron:mainnet/trc20:TVbxxBaZLZ5UiAVF9ivuBizHVUZ9ndwTUZ",
-    "notabene_asset": "BTD",
-    "chainalysis_asset": "BTD",
-    "chainalysis_network": "Tron",
-    "notabene_description": "BTD (tron)",
-    "decimals": "6",
-    "coinmarketcap_id": "6222",
-    "notabene_network": "tron"
+  "asset_type": "tron:mainnet/trc20:TVbxxBaZLZ5UiAVF9ivuBizHVUZ9ndwTUZ",
+  "notabene_asset": "BTD",
+  "chainalysis_asset": "BTD",
+  "chainalysis_network": "Tron",
+  "notabene_description": "BTD (tron)",
+  "decimals": "6",
+  "coinmarketcap_id": "6222",
+  "notabene_network": "tron",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

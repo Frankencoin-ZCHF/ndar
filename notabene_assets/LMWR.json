@@ -6,9 +6,8 @@
   "coingecko_id": "limewire-token",
   "notabene_network": "ethereum",
   "coinmarketcap_id": "24476",
-  "elliptic_asset": "ERC20",
-  "elliptic_blockchain": "ethereum",
-  "elliptic_token": "LMWR",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "lmwr",
   "chainalysis_network": "Ethereum"
 }

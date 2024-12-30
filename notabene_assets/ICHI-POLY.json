@@ -9,5 +9,7 @@
   "trmlabs_chain": "polygon",
   "chainalysis_asset": "ICHI",
   "chainalysis_network": "Polygon",
-  "coinmarketcap_id": "7726"
+  "coinmarketcap_id": "7726",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

@@ -9,5 +9,7 @@
   "trmlabs_chain": "ethereum",
   "chainalysis_asset": "XSGD",
   "chainalysis_network": "Avalanche",
-  "coinmarketcap_id": "8489"
+  "coinmarketcap_id": "8489",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

@@ -6,5 +6,7 @@
   "coingecko_id": "sui",
   "notabene_network": "sui",
   "chainalysis_asset": "sui",
-  "chainalysis_network": "Sui"
+  "chainalysis_network": "Sui",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

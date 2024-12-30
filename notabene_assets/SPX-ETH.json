@@ -7,5 +7,7 @@
   "notabene_network": "ethereum",
   "chainalysis_asset": "SPX",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "28081"
+  "coinmarketcap_id": "28081",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

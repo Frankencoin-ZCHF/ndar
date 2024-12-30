@@ -6,5 +6,7 @@
   "coingecko_id": "debridge",
   "notabene_network": "solana",
   "chainalysis_asset": "DBR",
-  "coinmarketcap_id": "31528"
+  "coinmarketcap_id": "31528",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

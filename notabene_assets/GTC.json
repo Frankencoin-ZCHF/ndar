@@ -8,5 +8,7 @@
   "trmlabs_asset": "gitcoin",
   "trmlabs_chain": "ethereum",
   "chainalysis_asset": "GTC",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

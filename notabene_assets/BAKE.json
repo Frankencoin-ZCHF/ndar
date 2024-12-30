@@ -8,5 +8,7 @@
   "chainalysis_asset": "BAKE",
   "chainalysis_network": "Binance_Smart_Chain",
   "crystal_id": "229",
-  "crystal_currency": "bsc"
+  "crystal_currency": "bsc",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

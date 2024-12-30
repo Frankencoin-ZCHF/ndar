@@ -7,5 +7,7 @@
   "notabene_network": "ethereum",
   "chainalysis_asset": "WEXO",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "28975"
+  "coinmarketcap_id": "28975",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

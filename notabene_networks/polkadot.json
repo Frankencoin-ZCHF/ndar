@@ -2,5 +2,6 @@
   "notabene_network": "polkadot",
   "notabene_asset_sufix": "POLKADOT",
   "caip2": "polkadot:91b171bb158e2d3848fa23a9f1c25182",
-  "chainalysis_network": "Polkadot"
+  "chainalysis_network": "Polkadot",
+  "elliptic_blockchain": "holistic"
 }

@@ -2,5 +2,6 @@
   "notabene_network": "flare",
   "notabene_asset_sufix": "FLARE",
   "caip2": "eip155:14",
-  "chainalysis_network": "Flare"
+  "chainalysis_network": "Flare",
+  "elliptic_blockchain": "holistic"
 }

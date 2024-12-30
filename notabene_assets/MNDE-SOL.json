@@ -7,5 +7,7 @@
   "notabene_network": "solana",
   "chainalysis_asset": "MNDE",
   "chainalysis_network": "Solana",
-  "coinmarketcap_id": "13803"
+  "coinmarketcap_id": "13803",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

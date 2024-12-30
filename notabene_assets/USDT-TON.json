@@ -5,5 +5,7 @@
   "decimals": "6",
   "coingecko_id": "tether",
   "notabene_network": "the-open-network",
-  "coinmarketcap_id": "825"
+  "coinmarketcap_id": "825",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

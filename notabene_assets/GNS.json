@@ -7,5 +7,7 @@
   "notabene_network": "arbitrum-one",
   "chainalysis_asset": "GNS",
   "chainalysis_network": "Arbitrum",
-  "coinmarketcap_id": "13663"
+  "coinmarketcap_id": "13663",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

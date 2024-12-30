@@ -6,5 +6,7 @@
   "coingecko_id": "cream-2",
   "notabene_network": "ethereum",
   "chainalysis_asset": "cream",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

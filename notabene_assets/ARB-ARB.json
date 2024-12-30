@@ -5,8 +5,8 @@
   "decimals": "18",
   "coingecko_id": "arbitrum",
   "notabene_network": "arbitrum-one",
-  "elliptic_asset": "ARB",
-  "elliptic_blockchain": "arbitrum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "ARB",
   "chainalysis_network": "Arbitrum",
   "coinmarketcap_id": "11841"

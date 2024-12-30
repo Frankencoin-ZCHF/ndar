@@ -1,5 +1,6 @@
 {
   "notabene_network": "worldchain",
   "notabene_asset_sufix": "WLD",
-  "caip2": "eip155:480"
+  "caip2": "eip155:480",
+  "elliptic_blockchain": "holistic"
 }

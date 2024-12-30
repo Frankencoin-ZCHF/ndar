@@ -7,6 +7,6 @@
   "notabene_network": "solana",
   "chainalysis_asset": "MNGO",
   "coinmarketcap_id": "11171",
-  "elliptic_asset": "MNGO",
-  "elliptic_blockchain": "solana"
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

@@ -6,5 +6,7 @@
   "coingecko_id": "1inch",
   "notabene_network": "binance_smart_chain",
   "chainalysis_asset": "1INCH",
-  "coinmarketcap_id": "8104"
+  "coinmarketcap_id": "8104",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

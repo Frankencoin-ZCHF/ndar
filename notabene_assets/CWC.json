@@ -6,5 +6,7 @@
   "notabene_network": "ethereum",
   "chainalysis_asset": "CWC",
   "coinmarketcap_id": "22728",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

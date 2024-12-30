@@ -1,5 +1,6 @@
 {
   "notabene_network": "coredao",
   "chainalysis_network": "Core",
-  "caip2": "eip155:1116"
+  "caip2": "eip155:1116",
+  "elliptic_blockchain": "holistic"
 }

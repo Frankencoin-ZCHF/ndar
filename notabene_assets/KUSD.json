@@ -7,5 +7,7 @@
   "notabene_network": "tezos",
   "chainalysis_asset": "KUSD",
   "chainalysis_network": "Tezos",
-  "coinmarketcap_id": "21568"
+  "coinmarketcap_id": "21568",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

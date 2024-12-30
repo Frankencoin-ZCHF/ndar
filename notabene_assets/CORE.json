@@ -7,5 +7,7 @@
   "notabene_network": "coredao",
   "coinmarketcap_id": "23254",
   "chainalysis_asset": "CORE",
-  "chainalysis_network": "Core"
+  "chainalysis_network": "Core",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

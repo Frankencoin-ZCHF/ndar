@@ -7,5 +7,7 @@
   "notabene_network": "hedera",
   "chainalysis_asset": "CLXY",
   "chainalysis_network": "Hedera",
-  "coinmarketcap_id": "19841"
+  "coinmarketcap_id": "19841",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

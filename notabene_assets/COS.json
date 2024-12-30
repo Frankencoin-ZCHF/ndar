@@ -8,5 +8,7 @@
   "chainalysis_asset": "cos",
   "crystal_id": "12899",
   "crystal_currency": "bsc",
-  "chainalysis_network": "Binance_Chain"
+  "chainalysis_network": "Binance_Chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

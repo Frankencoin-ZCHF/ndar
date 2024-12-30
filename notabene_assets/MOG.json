@@ -6,5 +6,7 @@
   "coingecko_id": "mog-coin",
   "notabene_network": "ethereum",
   "chainalysis_asset": "MOG",
-  "coinmarketcap_id": "27659"
+  "coinmarketcap_id": "27659",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

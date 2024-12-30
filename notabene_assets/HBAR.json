@@ -5,8 +5,8 @@
   "decimals": "8",
   "coingecko_id": "hedera-hashgraph",
   "notabene_network": "hedera",
-  "elliptic_asset": "HBAR",
-  "elliptic_blockchain": "hedera_hashgraph",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "hbar",
   "chainalysis_network": "Hedera"
 }

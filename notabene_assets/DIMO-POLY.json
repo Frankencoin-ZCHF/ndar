@@ -7,5 +7,7 @@
   "notabene_network": "polygon",
   "chainalysis_asset": "DIMO",
   "chainalysis_network": "Polygon",
-  "coinmarketcap_id": "22837"
+  "coinmarketcap_id": "22837",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

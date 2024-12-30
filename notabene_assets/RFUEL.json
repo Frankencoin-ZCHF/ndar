@@ -6,5 +6,7 @@
   "coingecko_id": "rio-defi",
   "notabene_network": "ethereum",
   "chainalysis_asset": "rfuel",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

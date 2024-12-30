@@ -8,5 +8,7 @@
   "trmlabs_asset": "axelar",
   "trmlabs_chain": "binance_smart_chain, ethereum, polygon",
   "chainalysis_asset": "AXL",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

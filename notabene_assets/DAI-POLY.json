@@ -7,6 +7,6 @@
   "notabene_network": "polygon",
   "chainalysis_asset": "DAI",
   "chainalysis_network": "Polygon",
-  "elliptic_asset": "DAI",
-  "elliptic_blockchain": "polygon"
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }

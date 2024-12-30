@@ -3,5 +3,6 @@
   "notabene_asset_sufix": "AVAX",
   "caip2": "eip155:43114",
   "caip19_asset_namespaces": ["erc20"],
-  "chainalysis_network": "Avalanche"
+  "chainalysis_network": "Avalanche",
+  "elliptic_blockchain": "holistic"
 }

@@ -7,5 +7,7 @@
   "notabene_network": "polygon",
   "chainalysis_asset": "ELK",
   "chainalysis_network": "Polygon",
-  "coinmarketcap_id": "10095"
+  "coinmarketcap_id": "10095",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
 }
