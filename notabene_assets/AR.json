@@ -8,5 +8,7 @@
   "elliptic_asset": "AR",
   "elliptic_blockchain": "arweave",
   "chainalysis_asset": "ar",
-  "chainalysis_network": "Arweave"
+  "chainalysis_network": "Arweave",
+  "crystal_id": "0",
+  "crystal_currency": "ar"
 }

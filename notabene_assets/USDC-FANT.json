@@ -8,5 +8,7 @@
   "chainalysis_asset": "usdc",
   "chainalysis_network": "Fantom",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "291",
+  "crystal_currency": "ftm"
 }

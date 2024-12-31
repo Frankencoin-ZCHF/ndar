@@ -10,5 +10,7 @@
   "trmlabs_asset": "fx_coin",
   "trmlabs_chain": "ethereum",
   "chainalysis_asset": "FX",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "19970",
+  "crystal_currency": "eth"
 }

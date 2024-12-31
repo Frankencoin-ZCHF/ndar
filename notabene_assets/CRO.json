@@ -9,6 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "CRO",
   "chainalysis_network": "Cronos",
-  "crystal_id": "160343",
-  "crystal_currency": "eth"
+  "crystal_id": "0",
+  "crystal_currency": "cro"
 }

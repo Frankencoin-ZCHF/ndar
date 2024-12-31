@@ -9,5 +9,7 @@
   "coinmarketcap_id": "7219",
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "185140",
+  "crystal_currency": "eth"
 }

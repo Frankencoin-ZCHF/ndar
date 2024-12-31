@@ -6,5 +6,7 @@
   "coingecko_id": "persistence",
   "notabene_network": "persistence",
   "chainalysis_asset": "XPRT",
-  "chainalysis_network": "Persistence"
+  "chainalysis_network": "Persistence",
+  "crystal_id": "0",
+  "crystal_currency": "xprt"
 }

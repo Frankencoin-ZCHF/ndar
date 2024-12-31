@@ -11,5 +11,7 @@
   "trmlabs_chain": "binance_smart_chain",
   "chainalysis_asset": "CFX",
   "coinmarketcap_id": "7334",
-  "chainalysis_network": "Binance_Smart_Chain"
+  "chainalysis_network": "Binance_Smart_Chain",
+  "crystal_id": "21445",
+  "crystal_currency": "bsc"
 }

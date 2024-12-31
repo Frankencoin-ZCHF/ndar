@@ -6,5 +6,7 @@
   "coingecko_id": "osmosis",
   "notabene_network": "osmosis",
   "chainalysis_asset": "OSMO",
-  "chainalysis_network": "Osmosis"
+  "chainalysis_network": "Osmosis",
+  "crystal_id": "0",
+  "crystal_currency": "osmo"
 }

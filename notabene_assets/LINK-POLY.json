@@ -11,5 +11,7 @@
   "trmlabs_chain": "polygon",
   "chainalysis_asset": "LINK",
   "chainalysis_network": "Polygon",
-  "coinmarketcap_id": "1975"
+  "coinmarketcap_id": "1975",
+  "crystal_id": "159",
+  "crystal_currency": "matic"
 }

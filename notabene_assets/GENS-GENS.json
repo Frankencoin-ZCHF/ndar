@@ -7,5 +7,7 @@
   "notabene_network": "genshiro_kusama",
   "coinmarketcap_id": "10278",
   "chainalysis_asset": "GENS",
-  "chainalysis_network": "Genshiro"
+  "chainalysis_network": "Genshiro",
+  "crystal_id": "0",
+  "crystal_currency": "gens"
 }

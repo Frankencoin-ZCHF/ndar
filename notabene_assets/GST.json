@@ -8,5 +8,7 @@
   "chainalysis_asset": "gst-sol",
   "chainalysis_network": "Solana",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "557",
+  "crystal_currency": "sol"
 }

@@ -6,10 +6,11 @@
   "coingecko_id": "inx-token-2",
   "notabene_network": "ethereum",
   "chainalysis_asset": "inx",
-  "crystal_id": "inx",
+  "crystal_id": "73892",
   "trmlabs_asset": "inx",
   "trmlabs_chain": "ethereum",
   "chainalysis_network": "Ethereum",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_currency": "eth"
 }

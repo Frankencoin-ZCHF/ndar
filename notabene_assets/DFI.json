@@ -9,6 +9,6 @@
   "elliptic_blockchain": "defichain",
   "chainalysis_asset": "DFI",
   "chainalysis_network": "Ethereum",
-  "crystal_id": "238249",
-  "crystal_currency": "eth"
+  "crystal_id": "0",
+  "crystal_currency": "dfi"
 }

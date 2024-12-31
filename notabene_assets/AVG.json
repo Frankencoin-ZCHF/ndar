@@ -8,5 +8,7 @@
   "chainalysis_asset": "AVG",
   "chainalysis_network": "Ethereum",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "334462",
+  "crystal_currency": "eth"
 }

@@ -8,5 +8,7 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "usdc",
-  "chainalysis_network": "Stellar"
+  "chainalysis_network": "Stellar",
+  "crystal_id": "10194",
+  "crystal_currency": "xlm"
 }

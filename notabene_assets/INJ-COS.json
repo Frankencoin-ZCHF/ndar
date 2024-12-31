@@ -9,5 +9,7 @@
   "chainalysis_network": "Cosmos",
   "coinmarketcap_id": "7226",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "365",
+  "crystal_currency": "atom"
 }

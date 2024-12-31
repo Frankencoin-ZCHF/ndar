@@ -10,5 +10,7 @@
   "elliptic_blockchain": "waves",
   "chainalysis_asset": "waves",
   "coinfirm_asset_type": "WAVES",
-  "chainalysis_network": "Waves"
+  "chainalysis_network": "Waves",
+  "crystal_id": "0",
+  "crystal_currency": "waves"
 }

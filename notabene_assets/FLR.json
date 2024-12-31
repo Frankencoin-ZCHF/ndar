@@ -8,6 +8,7 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "flr",
-  "crystal_currency": "FLR",
-  "chainalysis_network": "Flare"
+  "crystal_currency": "flr",
+  "chainalysis_network": "Flare",
+  "crystal_id": "0"
 }

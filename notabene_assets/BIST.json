@@ -9,5 +9,7 @@
   "chainalysis_asset": "bist",
   "chainalysis_network": "Ethereum",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "241983",
+  "crystal_currency": "eth"
 }

@@ -10,5 +10,7 @@
   "coinfirm_asset_type": "XTZ",
   "coinmarketcap_id": "2011",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "35",
+  "crystal_currency": "bsc"
 }

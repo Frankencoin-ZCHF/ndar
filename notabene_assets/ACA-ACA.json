@@ -7,5 +7,7 @@
   "notabene_network": "acala",
   "coinmarketcap_id": "6756",
   "chainalysis_asset": "ACA",
-  "chainalysis_network": "Acala"
+  "chainalysis_network": "Acala",
+  "crystal_id": "0",
+  "crystal_currency": "aca"
 }

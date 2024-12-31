@@ -8,5 +8,7 @@
   "chainalysis_asset": "mob",
   "chainalysis_network": "MobileCoin",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "0",
+  "crystal_currency": "mob"
 }

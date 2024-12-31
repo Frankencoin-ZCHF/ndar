@@ -8,5 +8,7 @@
   "chainalysis_asset": "naos",
   "chainalysis_network": "Ethereum",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "259135",
+  "crystal_currency": "eth"
 }

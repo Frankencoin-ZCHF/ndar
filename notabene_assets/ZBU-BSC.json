@@ -9,5 +9,7 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "ZBU",
   "chainalysis_network": "Binance_Smart_Chain",
-  "coinmarketcap_id": "27765"
+  "coinmarketcap_id": "27765",
+  "crystal_id": "2888520",
+  "crystal_currency": "bsc"
 }

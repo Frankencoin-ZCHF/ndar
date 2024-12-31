@@ -8,5 +8,7 @@
   "chainalysis_asset": "WFLOW",
   "chainalysis_network": "Ethereum",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "330534",
+  "crystal_currency": "eth"
 }

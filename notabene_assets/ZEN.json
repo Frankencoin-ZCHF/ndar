@@ -8,5 +8,7 @@
   "elliptic_asset": "ZEN",
   "elliptic_blockchain": "horizen",
   "chainalysis_asset": "zen",
-  "chainalysis_network": "Horizen"
+  "chainalysis_network": "Horizen",
+  "crystal_id": "0",
+  "crystal_currency": "zen"
 }

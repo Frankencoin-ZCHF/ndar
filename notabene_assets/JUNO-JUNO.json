@@ -7,5 +7,7 @@
   "notabene_network": "juno",
   "coinmarketcap_id": "14299",
   "chainalysis_asset": "JUNO",
-  "chainalysis_network": "Juno"
+  "chainalysis_network": "Juno",
+  "crystal_id": "0",
+  "crystal_currency": "juno"
 }

@@ -8,5 +8,7 @@
   "chainalysis_asset": "CEUR",
   "chainalysis_network": "Celo",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "237",
+  "crystal_currency": "celo"
 }

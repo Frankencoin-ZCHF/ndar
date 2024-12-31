@@ -9,5 +9,7 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "REVV",
   "chainalysis_network": "Ethereum",
-  "coinfirm_asset_type": "REVV"
+  "coinfirm_asset_type": "REVV",
+  "crystal_id": "50347",
+  "crystal_currency": "eth"
 }

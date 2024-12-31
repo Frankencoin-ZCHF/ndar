@@ -9,5 +9,7 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "PERC",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "17837"
+  "coinmarketcap_id": "17837",
+  "crystal_id": "335853",
+  "crystal_currency": "eth"
 }

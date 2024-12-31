@@ -7,5 +7,7 @@
   "notabene_network": "karura_kusama",
   "coinmarketcap_id": "10042",
   "chainalysis_asset": "KAR",
-  "chainalysis_network": "Karura"
+  "chainalysis_network": "Karura",
+  "crystal_id": "0",
+  "crystal_currency": "kar"
 }

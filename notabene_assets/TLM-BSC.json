@@ -9,5 +9,7 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "TLM",
   "chainalysis_network": "Binance_Smart_Chain",
-  "coinmarketcap_id": "9119"
+  "coinmarketcap_id": "9119",
+  "crystal_id": "57832",
+  "crystal_currency": "bsc"
 }

@@ -8,5 +8,7 @@
   "chainalysis_asset": "farm",
   "chainalysis_network": "Ethereum",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "146297",
+  "crystal_currency": "eth"
 }

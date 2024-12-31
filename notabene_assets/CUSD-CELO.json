@@ -9,5 +9,7 @@
   "chainalysis_network": "Celo",
   "coinmarketcap_id": "7236",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "236",
+  "crystal_currency": "celo"
 }

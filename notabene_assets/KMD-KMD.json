@@ -7,5 +7,7 @@
   "notabene_network": "komodo",
   "chainalysis_asset": "KMD",
   "chainalysis_network": "Komodo",
-  "coinmarketcap_id": "1521"
+  "coinmarketcap_id": "1521",
+  "crystal_id": "0",
+  "crystal_currency": "kmd"
 }

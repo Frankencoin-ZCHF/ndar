@@ -7,5 +7,7 @@
   "notabene_network": "okxchain",
   "chainalysis_asset": "USDT",
   "chainalysis_network": "Okexchain",
-  "coinmarketcap_id": "825"
+  "coinmarketcap_id": "825",
+  "crystal_id": "387",
+  "crystal_currency": "okt"
 }

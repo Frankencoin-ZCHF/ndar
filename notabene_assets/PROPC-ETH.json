@@ -9,5 +9,7 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "PROPC",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "24220"
+  "coinmarketcap_id": "24220",
+  "crystal_id": "625060",
+  "crystal_currency": "eth"
 }

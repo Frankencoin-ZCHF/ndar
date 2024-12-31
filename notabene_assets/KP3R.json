@@ -10,5 +10,7 @@
   "chainalysis_asset": "KP 3 R",
   "chainalysis_network": "Ethereum",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "206484",
+  "crystal_currency": "eth"
 }

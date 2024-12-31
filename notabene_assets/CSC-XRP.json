@@ -8,5 +8,7 @@
   "chainalysis_asset": "CSC",
   "chainalysis_network": "XRP",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "877",
+  "crystal_currency": "xrp"
 }

@@ -7,5 +7,7 @@
   "notabene_network": "Centrifuge",
   "coinmarketcap_id": "6748",
   "chainalysis_asset": "cfg",
-  "chainalysis_network": "Centrifuge"
+  "chainalysis_network": "Centrifuge",
+  "crystal_id": "0",
+  "crystal_currency": "cfg"
 }

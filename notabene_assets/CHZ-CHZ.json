@@ -8,5 +8,7 @@
   "chainalysis_asset": "CHZ",
   "chainalysis_network": "Chiliz",
   "coinfirm_asset_type": "CHZ",
-  "coinmarketcap_id": "4066"
+  "coinmarketcap_id": "4066",
+  "crystal_id": "0",
+  "crystal_currency": "chz"
 }

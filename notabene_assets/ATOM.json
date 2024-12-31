@@ -8,7 +8,7 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "atom",
-  "crystal_id": "33429",
-  "crystal_currency": "xlm",
+  "crystal_id": "0",
+  "crystal_currency": "atom",
   "chainalysis_network": "Cosmos"
 }

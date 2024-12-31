@@ -9,5 +9,7 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "TON",
   "chainalysis_network": "TON",
-  "coinmarketcap_id": "6890"
+  "coinmarketcap_id": "6890",
+  "crystal_id": "0",
+  "crystal_currency": "ton"
 }

@@ -9,5 +9,7 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "JST",
   "chainalysis_network": "Tron",
-  "coinmarketcap_id": "5488"
+  "coinmarketcap_id": "5488",
+  "crystal_id": "1583",
+  "crystal_currency": "trx"
 }

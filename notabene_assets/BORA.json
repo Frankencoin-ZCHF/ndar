@@ -4,5 +4,7 @@
   "notabene_description": "BORA",
   "decimals": "18",
   "coingecko_id": "bora",
-  "notabene_network": "klay-token"
+  "notabene_network": "klay-token",
+  "crystal_id": "231",
+  "crystal_currency": "klay"
 }

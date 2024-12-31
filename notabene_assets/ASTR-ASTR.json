@@ -7,5 +7,7 @@
   "notabene_network": "astar",
   "coinmarketcap_id": "12885",
   "chainalysis_asset": "ASTR",
-  "chainalysis_network": "Astar"
+  "chainalysis_network": "Astar",
+  "crystal_id": "0",
+  "crystal_currency": "astr"
 }

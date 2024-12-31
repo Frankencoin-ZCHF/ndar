@@ -8,5 +8,7 @@
   "chainalysis_asset": "BUIDL",
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "64066",
+  "crystal_currency": "eth"
 }

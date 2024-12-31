@@ -8,5 +8,7 @@
   "elliptic_asset": "KAVA",
   "elliptic_blockchain": "kava",
   "chainalysis_asset": "kava",
-  "chainalysis_network": "Kava"
+  "chainalysis_network": "Kava",
+  "crystal_id": "0",
+  "crystal_currency": "kava"
 }

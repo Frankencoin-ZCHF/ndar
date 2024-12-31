@@ -6,5 +6,7 @@
   "coingecko_id": "stride",
   "notabene_network": "osmosis",
   "chainalysis_asset": "STRD",
-  "chainalysis_network": "Osmosis"
+  "chainalysis_network": "Osmosis",
+  "crystal_id": "396",
+  "crystal_currency": "osmo"
 }

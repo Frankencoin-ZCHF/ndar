@@ -9,5 +9,7 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "BRWL",
   "chainalysis_network": "Binance_Smart_Chain",
-  "coinmarketcap_id": "19216"
+  "coinmarketcap_id": "19216",
+  "crystal_id": "344971",
+  "crystal_currency": "eth"
 }

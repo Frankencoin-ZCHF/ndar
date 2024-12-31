@@ -9,5 +9,7 @@
   "chainalysis_asset": "b2m",
   "chainalysis_network": "Ethereum",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "312559",
+  "crystal_currency": "eth"
 }

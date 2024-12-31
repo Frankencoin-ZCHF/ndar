@@ -6,5 +6,7 @@
   "coingecko_id": "elrond-erd-2",
   "notabene_network": "multiversx",
   "chainalysis_asset": "EGLD",
-  "chainalysis_network": "Elrond"
+  "chainalysis_network": "Elrond",
+  "crystal_id": "0",
+  "crystal_currency": "egld"
 }

@@ -8,5 +8,7 @@
   "chainalysis_asset": "qi",
   "chainalysis_network": "Avalanche",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "281",
+  "crystal_currency": "avax"
 }

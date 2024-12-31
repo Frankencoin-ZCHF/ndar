@@ -8,5 +8,7 @@
   "chainalysis_asset": "wmatic",
   "chainalysis_network": "Polygon",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "144",
+  "crystal_currency": "matic"
 }

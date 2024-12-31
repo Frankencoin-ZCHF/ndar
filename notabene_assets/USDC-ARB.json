@@ -8,5 +8,7 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "usdc",
-  "chainalysis_network": "Arbitrum"
+  "chainalysis_network": "Arbitrum",
+  "crystal_id": "376",
+  "crystal_currency": "arb"
 }

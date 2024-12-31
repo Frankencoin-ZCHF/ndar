@@ -7,5 +7,7 @@
   "notabene_network": "energy_web",
   "coinmarketcap_id": "5268",
   "chainalysis_asset": "EWT",
-  "chainalysis_network": "Energy_Web"
+  "chainalysis_network": "Energy_Web",
+  "crystal_id": "0",
+  "crystal_currency": "ewt"
 }

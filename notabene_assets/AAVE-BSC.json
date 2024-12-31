@@ -9,5 +9,7 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "AAVE",
   "chainalysis_network": "Binance_Smart_Chain",
-  "coinmarketcap_id": "7278"
+  "coinmarketcap_id": "7278",
+  "crystal_id": "7187",
+  "crystal_currency": "bsc"
 }

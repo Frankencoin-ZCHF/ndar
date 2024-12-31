@@ -6,5 +6,7 @@
   "coingecko_id": "symbol",
   "notabene_network": "symbol",
   "chainalysis_asset": "XYM",
-  "chainalysis_network": "Symbol"
+  "chainalysis_network": "Symbol",
+  "crystal_id": "0",
+  "crystal_currency": "xym"
 }

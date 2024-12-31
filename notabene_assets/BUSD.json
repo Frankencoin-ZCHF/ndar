@@ -9,6 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "BUSD",
   "chainalysis_network": "Binance_Smart_Chain",
-  "crystal_id": "93072",
-  "crystal_currency": "eth"
+  "crystal_id": "4",
+  "crystal_currency": "bsc"
 }

@@ -11,5 +11,7 @@
   "trmlabs_chain": "ethereum",
   "chainalysis_asset": "AERGO",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "3637"
+  "coinmarketcap_id": "3637",
+  "crystal_id": "188351",
+  "crystal_currency": "eth"
 }

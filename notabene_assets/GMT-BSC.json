@@ -9,5 +9,7 @@
   "coinmarketcap_id": "18069",
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
-  "chainalysis_network": "Binance_Smart_Chain"
+  "chainalysis_network": "Binance_Smart_Chain",
+  "crystal_id": "261632",
+  "crystal_currency": "bsc"
 }

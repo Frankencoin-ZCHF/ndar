@@ -9,5 +9,7 @@
   "elliptic_asset": "XEC",
   "elliptic_blockchain": "ecash",
   "chainalysis_asset": "XEC",
-  "chainalysis_network": "Ecash"
+  "chainalysis_network": "Ecash",
+  "crystal_id": "0",
+  "crystal_currency": "xec"
 }

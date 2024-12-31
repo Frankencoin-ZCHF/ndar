@@ -10,5 +10,7 @@
   "chainalysis_asset": "lusd",
   "trmlabs_asset": "liquidity_usd",
   "trmlabs_chain": "ethereum, polygon",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "251633",
+  "crystal_currency": "eth"
 }

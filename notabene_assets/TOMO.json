@@ -4,5 +4,7 @@
   "notabene_description": "TomoChain",
   "decimals": "18",
   "coingecko_id": "tomochain",
-  "notabene_network": "tomochain"
+  "notabene_network": "tomochain",
+  "crystal_id": "0",
+  "crystal_currency": "tomo"
 }

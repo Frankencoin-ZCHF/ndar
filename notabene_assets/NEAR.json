@@ -8,7 +8,7 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "near",
-  "crystal_id": "1407",
-  "crystal_currency": "bsc",
+  "crystal_id": "0",
+  "crystal_currency": "near",
   "chainalysis_network": "Near"
 }
