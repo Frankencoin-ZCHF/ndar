@@ -2,5 +2,6 @@
   "notabene_network": "osmosis",
   "chainalysis_network": "Osmosis",
   "caip2": "cosmos:osmosis-1",
-  "notabene_asset_sufix": "OSMO"
+  "notabene_asset_sufix": "OSMO",
+  "crystal_currency": "osmo"
 }

@@ -1,5 +1,6 @@
 {
   "notabene_network": "nem",
   "caip2": "nem:mainnet",
-  "chainalysis_network": "Nem"
+  "chainalysis_network": "Nem",
+  "crystal_currency": "xem"
 }

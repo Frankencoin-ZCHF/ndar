@@ -1,5 +1,6 @@
 {
   "notabene_network": "terra_classic",
   "caip2": "cosmos:columbus-5",
-  "notabene_asset_sufix": "LUNC"
+  "notabene_asset_sufix": "LUNC",
+  "crystal_currency": "lunc"
 }

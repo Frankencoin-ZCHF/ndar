@@ -1,5 +1,6 @@
 {
   "notabene_network": "ethereum_goerli",
   "notabene_asset_sufix": "GOERLI",
-  "caip2": "eip155:5"
+  "caip2": "eip155:5",
+  "crystal_currency": "eth_testnet"
 }

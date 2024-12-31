@@ -1,5 +1,6 @@
 {
   "notabene_network": "telos",
   "notabene_asset_sufix": "TELOS",
-  "caip2": "eip155:40"
+  "caip2": "eip155:40",
+  "crystal_currency": "tlos"
 }

@@ -1,5 +1,6 @@
 {
   "notabene_network": "nano",
   "caip2": "nano:main",
-  "chainalysis_network": "Nano"
+  "chainalysis_network": "Nano",
+  "crystal_currency": "xno"
 }

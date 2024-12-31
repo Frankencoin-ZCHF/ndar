@@ -2,5 +2,6 @@
   "notabene_network": "fetchai",
   "caip2": "cosmos:fetchhub-4",
   "caip19_asset_namespaces": ["asset"],
-  "notabene_asset_sufix": "FET"
+  "notabene_asset_sufix": "FET",
+  "crystal_currency": "fet"
 }

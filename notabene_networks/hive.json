@@ -1,5 +1,6 @@
 {
   "notabene_network": "hive",
   "caip2": "hive:mainnet",
-  "chainalysis_network": "Hive"
+  "chainalysis_network": "Hive",
+  "crystal_currency": "hive"
 }

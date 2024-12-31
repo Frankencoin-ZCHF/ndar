@@ -1,5 +1,6 @@
 {
   "notabene_network": "stacks",
   "caip2": "stacks:mainnet",
-  "chainalysis_network": "Stacks"
+  "chainalysis_network": "Stacks",
+  "crystal_currency": "stx"
 }

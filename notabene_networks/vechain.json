@@ -1,5 +1,6 @@
 {
   "notabene_network": "vechain",
   "notabene_asset_sufix": "VET",
-  "caip2": "eip155:100009"
+  "caip2": "eip155:100009",
+  "crystal_currency": "vet"
 }

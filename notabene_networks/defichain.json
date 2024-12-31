@@ -1,5 +1,6 @@
 {
   "notabene_network": "defichain",
   "chainalysis_network": "DeFiChain",
-  "caip2": "defich:mainnet"
+  "caip2": "defich:mainnet",
+  "crystal_currency": "dfi"
 }

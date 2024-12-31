@@ -1,5 +1,6 @@
 {
   "notabene_network": "ontology",
   "caip2": "ontology:mainnet",
-  "chainalysis_network": "Ontology"
+  "chainalysis_network": "Ontology",
+  "crystal_currency": "ont"
 }

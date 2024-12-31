@@ -1,5 +1,6 @@
 {
   "notabene_network": "horizen",
   "caip2": "horizen:mainnet",
-  "chainalysis_network": "Horizen"
+  "chainalysis_network": "Horizen",
+  "crystal_currency": "zen"
 }

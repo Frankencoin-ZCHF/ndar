@@ -3,5 +3,6 @@
   "caip2": "cardano:mainnet",
   "chainalysis_network": "Cardano",
   "notabene_asset_sufix": "ADA",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_currency": "ada"
 }

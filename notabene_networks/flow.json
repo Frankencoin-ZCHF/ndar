@@ -3,5 +3,6 @@
   "notabene_asset_sufix": "FLOW",
   "caip2": "eip155:747",
   "caip19_asset_namespaces": ["erc20"],
-  "chainalysis_network": "Flow"
+  "chainalysis_network": "Flow",
+  "crystal_currency": "flow"
 }

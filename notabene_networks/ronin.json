@@ -3,5 +3,6 @@
   "notabene_asset_sufix": "RON",
   "caip2": "eip155:2020",
   "caip19_asset_namespaces": ["erc20"],
-  "chainalysis_network": "Ronin"
+  "chainalysis_network": "Ronin",
+  "crystal_currency": "ron"
 }

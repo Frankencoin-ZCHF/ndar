@@ -1,5 +1,6 @@
 {
   "notabene_network": "interlay",
   "caip2": "polkadot:bf88efe70e9e0e916416e8bed61f2b45",
-  "notabene_asset_sufix": "INTR"
+  "notabene_asset_sufix": "INTR",
+  "crystal_currency": "intr"
 }

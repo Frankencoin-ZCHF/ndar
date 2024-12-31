@@ -1,5 +1,6 @@
 {
   "notabene_network": "ravencoin",
   "caip2": "raven:mainnet",
-  "chainalysis_network": "Ravencoin"
+  "chainalysis_network": "Ravencoin",
+  "crystal_currency": "rvn"
 }

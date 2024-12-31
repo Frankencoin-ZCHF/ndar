@@ -1,5 +1,6 @@
 {
   "notabene_network": "flux",
   "notabene_asset_sufix": "FLUX",
-  "caip2": "flux:mainnet"
+  "caip2": "flux:mainnet",
+  "crystal_currency": "flux"
 }

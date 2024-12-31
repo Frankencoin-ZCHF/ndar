@@ -1,5 +1,6 @@
 {
   "notabene_network": "mina",
   "caip2": "mina:mainnet",
-  "chainalysis_network": "Mina"
+  "chainalysis_network": "Mina",
+  "crystal_currency": "mina"
 }

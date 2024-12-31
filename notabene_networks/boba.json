@@ -1,5 +1,6 @@
 {
   "notabene_network": "boba",
   "caip2": "eip155:288",
-  "notabene_asset_sufix": "BOBA"
+  "notabene_asset_sufix": "BOBA",
+  "crystal_currency": "boba"
 }

@@ -2,5 +2,6 @@
   "notabene_network": "injective",
   "notabene_asset_sufix": "INJ",
   "caip2": "cosmos:injective-1",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_currency": "inj"
 }

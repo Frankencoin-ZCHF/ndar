@@ -3,5 +3,6 @@
   "caip2": "hedera:mainnet",
   "chainalysis_network": "Hedera",
   "notabene_asset_sufix": "HBAR",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_currency": "hbar"
 }

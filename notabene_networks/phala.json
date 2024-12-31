@@ -1,5 +1,6 @@
 {
   "notabene_network": "phala",
   "caip2": "polkadot:1bb969d85965e4bb5a651abbedf21a54",
-  "notabene_asset_sufix": "PHA"
+  "notabene_asset_sufix": "PHA",
+  "crystal_currency": "pha"
 }

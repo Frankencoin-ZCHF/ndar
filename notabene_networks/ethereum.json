@@ -7,5 +7,6 @@
     "erc20",
     "erc777"
   ],
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_currency": "eth"
 }

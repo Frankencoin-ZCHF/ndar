@@ -1,5 +1,6 @@
 {
   "notabene_network": "icon",
   "caip2": "icon:mainnet",
-  "notabene_asset_sufix": "ICX"
+  "notabene_asset_sufix": "ICX",
+  "crystal_currency": "icx"
 }

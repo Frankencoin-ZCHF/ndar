@@ -1,5 +1,6 @@
 {
   "notabene_network": "verge",
   "caip2": "verge:mainnet",
-  "notabene_asset_sufix": "XVG"
+  "notabene_asset_sufix": "XVG",
+  "crystal_currency": "xvg"
 }

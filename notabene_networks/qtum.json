@@ -1,5 +1,6 @@
 {
   "notabene_network": "qtum",
   "caip2": "qtum:mainnet",
-  "notabene_asset_sufix": "QTUM"
+  "notabene_asset_sufix": "QTUM",
+  "crystal_currency": "qtum"
 }

@@ -9,5 +9,6 @@
   "caip19_asset_namespaces": [
     "asset-id"
   ],
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_currency": "algo"
 }
