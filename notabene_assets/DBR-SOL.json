@@ -8,5 +8,6 @@
   "chainalysis_asset": "DBR",
   "coinmarketcap_id": "31528",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Solana"
 }

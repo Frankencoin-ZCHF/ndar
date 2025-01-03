@@ -6,5 +6,6 @@
   "coingecko_id": "kujira",
   "notabene_network": "osmosis",
   "chainalysis_asset": "KUJI",
-  "coinmarketcap_id": "15185"
+  "coinmarketcap_id": "15185",
+  "chainalysis_network": "Osmosis"
 }

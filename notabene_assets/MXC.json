@@ -8,5 +8,6 @@
   "chainalysis_asset": "MXC",
   "coinmarketcap_id": "3628",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum"
 }

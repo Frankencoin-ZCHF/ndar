@@ -5,5 +5,6 @@
   "decimals": "6",
   "coingecko_id": "stride",
   "notabene_network": "osmosis",
-  "chainalysis_asset": "STRD"
+  "chainalysis_asset": "STRD",
+  "chainalysis_network": "Osmosis"
 }

@@ -8,5 +8,6 @@
   "chainalysis_asset": "AGI",
   "coinmarketcap_id": "24007",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum"
 }

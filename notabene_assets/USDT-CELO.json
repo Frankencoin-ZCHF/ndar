@@ -8,5 +8,6 @@
   "chainalysis_asset": "USDT",
   "coinmarketcap_id": "825",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Celo"
 }

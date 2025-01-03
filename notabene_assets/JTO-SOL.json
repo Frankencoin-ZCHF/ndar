@@ -7,5 +7,6 @@
   "notabene_network": "solana",
   "chainalysis_asset": "JTO",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Solana"
 }

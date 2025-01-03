@@ -8,5 +8,6 @@
   "chainalysis_asset": "RSETH",
   "coinmarketcap_id": "29242",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum"
 }

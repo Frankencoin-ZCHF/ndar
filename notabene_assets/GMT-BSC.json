@@ -8,5 +8,6 @@
   "chainalysis_asset": "GMT",
   "coinmarketcap_id": "18069",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Binance_Smart_Chain"
 }

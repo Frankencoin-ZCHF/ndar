@@ -8,5 +8,6 @@
   "chainalysis_asset": "MOG",
   "coinmarketcap_id": "27659",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum"
 }

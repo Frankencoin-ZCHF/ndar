@@ -10,5 +10,6 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "trmlabs_asset": "bonfida",
-  "trmlabs_chain": "solana"
+  "trmlabs_chain": "solana",
+  "chainalysis_network": "Solana"
 }

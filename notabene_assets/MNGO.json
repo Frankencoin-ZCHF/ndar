@@ -8,5 +8,6 @@
   "chainalysis_asset": "MNGO",
   "coinmarketcap_id": "11171",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Solana"
 }

@@ -7,5 +7,6 @@
   "notabene_network": "the-open-network",
   "chainalysis_asset": "NOT",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "TON"
 }

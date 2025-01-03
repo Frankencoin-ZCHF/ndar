@@ -6,5 +6,6 @@
   "coingecko_id": "brick",
   "notabene_network": "arbitrum-nova",
   "chainalysis_asset": "BRICK",
-  "coinmarketcap_id": "27615"
+  "coinmarketcap_id": "27615",
+  "chainalysis_network": "Arbitrum_Nova"
 }

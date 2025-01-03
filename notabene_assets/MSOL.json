@@ -8,5 +8,6 @@
   "chainalysis_asset": "MSOL",
   "coinmarketcap_id": "11461",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Solana"
 }

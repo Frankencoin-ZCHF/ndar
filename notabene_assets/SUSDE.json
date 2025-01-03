@@ -8,5 +8,6 @@
   "chainalysis_asset": "SUSDE",
   "coinmarketcap_id": "29471",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum"
 }

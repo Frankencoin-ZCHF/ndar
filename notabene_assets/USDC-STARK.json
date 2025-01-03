@@ -6,5 +6,6 @@
   "coingecko_id": "usd-coin",
   "notabene_network": "starknet",
   "chainalysis_asset": "USDC",
-  "coinmarketcap_id": "3408"
+  "coinmarketcap_id": "3408",
+  "chainalysis_network": "Starknet"
 }

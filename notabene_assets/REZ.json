@@ -8,5 +8,6 @@
   "chainalysis_asset": "REZ",
   "coinmarketcap_id": "30843",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum"
 }

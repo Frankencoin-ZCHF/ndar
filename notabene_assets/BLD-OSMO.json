@@ -5,5 +5,6 @@
   "decimals": "6",
   "coingecko_id": "agoric",
   "notabene_network": "osmosis",
-  "chainalysis_asset": "BLD"
+  "chainalysis_asset": "BLD",
+  "chainalysis_network": "Osmosis"
 }

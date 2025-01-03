@@ -8,5 +8,6 @@
   "chainalysis_asset": "ZEX",
   "coinmarketcap_id": "32002",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Solana"
 }
