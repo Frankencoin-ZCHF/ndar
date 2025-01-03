@@ -9,7 +9,5 @@
   "chainalysis_asset": "btr",
   "chainalysis_network": "Ethereum",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic",
-  "crystal_id": "150182",
-  "crystal_currency": "eth"
+  "elliptic_blockchain": "holistic"
 }
