@@ -8,5 +8,6 @@
   "chainalysis_asset": "POPCAT",
   "coinmarketcap_id": "28782",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Solana"
 }

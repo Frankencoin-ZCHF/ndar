@@ -8,5 +8,6 @@
   "chainalysis_asset": "SAGA",
   "coinmarketcap_id": "30372",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Osmosis"
 }

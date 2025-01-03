@@ -7,5 +7,6 @@
   "notabene_network": "optimism",
   "chainalysis_asset": "CYBER",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Optimism"
 }

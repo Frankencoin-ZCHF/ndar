@@ -8,5 +8,6 @@
   "chainalysis_asset": "L3",
   "coinmarketcap_id": "27339",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum"
 }

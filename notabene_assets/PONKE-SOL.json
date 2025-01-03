@@ -8,5 +8,6 @@
   "chainalysis_asset": "PONKE",
   "coinmarketcap_id": "29150",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Solana"
 }

@@ -6,5 +6,6 @@
   "coingecko_id": "neutron-3",
   "notabene_network": "osmosis",
   "chainalysis_asset": "NTRN",
-  "coinmarketcap_id": "894"
+  "coinmarketcap_id": "894",
+  "chainalysis_network": "Osmosis"
 }

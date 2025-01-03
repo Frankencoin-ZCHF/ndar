@@ -10,5 +10,6 @@
   "chainalysis_asset": "SMT",
   "coinmarketcap_id": "11821",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum"
 }

@@ -7,5 +7,6 @@
   "notabene_network": "binance_smart_chain",
   "chainalysis_asset": "SBC",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Binance_Smart_Chain"
 }

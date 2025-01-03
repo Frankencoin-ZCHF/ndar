@@ -8,5 +8,6 @@
   "chainalysis_asset": "SHDW",
   "coinmarketcap_id": "16868",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Solana"
 }

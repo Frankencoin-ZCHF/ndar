@@ -8,5 +8,6 @@
   "chainalysis_asset": "SWELL",
   "coinmarketcap_id": "24924",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum"
 }

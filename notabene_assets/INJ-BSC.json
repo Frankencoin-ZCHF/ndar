@@ -8,5 +8,6 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "INJ",
-  "coinmarketcap_id": "7226"
+  "coinmarketcap_id": "7226",
+  "chainalysis_network": "Binance_Smart_Chain"
 }

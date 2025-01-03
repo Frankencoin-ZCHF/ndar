@@ -8,5 +8,6 @@
   "chainalysis_asset": "PRCL",
   "coinmarketcap_id": "30661",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Solana"
 }

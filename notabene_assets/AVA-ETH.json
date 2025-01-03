@@ -8,5 +8,6 @@
   "chainalysis_asset": "AVA",
   "coinmarketcap_id": "2776",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum"
 }

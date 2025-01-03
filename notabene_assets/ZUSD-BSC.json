@@ -8,5 +8,6 @@
   "chainalysis_asset": "ZUSD",
   "coinmarketcap_id": "8772",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Binance_Smart_Chain"
 }

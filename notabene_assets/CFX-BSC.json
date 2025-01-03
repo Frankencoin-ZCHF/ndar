@@ -10,5 +10,6 @@
   "trmlabs_asset": "conflux",
   "trmlabs_chain": "binance_smart_chain",
   "chainalysis_asset": "CFX",
-  "coinmarketcap_id": "7334"
+  "coinmarketcap_id": "7334",
+  "chainalysis_network": "Binance_Smart_Chain"
 }

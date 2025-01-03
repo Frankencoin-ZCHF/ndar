@@ -11,5 +11,6 @@
   "coinfirm_asset_type": "DOT",
   "coinmarketcap_id": "6636",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Binance_Smart_Chain"
 }

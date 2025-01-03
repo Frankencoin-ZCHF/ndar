@@ -10,5 +10,6 @@
   "trmlabs_asset": "tusd",
   "trmlabs_chain": "arbitrum, avalanche_c_chain, binance, ethereum, fantom, polygon, tron",
   "chainalysis_asset": "TUSD",
-  "coinmarketcap_id": "2563"
+  "coinmarketcap_id": "2563",
+  "chainalysis_network": "Tron"
 }

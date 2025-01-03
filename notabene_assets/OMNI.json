@@ -8,5 +8,6 @@
   "chainalysis_asset": "OMNI",
   "coinmarketcap_id": "30315",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum"
 }
