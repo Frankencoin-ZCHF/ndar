@@ -8,5 +8,7 @@
   "chainalysis_asset": "wbtc",
   "chainalysis_network": "Arbitrum",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "40",
+  "crystal_currency": "arb"
 }

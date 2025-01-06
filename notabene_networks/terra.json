@@ -2,5 +2,6 @@
   "notabene_network": "terra",
   "caip2": "cosmos:phoenix-1",
   "chainalysis_network": "Terra",
-  "notabene_asset_sufix": "LUNA"
+  "notabene_asset_sufix": "LUNA",
+  "crystal_currency": "luna"
 }

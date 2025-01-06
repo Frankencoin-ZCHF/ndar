@@ -10,5 +10,7 @@
   "chainalysis_asset": "MATIC",
   "chainalysis_network": "Binance_Smart_Chain",
   "coinfirm_asset_type": "MATIC",
-  "coinmarketcap_id": "3890"
+  "coinmarketcap_id": "3890",
+  "crystal_id": "22035",
+  "crystal_currency": "bsc"
 }

@@ -8,5 +8,7 @@
   "chainalysis_asset": "gmx",
   "chainalysis_network": "Arbitrum",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "88",
+  "crystal_currency": "arb"
 }

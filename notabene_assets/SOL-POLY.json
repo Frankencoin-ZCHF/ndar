@@ -9,5 +9,7 @@
   "chainalysis_asset": "sol",
   "chainalysis_network": "Polygon",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "188",
+  "crystal_currency": "matic"
 }

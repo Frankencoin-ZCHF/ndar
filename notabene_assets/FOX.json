@@ -7,10 +7,11 @@
   "notabene_network": "ethereum",
   "coinmarketcap_id": "8200",
   "chainalysis_asset": "fox",
-  "crystal_currency": "FOX",
+  "crystal_currency": "eth",
   "trmlabs_asset": "shapeshift_fox",
   "trmlabs_chain": "ethereum",
   "chainalysis_network": "Ethereum",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "107260"
 }

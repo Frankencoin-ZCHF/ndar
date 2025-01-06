@@ -7,5 +7,7 @@
   "notabene_network": "shiden_kusama",
   "coinmarketcap_id": "11451",
   "chainalysis_asset": "SDN",
-  "chainalysis_network": "Shiden"
+  "chainalysis_network": "Shiden",
+  "crystal_id": "0",
+  "crystal_currency": "sdn"
 }

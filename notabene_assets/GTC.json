@@ -10,5 +10,7 @@
   "chainalysis_asset": "GTC",
   "chainalysis_network": "Ethereum",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "263741",
+  "crystal_currency": "eth"
 }

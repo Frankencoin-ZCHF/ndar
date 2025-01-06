@@ -7,5 +7,7 @@
   "notabene_network": "moonbeam",
   "chainalysis_asset": "GLMR",
   "coinmarketcap_id": "6836",
-  "chainalysis_network": "Moonbeam"
+  "chainalysis_network": "Moonbeam",
+  "crystal_id": "0",
+  "crystal_currency": "glmr"
 }

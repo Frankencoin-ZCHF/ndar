@@ -9,5 +9,7 @@
   "chainalysis_network": "Avalanche",
   "coinmarketcap_id": "14783",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "311410",
+  "crystal_currency": "eth"
 }

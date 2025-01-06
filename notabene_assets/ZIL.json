@@ -7,7 +7,7 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "zil",
-  "crystal_id": "21356",
-  "crystal_currency": "bsc",
+  "crystal_id": "0",
+  "crystal_currency": "zil",
   "chainalysis_network": "Zilliqa"
 }

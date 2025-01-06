@@ -6,5 +6,7 @@
   "coingecko_id": "nem",
   "notabene_network": "nem",
   "chainalysis_asset": "xem",
-  "chainalysis_network": "Nem"
+  "chainalysis_network": "Nem",
+  "crystal_id": "0",
+  "crystal_currency": "xem"
 }

@@ -1,5 +1,6 @@
 {
   "notabene_network": "gnosischain",
   "caip2": "eip155:100",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_currency": "gno"
 }

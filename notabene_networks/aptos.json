@@ -4,5 +4,6 @@
   "caip2": "aptos:mainnet",
   "caip19_asset_namespaces": ["coins"],
   "chainalysis_network": "Aptos",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_currency": "apt"
 }

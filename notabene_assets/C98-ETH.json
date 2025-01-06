@@ -11,5 +11,7 @@
   "trmlabs_chain": "ethereum, solana",
   "chainalysis_asset": "C 98",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "10903"
+  "coinmarketcap_id": "10903",
+  "crystal_id": "298813",
+  "crystal_currency": "eth"
 }

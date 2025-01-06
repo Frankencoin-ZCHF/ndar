@@ -1,5 +1,6 @@
 {
   "notabene_network": "zcash",
   "chainalysis_network": "Zcash",
-  "caip2": "zcash:mainnet"
+  "caip2": "zcash:mainnet",
+  "crystal_currency": "zec"
 }

@@ -8,5 +8,7 @@
   "chainalysis_asset": "mim",
   "chainalysis_network": "Arbitrum",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "868",
+  "crystal_currency": "arb"
 }

@@ -10,5 +10,7 @@
   "trmlabs_asset": "rocket_pool",
   "trmlabs_chain": "ethereum",
   "chainalysis_asset": "RPL",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "315015",
+  "crystal_currency": "eth"
 }

@@ -8,7 +8,5 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "PNT",
-  "chainalysis_network": "Ethereum",
-  "crystal_id": "96314",
-  "crystal_currency": "eth"
+  "chainalysis_network": "Ethereum"
 }

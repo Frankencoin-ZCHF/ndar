@@ -10,5 +10,7 @@
   "coinfirm_asset_type": "NEAR",
   "coinmarketcap_id": "6535",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "1407",
+  "crystal_currency": "bsc"
 }

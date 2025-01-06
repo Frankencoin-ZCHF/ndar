@@ -3,5 +3,6 @@
   "notabene_asset_sufix": "FUSE",
   "caip2": "eip155:122",
   "caip19_asset_namespaces": ["erc20"],
-  "chainalysis_network": "Fuse"
+  "chainalysis_network": "Fuse",
+  "crystal_currency": "fuse"
 }

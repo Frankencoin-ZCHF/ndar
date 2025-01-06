@@ -1,5 +1,6 @@
 {
   "notabene_network": "kadena",
   "caip2": "kadena:mainnet",
-  "chainalysis_network": "Kadena"
+  "chainalysis_network": "Kadena",
+  "crystal_currency": "kda"
 }

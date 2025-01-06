@@ -6,5 +6,6 @@
   "caip19_asset_namespaces": [
     "asset"
   ],
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_currency": "xlm"
 }

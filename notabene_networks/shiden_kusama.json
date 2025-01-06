@@ -1,5 +1,6 @@
 {
   "notabene_network": "shiden_kusama",
   "caip2": "polkadot:f1cf9022c7ebb34b162d5b5e34e705a5",
-  "notabene_asset_sufix": "SDN"
+  "notabene_asset_sufix": "SDN",
+  "crystal_currency": "sdn"
 }

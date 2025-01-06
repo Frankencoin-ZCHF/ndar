@@ -10,7 +10,8 @@
   "chainalysis_asset": "GFI",
   "chainalysis_network": "Ethereum",
   "coinmarketcap_id": "13967",
-  "crystal_currency": "GFI",
+  "crystal_currency": "eth",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "328479"
 }

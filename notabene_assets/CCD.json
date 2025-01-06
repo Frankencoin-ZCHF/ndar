@@ -6,5 +6,7 @@
   "notabene_network": "concordium",
   "chainalysis_asset": "CCD",
   "coingecko_id": "concordium",
-  "chainalysis_network": "Concordium"
+  "chainalysis_network": "Concordium",
+  "crystal_id": "0",
+  "crystal_currency": "ccd"
 }

@@ -9,5 +9,7 @@
   "chainalysis_asset": "SHX",
   "chainalysis_network": "Stellar",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "3607",
+  "crystal_currency": "xlm"
 }

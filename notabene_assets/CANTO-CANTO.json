@@ -7,5 +7,7 @@
   "notabene_network": "canto",
   "chainalysis_asset": "CANTO",
   "chainalysis_network": "Canto",
-  "coinmarketcap_id": "21516"
+  "coinmarketcap_id": "21516",
+  "crystal_id": "0",
+  "crystal_currency": "canto"
 }

@@ -9,5 +9,7 @@
   "coinmarketcap_id": "29870",
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
-  "chainalysis_network": "Solana"
+  "chainalysis_network": "Solana",
+  "crystal_id": "555",
+  "crystal_currency": "sol"
 }

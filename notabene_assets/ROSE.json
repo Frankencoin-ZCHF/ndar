@@ -7,5 +7,7 @@
   "notabene_network": "Oasis",
   "coinmarketcap_id": "7653",
   "chainalysis_asset": "rose",
-  "chainalysis_network": "Oasis"
+  "chainalysis_network": "Oasis",
+  "crystal_id": "0",
+  "crystal_currency": "rose"
 }

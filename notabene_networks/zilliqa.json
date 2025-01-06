@@ -2,5 +2,6 @@
   "notabene_network": "zilliqa",
   "notabene_asset_sufix": "ZIL",
   "chainalysis_network": "Zilliqa",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_currency": "zil"
 }

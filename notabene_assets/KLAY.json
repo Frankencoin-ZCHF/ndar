@@ -4,5 +4,7 @@
   "notabene_description": "Klaytn",
   "decimals": "18",
   "coingecko_id": "klay-token",
-  "notabene_network": "klay-token"
+  "notabene_network": "klay-token",
+  "crystal_id": "0",
+  "crystal_currency": "klay"
 }

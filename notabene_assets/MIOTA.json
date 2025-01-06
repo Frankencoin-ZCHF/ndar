@@ -6,5 +6,7 @@
   "coingecko_id": "iota",
   "notabene_network": "iota",
   "chainalysis_asset": "iota",
-  "chainalysis_network": "Iota"
+  "chainalysis_network": "Iota",
+  "crystal_id": "0",
+  "crystal_currency": "miota"
 }

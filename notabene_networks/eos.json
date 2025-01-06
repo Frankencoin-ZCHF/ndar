@@ -1,5 +1,6 @@
 {
   "notabene_network": "eos",
   "chainalysis_network": "EOS",
-  "caip2": "eosio:aca376f206b8fc25a6ed44dbdc66547c"
+  "caip2": "eosio:aca376f206b8fc25a6ed44dbdc66547c",
+  "crystal_currency": "eos"
 }

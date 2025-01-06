@@ -9,5 +9,7 @@
   "chainalysis_asset": "fuse",
   "chainalysis_network": "Ethereum",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "168268",
+  "crystal_currency": "eth"
 }

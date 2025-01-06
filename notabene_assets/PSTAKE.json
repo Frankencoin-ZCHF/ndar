@@ -8,5 +8,7 @@
   "chainalysis_asset": "PSTAKE",
   "chainalysis_network": "Ethereum",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "339935",
+  "crystal_currency": "eth"
 }

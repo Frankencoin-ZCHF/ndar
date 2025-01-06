@@ -2,5 +2,6 @@
   "notabene_network": "ubiq",
   "notabene_asset_sufix": "UBIQ",
   "caip2": "eip155:8",
-  "chainalysis_network": "Ubiq"
+  "chainalysis_network": "Ubiq",
+  "crystal_currency": "ubq"
 }

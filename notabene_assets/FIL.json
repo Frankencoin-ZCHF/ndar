@@ -8,7 +8,7 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "fil",
-  "crystal_id": "1371",
-  "crystal_currency": "bsc",
+  "crystal_id": "0",
+  "crystal_currency": "fil",
   "chainalysis_network": "Filecoin"
 }

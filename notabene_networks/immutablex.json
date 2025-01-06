@@ -4,5 +4,6 @@
   "caip2": "imm:immutablex",
   "notes": "L2 network for ethereum",
   "caip19_asset_namespaces": ["erc20"],
-  "chainalysis_network": "ImmutableX"
+  "chainalysis_network": "ImmutableX",
+  "crystal_currency": "imx"
 }

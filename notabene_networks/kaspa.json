@@ -2,5 +2,6 @@
   "notabene_network": "kaspa",
   "notabene_asset_sufix": "KASPA",
   "caip2": "kaspa:mainnet",
-  "chainalysis_network": "Kaspa"
+  "chainalysis_network": "Kaspa",
+  "crystal_currency": "kas"
 }

@@ -7,7 +7,7 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "xtz",
-  "crystal_id": "33013",
-  "crystal_currency": "xlm",
+  "crystal_id": "0",
+  "crystal_currency": "xtz",
   "chainalysis_network": "Tezos"
 }

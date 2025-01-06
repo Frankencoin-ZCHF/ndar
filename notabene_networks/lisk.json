@@ -1,5 +1,6 @@
 {
   "notabene_network": "lisk",
   "caip2": "lisk:93d00fe5be70d90e7ae247936a2",
-  "chainalysis_network": "Lisk"
+  "chainalysis_network": "Lisk",
+  "crystal_currency": "lsk"
 }

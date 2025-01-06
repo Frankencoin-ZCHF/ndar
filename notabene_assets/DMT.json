@@ -9,5 +9,7 @@
   "chainalysis_asset": "dmt",
   "chainalysis_network": "Ethereum",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "12065",
+  "crystal_currency": "eth"
 }

@@ -10,5 +10,7 @@
   "chainalysis_asset": "OP",
   "chainalysis_network": "Optimism",
   "coinfirm_asset_type": "OP",
-  "coinmarketcap_id": "11840"
+  "coinmarketcap_id": "11840",
+  "crystal_id": "0",
+  "crystal_currency": "op"
 }

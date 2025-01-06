@@ -8,5 +8,7 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "USDC",
-  "chainalysis_network": "Binance_Smart_Chain"
+  "chainalysis_network": "Binance_Smart_Chain",
+  "crystal_id": "1673",
+  "crystal_currency": "bsc"
 }

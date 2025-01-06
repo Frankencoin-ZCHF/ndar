@@ -7,5 +7,7 @@
   "notabene_network": "boba",
   "chainalysis_asset": "BOBA",
   "chainalysis_network": "Boba",
-  "coinmarketcap_id": "14556"
+  "coinmarketcap_id": "14556",
+  "crystal_id": "0",
+  "crystal_currency": "boba"
 }

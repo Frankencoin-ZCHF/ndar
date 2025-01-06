@@ -2,5 +2,6 @@
   "notabene_network": "cryptocom",
   "chainalysis_network": "Cronos",
   "caip2": "eip155:25",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_currency": "cro"
 }

@@ -8,5 +8,7 @@
   "chainalysis_asset": "DAI",
   "chainalysis_network": "Polygon",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "116",
+  "crystal_currency": "matic"
 }

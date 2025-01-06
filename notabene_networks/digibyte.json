@@ -1,5 +1,6 @@
 {
   "notabene_network": "digibyte",
   "caip2": "digibyte:mainnet",
-  "chainalysis_network": "Digibyte"
+  "chainalysis_network": "Digibyte",
+  "crystal_currency": "dgb"
 }

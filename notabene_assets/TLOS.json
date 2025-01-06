@@ -5,5 +5,7 @@
   "decimals": "18",
   "coingecko_id": "telos",
   "notabene_network": "telos",
-  "coinmarketcap_id": "4660"
+  "coinmarketcap_id": "4660",
+  "crystal_id": "0",
+  "crystal_currency": "tlos"
 }

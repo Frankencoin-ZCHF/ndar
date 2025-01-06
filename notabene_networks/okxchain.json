@@ -1,5 +1,6 @@
 {
   "notabene_network": "okxchain",
   "caip2": "eip155:66",
-  "notabene_asset_sufix": "OKT"
+  "notabene_asset_sufix": "OKT",
+  "crystal_currency": "okt"
 }

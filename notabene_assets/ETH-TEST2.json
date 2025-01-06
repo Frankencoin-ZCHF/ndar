@@ -4,5 +4,7 @@
   "notabene_description": "Ethereum (holesky_testnet)",
   "decimals": "18",
   "coingecko_id": "ethereum",
-  "notabene_network": "holesky_testnet"
+  "notabene_network": "holesky_testnet",
+  "crystal_id": "0",
+  "crystal_currency": "eth_testnet"
 }

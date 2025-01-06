@@ -8,5 +8,7 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "USDC",
-  "chainalysis_network": "Polygon"
+  "chainalysis_network": "Polygon",
+  "crystal_id": "319425",
+  "crystal_currency": "matic"
 }

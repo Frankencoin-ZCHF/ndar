@@ -1,5 +1,6 @@
 {
   "notabene_network": "acala",
   "notabene_asset_sufix": "ACA",
-  "caip2": "polkadot:fc41b9bd8ef8fe53d58c7ea67c794c7e"
+  "caip2": "polkadot:fc41b9bd8ef8fe53d58c7ea67c794c7e",
+  "crystal_currency": "aca"
 }

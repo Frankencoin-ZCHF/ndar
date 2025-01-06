@@ -2,5 +2,6 @@
   "notabene_network": "beam",
   "chainalysis_network": "Beam",
   "caip2": "beam:mainnet",
-  "notabene_asset_sufix": "BEAM"
+  "notabene_asset_sufix": "BEAM",
+  "crystal_currency": "beam"
 }

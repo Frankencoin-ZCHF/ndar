@@ -1,5 +1,6 @@
 {
   "notabene_network": "Centrifuge",
   "chainalysis_network": "Centrifuge",
-  "caip2": "centrifg:mainnet"
+  "caip2": "centrifg:mainnet",
+  "crystal_currency": "cfg"
 }

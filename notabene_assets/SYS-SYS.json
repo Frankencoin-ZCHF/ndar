@@ -7,5 +7,7 @@
   "coinmarketcap_id": "541",
   "notabene_network": "rollux",
   "chainalysis_asset": "SYS",
-  "chainalysis_network": "Rollux"
+  "chainalysis_network": "Rollux",
+  "crystal_id": "0",
+  "crystal_currency": "sys"
 }

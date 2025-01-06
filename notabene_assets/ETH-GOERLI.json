@@ -4,5 +4,7 @@
   "notabene_description": "Ethereum (Goerli)",
   "decimals": "18",
   "coingecko_id": "ethereum",
-  "notabene_network": "ethereum_goerli"
+  "notabene_network": "ethereum_goerli",
+  "crystal_id": "0",
+  "crystal_currency": "eth_testnet"
 }

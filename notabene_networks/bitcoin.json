@@ -2,5 +2,6 @@
   "notabene_network": "bitcoin",
   "chainalysis_network": "Bitcoin",
   "caip2": "bip122:000000000019d6689c085ae165831e93",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_currency": "btc"
 }

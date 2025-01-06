@@ -8,5 +8,7 @@
   "chainalysis_asset": "TFC",
   "chainalysis_network": "Stellar",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "512",
+  "crystal_currency": "xlm"
 }

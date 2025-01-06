@@ -11,5 +11,7 @@
   "trmlabs_chain": "ethereum",
   "chainalysis_asset": "UOS",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "4189"
+  "coinmarketcap_id": "4189",
+  "crystal_id": "172805",
+  "crystal_currency": "eth"
 }

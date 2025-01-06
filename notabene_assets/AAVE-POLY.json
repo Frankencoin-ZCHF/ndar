@@ -11,5 +11,7 @@
   "chainalysis_asset": "aave",
   "trmlabs_asset": "aave",
   "trmlabs_chain": "polygon",
-  "chainalysis_network": "Polygon"
+  "chainalysis_network": "Polygon",
+  "crystal_id": "93",
+  "crystal_currency": "matic"
 }

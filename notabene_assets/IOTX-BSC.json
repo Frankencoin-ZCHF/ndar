@@ -10,5 +10,7 @@
   "coinfirm_asset_type": "IOTX",
   "coinmarketcap_id": "2777",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "816",
+  "crystal_currency": "bsc"
 }

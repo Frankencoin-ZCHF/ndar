@@ -1,5 +1,6 @@
 {
   "notabene_network": "Cortex",
   "chainalysis_network": "Cortex",
-  "caip2": "cortex:mainnet"
+  "caip2": "cortex:mainnet",
+  "crystal_currency": "ctxc"
 }

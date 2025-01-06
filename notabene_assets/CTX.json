@@ -8,5 +8,7 @@
   "chainalysis_asset": "CTX",
   "chainalysis_network": "Arbitrum",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "252239",
+  "crystal_currency": "eth"
 }

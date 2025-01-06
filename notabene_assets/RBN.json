@@ -11,5 +11,7 @@
   "trmlabs_chain": "ethereum",
   "chainalysis_asset": "RBN",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "24404"
+  "coinmarketcap_id": "24404",
+  "crystal_id": "269036",
+  "crystal_currency": "eth"
 }

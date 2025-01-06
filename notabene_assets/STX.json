@@ -8,5 +8,7 @@
   "elliptic_asset": "STX",
   "elliptic_blockchain": "stacks",
   "chainalysis_asset": "stx",
-  "chainalysis_network": "Stacks"
+  "chainalysis_network": "Stacks",
+  "crystal_id": "0",
+  "crystal_currency": "stx"
 }

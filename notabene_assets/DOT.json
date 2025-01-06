@@ -8,7 +8,7 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "dot",
-  "crystal_id": "32608",
-  "crystal_currency": "xlm",
+  "crystal_id": "0",
+  "crystal_currency": "dot",
   "chainalysis_network": "Polkadot"
 }

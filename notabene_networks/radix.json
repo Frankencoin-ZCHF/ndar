@@ -1,5 +1,6 @@
 {
   "notabene_network": "radix",
   "caip2": "radix:mainnet",
-  "chainalysis_network": "Radix"
+  "chainalysis_network": "Radix",
+  "crystal_currency": "xrd"
 }

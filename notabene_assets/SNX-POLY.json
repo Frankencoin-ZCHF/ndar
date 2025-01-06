@@ -9,5 +9,7 @@
   "chainalysis_asset": "snx",
   "chainalysis_network": "Polygon",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "148",
+  "crystal_currency": "matic"
 }

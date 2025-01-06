@@ -9,5 +9,7 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "AVAX",
   "chainalysis_network": "Binance_Smart_Chain",
-  "coinmarketcap_id": "5805"
+  "coinmarketcap_id": "5805",
+  "crystal_id": "21363",
+  "crystal_currency": "bsc"
 }

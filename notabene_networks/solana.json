@@ -5,5 +5,6 @@
   "caip2": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp",
   "caip19_asset_namespaces": ["token"],
   "blockchain_explorer": "https://solscan.io/",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_currency": "sol"
 }

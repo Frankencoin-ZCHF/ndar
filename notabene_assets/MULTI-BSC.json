@@ -8,5 +8,7 @@
   "chainalysis_asset": "MULTI",
   "chainalysis_network": "BNB_Smart_Chain",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "1501996",
+  "crystal_currency": "bsc"
 }

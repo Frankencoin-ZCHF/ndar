@@ -1,5 +1,6 @@
 {
   "notabene_network": "moonriver_kusama",
   "caip2": "polkadot:401a1f9dca3da46f5c4091016c8a2f26",
-  "notabene_asset_sufix": "MOVR"
+  "notabene_asset_sufix": "MOVR",
+  "crystal_currency": "movr"
 }

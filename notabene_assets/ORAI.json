@@ -8,7 +8,8 @@
   "chainalysis_asset": "ORAI",
   "chainalysis_network": "Ethereum",
   "coinmarketcap_id": "7533",
-  "crystal_currency": "ORAI",
+  "crystal_currency": "eth",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "185395"
 }

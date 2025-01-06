@@ -4,5 +4,7 @@
   "notabene_description": "Terra Luna Classic (terra_classic)",
   "decimals": "6",
   "coingecko_id": "terra-luna",
-  "notabene_network": "terra_classic"
+  "notabene_network": "terra_classic",
+  "crystal_id": "0",
+  "crystal_currency": "lunc"
 }

@@ -1,4 +1,5 @@
 {
   "notabene_network": "caspernetwork",
-  "caip2": "casper:mainnet"
+  "caip2": "casper:mainnet",
+  "crystal_currency": "cspr"
 }

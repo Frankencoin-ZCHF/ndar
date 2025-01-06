@@ -7,5 +7,7 @@
   "notabene_network": "theta",
   "coinmarketcap_id": "2416",
   "chainalysis_asset": "theta",
-  "chainalysis_network": "Theta"
+  "chainalysis_network": "Theta",
+  "crystal_id": "0",
+  "crystal_currency": "theta"
 }

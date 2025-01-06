@@ -9,5 +9,7 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "Ren BTC",
   "chainalysis_network": "Polygon",
-  "coinmarketcap_id": "5777"
+  "coinmarketcap_id": "5777",
+  "crystal_id": "198",
+  "crystal_currency": "matic"
 }

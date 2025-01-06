@@ -10,5 +10,7 @@
   "trmlabs_chain": "ethereum",
   "chainalysis_network": "Ethereum",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "230077",
+  "crystal_currency": "eth"
 }

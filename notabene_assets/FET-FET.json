@@ -7,5 +7,7 @@
   "notabene_network": "fetchai",
   "coinmarketcap_id": "3773",
   "chainalysis_asset": "FET",
-  "chainalysis_network": "Fetch_AI"
+  "chainalysis_network": "Fetch_AI",
+  "crystal_id": "0",
+  "crystal_currency": "fet"
 }

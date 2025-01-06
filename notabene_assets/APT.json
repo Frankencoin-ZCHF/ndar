@@ -8,5 +8,7 @@
   "chainalysis_asset": "apt",
   "chainalysis_network": "Aptos",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "0",
+  "crystal_currency": "apt"
 }

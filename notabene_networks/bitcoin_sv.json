@@ -1,5 +1,6 @@
 {
   "notabene_network": "bitcoin_sv",
   "chainalysis_network": "Bitcoin_Satoshi_Vision",
-  "caip2": "bip122:00000000000000000102d94fde9bd080"
+  "caip2": "bip122:00000000000000000102d94fde9bd080",
+  "crystal_currency": "bsv"
 }

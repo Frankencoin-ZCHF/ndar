@@ -9,5 +9,7 @@
   "chainalysis_network": "Arbitrum",
   "coinmarketcap_id": "26997",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "220155",
+  "crystal_currency": "arb"
 }

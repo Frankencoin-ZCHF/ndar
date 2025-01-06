@@ -7,5 +7,7 @@
   "notabene_network": "sia",
   "coinmarketcap_id": "1042",
   "chainalysis_asset": "SC",
-  "chainalysis_network": "Sia"
+  "chainalysis_network": "Sia",
+  "crystal_id": "0",
+  "crystal_currency": "sc"
 }

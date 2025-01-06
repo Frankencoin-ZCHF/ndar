@@ -9,5 +9,7 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "FLOKI",
   "chainalysis_network": "Binance_Smart_Chain",
-  "coinmarketcap_id": "10804"
+  "coinmarketcap_id": "10804",
+  "crystal_id": "1670353",
+  "crystal_currency": "bsc"
 }

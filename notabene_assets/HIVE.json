@@ -7,5 +7,7 @@
   "coinmarketcap_id": "5370",
   "notabene_network": "hive",
   "chainalysis_asset": "HIVE",
-  "chainalysis_network": "Hive"
+  "chainalysis_network": "Hive",
+  "crystal_id": "0",
+  "crystal_currency": "hive"
 }

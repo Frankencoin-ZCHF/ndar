@@ -9,5 +9,7 @@
   "chainalysis_network": "Polygon",
   "coinmarketcap_id": "2490",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "178",
+  "crystal_currency": "matic"
 }

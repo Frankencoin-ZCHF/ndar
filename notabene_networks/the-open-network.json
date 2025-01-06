@@ -6,5 +6,6 @@
     "jetton"
   ],
   "elliptic_blockchain": "holistic",
-  "chainalysis_network": "TON"
+  "chainalysis_network": "TON",
+  "crystal_currency": "ton"
 }

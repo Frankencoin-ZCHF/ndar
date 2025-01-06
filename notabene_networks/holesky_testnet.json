@@ -1,5 +1,6 @@
 {
   "notabene_network": "holesky_testnet",
   "notabene_asset_sufix": "TEST2",
-  "caip2": "eip155:17000"
+  "caip2": "eip155:17000",
+  "crystal_currency": "eth_testnet"
 }

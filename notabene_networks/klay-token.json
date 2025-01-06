@@ -6,5 +6,6 @@
   "caip19_asset_namespaces": [
     "erc20",
     "kip7"
-  ]
+  ],
+  "crystal_currency": "klay"
 }

@@ -1,5 +1,6 @@
 {
   "notabene_network": "decred",
   "caip2": "decred:mainnet",
-  "notabene_asset_sufix": "DCR"
+  "notabene_asset_sufix": "DCR",
+  "crystal_currency": "dcr"
 }

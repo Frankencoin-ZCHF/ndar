@@ -9,5 +9,7 @@
   "chainalysis_asset": "fil",
   "chainalysis_network": "Binance_Smart_Chain",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "1371",
+  "crystal_currency": "bsc"
 }

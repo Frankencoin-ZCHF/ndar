@@ -8,5 +8,7 @@
   "chainalysis_asset": "TOKE",
   "chainalysis_network": "Ethereum",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "304911",
+  "crystal_currency": "eth"
 }

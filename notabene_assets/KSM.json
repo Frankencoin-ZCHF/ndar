@@ -6,5 +6,7 @@
   "coingecko_id": "kusama",
   "notabene_network": "kusama",
   "chainalysis_asset": "KSM",
-  "chainalysis_network": "Kusama"
+  "chainalysis_network": "Kusama",
+  "crystal_id": "0",
+  "crystal_currency": "ksm"
 }

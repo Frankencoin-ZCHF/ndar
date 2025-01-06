@@ -4,5 +4,7 @@
   "notabene_description": "Casper Network (caspernetwork)",
   "decimals": "18",
   "coingecko_id": "casper-network",
-  "notabene_network": "caspernetwork"
+  "notabene_network": "caspernetwork",
+  "crystal_id": "0",
+  "crystal_currency": "cspr"
 }

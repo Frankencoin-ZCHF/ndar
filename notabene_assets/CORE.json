@@ -9,5 +9,7 @@
   "chainalysis_asset": "CORE",
   "chainalysis_network": "Core",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "0",
+  "crystal_currency": "core"
 }

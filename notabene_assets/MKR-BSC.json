@@ -9,5 +9,7 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "MKR",
   "chainalysis_network": "Binance_Smart_Chain",
-  "coinmarketcap_id": "1518"
+  "coinmarketcap_id": "1518",
+  "crystal_id": "817",
+  "crystal_currency": "bsc"
 }

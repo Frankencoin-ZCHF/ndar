@@ -10,5 +10,7 @@
   "chainalysis_asset": "usdt",
   "chainalysis_network": "Polygon",
   "trmlabs_asset": "usdt",
-  "trmlabs_chain": "polygon"
+  "trmlabs_chain": "polygon",
+  "crystal_id": "83",
+  "crystal_currency": "matic"
 }

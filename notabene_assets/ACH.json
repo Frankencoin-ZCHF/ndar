@@ -10,5 +10,7 @@
   "trmlabs_asset": "alchemy_pay",
   "trmlabs_chain": "ethereum",
   "chainalysis_asset": "ACH",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "169816",
+  "crystal_currency": "eth"
 }

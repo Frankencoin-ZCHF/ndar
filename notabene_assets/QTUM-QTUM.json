@@ -7,5 +7,7 @@
   "notabene_network": "qtum",
   "coinmarketcap_id": "1684",
   "chainalysis_asset": "QTUM",
-  "chainalysis_network": "Qtum"
+  "chainalysis_network": "Qtum",
+  "crystal_id": "0",
+  "crystal_currency": "qtum"
 }

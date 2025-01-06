@@ -8,5 +8,7 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "TOR",
   "chainalysis_network": "Fantom",
-  "coinmarketcap_id": "18105"
+  "coinmarketcap_id": "18105",
+  "crystal_id": "327",
+  "crystal_currency": "ftm"
 }

@@ -9,5 +9,7 @@
   "coinmarketcap_id": "4206",
   "notabene_network": "tron",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "926",
+  "crystal_currency": "trx"
 }

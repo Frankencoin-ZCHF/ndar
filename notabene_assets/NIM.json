@@ -6,5 +6,7 @@
   "coingecko_id": "nimiq-2",
   "notabene_network": "nimiq",
   "chainalysis_asset": "nim",
-  "chainalysis_network": "Nimiq"
+  "chainalysis_network": "Nimiq",
+  "crystal_id": "0",
+  "crystal_currency": "nim"
 }

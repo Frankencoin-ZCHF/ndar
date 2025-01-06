@@ -7,5 +7,7 @@
   "notabene_network": "akash",
   "coinmarketcap_id": "7431",
   "chainalysis_asset": "AKT",
-  "chainalysis_network": "Akash"
+  "chainalysis_network": "Akash",
+  "crystal_id": "0",
+  "crystal_currency": "akt"
 }

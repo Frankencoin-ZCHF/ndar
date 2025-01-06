@@ -6,5 +6,6 @@
   "caip19_asset_namespaces": [
     "erc20"
   ],
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "crystal_currency": "celo"
 }
