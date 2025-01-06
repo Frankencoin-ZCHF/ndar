@@ -1,5 +1,6 @@
 {
   "notabene_asset": "ZEC",
+  "asset_type": "bip122:00040fe8ec8471911baa1db1266ea15d/slip44:133",
   "notabene_description": "Zcash",
   "decimals": "8",
   "coingecko_id": "zcash",
