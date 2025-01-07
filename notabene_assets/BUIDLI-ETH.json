@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0x6a9DA2D710BB9B700acde7Cb81F10F1fF8C89041",
+  "notabene_asset": "BUIDLI-ETH",
+  "notabene_description": "BlackRock USD Institutional Digital Liquidity Fund - I (ethereum)",
+  "decimals": "6",
+  "coingecko_id": "blackrock-usd-institutional-digital-liquidity-fund",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "BUIDL",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum"
+}
