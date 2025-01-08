@@ -1,0 +1,13 @@
+{
+  "asset_type": "verge:mainnet/slip44:77",
+  "notabene_asset": "XVG-XVG",
+  "notabene_description": "Verge (verge)",
+  "decimals": "6",
+  "coingecko_id": "verge",
+  "notabene_network": "verge",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "XVG",
+  "chainalysis_network": "Verge",
+  "coinmarketcap_id": "693"
+}
