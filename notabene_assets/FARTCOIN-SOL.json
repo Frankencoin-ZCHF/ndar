@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump",
+  "notabene_asset": "FARTCOIN-SOL",
+  "notabene_description": "Fartcoin (solana)",
+  "decimals": "6",
+  "coingecko_id": "fartcoin",
+  "notabene_network": "solana",
+  "chainalysis_asset": "FARTCOIN",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "33597"
+}
