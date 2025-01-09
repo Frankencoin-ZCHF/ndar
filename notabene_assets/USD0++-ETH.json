@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x35d8949372d46b7a3d5a56006ae77b215fc69bc0",
+  "notabene_asset": "USD0++-ETH",
+  "notabene_description": "Staked USD0 (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "usd0-liquid-bond",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "USD0++",
+  "chainalysis_network": "Ethereum"
+}
