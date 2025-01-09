@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:56/bep20:0x44ec807ce2f4a6f2737a92e985f318d035883e47",
+  "notabene_asset": "HFT-BSC",
+  "notabene_description": "Hashflow (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "hashflow",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "HFT",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "22461"
+}
