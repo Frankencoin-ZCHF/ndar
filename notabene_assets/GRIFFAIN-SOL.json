@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP",
+  "notabene_asset": "GRIFFAIN-SOL",
+  "notabene_description": "GRIFFAIN (solana)",
+  "decimals": "6",
+  "coingecko_id": "griffain",
+  "notabene_network": "solana",
+  "chainalysis_asset": "GRIFFAIN",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "34792"
+}
