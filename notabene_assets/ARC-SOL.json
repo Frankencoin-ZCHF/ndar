@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump",
+  "notabene_asset": "ARC-SOL",
+  "notabene_description": "AI Rig Complex (solana)",
+  "decimals": "6",
+  "coingecko_id": "ai-rig-complex",
+  "notabene_network": "solana",
+  "chainalysis_asset": "ARC",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "34926"
+}
