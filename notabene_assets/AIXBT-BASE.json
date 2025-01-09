@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:8453/erc20:0x4f9fd6be4a90f2620860d680c0d4d5fb53d1a825",
+  "notabene_asset": "AIXBT-BASE",
+  "notabene_description": "aixbt by Virtuals (base)",
+  "decimals": "18",
+  "coingecko_id": "aixbt",
+  "notabene_network": "base",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "AIXBT",
+  "chainalysis_network": "Base",
+  "coinmarketcap_id": "34103"
+}
