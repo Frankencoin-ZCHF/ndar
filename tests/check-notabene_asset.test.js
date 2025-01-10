@@ -26,8 +26,8 @@ describe("notabene_asset field", () => {
       expect(notabene_asset).toEqual(notabene_asset.toUpperCase());
     });
 
-    test("only letters and numbers (+ $, - and _)", () => {
-      expect(notabene_asset).toMatch(/^[A-Z0-9\-_\$]*$/);
+    test("only letters, numbers and + $ - _)", () => {
+      expect(notabene_asset).toMatch(/^[A-Z0-9\-_\$+]*$/);
     });
 
     test("check if _ is only for version", () => {
