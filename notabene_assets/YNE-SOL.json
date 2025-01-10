@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:7D1iYWfhw2cr9yBZBFE6nZaaSUvXHqG5FizFFEZwpump",
+  "notabene_asset": "YNE-SOL",
+  "notabene_description": "yesnoerror (solana)",
+  "decimals": "6",
+  "coingecko_id": "yne",
+  "notabene_network": "solana",
+  "chainalysis_asset": "YNE",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "34854"
+}
