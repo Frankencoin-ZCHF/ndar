@@ -1,0 +1,11 @@
+{
+  "asset_type": "tron:mainnet/trc20:TXL6rJbvmjD46zeN1JssfgxvSo99qC8MRT",
+  "notabene_asset": "SUNDOG-TRON",
+  "notabene_description": "Sundog (tron)",
+  "decimals": "18",
+  "coingecko_id": "sundog",
+  "notabene_network": "tron",
+  "chainalysis_asset": "SUNDOG",
+  "chainalysis_network": "Tron",
+  "coinmarketcap_id": "32717"
+}
