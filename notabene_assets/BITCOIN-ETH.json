@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0x72e4f9f808c49a2a61de9c5896298920dc4eeea9",
+  "notabene_asset": "BITCOIN-ETH",
+  "notabene_description": "HarryPotterObamaSonic10Inu (ETH) (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "harrypotterobamasonic10in",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "BITCOIN",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "25220"
+}
