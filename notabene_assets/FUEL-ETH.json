@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0x675b68aa4d9c2d3bb3f0397048e62e6b7192079c",
+  "notabene_asset": "FUEL-ETH",
+  "notabene_description": "Fuel Network (ethereum)",
+  "decimals": "9",
+  "coingecko_id": "fuel-network",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "FUEL",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "24087"
+}
