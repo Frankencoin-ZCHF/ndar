@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:747/slip44:539",
+  "asset_type": "flow:mainnet/slip44:539",
   "notabene_asset": "FLOW",
   "notabene_description": "Flow",
   "decimals": "8",

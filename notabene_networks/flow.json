@@ -1,8 +1,8 @@
 {
   "notabene_network": "flow",
   "notabene_asset_sufix": "FLOW",
-  "caip2": "eip155:747",
-  "caip19_asset_namespaces": ["erc20"],
+  "caip2": "flow:mainnet",
   "chainalysis_network": "Flow",
-  "crystal_currency": "flow"
+  "crystal_currency": "flow",
+  "caip19_asset_namespaces": ["ftoken"]
 }
