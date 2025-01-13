@@ -1,0 +1,6 @@
+{
+  "notabene_network": "flow_evm",
+  "notabene_asset_sufix": "FLOWEVM",
+  "caip2": "eip155:747",
+  "caip19_asset_namespaces": ["erc20"]
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:747/slip44:539",
+  "notabene_asset": "FLOW-FLOWEVM",
+  "notabene_description": "Flow (flow_evm)",
+  "decimals": "18",
+  "coingecko_id": "flow",
+  "notabene_network": "flow_evm"
+}
