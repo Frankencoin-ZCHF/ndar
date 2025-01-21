@@ -1,0 +1,13 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+  "notabene_asset": "TRUMP-SOL",
+  "notabene_description": "Official Trump (solana)",
+  "decimals": "6",
+  "coingecko_id": "official-trump",
+  "notabene_network": "solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "TRUMP",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "35336"
+}
