@@ -4,5 +4,6 @@
   "caip2": "polkadot:91b171bb158e2d3848fa23a9f1c25182",
   "chainalysis_network": "Polkadot",
   "elliptic_blockchain": "holistic",
-  "crystal_currency": "dot"
+  "crystal_currency": "dot",
+  "merkle_blockchain": "12"
 }

@@ -2,8 +2,13 @@
   "notabene_network": "zksync",
   "notabene_asset_sufix": "ZKSYNC",
   "caip2": "zksync:lite",
-  "blockchain_explorer": ["https://zkscan.io/explorer/tokens"],
-  "caip19_asset_namespaces": ["erc20"],
+  "blockchain_explorer": [
+    "https://zkscan.io/explorer/tokens"
+  ],
+  "caip19_asset_namespaces": [
+    "erc20"
+  ],
   "chainalysis_network": "zkSync",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "85"
 }

@@ -7,5 +7,6 @@
     "trc20"
   ],
   "elliptic_blockchain": "holistic",
-  "crystal_currency": "trx"
+  "crystal_currency": "trx",
+  "merkle_blockchain": "10"
 }

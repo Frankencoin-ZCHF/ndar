@@ -2,9 +2,12 @@
   "notabene_network": "near",
   "notabene_asset_sufix": "NEAR",
   "caip2": "near:mainnet",
-  "caip19_asset_namespaces": ["nep141"],
+  "caip19_asset_namespaces": [
+    "nep141"
+  ],
   "blockchain_explorer": "https://nearblocks.io/tokens",
   "chainalysis_network": "Near",
   "elliptic_blockchain": "holistic",
-  "crystal_currency": "near"
+  "crystal_currency": "near",
+  "merkle_blockchain": "68"
 }

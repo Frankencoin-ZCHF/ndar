@@ -8,5 +8,6 @@
     "erc777"
   ],
   "elliptic_blockchain": "holistic",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

@@ -4,5 +4,6 @@
   "caip2": "cosmos:cosmoshub-3",
   "chainalysis_network": "Cosmos",
   "elliptic_blockchain": "holistic",
-  "crystal_currency": "atom"
+  "crystal_currency": "atom",
+  "merkle_blockchain": "20"
 }

@@ -7,5 +7,6 @@
     "erc20"
   ],
   "elliptic_blockchain": "holistic",
-  "crystal_currency": "op"
+  "crystal_currency": "op",
+  "merkle_blockchain": "16"
 }

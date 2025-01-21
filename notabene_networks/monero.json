@@ -2,5 +2,6 @@
   "notabene_network": "monero",
   "caip2": "monero:418015bb9ae982a1975da7d79277c270",
   "chainalysis_network": "Monero",
-  "crystal_currency": "xmr"
+  "crystal_currency": "xmr",
+  "merkle_blockchain": "19"
 }

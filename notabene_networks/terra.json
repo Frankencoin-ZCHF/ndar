@@ -3,5 +3,6 @@
   "caip2": "cosmos:phoenix-1",
   "chainalysis_network": "Terra",
   "notabene_asset_sufix": "LUNA",
-  "crystal_currency": "luna"
+  "crystal_currency": "luna",
+  "merkle_blockchain": "64"
 }

@@ -3,5 +3,6 @@
   "chainalysis_network": "Osmosis",
   "caip2": "cosmos:osmosis-1",
   "notabene_asset_sufix": "OSMO",
-  "crystal_currency": "osmo"
+  "crystal_currency": "osmo",
+  "merkle_blockchain": "73"
 }

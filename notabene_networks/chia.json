@@ -2,5 +2,6 @@
   "notabene_network": "chia",
   "caip2": "chia:ccd5bb71183532bff220ba46c268991a",
   "notabene_asset_sufix": "CHIA",
-  "crystal_currency": "xch"
+  "crystal_currency": "xch",
+  "merkle_blockchain": "93"
 }

@@ -3,5 +3,6 @@
   "chainalysis_network": "Waves",
   "caip2": "waves:mainnet",
   "notabene_asset_sufix": "WAVES",
-  "crystal_currency": "waves"
+  "crystal_currency": "waves",
+  "merkle_blockchain": "89"
 }

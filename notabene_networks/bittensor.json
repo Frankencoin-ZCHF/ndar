@@ -1,5 +1,6 @@
 {
   "notabene_network": "bittensor",
   "chainalysis_network": "Bittensor",
-  "caip2": "bittensr:mainnet"
+  "caip2": "bittensr:mainnet",
+  "merkle_blockchain": "102"
 }

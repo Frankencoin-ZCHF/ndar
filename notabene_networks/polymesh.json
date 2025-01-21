@@ -2,5 +2,6 @@
   "notabene_network": "polymesh",
   "notabene_asset_sufix": "POLYMESH",
   "caip2": "polymesh:mainnet",
-  "chainalysis_network": "Polymesh"
+  "chainalysis_network": "Polymesh",
+  "merkle_blockchain": "74"
 }

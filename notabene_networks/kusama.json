@@ -2,5 +2,6 @@
   "notabene_network": "kusama",
   "chainalysis_network": "Kusama",
   "caip2": "polkadot:b0a8d493285c2df73290dfb7e61f870f",
-  "crystal_currency": "ksm"
+  "crystal_currency": "ksm",
+  "merkle_blockchain": "62"
 }

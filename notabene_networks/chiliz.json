@@ -6,5 +6,6 @@
     "erc20"
   ],
   "notabene_asset_sufix": "CHZ",
-  "crystal_currency": "chz"
+  "crystal_currency": "chz",
+  "merkle_blockchain": "38"
 }

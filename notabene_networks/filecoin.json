@@ -3,5 +3,6 @@
   "caip2": "eip155:314",
   "chainalysis_network": "Filecoin",
   "elliptic_blockchain": "holistic",
-  "crystal_currency": "fil"
+  "crystal_currency": "fil",
+  "merkle_blockchain": "47"
 }

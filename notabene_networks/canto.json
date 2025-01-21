@@ -2,5 +2,6 @@
   "notabene_network": "canto",
   "notabene_asset_sufix": "CANTO",
   "caip2": "eip155:7700",
-  "crystal_currency": "canto"
+  "crystal_currency": "canto",
+  "merkle_blockchain": "121"
 }

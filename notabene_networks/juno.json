@@ -2,5 +2,6 @@
   "notabene_network": "juno",
   "caip2": "cosmos:juno-1",
   "notabene_asset_sufix": "JUNO",
-  "crystal_currency": "juno"
+  "crystal_currency": "juno",
+  "merkle_blockchain": "105"
 }

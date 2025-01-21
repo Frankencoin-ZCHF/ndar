@@ -4,5 +4,8 @@
   "caip2": "flow:mainnet",
   "chainalysis_network": "Flow",
   "crystal_currency": "flow",
-  "caip19_asset_namespaces": ["ftoken"]
+  "caip19_asset_namespaces": [
+    "ftoken"
+  ],
+  "merkle_blockchain": "48"
 }

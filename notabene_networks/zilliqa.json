@@ -3,5 +3,6 @@
   "notabene_asset_sufix": "ZIL",
   "chainalysis_network": "Zilliqa",
   "elliptic_blockchain": "holistic",
-  "crystal_currency": "zil"
+  "crystal_currency": "zil",
+  "merkle_blockchain": "7"
 }

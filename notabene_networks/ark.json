@@ -2,5 +2,6 @@
   "notabene_network": "ark",
   "chainalysis_network": "Ark",
   "caip2": "ark:mainnet",
-  "crystal_currency": "ark"
+  "crystal_currency": "ark",
+  "merkle_blockchain": "33"
 }

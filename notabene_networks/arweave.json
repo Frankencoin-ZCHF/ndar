@@ -2,5 +2,6 @@
   "notabene_network": "arweave",
   "caip2": "arweave:mainnet",
   "chainalysis_network": "Arweave",
-  "crystal_currency": "ar"
+  "crystal_currency": "ar",
+  "merkle_blockchain": "31"
 }

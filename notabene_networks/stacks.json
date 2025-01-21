@@ -2,5 +2,6 @@
   "notabene_network": "stacks",
   "caip2": "stacks:mainnet",
   "chainalysis_network": "Stacks",
-  "crystal_currency": "stx"
+  "crystal_currency": "stx",
+  "merkle_blockchain": "83"
 }
