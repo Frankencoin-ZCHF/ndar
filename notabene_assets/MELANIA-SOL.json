@@ -1,0 +1,13 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/spl:FUAfBo2jgks6gB4Z4LfZkqSZgzNucisEHqnNebaRxM1P",
+  "notabene_asset": "MELANIA-SOL",
+  "notabene_description": "Melania Meme (solana)",
+  "decimals": "6",
+  "coingecko_id": "melania-meme",
+  "notabene_network": "solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "MELANIA",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "35347"
+}
