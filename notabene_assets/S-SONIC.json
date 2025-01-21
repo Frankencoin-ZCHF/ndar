@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:146/slip44:10007",
+  "notabene_asset": "S-SONIC",
+  "notabene_description": "S (sonic), previously FTM",
+  "decimals": "18",
+  "coingecko_id": "sonic-3",
+  "coinmarketcap_id": "32684",
+  "notabene_network": "sonic",
+  "chainalysis_asset": "S",
+  "chainalysis_network": "Sonic"
+}
