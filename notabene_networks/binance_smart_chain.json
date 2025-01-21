@@ -7,5 +7,6 @@
     "bep20"
   ],
   "elliptic_blockchain": "holistic",
-  "crystal_currency": "bsc"
+  "crystal_currency": "bsc",
+  "merkle_blockchain": "8"
 }

@@ -3,5 +3,6 @@
   "chainalysis_network": "Ethereum_Classic",
   "caip2": "eip155:61",
   "elliptic_blockchain": "holistic",
-  "crystal_currency": "etc"
+  "crystal_currency": "etc",
+  "merkle_blockchain": "22"
 }

@@ -6,5 +6,6 @@
     "erc20",
     "kip7"
   ],
-  "crystal_currency": "klay"
+  "crystal_currency": "klay",
+  "merkle_blockchain": "60"
 }
