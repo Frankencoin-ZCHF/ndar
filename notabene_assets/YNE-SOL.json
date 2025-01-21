@@ -7,5 +7,6 @@
   "notabene_network": "solana",
   "chainalysis_asset": "YNE",
   "chainalysis_network": "Solana",
-  "coinmarketcap_id": "34854"
+  "coinmarketcap_id": "34854",
+  "merkle_blockchain": "24"
 }

@@ -9,5 +9,6 @@
   "chainalysis_network": "Starknet",
   "coinmarketcap_id": "22691",
   "crystal_id": "0",
-  "crystal_currency": "strk"
+  "crystal_currency": "strk",
+  "merkle_blockchain": "113"
 }

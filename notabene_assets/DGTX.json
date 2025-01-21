@@ -10,5 +10,6 @@
   "chainalysis_asset": "DGTX",
   "chainalysis_network": "Ethereum",
   "crystal_id": "197018",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

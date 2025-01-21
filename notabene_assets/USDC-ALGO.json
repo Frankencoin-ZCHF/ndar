@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "USDC",
   "chainalysis_network": "Algorand",
-  "coinmarketcap_id": "3408"
+  "coinmarketcap_id": "3408",
+  "merkle_blockchain": "28"
 }

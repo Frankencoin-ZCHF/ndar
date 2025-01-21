@@ -9,5 +9,6 @@
   "chainalysis_asset": "ICX",
   "chainalysis_network": "Icon",
   "crystal_id": "0",
-  "crystal_currency": "icx"
+  "crystal_currency": "icx",
+  "merkle_blockchain": "53"
 }

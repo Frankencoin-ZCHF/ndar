@@ -10,5 +10,6 @@
   "chainalysis_asset": "VGX",
   "chainalysis_network": "Ethereum",
   "crystal_id": "172755",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

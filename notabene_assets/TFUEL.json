@@ -9,5 +9,6 @@
   "elliptic_asset": "TFUEL",
   "elliptic_blockchain": "theta",
   "chainalysis_asset": "tfuel",
-  "chainalysis_network": "Theta"
+  "chainalysis_network": "Theta",
+  "merkle_blockchain": "86"
 }

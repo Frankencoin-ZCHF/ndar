@@ -9,5 +9,6 @@
   "chainalysis_network": "Komodo",
   "coinmarketcap_id": "1521",
   "crystal_id": "0",
-  "crystal_currency": "kmd"
+  "crystal_currency": "kmd",
+  "merkle_blockchain": "61"
 }

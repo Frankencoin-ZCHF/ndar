@@ -9,5 +9,6 @@
   "chainalysis_asset": "JUNO",
   "chainalysis_network": "Juno",
   "crystal_id": "0",
-  "crystal_currency": "juno"
+  "crystal_currency": "juno",
+  "merkle_blockchain": "105"
 }

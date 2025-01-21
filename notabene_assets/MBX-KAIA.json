@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "MBX",
   "chainalysis_network": "Kaia",
-  "coinmarketcap_id": "18895"
+  "coinmarketcap_id": "18895",
+  "merkle_blockchain": "60"
 }

@@ -10,5 +10,6 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "crystal_id": "271",
-  "crystal_currency": "avax"
+  "crystal_currency": "avax",
+  "merkle_blockchain": "25"
 }

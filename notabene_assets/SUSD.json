@@ -10,5 +10,6 @@
   "chainalysis_asset": "SUSD",
   "chainalysis_network": "Ethereum",
   "crystal_id": "19699",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

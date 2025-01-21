@@ -10,5 +10,6 @@
   "chainalysis_asset": "POLY",
   "chainalysis_network": "Ethereum",
   "crystal_id": "57205",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

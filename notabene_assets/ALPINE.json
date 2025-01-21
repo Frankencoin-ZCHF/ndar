@@ -10,5 +10,6 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "crystal_id": "1793152",
-  "crystal_currency": "bsc"
+  "crystal_currency": "bsc",
+  "merkle_blockchain": "8"
 }

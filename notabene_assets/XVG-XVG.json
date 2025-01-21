@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "XVG",
   "chainalysis_network": "Verge",
-  "coinmarketcap_id": "693"
+  "coinmarketcap_id": "693",
+  "merkle_blockchain": "26"
 }

@@ -10,5 +10,6 @@
   "chainalysis_asset": "AGI",
   "chainalysis_network": "Ethereum",
   "crystal_id": "3683",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

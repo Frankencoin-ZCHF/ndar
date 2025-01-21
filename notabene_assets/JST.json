@@ -11,5 +11,6 @@
   "chainalysis_network": "Tron",
   "coinmarketcap_id": "5488",
   "crystal_id": "1583",
-  "crystal_currency": "trx"
+  "crystal_currency": "trx",
+  "merkle_blockchain": "10"
 }

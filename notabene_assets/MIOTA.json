@@ -8,5 +8,6 @@
   "chainalysis_asset": "iota",
   "chainalysis_network": "Iota",
   "crystal_id": "0",
-  "crystal_currency": "miota"
+  "crystal_currency": "miota",
+  "merkle_blockchain": "55"
 }

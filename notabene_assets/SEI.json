@@ -7,5 +7,6 @@
   "notabene_network": "sei",
   "chainalysis_asset": "SEI",
   "chainalysis_network": "Sei",
-  "coinmarketcap_id": "23149"
+  "coinmarketcap_id": "23149",
+  "merkle_blockchain": "99"
 }

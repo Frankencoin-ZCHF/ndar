@@ -6,5 +6,6 @@
   "coingecko_id": "oasys",
   "notabene_network": "oasys",
   "chainalysis_asset": "OAS",
-  "chainalysis_network": "Oasys"
+  "chainalysis_network": "Oasys",
+  "merkle_blockchain": "70"
 }

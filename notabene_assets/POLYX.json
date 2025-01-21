@@ -7,5 +7,6 @@
   "notabene_network": "polymesh",
   "coinmarketcap_id": "20362",
   "chainalysis_asset": "polyx",
-  "chainalysis_network": "Polymesh"
+  "chainalysis_network": "Polymesh",
+  "merkle_blockchain": "74"
 }

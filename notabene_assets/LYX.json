@@ -7,5 +7,6 @@
   "notabene_network": "lukso",
   "coinmarketcap_id": "27622",
   "chainalysis_asset": "LYX",
-  "chainalysis_network": "Lukso"
+  "chainalysis_network": "Lukso",
+  "merkle_blockchain": "115"
 }

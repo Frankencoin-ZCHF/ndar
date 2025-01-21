@@ -6,5 +6,6 @@
   "coingecko_id": "nano",
   "notabene_network": "nano",
   "chainalysis_asset": "xno",
-  "chainalysis_network": "Nano"
+  "chainalysis_network": "Nano",
+  "merkle_blockchain": "67"
 }

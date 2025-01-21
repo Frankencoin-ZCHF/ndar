@@ -11,5 +11,6 @@
   "chainalysis_asset": "gala",
   "trmlabs_asset": "gala",
   "trmlabs_chain": "ethereum",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "merkle_blockchain": "1"
 }

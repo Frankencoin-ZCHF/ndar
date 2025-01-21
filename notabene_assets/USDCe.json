@@ -6,5 +6,6 @@
   "coingecko_id": "usd-coin",
   "notabene_network": "polygon",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "9"
 }

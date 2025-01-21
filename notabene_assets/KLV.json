@@ -11,5 +11,6 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "crystal_id": "1848",
-  "crystal_currency": "trx"
+  "crystal_currency": "trx",
+  "merkle_blockchain": "10"
 }

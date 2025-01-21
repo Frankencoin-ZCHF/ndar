@@ -10,5 +10,6 @@
   "chainalysis_asset": "joe",
   "chainalysis_network": "Avalanche",
   "crystal_id": "269",
-  "crystal_currency": "avax"
+  "crystal_currency": "avax",
+  "merkle_blockchain": "25"
 }

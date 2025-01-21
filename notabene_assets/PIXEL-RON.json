@@ -7,5 +7,6 @@
   "notabene_network": "ronin",
   "coinmarketcap_id": "29335",
   "chainalysis_asset": "pixel",
-  "chainalysis_network": "Ronin"
+  "chainalysis_network": "Ronin",
+  "merkle_blockchain": "107"
 }

@@ -6,5 +6,6 @@
   "coingecko_id": "tigres-fan-token",
   "notabene_network": "chiliz",
   "chainalysis_asset": "TIGRES",
-  "chainalysis_network": "Chiliz"
+  "chainalysis_network": "Chiliz",
+  "merkle_blockchain": "38"
 }

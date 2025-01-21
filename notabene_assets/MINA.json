@@ -9,5 +9,6 @@
   "chainalysis_asset": "mina",
   "chainalysis_network": "Mina",
   "crystal_id": "0",
-  "crystal_currency": "mina"
+  "crystal_currency": "mina",
+  "merkle_blockchain": "65"
 }

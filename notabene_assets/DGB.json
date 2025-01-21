@@ -8,5 +8,6 @@
   "chainalysis_asset": "dgb",
   "chainalysis_network": "Digibyte",
   "crystal_id": "0",
-  "crystal_currency": "dgb"
+  "crystal_currency": "dgb",
+  "merkle_blockchain": "41"
 }

@@ -9,5 +9,6 @@
   "chainalysis_asset": "zil",
   "crystal_id": "0",
   "crystal_currency": "zil",
-  "chainalysis_network": "Zilliqa"
+  "chainalysis_network": "Zilliqa",
+  "merkle_blockchain": "7"
 }

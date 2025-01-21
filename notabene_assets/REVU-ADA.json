@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "REVU",
   "chainalysis_network": "Cardano",
-  "coinmarketcap_id": "12173"
+  "coinmarketcap_id": "12173",
+  "merkle_blockchain": "11"
 }

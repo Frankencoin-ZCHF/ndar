@@ -8,5 +8,6 @@
   "chainalysis_asset": "ark",
   "chainalysis_network": "Ark",
   "crystal_id": "0",
-  "crystal_currency": "ark"
+  "crystal_currency": "ark",
+  "merkle_blockchain": "33"
 }

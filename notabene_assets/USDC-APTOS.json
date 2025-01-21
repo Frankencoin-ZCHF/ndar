@@ -10,5 +10,6 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "crystal_id": "372",
-  "crystal_currency": "apt"
+  "crystal_currency": "apt",
+  "merkle_blockchain": "123"
 }

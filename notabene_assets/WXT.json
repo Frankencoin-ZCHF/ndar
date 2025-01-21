@@ -10,5 +10,6 @@
   "chainalysis_asset": "WXT",
   "chainalysis_network": "Ethereum",
   "crystal_id": "257091",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

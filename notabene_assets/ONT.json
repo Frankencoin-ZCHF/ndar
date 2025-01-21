@@ -8,5 +8,6 @@
   "chainalysis_asset": "ont",
   "crystal_id": "0",
   "crystal_currency": "ont",
-  "chainalysis_network": "Ontology"
+  "chainalysis_network": "Ontology",
+  "merkle_blockchain": "72"
 }

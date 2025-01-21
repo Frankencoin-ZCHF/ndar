@@ -10,5 +10,6 @@
   "chainalysis_asset": "atom",
   "crystal_id": "0",
   "crystal_currency": "atom",
-  "chainalysis_network": "Cosmos"
+  "chainalysis_network": "Cosmos",
+  "merkle_blockchain": "20"
 }

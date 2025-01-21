@@ -6,5 +6,6 @@
   "coingecko_id": "ethereum",
   "notabene_network": "starknet",
   "chainalysis_asset": "eth",
-  "chainalysis_network": "Starknet"
+  "chainalysis_network": "Starknet",
+  "merkle_blockchain": "113"
 }

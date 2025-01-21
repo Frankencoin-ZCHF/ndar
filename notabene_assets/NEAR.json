@@ -10,5 +10,6 @@
   "chainalysis_asset": "near",
   "crystal_id": "0",
   "crystal_currency": "near",
-  "chainalysis_network": "Near"
+  "chainalysis_network": "Near",
+  "merkle_blockchain": "68"
 }

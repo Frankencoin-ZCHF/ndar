@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "DAI",
   "chainalysis_network": "Near",
-  "coinmarketcap_id": "4943"
+  "coinmarketcap_id": "4943",
+  "merkle_blockchain": "68"
 }

@@ -11,5 +11,6 @@
   "trmlabs_chain": "ripple",
   "chainalysis_network": "XRP",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "4"
 }

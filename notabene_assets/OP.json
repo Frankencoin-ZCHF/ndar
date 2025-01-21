@@ -12,5 +12,6 @@
   "coinfirm_asset_type": "OP",
   "coinmarketcap_id": "11840",
   "crystal_id": "0",
-  "crystal_currency": "op"
+  "crystal_currency": "op",
+  "merkle_blockchain": "16"
 }

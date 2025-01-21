@@ -7,5 +7,6 @@
   "notabene_network": "wax",
   "chainalysis_asset": "BRWL",
   "chainalysis_network": "Wax",
-  "coinmarketcap_id": "19216"
+  "coinmarketcap_id": "19216",
+  "merkle_blockchain": "90"
 }

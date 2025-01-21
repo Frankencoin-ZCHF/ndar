@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "MAGIC",
   "chainalysis_network": "Arbitrum",
-  "coinmarketcap_id": "365"
+  "coinmarketcap_id": "365",
+  "merkle_blockchain": "17"
 }

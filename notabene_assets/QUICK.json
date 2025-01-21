@@ -10,5 +10,6 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "QUICK",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "merkle_blockchain": "1"
 }

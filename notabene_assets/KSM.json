@@ -8,5 +8,6 @@
   "chainalysis_asset": "KSM",
   "chainalysis_network": "Kusama",
   "crystal_id": "0",
-  "crystal_currency": "ksm"
+  "crystal_currency": "ksm",
+  "merkle_blockchain": "62"
 }

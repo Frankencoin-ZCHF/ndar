@@ -10,5 +10,6 @@
   "chainalysis_asset": "COMP",
   "chainalysis_network": "Ethereum",
   "crystal_id": "92882",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

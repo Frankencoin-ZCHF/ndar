@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "MELANIA",
   "chainalysis_network": "Solana",
-  "coinmarketcap_id": "35347"
+  "coinmarketcap_id": "35347",
+  "merkle_blockchain": "24"
 }

@@ -11,5 +11,6 @@
   "chainalysis_asset": "uni",
   "chainalysis_network": "Polygon",
   "crystal_id": "15",
-  "crystal_currency": "matic"
+  "crystal_currency": "matic",
+  "merkle_blockchain": "9"
 }

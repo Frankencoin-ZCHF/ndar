@@ -11,5 +11,6 @@
   "trmlabs_chain": "solana",
   "chainalysis_asset": "BONK",
   "chainalysis_network": "Binance_Smart_Chain",
-  "coinmarketcap_id": "23095"
+  "coinmarketcap_id": "23095",
+  "merkle_blockchain": "8"
 }

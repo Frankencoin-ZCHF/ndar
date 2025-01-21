@@ -10,5 +10,6 @@
   "crystal_id": "0",
   "crystal_currency": "eos",
   "elliptic_asset": "EOS",
-  "elliptic_blockchain": "eos"
+  "elliptic_blockchain": "eos",
+  "merkle_blockchain": "44"
 }

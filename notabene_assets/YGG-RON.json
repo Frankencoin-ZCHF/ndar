@@ -7,5 +7,6 @@
   "notabene_network": "ronin",
   "chainalysis_asset": "YGG",
   "coinmarketcap_id": "10688",
-  "chainalysis_network": "Ronin"
+  "chainalysis_network": "Ronin",
+  "merkle_blockchain": "107"
 }

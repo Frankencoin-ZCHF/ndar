@@ -9,5 +9,6 @@
   "chainalysis_network": "Canto",
   "coinmarketcap_id": "21516",
   "crystal_id": "0",
-  "crystal_currency": "canto"
+  "crystal_currency": "canto",
+  "merkle_blockchain": "121"
 }

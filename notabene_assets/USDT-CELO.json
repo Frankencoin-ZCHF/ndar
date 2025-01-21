@@ -9,5 +9,6 @@
   "coinmarketcap_id": "825",
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
-  "chainalysis_network": "Celo"
+  "chainalysis_network": "Celo",
+  "merkle_blockchain": "37"
 }

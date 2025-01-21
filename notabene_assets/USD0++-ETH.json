@@ -6,5 +6,6 @@
   "coingecko_id": "usd0-liquid-bond",
   "notabene_network": "ethereum",
   "chainalysis_asset": "USD0++",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "merkle_blockchain": "1"
 }

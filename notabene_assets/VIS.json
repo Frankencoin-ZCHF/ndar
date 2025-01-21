@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "VIS",
   "chainalysis_network": "ethereum",
-  "coinfirm_asset_type": "VIS"
+  "coinfirm_asset_type": "VIS",
+  "merkle_blockchain": "1"
 }

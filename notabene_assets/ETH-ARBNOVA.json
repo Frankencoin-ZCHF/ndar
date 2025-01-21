@@ -7,5 +7,6 @@
   "notabene_network": "arbitrum-nova",
   "chainalysis_asset": "ETH",
   "chainalysis_network": "Arbitrum_Nova",
-  "coinmarketcap_id": "1027"
+  "coinmarketcap_id": "1027",
+  "merkle_blockchain": "120"
 }

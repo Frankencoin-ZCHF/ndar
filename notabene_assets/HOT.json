@@ -10,5 +10,6 @@
   "chainalysis_asset": "HOT",
   "chainalysis_network": "Ethereum",
   "crystal_id": "143299",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

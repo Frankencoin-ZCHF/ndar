@@ -13,5 +13,6 @@
   "crystal_currency": "eth",
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
-  "crystal_id": "328479"
+  "crystal_id": "328479",
+  "merkle_blockchain": "1"
 }

@@ -10,5 +10,6 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "crystal_id": "187399",
-  "crystal_currency": "arb"
+  "crystal_currency": "arb",
+  "merkle_blockchain": "17"
 }

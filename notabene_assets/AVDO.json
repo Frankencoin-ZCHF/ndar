@@ -6,5 +6,6 @@
   "coingecko_id": "avocadocoin",
   "notabene_network": "solana",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "24"
 }

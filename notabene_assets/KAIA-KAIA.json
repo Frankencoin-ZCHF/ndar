@@ -7,5 +7,6 @@
   "decimals": "18",
   "coingecko_id": "kaia",
   "notabene_network": "kaia",
-  "coinmarketcap_id": "32880"
+  "coinmarketcap_id": "32880",
+  "merkle_blockchain": "60"
 }

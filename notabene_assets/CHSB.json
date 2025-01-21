@@ -10,5 +10,6 @@
   "chainalysis_asset": "CHSB",
   "chainalysis_network": "Ethereum",
   "crystal_id": "121383",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

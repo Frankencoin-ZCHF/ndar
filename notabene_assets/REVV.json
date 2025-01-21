@@ -11,5 +11,6 @@
   "chainalysis_network": "Ethereum",
   "coinfirm_asset_type": "REVV",
   "crystal_id": "50347",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

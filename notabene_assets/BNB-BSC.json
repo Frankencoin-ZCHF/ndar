@@ -10,5 +10,6 @@
   "chainalysis_asset": "BNB",
   "chainalysis_network": "Binance_Smart_Chain",
   "crystal_id": "0",
-  "crystal_currency": "bsc"
+  "crystal_currency": "bsc",
+  "merkle_blockchain": "8"
 }

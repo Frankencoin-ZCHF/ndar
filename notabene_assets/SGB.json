@@ -11,5 +11,6 @@
   "chainalysis_asset": "sgb",
   "chainalysis_network": "Songbird",
   "crystal_id": "0",
-  "crystal_currency": "sgb"
+  "crystal_currency": "sgb",
+  "merkle_blockchain": "81"
 }

@@ -10,5 +10,6 @@
   "chainalysis_asset": "flr",
   "crystal_currency": "flr",
   "chainalysis_network": "Flare",
-  "crystal_id": "0"
+  "crystal_id": "0",
+  "merkle_blockchain": "49"
 }

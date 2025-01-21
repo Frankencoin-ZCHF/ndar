@@ -9,5 +9,6 @@
   "chainalysis_network": "Tron",
   "coinmarketcap_id": "12810",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "10"
 }

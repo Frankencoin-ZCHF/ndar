@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "VPR",
   "chainalysis_network": "Binance_Smart_Chain",
-  "coinmarketcap_id": "28756"
+  "coinmarketcap_id": "28756",
+  "merkle_blockchain": "8"
 }

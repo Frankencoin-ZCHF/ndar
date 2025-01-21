@@ -10,5 +10,6 @@
   "chainalysis_asset": "ada",
   "crystal_id": "0",
   "crystal_currency": "ada",
-  "chainalysis_network": "Cardano"
+  "chainalysis_network": "Cardano",
+  "merkle_blockchain": "11"
 }

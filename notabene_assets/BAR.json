@@ -6,5 +6,6 @@
   "coingecko_id": "fc-barcelona-fan-token",
   "notabene_network": "chiliz",
   "chainalysis_asset": "bar",
-  "chainalysis_network": "Chiliz"
+  "chainalysis_network": "Chiliz",
+  "merkle_blockchain": "38"
 }

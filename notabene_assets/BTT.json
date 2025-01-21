@@ -8,5 +8,6 @@
   "chainalysis_asset": "btt",
   "chainalysis_network": "Tron",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "10"
 }

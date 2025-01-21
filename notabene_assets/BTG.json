@@ -8,5 +8,6 @@
   "chainalysis_asset": "btg",
   "crystal_id": "0",
   "crystal_currency": "btg",
-  "chainalysis_network": "Bitcoin_Gold"
+  "chainalysis_network": "Bitcoin_Gold",
+  "merkle_blockchain": "27"
 }

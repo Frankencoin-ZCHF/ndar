@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "BITCOIN",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "25220"
+  "coinmarketcap_id": "25220",
+  "merkle_blockchain": "1"
 }

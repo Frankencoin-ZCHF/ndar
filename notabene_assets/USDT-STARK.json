@@ -7,5 +7,6 @@
   "notabene_network": "starknet",
   "chainalysis_asset": "USDT",
   "chainalysis_network": "Starknet",
-  "coinmarketcap_id": "825"
+  "coinmarketcap_id": "825",
+  "merkle_blockchain": "113"
 }

@@ -8,5 +8,6 @@
   "chainalysis_asset": "creal",
   "chainalysis_network": "Celo",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "37"
 }

@@ -10,5 +10,6 @@
   "chainalysis_asset": "NMR",
   "chainalysis_network": "Ethereum",
   "crystal_id": "126146",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

@@ -8,5 +8,6 @@
   "chainalysis_asset": "samo",
   "chainalysis_network": "Solana",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "24"
 }

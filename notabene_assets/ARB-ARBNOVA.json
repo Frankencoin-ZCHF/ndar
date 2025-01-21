@@ -9,5 +9,6 @@
   "elliptic_blockchain": "arbitrum",
   "chainalysis_asset": "ARB",
   "chainalysis_network": "Arbitrum",
-  "coinmarketcap_id": "11841"
+  "coinmarketcap_id": "11841",
+  "merkle_blockchain": "120"
 }

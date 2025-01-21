@@ -10,5 +10,6 @@
   "chainalysis_asset": "LAMB",
   "chainalysis_network": "Ethereum",
   "crystal_id": "56406",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

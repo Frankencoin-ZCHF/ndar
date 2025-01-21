@@ -13,5 +13,6 @@
   "chainalysis_network": "Ethereum",
   "coinfirm_asset_type": "ETH",
   "crystal_id": "0",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

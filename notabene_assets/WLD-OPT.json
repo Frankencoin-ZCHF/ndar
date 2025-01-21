@@ -8,5 +8,6 @@
   "chainalysis_asset": "WLD",
   "chainalysis_network": "Optimism",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "16"
 }

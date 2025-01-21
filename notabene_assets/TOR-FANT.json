@@ -10,5 +10,6 @@
   "chainalysis_network": "Fantom",
   "coinmarketcap_id": "18105",
   "crystal_id": "327",
-  "crystal_currency": "ftm"
+  "crystal_currency": "ftm",
+  "merkle_blockchain": "18"
 }

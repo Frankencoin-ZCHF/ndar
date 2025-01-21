@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "PIRATE",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "31704"
+  "coinmarketcap_id": "31704",
+  "merkle_blockchain": "1"
 }

@@ -10,5 +10,6 @@
   "chainalysis_asset": "fil",
   "crystal_id": "0",
   "crystal_currency": "fil",
-  "chainalysis_network": "Filecoin"
+  "chainalysis_network": "Filecoin",
+  "merkle_blockchain": "47"
 }

@@ -8,5 +8,6 @@
   "chainalysis_asset": "RON",
   "chainalysis_network": "Ronin",
   "crystal_id": "0",
-  "crystal_currency": "ron"
+  "crystal_currency": "ron",
+  "merkle_blockchain": "107"
 }

@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "TRUMP",
   "chainalysis_network": "Solana",
-  "coinmarketcap_id": "35336"
+  "coinmarketcap_id": "35336",
+  "merkle_blockchain": "24"
 }

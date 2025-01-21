@@ -11,5 +11,6 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "crystal_id": "363",
-  "crystal_currency": "atom"
+  "crystal_currency": "atom",
+  "merkle_blockchain": "20"
 }

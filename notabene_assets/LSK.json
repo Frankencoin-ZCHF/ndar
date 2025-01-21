@@ -8,5 +8,6 @@
   "chainalysis_asset": "lsk",
   "chainalysis_network": "Lisk",
   "crystal_id": "0",
-  "crystal_currency": "lsk"
+  "crystal_currency": "lsk",
+  "merkle_blockchain": "63"
 }

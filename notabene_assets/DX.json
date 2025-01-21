@@ -10,5 +10,6 @@
   "chainalysis_asset": "DX",
   "chainalysis_network": "Ethereum",
   "crystal_id": "52346",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }
