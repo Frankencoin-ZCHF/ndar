@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0xbbc2ae13b23d715c30720f079fcd9b4a74093505",
+  "notabene_asset": "ERN-ETH",
+  "notabene_description": "Ethernity Chain (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "ethernity-chain",
+  "notabene_network": "ethereum",
+  "trmlabs_asset": "ethernity_chain",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "ERN",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "8615"
+}
