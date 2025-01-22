@@ -1,0 +1,11 @@
+{
+  "asset_type": "ontology:mainnet/slip44:",
+  "notabene_asset": "ONG-ONT",
+  "notabene_description": "Ontology Gas (ontology)",
+  "decimals": "9",
+  "coingecko_id": "ong",
+  "notabene_network": "ontology",
+  "chainalysis_asset": "ONG",
+  "chainalysis_network": "Ontology",
+  "coinmarketcap_id": "3217"
+}
