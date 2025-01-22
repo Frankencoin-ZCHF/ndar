@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:42161/erc20:0x7189fb5b6504bbff6a852b13b7b82a3c118fdc27",
+  "notabene_asset": "ETHFI-ARB",
+  "notabene_description": "Ether.fi (arbitrum-one)",
+  "decimals": "18",
+  "coingecko_id": "ether-fi",
+  "notabene_network": "arbitrum-one",
+  "chainalysis_asset": "ETHFI",
+  "coinmarketcap_id": "29814"
+}
