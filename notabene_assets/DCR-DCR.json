@@ -1,0 +1,11 @@
+{
+  "asset_type": "decred:mainnet/slip44:42",
+  "notabene_asset": "DCR-DCR",
+  "notabene_description": "Decred (decred)",
+  "decimals": "8",
+  "coingecko_id": "decred",
+  "notabene_network": "decred",
+  "chainalysis_asset": "DCR",
+  "chainalysis_network": "Decred",
+  "coinmarketcap_id": "1168"
+}
