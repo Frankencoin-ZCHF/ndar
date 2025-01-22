@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:42161/erc20:0x080f6aed32fc474dd5717105dba5ea57268f46eb",
+  "notabene_asset": "SYN-ARB",
+  "notabene_description": "Synapse (arbitrum-one)",
+  "decimals": "18",
+  "coingecko_id": "synapse-2",
+  "notabene_network": "arbitrum-one",
+  "trmlabs_asset": "synapse",
+  "trmlabs_chain": "binance_smart_chain, ethereum, fantom",
+  "chainalysis_asset": "SYN",
+  "coinmarketcap_id": "12147"
+}
