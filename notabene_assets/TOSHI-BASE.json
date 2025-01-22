@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:8453/erc20:0xac1bd2486aaf3b5c0fc3fd868558b082a531b2b4",
+  "notabene_asset": "TOSHI-BASE",
+  "notabene_description": "Toshi (base)",
+  "decimals": "18",
+  "coingecko_id": "toshi",
+  "notabene_network": "base",
+  "chainalysis_asset": "TOSHI",
+  "chainalysis_network": "Base",
+  "coinmarketcap_id": "27719"
+}
