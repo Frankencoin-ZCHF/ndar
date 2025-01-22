@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:42161/erc20:0x4cb9a7ae498cedcbb5eae9f25736ae7d428c9d66",
+  "notabene_asset": "XAI-ARB",
+  "notabene_description": "Xai (arbitrum-one)",
+  "decimals": "18",
+  "coingecko_id": "xai-blockchain",
+  "notabene_network": "arbitrum-one",
+  "chainalysis_asset": "XAI"
+}
