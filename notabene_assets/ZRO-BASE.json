@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:8453/erc20:0x6985884c4392d348587b19cb9eaaf157f13271cd",
+  "notabene_asset": "ZRO-BASE",
+  "notabene_description": "LayerZero (base)",
+  "decimals": "18",
+  "coingecko_id": "layerzero",
+  "notabene_network": "base",
+  "chainalysis_asset": "ZRO",
+  "chainalysis_network": "Base",
+  "coinmarketcap_id": "26997"
+}
