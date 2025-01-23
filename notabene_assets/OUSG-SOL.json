@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:i7u4r16TcsJTgq1kAG8opmVZyVnAKBwLKu6ZPMwzxNc",
+  "notabene_asset": "OUSG-SOL",
+  "notabene_description": "OUSG (solana)",
+  "decimals": "6",
+  "coingecko_id": "ousg",
+  "notabene_network": "solana",
+  "chainalysis_asset": "OUSG",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "23463"
+}
