@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:8453/erc20:0x23ee2343b892b1bb63503a4fabc840e0e2c6810f",
+  "notabene_asset": "AXL-BASE",
+  "notabene_description": "Axelar (base)",
+  "decimals": "6",
+  "coingecko_id": "axelar",
+  "notabene_network": "base",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "AXL",
+  "chainalysis_network": "Base",
+  "coinmarketcap_id": "17799"
+}
