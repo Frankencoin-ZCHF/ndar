@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:10/erc20:0x23ee2343b892b1bb63503a4fabc840e0e2c6810f",
+  "notabene_asset": "AXL-OPT",
+  "notabene_description": "Axelar (optimism)",
+  "decimals": "6",
+  "coingecko_id": "axelar",
+  "notabene_network": "optimism",
+  "chainalysis_asset": "AXL",
+  "chainalysis_network": "Optimism",
+  "coinmarketcap_id": "17799"
+}
