@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump",
+  "notabene_asset": "SWARMS-SOL",
+  "notabene_description": "Swarms (solana)",
+  "decimals": "6",
+  "coingecko_id": "swarms",
+  "notabene_network": "solana",
+  "chainalysis_asset": "SWARMS",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "34993"
+}
