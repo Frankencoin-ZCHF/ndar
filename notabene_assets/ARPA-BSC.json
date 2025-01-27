@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:56/bep20:0x6f769e65c14ebd1f68817f5f1dcdb61cfa2d6f7e",
+  "notabene_asset": "ARPA-BSC",
+  "notabene_description": "ARPA (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "arpa",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "ARPA",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "4039"
+}
