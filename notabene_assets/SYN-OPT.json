@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:10/erc20:0x5a5fff6f753d7c11a56a52fe47a177a87e431655",
+  "notabene_asset": "SYN-OPT",
+  "notabene_description": "Synapse (optimism)",
+  "decimals": "18",
+  "coingecko_id": "synapse-2",
+  "notabene_network": "optimism",
+  "chainalysis_asset": "SYN",
+  "chainalysis_network": "Optimism",
+  "coinmarketcap_id": "12147"
+}
