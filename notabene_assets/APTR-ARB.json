@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:42161/erc20:0x1c986661170c1834db49c3830130d4038eeeb866",
+  "notabene_asset": "APTR-ARB",
+  "notabene_description": "Aperture Finance (arbitrum-one)",
+  "decimals": "6",
+  "coingecko_id": "aperture-finance",
+  "notabene_network": "arbitrum-one",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "APTR",
+  "chainalysis_network": "Arbitrum",
+  "coinmarketcap_id": "21314"
+}
