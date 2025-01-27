@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:9zNQRsGLjNKwCUU5Gq5LR8beUCPzQMVMqKAi3SSZh54u",
+  "notabene_asset": "FDUSD-SOL",
+  "notabene_description": "First Digital USD (solana)",
+  "decimals": "6",
+  "coingecko_id": "first-digital-usd",
+  "notabene_network": "solana",
+  "chainalysis_asset": "FDUSD",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "26081"
+}
