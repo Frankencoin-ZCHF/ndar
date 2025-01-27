@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:56/bep20:0x8457ca5040ad67fdebbcc8edce889a335bc0fbfb",
+  "notabene_asset": "ALT-BSC",
+  "notabene_description": "AltLayer (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "altlayer",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "ALT",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "29073"
+}
