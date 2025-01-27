@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:8453/erc20:0xc0041ef357b183448b235a8ea73ce4e4ec8c265f",
+  "notabene_asset": "COOKIE-BASE",
+  "notabene_description": "Cookie DAO (base)",
+  "decimals": "18",
+  "coingecko_id": "cookie",
+  "notabene_network": "base",
+  "chainalysis_asset": "COOKIE",
+  "chainalysis_network": "Base",
+  "coinmarketcap_id": "31838"
+}
