@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0x06b964d96f5dcf7eae9d7c559b09edce244d4b8e",
+  "notabene_asset": "USUALX-ETH",
+  "notabene_description": "USUALx (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "usualx",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "USUALX",
+  "chainalysis_network": "Ethereum"
+}
