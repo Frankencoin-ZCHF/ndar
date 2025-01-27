@@ -1,5 +1,5 @@
 {
-  "asset_type": "ontology:mainnet/slip44:",
+  "asset_type": "ontology:mainnet/native:ong",
   "notabene_asset": "ONG-ONT",
   "notabene_description": "Ontology Gas (ontology)",
   "decimals": "9",
