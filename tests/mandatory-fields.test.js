@@ -14,7 +14,7 @@ describe("mandatory fields", () => {
       };
     })
   )("Coin: $notabene_asset", ({ notabene_asset, asset }) => {
-    test.skip("check asset_type", () => {
+    test("check asset_type", () => {
       expect(asset.asset_type).toBeDefined();
       expect(asset.asset_type).not.toEqual("");
     });
