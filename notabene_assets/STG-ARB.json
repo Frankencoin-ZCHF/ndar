@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:42161/erc20:0x6694340fc020c5e6b96567843da2df01b2ce1eb6",
+  "notabene_asset": "STG-ARB",
+  "notabene_description": "Stargate Finance (arbitrum-one)",
+  "decimals": "18",
+  "coingecko_id": "stargate-finance",
+  "notabene_network": "arbitrum-one",
+  "trmlabs_asset": "stargate_finance",
+  "trmlabs_chain": "arbitrum, ethereum, fantom, polygon",
+  "chainalysis_asset": "STG",
+  "coinmarketcap_id": "18934"
+}
