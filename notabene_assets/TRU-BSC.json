@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:56/bep20:0xb4FCDcB8A0b29247466720Ff81587D1A6f4FC4D7",
+  "notabene_asset": "TRU-BSC",
+  "notabene_description": "TrueFi (binance_smart_chain)",
+  "decimals": "8",
+  "coingecko_id": "truefi",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "TRU",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "7725"
+}

@@ -1,5 +1,6 @@
 {
   "notabene_asset": "XSGD-ZIL",
+  "asset_type": "zilliqa:mainnet/zrc20:zil180v66mlw007ltdv8tq5t240y7upwgf7djklmwh",
   "notabene_description": "XSGD (Zilliqa)",
   "decimals": "6",
   "coingecko_id": "xsgd",

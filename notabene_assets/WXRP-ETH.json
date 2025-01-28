@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x39fbbabf11738317a448031930706cd3e612e1b9",
+  "notabene_asset": "WXRP-ETH",
+  "notabene_description": "Wrapped XRP (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "wrapped-xrp",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "WXRP",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "27540"
+}

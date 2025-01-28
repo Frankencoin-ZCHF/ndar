@@ -1,7 +1,7 @@
 {
   "notabene_network": "zcash",
   "chainalysis_network": "Zcash",
-  "caip2": "zcash:mainnet",
   "crystal_currency": "zec",
-  "merkle_blockchain": "21"
+  "merkle_blockchain": "21",
+  "caip2": "bip122:00040fe8ec8471911baa1db1266ea15d"
 }

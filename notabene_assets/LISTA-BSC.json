@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:56/bep20:0xfceb31a79f71ac9cbdcf853519c1b12d379edc46",
+  "notabene_asset": "LISTA-BSC",
+  "notabene_description": "Lista DAO (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "lista",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "LISTA",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "21533"
+}

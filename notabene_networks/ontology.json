@@ -1,6 +1,7 @@
 {
   "notabene_network": "ontology",
   "caip2": "ontology:mainnet",
+  "notabene_asset_sufix": "ONT",
   "chainalysis_network": "Ontology",
   "crystal_currency": "ont",
   "merkle_blockchain": "72"

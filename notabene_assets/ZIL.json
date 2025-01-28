@@ -1,5 +1,6 @@
 {
   "notabene_asset": "ZIL",
+  "asset_type": "zilliqa:mainnet/slip44:313",
   "notabene_description": "Zilliqa",
   "decimals": "12",
   "coingecko_id": "zilliqa",

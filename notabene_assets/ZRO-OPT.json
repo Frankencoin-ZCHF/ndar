@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:10/erc20:0x6985884c4392d348587b19cb9eaaf157f13271cd",
+  "notabene_asset": "ZRO-OPT",
+  "notabene_description": "LayerZero (optimism)",
+  "decimals": "18",
+  "coingecko_id": "layerzero",
+  "notabene_network": "optimism",
+  "chainalysis_asset": "ZRO",
+  "chainalysis_network": "Optimism",
+  "coinmarketcap_id": "26997"
+}

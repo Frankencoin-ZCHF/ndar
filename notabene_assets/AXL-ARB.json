@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:42161/erc20:0x23ee2343b892b1bb63503a4fabc840e0e2c6810f",
+  "notabene_asset": "AXL-ARB",
+  "notabene_description": "Axelar (arbitrum-one)",
+  "decimals": "6",
+  "coingecko_id": "axelar",
+  "notabene_network": "arbitrum-one",
+  "chainalysis_asset": "AXL",
+  "coinmarketcap_id": "17799"
+}

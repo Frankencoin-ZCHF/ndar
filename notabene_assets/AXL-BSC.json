@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:56/bep20:0x8b1f4432f943c465a973fedc6d7aa50fc96f1f65",
+  "notabene_asset": "AXL-BSC",
+  "notabene_description": "Axelar (binance_smart_chain)",
+  "decimals": "6",
+  "coingecko_id": "axelar",
+  "notabene_network": "binance_smart_chain",
+  "trmlabs_asset": "axelar",
+  "trmlabs_chain": "binance_smart_chain, ethereum, polygon",
+  "chainalysis_asset": "AXL",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "17799"
+}

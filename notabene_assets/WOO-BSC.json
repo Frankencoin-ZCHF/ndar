@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:56/bep20:0x4691937a7508860f876c9c0a2a617e7d9e945d4b",
+  "notabene_asset": "WOO-BSC",
+  "notabene_description": "WOO (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "woo-network",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "WOO",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "7501"
+}

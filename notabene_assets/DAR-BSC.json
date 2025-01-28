@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:56/bep20:0x23ce9e926048273ef83be0a3a8ba9cb6d45cd978",
+  "notabene_asset": "DAR-BSC",
+  "notabene_description": "Mines of Dalarnia (binance_smart_chain)",
+  "decimals": "6",
+  "coingecko_id": "mines-of-dalarnia",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "DAR",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "30497"
+}

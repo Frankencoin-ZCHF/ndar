@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:56/bep20:0xa4080f1778e69467e905b8d6f72f6e441f9e9484",
+  "notabene_asset": "SYN-BSC",
+  "notabene_description": "Synapse (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "synapse-2",
+  "notabene_network": "binance_smart_chain",
+  "trmlabs_asset": "synapse",
+  "trmlabs_chain": "binance_smart_chain, ethereum, fantom",
+  "chainalysis_asset": "SYN",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "12147"
+}

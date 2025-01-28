@@ -1,5 +1,6 @@
 {
   "notabene_asset": "XTZ",
+  "asset_type": "tezos:NetXdQprcVkpaWU/slip44:1729",
   "notabene_description": "Tezos",
   "decimals": "6",
   "coingecko_id": "tezos",

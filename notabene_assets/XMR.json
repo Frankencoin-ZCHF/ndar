@@ -1,5 +1,6 @@
 {
   "notabene_asset": "XMR",
+  "asset_type": "monero:418015bb9ae982a1975da7d79277c270/slip44:128",
   "notabene_description": "Monero",
   "decimals": "12",
   "coingecko_id": "monero",

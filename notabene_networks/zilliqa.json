@@ -1,6 +1,10 @@
 {
   "notabene_network": "zilliqa",
   "notabene_asset_sufix": "ZIL",
+  "caip2": "zilliqa:mainnet",
+    "caip19_asset_namespaces": [
+    "zrc20"
+  ],
   "chainalysis_network": "Zilliqa",
   "elliptic_blockchain": "holistic",
   "crystal_currency": "zil",

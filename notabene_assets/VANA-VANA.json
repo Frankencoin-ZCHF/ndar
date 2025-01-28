@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:1480/native:vana",
+  "notabene_asset": "VANA-VANA",
+  "notabene_description": "VANA (vana)",
+  "decimals": "18",
+  "coingecko_id": "vana",
+  "notabene_network": "vana",
+  "coinmarketcap_id": "34619"
+}

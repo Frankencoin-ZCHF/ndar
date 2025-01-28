@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:56/bep20:0x14778860e937f509e651192a90589de711fb88a9",
+  "notabene_asset": "CYBER-BSC",
+  "notabene_description": "CYBER (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "cyberconnect",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "CYBER",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "24781"
+}

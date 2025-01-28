@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x33b481cbbf3c24f2b3184ee7cb02daad1c4f49a8",
+  "notabene_asset": "D-ETH",
+  "notabene_description": "Dar Open Network (ethereum)",
+  "decimals": "6",
+  "coingecko_id": "dar-open-network",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "D",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "11374"
+}
