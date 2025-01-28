@@ -10,5 +10,6 @@
   "chainalysis_asset": "UST",
   "chainalysis_network": "Ethereum",
   "crystal_id": "317120",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

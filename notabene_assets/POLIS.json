@@ -11,5 +11,6 @@
   "trmlabs_asset": "star_atlas_dao",
   "trmlabs_chain": "solana",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "24"
 }

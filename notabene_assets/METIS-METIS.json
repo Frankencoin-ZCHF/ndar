@@ -9,5 +9,6 @@
   "chainalysis_network": "Metis",
   "coinmarketcap_id": "9640",
   "crystal_id": "0",
-  "crystal_currency": "metis"
+  "crystal_currency": "metis",
+  "merkle_blockchain": "122"
 }

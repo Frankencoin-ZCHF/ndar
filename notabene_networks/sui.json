@@ -3,5 +3,6 @@
   "caip2": "sui:mainnet",
   "chainalysis_network": "Sui",
   "notabene_asset_sufix": "SUI",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "84"
 }

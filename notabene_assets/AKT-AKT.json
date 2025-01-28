@@ -9,5 +9,6 @@
   "chainalysis_asset": "AKT",
   "chainalysis_network": "Akash",
   "crystal_id": "0",
-  "crystal_currency": "akt"
+  "crystal_currency": "akt",
+  "merkle_blockchain": "30"
 }

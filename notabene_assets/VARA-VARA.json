@@ -7,5 +7,6 @@
   "notabene_network": "vara",
   "chainalysis_asset": "VARA",
   "chainalysis_network": "Vara",
-  "coinmarketcap_id": "28067"
+  "coinmarketcap_id": "28067",
+  "merkle_blockchain": "108"
 }

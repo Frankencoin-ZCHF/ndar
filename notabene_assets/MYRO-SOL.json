@@ -8,5 +8,6 @@
   "chainalysis_asset": "$MYRO",
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
-  "chainalysis_network": "Solana"
+  "chainalysis_network": "Solana",
+  "merkle_blockchain": "24"
 }

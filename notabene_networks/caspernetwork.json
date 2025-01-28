@@ -1,5 +1,6 @@
 {
   "notabene_network": "caspernetwork",
   "caip2": "casper:mainnet",
-  "crystal_currency": "cspr"
+  "crystal_currency": "cspr",
+  "merkle_blockchain": "103"
 }

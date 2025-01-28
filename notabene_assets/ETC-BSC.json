@@ -11,5 +11,6 @@
   "chainalysis_network": "Binance_Smart_Chain",
   "coinmarketcap_id": "1321",
   "crystal_id": "3389",
-  "crystal_currency": "bsc"
+  "crystal_currency": "bsc",
+  "merkle_blockchain": "8"
 }

@@ -7,5 +7,6 @@
   "notabene_network": "enjin_relay",
   "coinmarketcap_id": "2130",
   "chainalysis_asset": "ENJ",
-  "chainalysis_network": "Enjin_Relaychain"
+  "chainalysis_network": "Enjin_Relaychain",
+  "merkle_blockchain": "43"
 }

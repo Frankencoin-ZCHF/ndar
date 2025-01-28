@@ -9,5 +9,6 @@
   "chainalysis_asset": "ASTR",
   "chainalysis_network": "Astar",
   "crystal_id": "0",
-  "crystal_currency": "astr"
+  "crystal_currency": "astr",
+  "merkle_blockchain": "34"
 }

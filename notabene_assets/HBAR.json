@@ -10,5 +10,6 @@
   "chainalysis_asset": "hbar",
   "chainalysis_network": "Hedera",
   "crystal_id": "0",
-  "crystal_currency": "hbar"
+  "crystal_currency": "hbar",
+  "merkle_blockchain": "14"
 }

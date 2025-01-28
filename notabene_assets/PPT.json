@@ -10,5 +10,6 @@
   "chainalysis_asset": "PPT",
   "chainalysis_network": "Ethereum",
   "crystal_id": "165511",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

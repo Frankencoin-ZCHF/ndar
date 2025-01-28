@@ -9,5 +9,6 @@
   "chainalysis_asset": "ACA",
   "chainalysis_network": "Acala",
   "crystal_id": "0",
-  "crystal_currency": "aca"
+  "crystal_currency": "aca",
+  "merkle_blockchain": "29"
 }

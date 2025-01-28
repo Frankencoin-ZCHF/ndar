@@ -8,5 +8,6 @@
   "chainalysis_asset": "DASH",
   "chainalysis_network": "Dash",
   "crystal_id": "0",
-  "crystal_currency": "dash"
+  "crystal_currency": "dash",
+  "merkle_blockchain": "23"
 }

@@ -10,5 +10,6 @@
   "chainalysis_asset": "dot",
   "crystal_id": "0",
   "crystal_currency": "dot",
-  "chainalysis_network": "Polkadot"
+  "chainalysis_network": "Polkadot",
+  "merkle_blockchain": "12"
 }

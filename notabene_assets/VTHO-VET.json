@@ -7,5 +7,6 @@
   "notabene_network": "vechain",
   "coinmarketcap_id": "3012",
   "chainalysis_asset": "VTHO",
-  "chainalysis_network": "Vechain"
+  "chainalysis_network": "Vechain",
+  "merkle_blockchain": "88"
 }

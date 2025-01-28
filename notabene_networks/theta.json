@@ -3,5 +3,6 @@
   "notabene_asset_sufix": "THETA",
   "caip2": "eip155:361",
   "chainalysis_network": "Theta",
-  "crystal_currency": "theta"
+  "crystal_currency": "theta",
+  "merkle_blockchain": "86"
 }

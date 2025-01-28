@@ -10,5 +10,6 @@
   "chainalysis_asset": "CARD",
   "chainalysis_network": "Ethereum",
   "crystal_id": "116103",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

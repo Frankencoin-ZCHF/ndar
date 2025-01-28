@@ -10,5 +10,6 @@
   "chainalysis_asset": "xtz",
   "crystal_id": "0",
   "crystal_currency": "xtz",
-  "chainalysis_network": "Tezos"
+  "chainalysis_network": "Tezos",
+  "merkle_blockchain": "94"
 }

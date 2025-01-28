@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "BARSIK",
   "chainalysis_network": "Solana",
-  "coinmarketcap_id": "34007"
+  "coinmarketcap_id": "34007",
+  "merkle_blockchain": "24"
 }

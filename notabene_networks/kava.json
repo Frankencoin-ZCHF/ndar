@@ -2,5 +2,6 @@
   "notabene_network": "kava",
   "caip2": "eip155:2222",
   "chainalysis_network": "Kava",
-  "crystal_currency": "kava"
+  "crystal_currency": "kava",
+  "merkle_blockchain": "58"
 }

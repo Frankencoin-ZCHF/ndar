@@ -9,5 +9,6 @@
   "chainalysis_network": "Solana",
   "coinmarketcap_id": "32956",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "24"
 }

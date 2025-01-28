@@ -10,5 +10,6 @@
   "chainalysis_asset": "ar",
   "chainalysis_network": "Arweave",
   "crystal_id": "0",
-  "crystal_currency": "ar"
+  "crystal_currency": "ar",
+  "merkle_blockchain": "31"
 }

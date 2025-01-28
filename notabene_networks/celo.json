@@ -7,5 +7,6 @@
     "erc20"
   ],
   "elliptic_blockchain": "holistic",
-  "crystal_currency": "celo"
+  "crystal_currency": "celo",
+  "merkle_blockchain": "37"
 }

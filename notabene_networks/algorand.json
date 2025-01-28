@@ -10,5 +10,6 @@
     "asset-id"
   ],
   "elliptic_blockchain": "holistic",
-  "crystal_currency": "algo"
+  "crystal_currency": "algo",
+  "merkle_blockchain": "28"
 }

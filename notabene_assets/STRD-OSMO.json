@@ -8,5 +8,6 @@
   "chainalysis_asset": "STRD",
   "chainalysis_network": "Osmosis",
   "crystal_id": "396",
-  "crystal_currency": "osmo"
+  "crystal_currency": "osmo",
+  "merkle_blockchain": "73"
 }

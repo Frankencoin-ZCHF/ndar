@@ -1,5 +1,6 @@
 {
   "notabene_network": "axelar",
   "caip2": "cosmos:axelar-dojo-1",
-  "notabene_asset_sufix": "AXL"
+  "notabene_asset_sufix": "AXL",
+  "merkle_blockchain": "111"
 }

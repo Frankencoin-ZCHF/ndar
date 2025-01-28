@@ -8,5 +8,6 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "GMT",
-  "chainalysis_network": "Polygon"
+  "chainalysis_network": "Polygon",
+  "merkle_blockchain": "9"
 }

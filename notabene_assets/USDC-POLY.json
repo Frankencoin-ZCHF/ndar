@@ -10,5 +10,6 @@
   "chainalysis_asset": "USDC",
   "chainalysis_network": "Polygon",
   "crystal_id": "319425",
-  "crystal_currency": "matic"
+  "crystal_currency": "matic",
+  "merkle_blockchain": "9"
 }

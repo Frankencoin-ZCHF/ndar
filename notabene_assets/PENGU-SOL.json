@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "PENGU",
   "chainalysis_network": "Solana",
-  "coinmarketcap_id": "34466"
+  "coinmarketcap_id": "34466",
+  "merkle_blockchain": "24"
 }

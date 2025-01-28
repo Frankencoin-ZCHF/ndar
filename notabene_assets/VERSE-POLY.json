@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "VERSE",
   "chainalysis_network": "Polygon",
-  "coinmarketcap_id": "22929"
+  "coinmarketcap_id": "22929",
+  "merkle_blockchain": "9"
 }

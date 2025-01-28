@@ -2,5 +2,6 @@
   "notabene_network": "dash",
   "chainalysis_network": "Dash",
   "caip2": "dash:mainnet",
-  "crystal_currency": "dash"
+  "crystal_currency": "dash",
+  "merkle_blockchain": "23"
 }

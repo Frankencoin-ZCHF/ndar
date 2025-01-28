@@ -9,5 +9,6 @@
   "chainalysis_asset": "MOVR",
   "chainalysis_network": "Moonriver",
   "crystal_id": "0",
-  "crystal_currency": "movr"
+  "crystal_currency": "movr",
+  "merkle_blockchain": "66"
 }

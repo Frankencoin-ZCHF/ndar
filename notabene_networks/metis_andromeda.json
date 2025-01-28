@@ -2,5 +2,6 @@
   "notabene_network": "metis_andromeda",
   "caip2": "eip155:1088",
   "notabene_asset_sufix": "METIS",
-  "crystal_currency": "metis"
+  "crystal_currency": "metis",
+  "merkle_blockchain": "122"
 }

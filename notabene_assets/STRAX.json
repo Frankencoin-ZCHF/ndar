@@ -9,5 +9,6 @@
   "chainalysis_asset": "strax",
   "chainalysis_network": "Stratis",
   "crystal_id": "0",
-  "crystal_currency": "strax"
+  "crystal_currency": "strax",
+  "merkle_blockchain": "82"
 }

@@ -10,5 +10,6 @@
   "coinfirm_asset_type": "CHZ",
   "coinmarketcap_id": "4066",
   "crystal_id": "0",
-  "crystal_currency": "chz"
+  "crystal_currency": "chz",
+  "merkle_blockchain": "38"
 }

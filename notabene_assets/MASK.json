@@ -10,5 +10,6 @@
   "chainalysis_asset": "MASK",
   "chainalysis_network": "Ethereum",
   "crystal_id": "243222",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

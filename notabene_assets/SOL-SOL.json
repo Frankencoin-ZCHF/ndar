@@ -12,5 +12,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_network": "Solana",
   "crystal_id": "0",
-  "crystal_currency": "sol"
+  "crystal_currency": "sol",
+  "merkle_blockchain": "24"
 }

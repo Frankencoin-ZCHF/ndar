@@ -10,5 +10,6 @@
   "chainalysis_asset": "BNT",
   "chainalysis_network": "Ethereum",
   "crystal_id": "121066",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

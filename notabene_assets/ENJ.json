@@ -10,5 +10,6 @@
   "chainalysis_asset": "ENJ",
   "chainalysis_network": "Ethereum",
   "crystal_id": "95340",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

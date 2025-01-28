@@ -10,5 +10,6 @@
   "chainalysis_asset": "CRV",
   "chainalysis_network": "Ethereum",
   "crystal_id": "90796",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

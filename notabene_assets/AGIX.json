@@ -12,5 +12,6 @@
   "chainalysis_asset": "AGIX",
   "chainalysis_network": "Ethereum",
   "crystal_id": "258980",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

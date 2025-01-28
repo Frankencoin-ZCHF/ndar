@@ -2,5 +2,6 @@
   "notabene_network": "ravencoin",
   "caip2": "raven:mainnet",
   "chainalysis_network": "Ravencoin",
-  "crystal_currency": "rvn"
+  "crystal_currency": "rvn",
+  "merkle_blockchain": "78"
 }

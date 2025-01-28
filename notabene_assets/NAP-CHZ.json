@@ -8,5 +8,6 @@
   "elliptic_asset": "NAP",
   "chainalysis_asset": "NAP",
   "chainalysis_network": "Chiliz",
-  "coinmarketcap_id": "15137"
+  "coinmarketcap_id": "15137",
+  "merkle_blockchain": "38"
 }

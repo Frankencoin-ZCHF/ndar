@@ -12,5 +12,6 @@
   "crystal_id": "94252",
   "crystal_currency": "eth",
   "trmlabs_asset": "usdt",
-  "trmlabs_chain": "ethereum"
+  "trmlabs_chain": "ethereum",
+  "merkle_blockchain": "1"
 }

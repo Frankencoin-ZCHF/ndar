@@ -7,5 +7,6 @@
   "notabene_network": "osmosis",
   "chainalysis_asset": "NTRN",
   "coinmarketcap_id": "894",
-  "chainalysis_network": "Osmosis"
+  "chainalysis_network": "Osmosis",
+  "merkle_blockchain": "73"
 }

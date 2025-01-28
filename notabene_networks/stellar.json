@@ -7,5 +7,6 @@
     "asset"
   ],
   "elliptic_blockchain": "holistic",
-  "crystal_currency": "xlm"
+  "crystal_currency": "xlm",
+  "merkle_blockchain": "13"
 }

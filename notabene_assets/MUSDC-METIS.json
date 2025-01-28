@@ -7,5 +7,6 @@
   "notabene_network": "metis_andromeda",
   "chainalysis_asset": "M.USDC",
   "chainalysis_network": "Metis",
-  "coinmarketcap_id": "3408"
+  "coinmarketcap_id": "3408",
+  "merkle_blockchain": "122"
 }

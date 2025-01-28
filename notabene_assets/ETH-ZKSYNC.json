@@ -8,5 +8,6 @@
   "chainalysis_asset": "eth",
   "chainalysis_network": "zkSync",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "85"
 }

@@ -10,5 +10,6 @@
   "chainalysis_asset": "LTC",
   "chainalysis_network": "Litecoin",
   "crystal_id": "0",
-  "crystal_currency": "ltc"
+  "crystal_currency": "ltc",
+  "merkle_blockchain": "2"
 }

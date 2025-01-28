@@ -10,5 +10,6 @@
   "chainalysis_asset": "OGN",
   "chainalysis_network": "Ethereum",
   "crystal_id": "43745",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

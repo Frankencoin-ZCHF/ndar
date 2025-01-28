@@ -6,5 +6,6 @@
   "coingecko_id": "axie-infinity",
   "notabene_network": "ronin",
   "chainalysis_asset": "AXS",
-  "chainalysis_network": "Ronin"
+  "chainalysis_network": "Ronin",
+  "merkle_blockchain": "107"
 }

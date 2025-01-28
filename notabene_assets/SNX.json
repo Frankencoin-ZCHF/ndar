@@ -10,5 +10,6 @@
   "chainalysis_asset": "SNX",
   "chainalysis_network": "Ethereum",
   "crystal_id": "67321",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

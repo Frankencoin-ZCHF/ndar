@@ -2,5 +2,6 @@
   "notabene_network": "kadena",
   "caip2": "kadena:mainnet",
   "chainalysis_network": "Kadena",
-  "crystal_currency": "kda"
+  "crystal_currency": "kda",
+  "merkle_blockchain": "59"
 }

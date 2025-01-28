@@ -10,5 +10,6 @@
   "chainalysis_asset": "RUNE",
   "chainalysis_network": "Ethereum",
   "crystal_id": "235123",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

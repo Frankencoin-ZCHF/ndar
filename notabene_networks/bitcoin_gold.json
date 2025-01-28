@@ -2,5 +2,6 @@
   "notabene_network": "bitcoin_gold",
   "caip2": "bip122:00069578d7a76f82b2c7117c1334c7ef",
   "chainalysis_network": "Bitcoin_Gold",
-  "crystal_currency": "btg"
+  "crystal_currency": "btg",
+  "merkle_blockchain": "27"
 }

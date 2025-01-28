@@ -8,5 +8,6 @@
   "chainalysis_asset": "EGLD",
   "chainalysis_network": "Elrond",
   "crystal_id": "0",
-  "crystal_currency": "egld"
+  "crystal_currency": "egld",
+  "merkle_blockchain": "42"
 }

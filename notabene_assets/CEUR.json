@@ -10,5 +10,6 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "crystal_id": "237",
-  "crystal_currency": "celo"
+  "crystal_currency": "celo",
+  "merkle_blockchain": "37"
 }

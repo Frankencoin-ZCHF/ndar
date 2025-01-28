@@ -10,5 +10,6 @@
   "chainalysis_asset": "SRM",
   "chainalysis_network": "Ethereum",
   "crystal_id": "168645",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

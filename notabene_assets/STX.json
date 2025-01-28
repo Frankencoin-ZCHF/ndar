@@ -10,5 +10,6 @@
   "chainalysis_asset": "stx",
   "chainalysis_network": "Stacks",
   "crystal_id": "0",
-  "crystal_currency": "stx"
+  "crystal_currency": "stx",
+  "merkle_blockchain": "83"
 }

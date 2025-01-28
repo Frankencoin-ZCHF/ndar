@@ -11,5 +11,6 @@
   "chainalysis_network": "Injective",
   "coinmarketcap_id": "7226",
   "crystal_id": "0",
-  "crystal_currency": "inj"
+  "crystal_currency": "inj",
+  "merkle_blockchain": "54"
 }

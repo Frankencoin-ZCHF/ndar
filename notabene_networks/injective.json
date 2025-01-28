@@ -3,5 +3,6 @@
   "notabene_asset_sufix": "INJ",
   "caip2": "cosmos:injective-1",
   "elliptic_blockchain": "holistic",
-  "crystal_currency": "inj"
+  "crystal_currency": "inj",
+  "merkle_blockchain": "54"
 }

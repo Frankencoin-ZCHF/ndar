@@ -8,5 +8,6 @@
   "chainalysis_asset": "luna",
   "crystal_id": "0",
   "crystal_currency": "luna",
-  "chainalysis_network": "Terra"
+  "chainalysis_network": "Terra",
+  "merkle_blockchain": "64"
 }

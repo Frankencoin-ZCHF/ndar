@@ -11,5 +11,6 @@
   "chainalysis_asset": "kda",
   "chainalysis_network": "Kadena",
   "crystal_id": "0",
-  "crystal_currency": "kda"
+  "crystal_currency": "kda",
+  "merkle_blockchain": "59"
 }

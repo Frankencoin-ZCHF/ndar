@@ -8,5 +8,6 @@
   "chainalysis_asset": "tang",
   "chainalysis_network": "Cardano",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "11"
 }

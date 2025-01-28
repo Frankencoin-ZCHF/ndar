@@ -13,5 +13,6 @@
   "chainalysis_network": "Bitcoin",
   "coinfirm_asset_type": "BTC",
   "crystal_id": "0",
-  "crystal_currency": "btc"
+  "crystal_currency": "btc",
+  "merkle_blockchain": "0"
 }

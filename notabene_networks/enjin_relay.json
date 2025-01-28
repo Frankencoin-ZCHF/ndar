@@ -1,5 +1,6 @@
 {
   "notabene_network": "enjin_relay",
   "caip2": "polkadot:d8761d3c88f26dc12875c00d3165f7d6",
-  "notabene_asset_sufix": "ENJRLY"
+  "notabene_asset_sufix": "ENJRLY",
+  "merkle_blockchain": "43"
 }

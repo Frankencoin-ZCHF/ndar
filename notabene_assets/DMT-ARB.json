@@ -8,5 +8,6 @@
   "chainalysis_asset": "DMT",
   "chainalysis_network": "Arbitrum",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "17"
 }

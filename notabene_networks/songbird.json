@@ -3,5 +3,6 @@
   "notabene_asset_sufix": "SONGBIRD",
   "caip2": "eip155:19",
   "chainalysis_network": "Songbird",
-  "crystal_currency": "sgb"
+  "crystal_currency": "sgb",
+  "merkle_blockchain": "81"
 }

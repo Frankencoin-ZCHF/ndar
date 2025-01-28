@@ -9,5 +9,6 @@
   "chainalysis_network": "Arbitrum",
   "coinmarketcap_id": "24477",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "17"
 }

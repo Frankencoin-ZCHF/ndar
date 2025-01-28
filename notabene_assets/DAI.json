@@ -10,5 +10,6 @@
   "chainalysis_asset": "DAI",
   "chainalysis_network": "Ethereum",
   "crystal_id": "35399",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

@@ -6,5 +6,6 @@
   "coingecko_id": "celestia",
   "notabene_network": "celestia",
   "chainalysis_asset": "TIA",
-  "chainalysis_network": "Celestia"
+  "chainalysis_network": "Celestia",
+  "merkle_blockchain": "96"
 }

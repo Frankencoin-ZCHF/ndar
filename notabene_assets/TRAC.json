@@ -10,5 +10,6 @@
   "chainalysis_asset": "TRAC",
   "chainalysis_network": "Ethereum",
   "crystal_id": "66425",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

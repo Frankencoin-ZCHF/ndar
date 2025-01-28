@@ -10,5 +10,6 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "crystal_id": "0",
-  "crystal_currency": "ftm"
+  "crystal_currency": "ftm",
+  "merkle_blockchain": "18"
 }

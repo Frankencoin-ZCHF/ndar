@@ -14,5 +14,6 @@
   "coinfirm_asset_type": "AVAX",
   "coinmarketcap_id": "5805",
   "crystal_id": "0",
-  "crystal_currency": "avax"
+  "crystal_currency": "avax",
+  "merkle_blockchain": "25"
 }

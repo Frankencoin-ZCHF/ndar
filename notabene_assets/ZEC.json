@@ -10,5 +10,6 @@
   "chainalysis_asset": "ZEC",
   "chainalysis_network": "Zcash",
   "crystal_id": "0",
-  "crystal_currency": "zec"
+  "crystal_currency": "zec",
+  "merkle_blockchain": "21"
 }

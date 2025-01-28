@@ -9,5 +9,6 @@
   "chainalysis_asset": "rose",
   "chainalysis_network": "Oasis",
   "crystal_id": "0",
-  "crystal_currency": "rose"
+  "crystal_currency": "rose",
+  "merkle_blockchain": "76"
 }

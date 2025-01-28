@@ -2,5 +2,6 @@
   "notabene_network": "iota",
   "caip2": "iota:mainnet",
   "chainalysis_network": "Iota",
-  "crystal_currency": "miota"
+  "crystal_currency": "miota",
+  "merkle_blockchain": "55"
 }

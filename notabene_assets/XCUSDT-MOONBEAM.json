@@ -6,5 +6,6 @@
   "coingecko_id": "xcusdt",
   "notabene_network": "moonbeam",
   "chainalysis_asset": "XCUSDT",
-  "chainalysis_network": "Moonbeam"
+  "chainalysis_network": "Moonbeam",
+  "merkle_blockchain": "50"
 }

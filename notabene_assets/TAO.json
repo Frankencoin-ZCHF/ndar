@@ -6,5 +6,6 @@
   "coingecko_id": "bittensor",
   "notabene_network": "bittensor",
   "chainalysis_asset": "TAO",
-  "chainalysis_network": "Bittensor"
+  "chainalysis_network": "Bittensor",
+  "merkle_blockchain": "102"
 }

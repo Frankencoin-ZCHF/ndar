@@ -7,5 +7,6 @@
   "notabene_network": "axelar",
   "chainalysis_asset": "AXL",
   "chainalysis_network": "Axelar",
-  "coinmarketcap_id": "17799"
+  "coinmarketcap_id": "17799",
+  "merkle_blockchain": "111"
 }

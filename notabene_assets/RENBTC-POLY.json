@@ -11,5 +11,6 @@
   "chainalysis_network": "Polygon",
   "coinmarketcap_id": "5777",
   "crystal_id": "198",
-  "crystal_currency": "matic"
+  "crystal_currency": "matic",
+  "merkle_blockchain": "9"
 }

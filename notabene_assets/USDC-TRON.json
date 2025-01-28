@@ -10,5 +10,6 @@
   "chainalysis_asset": "USDC",
   "chainalysis_network": "Tron",
   "crystal_id": "10",
-  "crystal_currency": "trx"
+  "crystal_currency": "trx",
+  "merkle_blockchain": "10"
 }

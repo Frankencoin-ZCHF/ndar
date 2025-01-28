@@ -8,5 +8,6 @@
   "chainalysis_asset": "FLOW",
   "chainalysis_network": "Flow",
   "crystal_id": "0",
-  "crystal_currency": "flow"
+  "crystal_currency": "flow",
+  "merkle_blockchain": "48"
 }

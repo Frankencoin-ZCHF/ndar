@@ -10,5 +10,6 @@
   "chainalysis_asset": "kava",
   "chainalysis_network": "Kava",
   "crystal_id": "0",
-  "crystal_currency": "kava"
+  "crystal_currency": "kava",
+  "merkle_blockchain": "58"
 }

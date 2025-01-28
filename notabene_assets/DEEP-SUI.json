@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "DEEP",
   "chainalysis_network": "Sui",
-  "coinmarketcap_id": "33391"
+  "coinmarketcap_id": "33391",
+  "merkle_blockchain": "84"
 }

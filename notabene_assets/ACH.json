@@ -12,5 +12,6 @@
   "chainalysis_asset": "ACH",
   "chainalysis_network": "Ethereum",
   "crystal_id": "169816",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

@@ -8,5 +8,6 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "eth",
-  "chainalysis_network": "Optimism"
+  "chainalysis_network": "Optimism",
+  "merkle_blockchain": "16"
 }

@@ -10,5 +10,6 @@
   "chainalysis_asset": "usdc",
   "chainalysis_network": "Stellar",
   "crystal_id": "10194",
-  "crystal_currency": "xlm"
+  "crystal_currency": "xlm",
+  "merkle_blockchain": "13"
 }

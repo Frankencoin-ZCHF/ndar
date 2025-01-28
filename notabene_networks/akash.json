@@ -2,5 +2,6 @@
   "notabene_network": "akash",
   "caip2": "cosmos:akashnet-2",
   "notabene_asset_sufix": "AKT",
-  "crystal_currency": "akt"
+  "crystal_currency": "akt",
+  "merkle_blockchain": "30"
 }

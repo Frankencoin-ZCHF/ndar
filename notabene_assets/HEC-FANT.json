@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "HEC",
   "chainalysis_network": "Fantom",
-  "coinmarketcap_id": "13881"
+  "coinmarketcap_id": "13881",
+  "merkle_blockchain": "18"
 }

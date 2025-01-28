@@ -8,5 +8,6 @@
   "chainalysis_asset": "OSMO",
   "chainalysis_network": "Osmosis",
   "crystal_id": "0",
-  "crystal_currency": "osmo"
+  "crystal_currency": "osmo",
+  "merkle_blockchain": "73"
 }

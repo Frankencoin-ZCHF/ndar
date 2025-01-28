@@ -8,5 +8,6 @@
   "chainalysis_asset": "sui",
   "chainalysis_network": "Sui",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "84"
 }

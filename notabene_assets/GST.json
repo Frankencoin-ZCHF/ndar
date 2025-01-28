@@ -10,5 +10,6 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "crystal_id": "557",
-  "crystal_currency": "sol"
+  "crystal_currency": "sol",
+  "merkle_blockchain": "24"
 }

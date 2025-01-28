@@ -11,5 +11,6 @@
   "chainalysis_network": "Tezos",
   "coinmarketcap_id": "14722",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "94"
 }

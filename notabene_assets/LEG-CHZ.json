@@ -8,5 +8,6 @@
   "elliptic_asset": "LEG",
   "chainalysis_asset": "LEG",
   "chainalysis_network": "Chiliz",
-  "coinmarketcap_id": "9509"
+  "coinmarketcap_id": "9509",
+  "merkle_blockchain": "38"
 }

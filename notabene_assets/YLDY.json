@@ -10,5 +10,6 @@
   "crystal_id": "284322",
   "crystal_currency": "eth",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "28"
 }

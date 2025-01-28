@@ -5,5 +5,6 @@
   "caip19_asset_namespaces": ["erc20"],
   "chainalysis_network": "Avalanche",
   "elliptic_blockchain": "holistic",
-  "crystal_currency": "avax"
+  "crystal_currency": "avax",
+  "merkle_blockchain": "25"
 }

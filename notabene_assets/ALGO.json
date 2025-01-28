@@ -10,5 +10,6 @@
   "chainalysis_asset": "ALGO",
   "chainalysis_network": "Algorand",
   "crystal_id": "0",
-  "crystal_currency": "algo"
+  "crystal_currency": "algo",
+  "merkle_blockchain": "28"
 }

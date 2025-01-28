@@ -10,5 +10,6 @@
   "chainalysis_asset": "WETH",
   "chainalysis_network": "Ethereum",
   "crystal_id": "50608",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

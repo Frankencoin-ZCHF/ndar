@@ -7,5 +7,6 @@
   "notabene_network": "avalanche_x",
   "chainalysis_asset": "AVAX",
   "chainalysis_network": "Avalanche_x_chain",
-  "coinmarketcap_id": "5805"
+  "coinmarketcap_id": "5805",
+  "merkle_blockchain": "100"
 }

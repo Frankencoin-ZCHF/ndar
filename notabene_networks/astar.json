@@ -2,5 +2,6 @@
   "notabene_network": "astar",
   "notabene_asset_sufix": "ASTR",
   "caip2": "polkadot:9eb76c5184c4ab8679d2d5d819fdf90b",
-  "crystal_currency": "astr"
+  "crystal_currency": "astr",
+  "merkle_blockchain": "34"
 }

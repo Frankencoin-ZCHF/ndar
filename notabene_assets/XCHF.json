@@ -10,5 +10,6 @@
   "chainalysis_asset": "XCHF",
   "chainalysis_network": "Ethereum",
   "crystal_id": "146989",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

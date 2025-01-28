@@ -2,5 +2,6 @@
   "notabene_network": "stratis",
   "chainalysis_network": "Stratis",
   "caip2": "stratis:mainnet",
-  "crystal_currency": "strax"
+  "crystal_currency": "strax",
+  "merkle_blockchain": "82"
 }

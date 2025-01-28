@@ -9,5 +9,6 @@
   "coinmarketcap_id": "8772",
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
-  "chainalysis_network": "Binance_Smart_Chain"
+  "chainalysis_network": "Binance_Smart_Chain",
+  "merkle_blockchain": "8"
 }

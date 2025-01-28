@@ -10,5 +10,6 @@
   "chainalysis_asset": "xsgd",
   "crystal_id": "155214",
   "crystal_currency": "eth",
-  "chainalysis_network": "Zilliqa"
+  "chainalysis_network": "Zilliqa",
+  "merkle_blockchain": "7"
 }

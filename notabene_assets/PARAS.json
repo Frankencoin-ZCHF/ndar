@@ -9,5 +9,6 @@
   "chainalysis_asset": "PARAS",
   "chainalysis_network": "Near",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "68"
 }

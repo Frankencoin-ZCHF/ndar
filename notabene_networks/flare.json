@@ -4,5 +4,6 @@
   "caip2": "eip155:14",
   "chainalysis_network": "Flare",
   "elliptic_blockchain": "holistic",
-  "crystal_currency": "flr"
+  "crystal_currency": "flr",
+  "merkle_blockchain": "49"
 }

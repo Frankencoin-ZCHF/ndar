@@ -7,5 +7,6 @@
     "erc20",
     "xc20"
   ],
-  "crystal_currency": "glmr"
+  "crystal_currency": "glmr",
+  "merkle_blockchain": "50"
 }

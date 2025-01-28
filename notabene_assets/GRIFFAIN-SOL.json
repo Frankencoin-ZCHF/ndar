@@ -7,5 +7,6 @@
   "notabene_network": "solana",
   "chainalysis_asset": "GRIFFAIN",
   "chainalysis_network": "Solana",
-  "coinmarketcap_id": "34792"
+  "coinmarketcap_id": "34792",
+  "merkle_blockchain": "24"
 }

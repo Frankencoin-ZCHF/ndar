@@ -9,5 +9,6 @@
   "coinmarketcap_id": "9816",
   "notabene_network": "tron",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "10"
 }

@@ -9,5 +9,6 @@
   "chainalysis_network": "Cosmos",
   "coinmarketcap_id": "28932",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "20"
 }

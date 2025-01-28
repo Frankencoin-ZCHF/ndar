@@ -8,5 +8,6 @@
   "chainalysis_asset": "COQ",
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
-  "chainalysis_network": "Avalanche"
+  "chainalysis_network": "Avalanche",
+  "merkle_blockchain": "25"
 }

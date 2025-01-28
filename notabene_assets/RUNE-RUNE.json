@@ -9,5 +9,6 @@
   "chainalysis_asset": "RUNE",
   "chainalysis_network": "Thorchain",
   "crystal_id": "0",
-  "crystal_currency": "rune"
+  "crystal_currency": "rune",
+  "merkle_blockchain": "77"
 }

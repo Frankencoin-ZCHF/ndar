@@ -10,5 +10,6 @@
   "chainalysis_network": "Ethereum",
   "elliptic_blockchain": "holistic",
   "crystal_id": "12065",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

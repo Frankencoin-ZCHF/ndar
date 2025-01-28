@@ -7,5 +7,6 @@
     "https://starkscan.co/top-tokens"
   ],
   "chainalysis_network": "Starknet",
-  "crystal_currency": "strk"
+  "crystal_currency": "strk",
+  "merkle_blockchain": "113"
 }

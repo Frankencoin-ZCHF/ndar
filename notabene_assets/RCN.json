@@ -10,5 +10,6 @@
   "chainalysis_asset": "RCN",
   "chainalysis_network": "Ethereum",
   "crystal_id": "152688",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

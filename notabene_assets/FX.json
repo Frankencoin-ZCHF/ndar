@@ -12,5 +12,6 @@
   "chainalysis_asset": "FX",
   "chainalysis_network": "Ethereum",
   "crystal_id": "19970",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

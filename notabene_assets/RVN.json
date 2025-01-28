@@ -8,5 +8,6 @@
   "chainalysis_asset": "rvn",
   "chainalysis_network": "Ravencoin",
   "crystal_id": "0",
-  "crystal_currency": "rvn"
+  "crystal_currency": "rvn",
+  "merkle_blockchain": "78"
 }

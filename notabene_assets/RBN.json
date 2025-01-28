@@ -13,5 +13,6 @@
   "chainalysis_network": "Ethereum",
   "coinmarketcap_id": "24404",
   "crystal_id": "269036",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

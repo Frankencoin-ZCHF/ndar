@@ -8,5 +8,6 @@
   "elliptic_asset": "JUV",
   "chainalysis_asset": "JUV",
   "chainalysis_network": "Chiliz",
-  "coinmarketcap_id": "5224"
+  "coinmarketcap_id": "5224",
+  "merkle_blockchain": "38"
 }

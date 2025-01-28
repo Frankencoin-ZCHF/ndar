@@ -9,5 +9,6 @@
   "coinmarketcap_id": "6836",
   "chainalysis_network": "Moonbeam",
   "crystal_id": "0",
-  "crystal_currency": "glmr"
+  "crystal_currency": "glmr",
+  "merkle_blockchain": "50"
 }

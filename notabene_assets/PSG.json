@@ -6,5 +6,6 @@
   "coingecko_id": "paris-saint-germain-fan-token",
   "notabene_network": "chiliz",
   "chainalysis_asset": "psg",
-  "chainalysis_network": "Chiliz"
+  "chainalysis_network": "Chiliz",
+  "merkle_blockchain": "38"
 }

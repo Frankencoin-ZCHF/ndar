@@ -4,5 +4,6 @@
   "chainalysis_network": "Hedera",
   "notabene_asset_sufix": "HBAR",
   "elliptic_blockchain": "holistic",
-  "crystal_currency": "hbar"
+  "crystal_currency": "hbar",
+  "merkle_blockchain": "14"
 }

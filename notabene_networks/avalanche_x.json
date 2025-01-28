@@ -1,5 +1,6 @@
 {
   "notabene_network": "avalanche_x",
   "caip2": "avax:imji8papUf2EhV3le337w1vgFauqkJg-",
-  "notabene_asset_sufix": "AVAXX"
+  "notabene_asset_sufix": "AVAXX",
+  "merkle_blockchain": "100"
 }

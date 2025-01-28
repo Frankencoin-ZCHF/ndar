@@ -6,5 +6,6 @@
   "coingecko_id": "utrust",
   "notabene_network": "multiversx",
   "chainalysis_asset": "UTK",
-  "chainalysis_network": "Elrond"
+  "chainalysis_network": "Elrond",
+  "merkle_blockchain": "42"
 }

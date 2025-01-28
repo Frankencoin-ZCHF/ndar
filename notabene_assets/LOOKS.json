@@ -12,5 +12,6 @@
   "chainalysis_asset": "LOOKS",
   "chainalysis_network": "Ethereum",
   "crystal_id": "335869",
-  "crystal_currency": "eth"
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1"
 }

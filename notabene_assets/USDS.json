@@ -8,5 +8,6 @@
   "chainalysis_asset": "USDS",
   "chainalysis_network": "Tezos",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "94"
 }

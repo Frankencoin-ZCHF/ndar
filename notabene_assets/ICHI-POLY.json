@@ -11,5 +11,6 @@
   "chainalysis_network": "Polygon",
   "coinmarketcap_id": "7726",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "9"
 }
