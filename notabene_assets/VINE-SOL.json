@@ -1,0 +1,13 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump",
+  "notabene_asset": "VINE-SOL",
+  "notabene_description": "Vine (solana)",
+  "decimals": "6",
+  "coingecko_id": "vine",
+  "notabene_network": "solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "VINE",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "35421"
+}
