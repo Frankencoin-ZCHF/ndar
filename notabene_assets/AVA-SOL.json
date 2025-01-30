@@ -1,0 +1,11 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump",
+  "notabene_asset": "AVA-SOL",
+  "notabene_description": "Ava AI (solana)",
+  "decimals": "6",
+  "coingecko_id": "ava-ai",
+  "notabene_network": "solana",
+  "chainalysis_asset": "AVA",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "34116"
+}
