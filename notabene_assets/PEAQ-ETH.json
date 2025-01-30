@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x1EeF208926667594E5136e89D0e9DD6907959197",
+  "notabene_asset": "PEAQ-ETH",
+  "notabene_description": "peaq (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "peaq-2",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "PEAQ",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "14588"
+}
