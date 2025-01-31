@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:56/bep20:0x6d41F64C567acbF36f88763306fF6fB50fF61458",
+  "notabene_asset": "TROY-BSC",
+  "notabene_description": "TROY (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "troy",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "TROY",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "5007"
+}
