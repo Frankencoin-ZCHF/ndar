@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0x67466be17df832165f8c80a5a120ccc652bd7e69",
+  "notabene_asset": "WOLF-ETH",
+  "notabene_description": "LandWolf (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "landwolf-0x67",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "WOLF",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "30902"
+}
