@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:8453/erc20:0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+  "notabene_asset": "VVV-BASE",
+  "notabene_description": "Venice Token (base)",
+  "decimals": "18",
+  "coingecko_id": "venice-token",
+  "notabene_network": "base",
+  "chainalysis_asset": "VVV",
+  "chainalysis_network": "Base",
+  "coinmarketcap_id": "35509"
+}
