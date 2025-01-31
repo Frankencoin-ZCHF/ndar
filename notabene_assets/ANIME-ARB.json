@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:42161/erc20:0x37a645648df29205c6261289983fb04ecd70b4b3",
+  "notabene_asset": "ANIME-ARB",
+  "notabene_description": "Animecoin (arbitrum-one)",
+  "decimals": "18",
+  "coingecko_id": "anime",
+  "notabene_network": "arbitrum-one",
+  "chainalysis_asset": "ANIME",
+  "coinmarketcap_id": "35319"
+}
