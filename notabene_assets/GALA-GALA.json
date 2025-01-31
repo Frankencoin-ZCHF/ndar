@@ -1,0 +1,11 @@
+{
+  "asset_type": "gala:mainnet/native:gala",
+  "notabene_asset": "GALA-GALA",
+  "notabene_description": "GALA (gala)",
+  "decimals": "8",
+  "coingecko_id": "gala",
+  "notabene_network": "gala",
+  "coinmarketcap_id": "7080",
+  "chainalysis_asset": "GALA",
+  "chainalysis_network": "Galachain"
+}
