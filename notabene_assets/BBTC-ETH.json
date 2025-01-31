@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:1/erc20:0x9be89d2a4cd102d8fecc6bf9da793be995c22541",
+  "notabene_asset": "BBTC-ETH",
+  "notabene_description": "Binance Wrapped BTC (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "binance-wrapped-btc",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "BBTC",
+  "chainalysis_network": "Ethereum"
+}
