@@ -1,0 +1,13 @@
+{
+  "asset_type": "sui:mainnet/coin:0xdba34672e30cb065b1f93e3ab55318768fd6fef66c15942c9f7cb846e2f900e7",
+  "notabene_asset": "USDC-SUI",
+  "notabene_description": "USDC (sui)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "sui",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "USDC",
+  "chainalysis_network": "Sui",
+  "coinmarketcap_id": "3408"
+}
