@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1300/erc20:0x1F320d196259aC5fac2f411815A63F96A3d3C1fD",
+  "notabene_asset": "USDCG-GLUEEVM",
+  "notabene_description": "USDC (glue_evm)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "glue_evm",
+  "chainalysis_asset": "USDC",
+  "chainalysis_network": "Glue",
+  "coinmarketcap_id": "3408"
+}
