@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr",
+  "notabene_asset": "SPX-SOL",
+  "notabene_description": "SPX (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "spx6900",
+  "decimals": "8"
+}

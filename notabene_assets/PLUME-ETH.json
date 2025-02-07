@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x4c1746a800d224393fe2470c70a35717ed4ea5f1",
+  "notabene_asset": "PLUME-ETH",
+  "notabene_description": "PLUME (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "plume",
+  "decimals": "18"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "sui:mainnet/coin:0xe1b45a0e641b9955a20aa0ad1c1f4ad86aad8afb07296d4085e349a50e90bdca%3A%3Ablue%3A%3ABLUE",
+  "notabene_asset": "BLUE-SUI",
+  "notabene_description": "BLUE (sui)",
+  "notabene_network": "sui",
+  "coingecko_id": "bluefin",
+  "decimals": "9"
+}

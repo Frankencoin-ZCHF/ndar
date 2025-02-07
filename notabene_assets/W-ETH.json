@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xb0ffa8000886e57f86dd5264b9582b2ad87b2b91",
+  "notabene_asset": "W-ETH",
+  "notabene_description": "W (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "wormhole",
+  "decimals": "18"
+}

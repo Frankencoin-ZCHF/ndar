@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:2Dyzu65QA9zdX1UeE7Gx71k7fiwyUK6sZdrvJ7auq5wm",
+  "notabene_asset": "TURBO-SOL",
+  "notabene_description": "TURBO (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "turbo",
+  "decimals": "8"
+}
