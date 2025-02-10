@@ -1,0 +1,9 @@
+{
+  "asset_type": "hathor:mainnet/slip44:280",
+  "notabene_asset": "HTR-HTR",
+  "notabene_description": "Hathor (hathor)",
+  "decimals": "2",
+  "coingecko_id": "hathor",
+  "notabene_network": "hathor",
+  "coinmarketcap_id": "5552"
+}
