@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:56/bep20:0xe53ec727dbdeb9e2d5456c3be40cff031ab40a55",
+  "notabene_asset": "SUPER-BSC",
+  "notabene_description": "SuperVerse (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "superfarm",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "SUPER",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "8290"
+}
