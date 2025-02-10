@@ -1,0 +1,13 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:9McvH6w97oewLmPxqQEoHUAv3u5iYMyQ9AeZZhguYf1T",
+  "notabene_asset": "ANON-SOL",
+  "notabene_description": "Hey Anon (solana)",
+  "decimals": "9",
+  "coingecko_id": "heyanon",
+  "notabene_network": "solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "ANON",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "35092"
+}
