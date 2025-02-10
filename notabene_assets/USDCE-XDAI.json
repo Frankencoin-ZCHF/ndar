@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:100/erc20:0x2a22f9c3b484c3629090feed35f17ff8f88f76f0",
+  "notabene_asset": "USDCE-XDAI",
+  "notabene_description": "Gnosis xDAI Bridged USDC (Gnosis) (gnosischain)",
+  "decimals": "6",
+  "coingecko_id": "bridged-usdc-gnosis",
+  "notabene_network": "gnosischain"
+}
