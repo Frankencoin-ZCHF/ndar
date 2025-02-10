@@ -1,0 +1,5 @@
+{
+  "notabene_network": "stratis_evm",
+  "caip2": "eip155:105105",
+  "notabene_asset_sufix": "STRAXEVM"
+}
