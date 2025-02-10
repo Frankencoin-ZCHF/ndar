@@ -1,0 +1,9 @@
+{
+  "asset_type": "thought:mainnet/slip44:502",
+  "notabene_asset": "THT-THT",
+  "notabene_description": "Thought (thought)",
+  "decimals": "8",
+  "coingecko_id": "thought",
+  "notabene_network": "thought",
+  "coinmarketcap_id": "18897"
+}

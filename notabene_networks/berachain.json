@@ -1,0 +1,5 @@
+{
+  "notabene_network": "berachain",
+  "notabene_asset_sufix": "BERA",
+  "caip2": "eip155:80094"
+}

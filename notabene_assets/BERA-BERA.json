@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:80094/native:bera",
+  "notabene_asset": "BERA-BERA",
+  "notabene_description": "Berachain (berachain)",
+  "decimals": "18",
+  "notabene_network": "berachain",
+  "coingecko_id": "berachain-bera",
+  "coinmarketcap_id": "24647"
+}

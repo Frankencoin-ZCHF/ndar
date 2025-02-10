@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:130/slip44:60",
+  "notabene_asset": "ETH-UNI",
+  "notabene_description": "Ethereum (Unichain)",
+  "decimals": "18",
+  "coingecko_id": "ethereum",
+  "notabene_network": "unichain",
+  "chainalysis_asset": "ETH",
+  "chainalysis_network": "Unichain",
+  "coinmarketcap_id": "1027"
+}

@@ -1,0 +1,6 @@
+{
+  "notabene_network": "unichain",
+  "notabene_asset_sufix": "UNI",
+  "caip2": "eip155:130",
+  "chainalysis_network": "Unichain"
+}
