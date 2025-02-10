@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x2af72850c504ddd3c1876c66a914caee7ff8a46a",
+  "notabene_asset": "WHL-ETH",
+  "notabene_description": "WHL (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "whaleroom",
+  "decimals": "18"
+}

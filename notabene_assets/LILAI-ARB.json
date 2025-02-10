@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:42161/erc20:0x655a6beebf2361a19549a99486ff65f709bd2646",
+  "notabene_asset": "LILAI-ARB",
+  "notabene_description": "LILAI (arbitrum-one)",
+  "notabene_network": "arbitrum-one",
+  "coingecko_id": "lilai",
+  "decimals": "18"
+}

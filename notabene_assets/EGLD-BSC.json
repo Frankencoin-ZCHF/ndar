@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0xbf7c81fff98bbe61b40ed186e4afd6ddd01337fe",
+  "notabene_asset": "EGLD-BSC",
+  "notabene_description": "EGLD (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "elrond-erd-2",
+  "decimals": "18"
+}

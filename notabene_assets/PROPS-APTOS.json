@@ -1,0 +1,8 @@
+{
+  "asset_type": "aptos:mainnet/coins:0xe50684a338db732d8fb8a3ac71c4b8633878bd0193bca5de2ebc852a83b35099",
+  "notabene_asset": "PROPS-APTOS",
+  "notabene_description": "PROPS (aptos)",
+  "notabene_network": "aptos",
+  "coingecko_id": "propbase",
+  "decimals": "8"
+}

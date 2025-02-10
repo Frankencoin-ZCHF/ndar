@@ -1,0 +1,8 @@
+{
+  "asset_type": "sui:mainnet/coin:0x5145494a5f5100e645e4b0aa950fa6b68f614e8c59e17bc5ded3495123a79178%3A%3Ans%3A%3ANS",
+  "notabene_asset": "NS-SUI",
+  "notabene_description": "NS (sui)",
+  "notabene_network": "sui",
+  "coingecko_id": "suins-token",
+  "decimals": "6"
+}

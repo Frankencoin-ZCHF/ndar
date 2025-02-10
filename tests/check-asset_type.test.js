@@ -16,7 +16,7 @@ describe("asset_type field", () => {
     if (asset.asset_type) {
       test("Follows CAIP19 format (regex)", () => {
         expect(asset.asset_type).toMatch(
-          /^[-a-z0-9]{3,8}:[-_a-zA-Z0-9]{1,32}\/[-a-z0-9]{3,8}:[-.%a-zA-Z0-9]{1,78}$/
+          /^[-a-z0-9]{3,8}:[-_a-zA-Z0-9]{1,32}\/[-a-z0-9]{3,8}:[-.%a-zA-Z0-9]{1,128}$/
         );
       });
 

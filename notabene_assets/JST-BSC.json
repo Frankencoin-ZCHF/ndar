@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0xea998d307aca04d4f0a3b3036aba84ae2e409c0a",
+  "notabene_asset": "JST-BSC",
+  "notabene_description": "JST (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "just",
+  "decimals": "18"
+}

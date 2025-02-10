@@ -1,0 +1,8 @@
+{
+  "asset_type": "cardano:mainnet/cip68:279c909f348e533da5808898f87f9a14bb2c3dfbbacccd631d927a3f",
+  "notabene_asset": "SNEK-ADA",
+  "notabene_description": "SNEK (cardano)",
+  "notabene_network": "cardano",
+  "coingecko_id": "snek",
+  "decimals": "0"
+}

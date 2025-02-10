@@ -1,0 +1,8 @@
+{
+  "asset_type": "sui:mainnet/coin:0x7016aae72cfc67f2fadf55769c0a7dd54291a583b63051a5ed71081cce836ac6%3A%3Asca%3A%3ASCA",
+  "notabene_asset": "SCA-SUI",
+  "notabene_description": "SCA (sui)",
+  "notabene_network": "sui",
+  "coingecko_id": "scallop-2",
+  "decimals": "9"
+}

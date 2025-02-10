@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xb7b37b81d4497ab317fc9d4a370cf243043d6bbe",
+  "notabene_asset": "VAIX-ETH",
+  "notabene_description": "VAIX (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "vectorspace",
+  "decimals": "18"
+}

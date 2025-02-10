@@ -1,0 +1,8 @@
+{
+  "asset_type": "sui:mainnet/coin:0x8993129d72e733985f7f1a00396cbd055bad6f817fee36576ce483c8bbb8b87b%3A%3Asudeng%3A%3ASUDENG",
+  "notabene_asset": "HIPPO-SUI",
+  "notabene_description": "HIPPO (sui)",
+  "notabene_network": "sui",
+  "coingecko_id": "sudeng",
+  "decimals": "9"
+}
