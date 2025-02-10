@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:105105/slip44:105105",
+  "notabene_asset": "STRAX-STRAXEVM",
+  "notabene_description": "Strax (stratis_evm)",
+  "decimals": "18",
+  "coingecko_id": "stratis",
+  "notabene_network": "stratis_evm",
+  "coinmarketcap_id": "1343"
+}
