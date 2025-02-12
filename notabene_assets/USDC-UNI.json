@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:130/erc20:0x078D782b760474a361dDA0AF3839290b0EF57AD6",
+  "notabene_asset": "USDC-UNI",
+  "notabene_description": "USDC (unichain)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "unichain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "USDC",
+  "chainalysis_network": "Unichain",
+  "coinmarketcap_id": "3408"
+}
