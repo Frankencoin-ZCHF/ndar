@@ -5,8 +5,6 @@
   "decimals": "6",
   "coingecko_id": "usd-coin",
   "notabene_network": "unichain",
-  "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic",
   "chainalysis_asset": "USDC",
   "chainalysis_network": "Unichain",
   "coinmarketcap_id": "3408"
