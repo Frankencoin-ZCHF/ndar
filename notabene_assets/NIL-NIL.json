@@ -1,0 +1,9 @@
+{
+  "asset_type": "nillion:mainnet/native:nil",
+  "notabene_asset": "NIL-NIL",
+  "notabene_description": "Nillion (nillion)",
+  "decimals": "6",
+  "coingecko_id": "nillion",
+  "notabene_network": "nillion",
+  "coinmarketcap_id": "35702"
+}
