@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xb1d1eae60eea9525032a6dcb4c1ce336a1de71be",
+  "notabene_asset": "DRV-ETH",
+  "notabene_description": "DRV (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "derive",
+  "decimals": "18"
+}

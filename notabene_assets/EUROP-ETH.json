@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x888883b5f5d21fb10dfeb70e8f9722b9fb0e5e51",
+  "notabene_asset": "EUROP-ETH",
+  "notabene_description": "EUROP (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "schuman-europ",
+  "decimals": "6"
+}
