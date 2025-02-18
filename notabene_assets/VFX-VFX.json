@@ -1,0 +1,9 @@
+{
+  "asset_type": "vfx:mainnet/native:vfx",
+  "notabene_asset": "VFX-VFX",
+  "notabene_description": "Verifiedx (verifiedx)",
+  "decimals": "8",
+  "coingecko_id": "reserveblock",
+  "notabene_network": "verifiedx",
+  "coinmarketcap_id": "23464"
+}
