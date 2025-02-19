@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:3iQL8BFS2vE7mww4ehAqQHAsbmRNCrPxizWAT2Zfyr9y",
+  "notabene_asset": "VIRTUAL-SOL",
+  "notabene_description": "VIRTUAL (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "virtual-protocol",
+  "decimals": "9"
+}

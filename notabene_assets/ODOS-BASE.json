@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:8453/erc20:0xca73ed1815e5915489570014e024b7ebe65de679",
+  "notabene_asset": "ODOS-BASE",
+  "notabene_description": "ODOS (base)",
+  "notabene_network": "base",
+  "coingecko_id": "odos",
+  "decimals": "18"
+}

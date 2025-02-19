@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:LAYER4xPpTCb3QL8S9u41EAhAX7mhBn8Q6xMTwY2Yzc",
+  "notabene_asset": "LAYER-SOL",
+  "notabene_description": "LAYER (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "solayer",
+  "decimals": "9"
+}

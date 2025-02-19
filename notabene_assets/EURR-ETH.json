@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x50753cfaf86c094925bf976f218d043f8791e408",
+  "notabene_asset": "EURR-ETH",
+  "notabene_description": "EURR (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "stablr-euro",
+  "decimals": "6"
+}

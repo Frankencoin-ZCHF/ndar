@@ -1,0 +1,8 @@
+{
+  "asset_type": "sui:mainnet/coin:0xa99b8952d4f7d947ea77fe0ecdcc9e5fc0bcab2841d6e2a5aa00c3044e5544b5%3A%3Anavx%3A%3ANAVX",
+  "notabene_asset": "NAVX-SUI",
+  "notabene_description": "NAVX (sui)",
+  "notabene_network": "sui",
+  "coingecko_id": "navi",
+  "decimals": "9"
+}

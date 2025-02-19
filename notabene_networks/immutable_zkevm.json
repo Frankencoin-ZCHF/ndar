@@ -1,0 +1,5 @@
+{
+  "notabene_network": "immutable_zkevm",
+  "notabene_asset_sufix": "IMXZVEVM",
+  "caip2": "eip155:13371"
+}
