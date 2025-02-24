@@ -13,5 +13,6 @@
   "chainalysis_network": "Solana",
   "crystal_id": "0",
   "crystal_currency": "sol",
-  "merkle_blockchain": "24"
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
 }

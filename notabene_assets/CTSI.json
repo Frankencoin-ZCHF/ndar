@@ -11,5 +11,6 @@
   "chainalysis_network": "Ethereum",
   "crystal_id": "94889",
   "crystal_currency": "eth",
-  "merkle_blockchain": "1"
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
 }

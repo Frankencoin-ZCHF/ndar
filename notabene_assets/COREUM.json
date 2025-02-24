@@ -12,5 +12,6 @@
   "chainalysis_network": "XRP",
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
-  "merkle_blockchain": "4"
+  "merkle_blockchain": "4",
+  "scorechain_blockchain": "RIPPLE"
 }

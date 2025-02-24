@@ -4,5 +4,6 @@
   "notabene_description": "TURBO (solana)",
   "notabene_network": "solana",
   "coingecko_id": "turbo",
-  "decimals": "8"
+  "decimals": "8",
+  "scorechain_blockchain": "SOLANA"
 }

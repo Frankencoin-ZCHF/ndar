@@ -11,5 +11,6 @@
   "crystal_currency": "trx",
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
-  "merkle_blockchain": "10"
+  "merkle_blockchain": "10",
+  "scorechain_blockchain": "TRON"
 }

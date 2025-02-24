@@ -10,5 +10,6 @@
   "chainalysis_asset": "MONKY",
   "chainalysis_network": "Binance_Smart_Chain",
   "coinmarketcap_id": "34610",
-  "merkle_blockchain": "8"
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
 }

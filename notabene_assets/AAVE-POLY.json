@@ -14,5 +14,6 @@
   "chainalysis_network": "Polygon",
   "crystal_id": "93",
   "crystal_currency": "matic",
-  "merkle_blockchain": "9"
+  "merkle_blockchain": "9",
+  "scorechain_blockchain": "POLYGON"
 }

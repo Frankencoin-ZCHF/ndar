@@ -7,5 +7,6 @@
   "notabene_network": "ethereum",
   "chainalysis_asset": "WXRP",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "27540"
+  "coinmarketcap_id": "27540",
+  "scorechain_blockchain": "ETHEREUM"
 }

@@ -4,5 +4,6 @@
   "notabene_description": "VAIX (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "vectorspace",
-  "decimals": "18"
+  "decimals": "18",
+  "scorechain_blockchain": "ETHEREUM"
 }

@@ -13,5 +13,6 @@
   "trmlabs_chain": "polygon",
   "crystal_id": "83",
   "crystal_currency": "matic",
-  "merkle_blockchain": "9"
+  "merkle_blockchain": "9",
+  "scorechain_blockchain": "POLYGON"
 }

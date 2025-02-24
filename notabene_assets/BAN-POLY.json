@@ -12,5 +12,6 @@
   "elliptic_blockchain": "holistic",
   "crystal_id": "194",
   "crystal_currency": "matic",
-  "merkle_blockchain": "9"
+  "merkle_blockchain": "9",
+  "scorechain_blockchain": "POLYGON"
 }

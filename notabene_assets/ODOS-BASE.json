@@ -4,5 +4,6 @@
   "notabene_description": "ODOS (base)",
   "notabene_network": "base",
   "coingecko_id": "odos",
-  "decimals": "18"
+  "decimals": "18",
+  "scorechain_blockchain": "BASE"
 }

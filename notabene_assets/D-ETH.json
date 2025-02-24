@@ -7,5 +7,6 @@
   "notabene_network": "ethereum",
   "chainalysis_asset": "D",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "11374"
+  "coinmarketcap_id": "11374",
+  "scorechain_blockchain": "ETHEREUM"
 }

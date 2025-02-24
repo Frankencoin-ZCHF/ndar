@@ -10,5 +10,6 @@
   "chainalysis_asset": "SIGMA",
   "chainalysis_network": "Solana",
   "coinmarketcap_id": "32498",
-  "merkle_blockchain": "24"
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
 }

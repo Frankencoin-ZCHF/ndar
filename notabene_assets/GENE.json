@@ -11,5 +11,6 @@
   "crystal_currency": "eth",
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
-  "merkle_blockchain": "24"
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
 }

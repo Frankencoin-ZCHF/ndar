@@ -9,5 +9,6 @@
   "chainalysis_network": "Dash",
   "crystal_id": "0",
   "crystal_currency": "dash",
-  "merkle_blockchain": "23"
+  "merkle_blockchain": "23",
+  "scorechain_blockchain": "DASH"
 }

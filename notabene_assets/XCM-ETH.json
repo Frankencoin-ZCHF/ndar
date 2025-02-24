@@ -4,5 +4,6 @@
   "notabene_description": "XCM (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "coinmetro",
-  "decimals": "18"
+  "decimals": "18",
+  "scorechain_blockchain": "ETHEREUM"
 }

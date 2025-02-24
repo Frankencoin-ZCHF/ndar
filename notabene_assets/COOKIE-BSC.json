@@ -4,5 +4,6 @@
   "notabene_description": "COOKIE (binance_smart_chain)",
   "notabene_network": "binance_smart_chain",
   "coingecko_id": "cookie",
-  "decimals": "18"
+  "decimals": "18",
+  "scorechain_blockchain": "BSC"
 }

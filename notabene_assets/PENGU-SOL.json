@@ -10,5 +10,6 @@
   "chainalysis_asset": "PENGU",
   "chainalysis_network": "Solana",
   "coinmarketcap_id": "34466",
-  "merkle_blockchain": "24"
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
 }

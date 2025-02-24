@@ -10,5 +10,6 @@
   "chainalysis_asset": "SONIC",
   "chainalysis_network": "Solana",
   "coinmarketcap_id": "35051",
-  "merkle_blockchain": "24"
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
 }

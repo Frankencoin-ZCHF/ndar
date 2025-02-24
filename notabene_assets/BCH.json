@@ -11,5 +11,6 @@
   "chainalysis_network": "Bitcoin_Cash",
   "crystal_id": "0",
   "crystal_currency": "bch",
-  "merkle_blockchain": "3"
+  "merkle_blockchain": "3",
+  "scorechain_blockchain": "BITCOINCASH"
 }

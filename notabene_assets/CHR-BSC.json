@@ -12,5 +12,6 @@
   "chainalysis_asset": "CHR",
   "coinmarketcap_id": "3978",
   "chainalysis_network": "Binance_Smart_Chain",
-  "merkle_blockchain": "8"
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
 }

@@ -10,5 +10,6 @@
   "chainalysis_asset": "ZRC",
   "chainalysis_network": "Ethereum",
   "coinmarketcap_id": "29711",
-  "merkle_blockchain": "1"
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
 }

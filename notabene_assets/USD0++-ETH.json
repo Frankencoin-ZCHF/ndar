@@ -7,5 +7,6 @@
   "notabene_network": "ethereum",
   "chainalysis_asset": "USD0++",
   "chainalysis_network": "Ethereum",
-  "merkle_blockchain": "1"
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
 }

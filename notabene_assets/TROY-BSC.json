@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "TROY",
   "chainalysis_network": "Binance_Smart_Chain",
-  "coinmarketcap_id": "5007"
+  "coinmarketcap_id": "5007",
+  "scorechain_blockchain": "BSC"
 }

@@ -7,5 +7,6 @@
   "notabene_network": "binance_smart_chain",
   "chainalysis_asset": "CYBER",
   "chainalysis_network": "Binance_Smart_Chain",
-  "coinmarketcap_id": "24781"
+  "coinmarketcap_id": "24781",
+  "scorechain_blockchain": "BSC"
 }

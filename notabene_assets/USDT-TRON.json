@@ -13,5 +13,6 @@
   "trmlabs_chain": "tron",
   "crystal_id": "9",
   "crystal_currency": "trx",
-  "merkle_blockchain": "10"
+  "merkle_blockchain": "10",
+  "scorechain_blockchain": "TRON"
 }

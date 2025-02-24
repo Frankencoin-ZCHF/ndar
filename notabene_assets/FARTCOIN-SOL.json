@@ -8,5 +8,6 @@
   "chainalysis_asset": "FARTCOIN",
   "chainalysis_network": "Solana",
   "coinmarketcap_id": "33597",
-  "merkle_blockchain": "24"
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
 }

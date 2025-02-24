@@ -8,5 +8,6 @@
   "chainalysis_asset": "HFT",
   "chainalysis_network": "Binance_Smart_Chain",
   "coinmarketcap_id": "22461",
-  "merkle_blockchain": "8"
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
 }

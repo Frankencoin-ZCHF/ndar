@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "TALENT",
   "chainalysis_network": "Base",
-  "coinmarketcap_id": "33500"
+  "coinmarketcap_id": "33500",
+  "scorechain_blockchain": "BASE"
 }

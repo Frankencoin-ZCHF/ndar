@@ -4,5 +4,6 @@
   "notabene_description": "WHL (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "whaleroom",
-  "decimals": "18"
+  "decimals": "18",
+  "scorechain_blockchain": "ETHEREUM"
 }

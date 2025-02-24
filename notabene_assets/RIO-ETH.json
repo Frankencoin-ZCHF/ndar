@@ -4,5 +4,6 @@
   "notabene_description": "RIO (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "realio-network",
-  "decimals": "18"
+  "decimals": "18",
+  "scorechain_blockchain": "ETHEREUM"
 }

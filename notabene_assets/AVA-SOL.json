@@ -7,5 +7,6 @@
   "notabene_network": "solana",
   "chainalysis_asset": "AVA",
   "chainalysis_network": "Solana",
-  "coinmarketcap_id": "34116"
+  "coinmarketcap_id": "34116",
+  "scorechain_blockchain": "SOLANA"
 }

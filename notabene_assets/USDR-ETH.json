@@ -4,5 +4,6 @@
   "notabene_description": "USDR (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "stablr-usd",
-  "decimals": "6"
+  "decimals": "6",
+  "scorechain_blockchain": "ETHEREUM"
 }

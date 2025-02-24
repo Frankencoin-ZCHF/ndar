@@ -9,5 +9,6 @@
   "trmlabs_chain": "binance_smart_chain, ethereum, fantom",
   "chainalysis_asset": "SYN",
   "chainalysis_network": "Binance_Smart_Chain",
-  "coinmarketcap_id": "12147"
+  "coinmarketcap_id": "12147",
+  "scorechain_blockchain": "BSC"
 }

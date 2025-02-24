@@ -4,5 +4,6 @@
   "notabene_description": "DRV (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "derive",
-  "decimals": "18"
+  "decimals": "18",
+  "scorechain_blockchain": "ETHEREUM"
 }

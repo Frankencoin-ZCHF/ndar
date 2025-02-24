@@ -13,5 +13,6 @@
   "crystal_currency": "eth",
   "trmlabs_asset": "usdt",
   "trmlabs_chain": "ethereum",
-  "merkle_blockchain": "1"
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
 }

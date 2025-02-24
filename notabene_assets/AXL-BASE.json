@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "AXL",
   "chainalysis_network": "Base",
-  "coinmarketcap_id": "17799"
+  "coinmarketcap_id": "17799",
+  "scorechain_blockchain": "BASE"
 }

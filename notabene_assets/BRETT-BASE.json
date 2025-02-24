@@ -8,5 +8,6 @@
   "chainalysis_asset": "BRETT",
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
-  "chainalysis_network": "Base"
+  "chainalysis_network": "Base",
+  "scorechain_blockchain": "BASE"
 }

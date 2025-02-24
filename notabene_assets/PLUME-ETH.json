@@ -4,5 +4,6 @@
   "notabene_description": "PLUME (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "plume",
-  "decimals": "18"
+  "decimals": "18",
+  "scorechain_blockchain": "ETHEREUM"
 }
