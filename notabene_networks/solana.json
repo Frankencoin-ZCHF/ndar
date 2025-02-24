@@ -9,5 +9,6 @@
   "blockchain_explorer": "https://solscan.io/",
   "elliptic_blockchain": "holistic",
   "crystal_currency": "sol",
-  "merkle_blockchain": "24"
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
 }

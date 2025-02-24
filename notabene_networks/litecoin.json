@@ -4,5 +4,6 @@
   "caip2": "bip122:12a765e31ffd4059bada1e25190f6e98",
   "elliptic_blockchain": "holistic",
   "crystal_currency": "ltc",
-  "merkle_blockchain": "2"
+  "merkle_blockchain": "2",
+  "scorechain_blockchain": "LITECOIN"
 }

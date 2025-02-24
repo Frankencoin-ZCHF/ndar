@@ -8,5 +8,6 @@
   "notabene_asset_sufix": "XTZ",
   "elliptic_blockchain": "holistic",
   "crystal_currency": "xtz",
-  "merkle_blockchain": "94"
+  "merkle_blockchain": "94",
+  "scorechain_blockchain": "TEZOS"
 }

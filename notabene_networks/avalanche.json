@@ -6,5 +6,6 @@
   "chainalysis_network": "Avalanche",
   "elliptic_blockchain": "holistic",
   "crystal_currency": "avax",
-  "merkle_blockchain": "25"
+  "merkle_blockchain": "25",
+  "scorechain_blockchain": "AVALANCHE"
 }

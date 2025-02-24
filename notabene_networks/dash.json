@@ -3,5 +3,6 @@
   "chainalysis_network": "Dash",
   "caip2": "dash:mainnet",
   "crystal_currency": "dash",
-  "merkle_blockchain": "23"
+  "merkle_blockchain": "23",
+  "scorechain_blockchain": "DASH"
 }
