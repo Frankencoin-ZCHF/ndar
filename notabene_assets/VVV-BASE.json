@@ -7,5 +7,6 @@
   "notabene_network": "base",
   "chainalysis_asset": "VVV",
   "chainalysis_network": "Base",
-  "coinmarketcap_id": "35509"
+  "coinmarketcap_id": "35509",
+  "scorechain_blockchain": "BASE"
 }

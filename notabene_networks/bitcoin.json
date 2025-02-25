@@ -4,5 +4,6 @@
   "caip2": "bip122:000000000019d6689c085ae165831e93",
   "elliptic_blockchain": "holistic",
   "crystal_currency": "btc",
-  "merkle_blockchain": "0"
+  "merkle_blockchain": "0",
+  "scorechain_blockchain": "BITCOIN"
 }

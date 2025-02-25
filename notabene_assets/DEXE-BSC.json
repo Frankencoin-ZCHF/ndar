@@ -7,5 +7,6 @@
   "notabene_network": "binance_smart_chain",
   "chainalysis_asset": "DEXE",
   "chainalysis_network": "Binance_Smart_Chain",
-  "coinmarketcap_id": "7326"
+  "coinmarketcap_id": "7326",
+  "scorechain_blockchain": "BSC"
 }

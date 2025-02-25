@@ -10,5 +10,6 @@
   "chainalysis_asset": "VIS",
   "chainalysis_network": "ethereum",
   "coinfirm_asset_type": "VIS",
-  "merkle_blockchain": "1"
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
 }

@@ -4,5 +4,6 @@
   "notabene_description": "BUTTHOLE (solana)",
   "notabene_network": "solana",
   "coingecko_id": "butthole-coin",
-  "decimals": "6"
+  "decimals": "6",
+  "scorechain_blockchain": "SOLANA"
 }

@@ -4,5 +4,6 @@
   "notabene_description": "JAILSTOOL (solana)",
   "notabene_network": "solana",
   "coingecko_id": "stool-prisondente",
-  "decimals": "6"
+  "decimals": "6",
+  "scorechain_blockchain": "SOLANA"
 }

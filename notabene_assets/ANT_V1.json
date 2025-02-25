@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "ANT_V1",
   "chainalysis_network": "Ethereum",
-  "merkle_blockchain": "1"
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
 }

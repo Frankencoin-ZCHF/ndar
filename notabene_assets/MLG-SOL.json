@@ -4,5 +4,6 @@
   "notabene_description": "MLG (solana)",
   "notabene_network": "solana",
   "coingecko_id": "360noscope420blazeit",
-  "decimals": "6"
+  "decimals": "6",
+  "scorechain_blockchain": "SOLANA"
 }

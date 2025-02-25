@@ -4,5 +4,6 @@
   "notabene_description": "LAYER (solana)",
   "notabene_network": "solana",
   "coingecko_id": "solayer",
-  "decimals": "9"
+  "decimals": "9",
+  "scorechain_blockchain": "SOLANA"
 }

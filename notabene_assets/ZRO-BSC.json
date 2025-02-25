@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "ZRO",
   "chainalysis_network": "Binance_Smart_Chain",
-  "coinmarketcap_id": "26997"
+  "coinmarketcap_id": "26997",
+  "scorechain_blockchain": "BSC"
 }

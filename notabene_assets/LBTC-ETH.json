@@ -10,5 +10,6 @@
   "chainalysis_asset": "LBTC",
   "chainalysis_network": "Ethereum",
   "coinmarketcap_id": "33652",
-  "merkle_blockchain": "1"
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
 }

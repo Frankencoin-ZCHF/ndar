@@ -8,5 +8,6 @@
   ],
   "elliptic_blockchain": "holistic",
   "crystal_currency": "xrp",
-  "merkle_blockchain": "4"
+  "merkle_blockchain": "4",
+  "scorechain_blockchain": "RIPPLE"
 }

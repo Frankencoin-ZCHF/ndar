@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "WOLF",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "30902"
+  "coinmarketcap_id": "30902",
+  "scorechain_blockchain": "ETHEREUM"
 }

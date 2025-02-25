@@ -12,5 +12,6 @@
   "coinmarketcap_id": "5488",
   "crystal_id": "1583",
   "crystal_currency": "trx",
-  "merkle_blockchain": "10"
+  "merkle_blockchain": "10",
+  "scorechain_blockchain": "TRON"
 }

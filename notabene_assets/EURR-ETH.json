@@ -4,5 +4,6 @@
   "notabene_description": "EURR (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "stablr-euro",
-  "decimals": "6"
+  "decimals": "6",
+  "scorechain_blockchain": "ETHEREUM"
 }

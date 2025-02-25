@@ -11,5 +11,6 @@
   "elliptic_blockchain": "holistic",
   "crystal_id": "225974",
   "crystal_currency": "eth",
-  "merkle_blockchain": "1"
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
 }

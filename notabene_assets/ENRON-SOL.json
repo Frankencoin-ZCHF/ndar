@@ -9,5 +9,6 @@
   "chainalysis_asset": "ENRON",
   "chainalysis_network": "Solana",
   "coinmarketcap_id": "35603",
-  "merkle_blockchain": "24"
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
 }

@@ -4,5 +4,6 @@
   "notabene_description": "DNA (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "encrypgen",
-  "decimals": "18"
+  "decimals": "18",
+  "scorechain_blockchain": "ETHEREUM"
 }

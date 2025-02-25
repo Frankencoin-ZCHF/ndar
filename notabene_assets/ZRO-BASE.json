@@ -7,5 +7,6 @@
   "notabene_network": "base",
   "chainalysis_asset": "ZRO",
   "chainalysis_network": "Base",
-  "coinmarketcap_id": "26997"
+  "coinmarketcap_id": "26997",
+  "scorechain_blockchain": "BASE"
 }

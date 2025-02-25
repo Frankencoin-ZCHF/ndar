@@ -7,5 +7,6 @@
   "notabene_network": "binance_smart_chain",
   "chainalysis_asset": "LISTA",
   "chainalysis_network": "Binance_Smart_Chain",
-  "coinmarketcap_id": "21533"
+  "coinmarketcap_id": "21533",
+  "scorechain_blockchain": "BSC"
 }

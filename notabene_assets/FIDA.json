@@ -12,5 +12,6 @@
   "trmlabs_asset": "bonfida",
   "trmlabs_chain": "solana",
   "chainalysis_network": "Solana",
-  "merkle_blockchain": "24"
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
 }

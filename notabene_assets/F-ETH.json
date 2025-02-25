@@ -10,5 +10,6 @@
   "chainalysis_asset": "F",
   "chainalysis_network": "Ethereum",
   "coinmarketcap_id": "34297",
-  "merkle_blockchain": "1"
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
 }

@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "AIXBT",
   "chainalysis_network": "Base",
-  "coinmarketcap_id": "34103"
+  "coinmarketcap_id": "34103",
+  "scorechain_blockchain": "BASE"
 }

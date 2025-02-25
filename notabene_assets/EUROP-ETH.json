@@ -4,5 +4,6 @@
   "notabene_description": "EUROP (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "schuman-europ",
-  "decimals": "6"
+  "decimals": "6",
+  "scorechain_blockchain": "ETHEREUM"
 }

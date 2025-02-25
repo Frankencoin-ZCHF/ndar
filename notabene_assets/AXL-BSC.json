@@ -9,5 +9,6 @@
   "trmlabs_chain": "binance_smart_chain, ethereum, polygon",
   "chainalysis_asset": "AXL",
   "chainalysis_network": "Binance_Smart_Chain",
-  "coinmarketcap_id": "17799"
+  "coinmarketcap_id": "17799",
+  "scorechain_blockchain": "BSC"
 }

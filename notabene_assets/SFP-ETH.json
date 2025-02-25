@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "SFP",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "8119"
+  "coinmarketcap_id": "8119",
+  "scorechain_blockchain": "ETHEREUM"
 }

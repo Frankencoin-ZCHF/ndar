@@ -10,5 +10,6 @@
   "chainalysis_asset": "TIA",
   "chainalysis_network": "ethereum",
   "coinfirm_asset_type": "TIA",
-  "merkle_blockchain": "1"
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
 }

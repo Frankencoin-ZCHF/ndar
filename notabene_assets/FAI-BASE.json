@@ -4,5 +4,6 @@
   "notabene_description": "FAI (base)",
   "notabene_network": "base",
   "coingecko_id": "freysa-ai",
-  "decimals": "18"
+  "decimals": "18",
+  "scorechain_blockchain": "BASE"
 }

@@ -10,5 +10,6 @@
   "chainalysis_asset": "MOVE",
   "chainalysis_network": "Ethereum",
   "coinmarketcap_id": "32452",
-  "merkle_blockchain": "1"
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
 }

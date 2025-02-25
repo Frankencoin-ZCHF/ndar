@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "RDNT",
   "chainalysis_network": "Base",
-  "coinmarketcap_id": "21106"
+  "coinmarketcap_id": "21106",
+  "scorechain_blockchain": "BASE"
 }

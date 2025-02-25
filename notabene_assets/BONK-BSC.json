@@ -12,5 +12,6 @@
   "chainalysis_asset": "BONK",
   "chainalysis_network": "Binance_Smart_Chain",
   "coinmarketcap_id": "23095",
-  "merkle_blockchain": "8"
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
 }

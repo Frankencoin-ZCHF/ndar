@@ -10,5 +10,6 @@
   "chainalysis_asset": "CAGA",
   "chainalysis_network": "Ethereum",
   "coinmarketcap_id": "28395",
-  "merkle_blockchain": "1"
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
 }

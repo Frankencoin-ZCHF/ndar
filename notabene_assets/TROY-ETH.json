@@ -11,5 +11,6 @@
   "trmlabs_chain": "ethereum",
   "chainalysis_asset": "TROY",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "5007"
+  "coinmarketcap_id": "5007",
+  "scorechain_blockchain": "ETHEREUM"
 }

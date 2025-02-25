@@ -10,5 +10,6 @@
   "chainalysis_asset": "FUEL",
   "chainalysis_network": "Ethereum",
   "coinmarketcap_id": "24087",
-  "merkle_blockchain": "1"
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
 }

@@ -13,5 +13,6 @@
   "coinmarketcap_id": "3773",
   "crystal_id": "694306",
   "crystal_currency": "bsc",
-  "merkle_blockchain": "8"
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
 }

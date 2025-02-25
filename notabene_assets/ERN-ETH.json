@@ -9,5 +9,6 @@
   "trmlabs_chain": "ethereum",
   "chainalysis_asset": "ERN",
   "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "8615"
+  "coinmarketcap_id": "8615",
+  "scorechain_blockchain": "ETHEREUM"
 }

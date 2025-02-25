@@ -4,5 +4,6 @@
   "notabene_description": "UFD (solana)",
   "notabene_network": "solana",
   "coingecko_id": "unicorn-fart-dust",
-  "decimals": "6"
+  "decimals": "6",
+  "scorechain_blockchain": "SOLANA"
 }

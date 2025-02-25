@@ -10,5 +10,6 @@
   "chainalysis_asset": "BZR",
   "chainalysis_network": "Ethereum",
   "coinmarketcap_id": "24554",
-  "merkle_blockchain": "1"
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
 }

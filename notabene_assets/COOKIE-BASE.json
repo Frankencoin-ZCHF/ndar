@@ -7,5 +7,6 @@
   "notabene_network": "base",
   "chainalysis_asset": "COOKIE",
   "chainalysis_network": "Base",
-  "coinmarketcap_id": "31838"
+  "coinmarketcap_id": "31838",
+  "scorechain_blockchain": "BASE"
 }

@@ -4,5 +4,6 @@
   "notabene_description": "LGCT (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "legacy-token",
-  "decimals": "18"
+  "decimals": "18",
+  "scorechain_blockchain": "ETHEREUM"
 }

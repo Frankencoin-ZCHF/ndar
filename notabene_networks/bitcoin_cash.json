@@ -3,5 +3,6 @@
   "chainalysis_network": "Bitcoin_Cash",
   "caip2": "bip122:0000000000000000011865af4122fe3b",
   "crystal_currency": "bch",
-  "merkle_blockchain": "3"
+  "merkle_blockchain": "3",
+  "scorechain_blockchain": "BITCOINCASH"
 }

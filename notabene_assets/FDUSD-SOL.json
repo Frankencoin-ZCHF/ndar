@@ -7,5 +7,6 @@
   "notabene_network": "solana",
   "chainalysis_asset": "FDUSD",
   "chainalysis_network": "Solana",
-  "coinmarketcap_id": "26081"
+  "coinmarketcap_id": "26081",
+  "scorechain_blockchain": "SOLANA"
 }

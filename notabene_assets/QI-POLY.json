@@ -10,5 +10,6 @@
   "coinmarketcap_id": "10237",
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
-  "merkle_blockchain": "9"
+  "merkle_blockchain": "9",
+  "scorechain_blockchain": "POLYGON"
 }

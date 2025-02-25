@@ -8,5 +8,6 @@
   ],
   "elliptic_blockchain": "holistic",
   "crystal_currency": "trx",
-  "merkle_blockchain": "10"
+  "merkle_blockchain": "10",
+  "scorechain_blockchain": "TRON"
 }

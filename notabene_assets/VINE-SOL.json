@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "VINE",
   "chainalysis_network": "Solana",
-  "coinmarketcap_id": "35421"
+  "coinmarketcap_id": "35421",
+  "scorechain_blockchain": "SOLANA"
 }
