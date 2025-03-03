@@ -1,5 +1,5 @@
 {
-  "asset_type": "dogecoin:main/slip44:4",
+  "asset_type": "bip122:1a91e3dace36e2be3bf030a65679fe82/slip44:4",
   "notabene_asset": "DOGE",
   "notabene_description": "Dogecoin",
   "decimals": "8",

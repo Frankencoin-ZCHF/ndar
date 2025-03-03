@@ -1,7 +1,7 @@
 {
   "notabene_network": "doge",
   "chainalysis_network": "Dogecoin",
-  "caip2": "dogecoin:main",
+  "caip2": "bip122:1a91e3dace36e2be3bf030a65679fe82",
   "elliptic_blockchain": "holistic",
   "crystal_currency": "dc"
 }
