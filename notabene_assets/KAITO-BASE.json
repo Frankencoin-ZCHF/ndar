@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:8453/erc20:0x98d0baa52b2d063e780de12f615f963fe8537553",
+  "notabene_asset": "KAITO-BASE",
+  "notabene_description": "KAITO (base)",
+  "notabene_network": "base",
+  "coingecko_id": "kaito",
+  "decimals": "18"
+}

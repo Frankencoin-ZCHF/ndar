@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x3f80b1c54ae920be41a77f8b902259d48cf24ccf",
+  "notabene_asset": "KERNEL-ETH",
+  "notabene_description": "KERNEL (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "kernel-2",
+  "decimals": "18"
+}
