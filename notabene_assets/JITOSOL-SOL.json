@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:J1toso1uCk3RLmjorhTtrVwY9HJ7X8V9yYac6Y7kGCPn",
+  "notabene_asset": "JITOSOL-SOL",
+  "notabene_description": "JITOSOL (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "jito-staked-sol",
+  "decimals": "9"
+}

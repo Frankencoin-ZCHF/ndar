@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:42161/erc20:0xdadeca1167fe47499e53eb50f261103630974905",
+  "notabene_asset": "NRN-ARB",
+  "notabene_description": "NRN (arbitrum-one)",
+  "notabene_network": "arbitrum-one",
+  "coingecko_id": "neuron",
+  "decimals": "18"
+}

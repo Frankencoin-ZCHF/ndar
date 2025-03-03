@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:43114/erc20:0xffff003a6bad9b743d658048742935fffe2b6ed7",
+  "notabene_asset": "KET-AVAX",
+  "notabene_description": "KET (avalanche)",
+  "notabene_network": "avalanche",
+  "coingecko_id": "ket",
+  "decimals": "18"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x103071da56e7cd95b415320760d6a0ddc4da1ca5",
+  "notabene_asset": "XTER-BSC",
+  "notabene_description": "XTER (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "xterio",
+  "decimals": "18"
+}
