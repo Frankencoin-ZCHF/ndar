@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:8453/erc20:0x20D1c515e38aE9c345836853E2af98455F919637",
+  "notabene_asset": "ZCHF-BASE",
+  "notabene_description": "Frankencoin (base)",
+  "decimals": "18",
+  "coingecko_id": "frankencoin",
+  "notabene_network": "base",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "ZCHF",
+  "chainalysis_network": "Base",
+  "coinmarketcap_id": "31379"
+}
