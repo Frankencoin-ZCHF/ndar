@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:43114/erc20:0x714f020c54cc9d104b6f4f6998c63ce2a31d1888",
+  "notabene_asset": "FITFI-AVAX",
+  "notabene_description": "FITFI (avalanche)",
+  "notabene_network": "avalanche",
+  "coingecko_id": "step-app-fitfi",
+  "decimals": "18"
+}

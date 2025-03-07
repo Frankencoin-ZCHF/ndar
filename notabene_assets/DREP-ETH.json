@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x3ab6ed69ef663bd986ee59205ccad8a20f98b4c2",
+  "notabene_asset": "DREP-ETH",
+  "notabene_description": "DREP (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "drep-new",
+  "decimals": "18"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xa0ef786bf476fe0810408caba05e536ac800ff86",
+  "notabene_asset": "MYRIA-ETH",
+  "notabene_description": "MYRIA (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "myria",
+  "decimals": "18"
+}
