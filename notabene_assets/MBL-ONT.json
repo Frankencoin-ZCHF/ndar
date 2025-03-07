@@ -1,0 +1,9 @@
+{
+  "asset_type": "ontology:mainnet/orc20:e5a49d7fd57e7178e189d3965d1ee64368a1036d",
+  "notabene_asset": "MBL-ONT",
+  "notabene_description": "MovieBloc (ontology)",
+  "decimals": "8",
+  "coingecko_id": "moviebloc",
+  "notabene_network": "ontology",
+  "coinmarketcap_id": "4038"
+}
