@@ -1,0 +1,9 @@
+{
+  "asset_type": "cosmos:osmosis-1/ibc:dym",
+  "notabene_asset": "DYM-OSMO",
+  "notabene_description": "Dymension (osmosis)",
+  "decimals": "18",
+  "coingecko_id": "dymension",
+  "notabene_network": "osmosis",
+  "coinmarketcap_id": "28932"
+}
