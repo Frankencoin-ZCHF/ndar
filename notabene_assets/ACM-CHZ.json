@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:88888/erc20:0xf9c0f80a6c67b1b39bddf00ecd57f2533ef5b688",
+  "notabene_asset": "ACM-CHZ",
+  "notabene_description": "AC Milan Fan Token (chiliz)",
+  "decimals": "0",
+  "coingecko_id": "ac-milan-fan-token",
+  "notabene_network": "chiliz",
+  "coinmarketcap_id": "8538"
+}
