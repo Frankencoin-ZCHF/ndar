@@ -1,0 +1,10 @@
+{
+  "asset_type": "cosmos:osmosis-1/ibc:ctk",
+  "notabene_asset": "CTK-OSMO",
+  "notabene_description": "Shentu (osmosis)",
+  "decimals": "6",
+  "coingecko_id": "certik",
+  "notabene_network": "osmosis",
+  "chainalysis_asset": "CTK",
+  "coinmarketcap_id": "4807"
+}
