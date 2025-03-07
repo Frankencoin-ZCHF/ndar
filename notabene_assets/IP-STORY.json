@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:1514/native:ip",
+  "notabene_asset": "IP-STORY",
+  "notabene_description": "Story (story)",
+  "decimals": "18",
+  "coingecko_id": "story-2",
+  "notabene_network": "story",
+  "coinmarketcap_id": "35626"
+}
