@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:AUSD1jCcCyPLybk1YnvPWsHQSrZ46dxwoMniN4N2UEB9",
+  "notabene_asset": "AUSD-SOL",
+  "notabene_description": "AUSD (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "agora-dollar",
+  "decimals": "6"
+}

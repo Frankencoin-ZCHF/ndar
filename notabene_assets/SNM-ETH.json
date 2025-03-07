@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x46d0dac0926fa16707042cadc23f1eb4141fe86b",
+  "notabene_asset": "SNM-ETH",
+  "notabene_description": "SNM (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "sonm",
+  "decimals": "18"
+}

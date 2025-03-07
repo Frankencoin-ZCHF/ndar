@@ -1,0 +1,9 @@
+{
+  "asset_type": "polkadot:1459b0204b92719ffc978c5da3d6a205/native:anlog",
+  "notabene_asset": "ANLOG-ANLOG",
+  "notabene_description": "Analog (analog)",
+  "decimals": "12",
+  "coingecko_id": "analog",
+  "notabene_network": "analog",
+  "coinmarketcap_id": "35651"
+}
