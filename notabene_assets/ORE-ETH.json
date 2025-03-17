@@ -3,5 +3,6 @@
   "notabene_asset": "ORE-ETH",
   "notabene_description": "Open Rights Exchange (ethereum)",
   "decimals": "18",
-  "notabene_network": "ethereum"
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "12743"
 }
