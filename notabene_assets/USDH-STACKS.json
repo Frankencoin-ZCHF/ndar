@@ -1,0 +1,10 @@
+{
+  "asset_type": "stacks:mainnet/token:SPN5AKG35QZSK2M8GAMR4AFX45659RJHDW353HSG.usdh-token-v1",
+  "notabene_asset": "USDH-STACKS",
+  "notabene_description": "Hermetica USDh (stacks)",
+  "decimals": "8",
+  "coingecko_id": "hermetica-usdh",
+  "notabene_network": "stacks",
+  "chainalysis_asset": "USDH",
+  "chainalysis_network": "Stacks"
+}
