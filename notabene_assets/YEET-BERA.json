@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:80094/erc20:0x08a38caa631de329ff2dad1656ce789f31af3142",
+  "notabene_asset": "YEET-BERA",
+  "notabene_description": "Yeet (berachain)",
+  "decimals": "18",
+  "coingecko_id": "yeet",
+  "notabene_network": "berachain",
+  "coinmarketcap_id": "35337"
+}
