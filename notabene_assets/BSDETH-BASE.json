@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:8453/erc20:0xcb327b99ff831bf8223cced12b1338ff3aa322ff",
+  "notabene_asset": "BSDETH-BASE",
+  "notabene_description": "BSDETH (base)",
+  "notabene_network": "base",
+  "coingecko_id": "based-eth",
+  "decimals": "18"
+}

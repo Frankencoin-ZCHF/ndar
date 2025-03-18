@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:8453/erc20:0x1bc0c42215582d5a085795f4badbac3ff36d1bcb",
+  "notabene_asset": "CLANKER-BASE",
+  "notabene_description": "CLANKER (base)",
+  "notabene_network": "base",
+  "coingecko_id": "tokenbot-2",
+  "decimals": "18"
+}

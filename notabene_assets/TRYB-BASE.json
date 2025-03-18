@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:8453/erc20:0xfb8718a69aed7726afb3f04d2bd4bfde1bdcb294",
+  "notabene_asset": "TRYB-BASE",
+  "notabene_description": "TRYB (base)",
+  "notabene_network": "base",
+  "coingecko_id": "bilira",
+  "decimals": "6"
+}

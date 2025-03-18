@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:137/erc20:0x4fb71290ac171e1d144f7221d882becac7196eb5",
+  "notabene_asset": "TRYB-POLY",
+  "notabene_description": "TRYB (polygon)",
+  "notabene_network": "polygon",
+  "coingecko_id": "bilira",
+  "decimals": "6"
+}

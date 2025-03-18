@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:HNg5PYJmtqcmzXrv6S9zP1CDKk5BgDuyFBxbvNApump",
+  "notabene_asset": "ALCH-SOL",
+  "notabene_description": "ALCH (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "alchemist-ai",
+  "decimals": "6"
+}
