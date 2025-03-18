@@ -1,0 +1,9 @@
+{
+  "asset_type": "steem:mainnet/slip44:135",
+  "notabene_asset": "STEEM-STEEM",
+  "notabene_description": "Steem (steem)",
+  "decimals": "3",
+  "coingecko_id": "steem",
+  "notabene_network": "steem",
+  "coinmarketcap_id": "1230"
+}
