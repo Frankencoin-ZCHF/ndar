@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:80094/erc20:0xecac9c5f704e954931349da37f60e39f515c11c1",
+  "notabene_asset": "LBTC-BERA",
+  "notabene_description": "Lombard Staked BTC (berachain)",
+  "decimals": "8",
+  "coingecko_id": "lombard-staked-btc",
+  "notabene_network": "berachain",
+  "coinmarketcap_id": "33652"
+}
