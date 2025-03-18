@@ -1,0 +1,10 @@
+{
+  "asset_type": "stacks:mainnet/token:SM3VDXK3WZZSA84XXFKAFAF15NNZX32CTSG82JFQ4.sbtc-token",
+  "notabene_asset": "SBTC-STACKS",
+  "notabene_description": "sBTC (stacks)",
+  "decimals": "8",
+  "coingecko_id": "sbtc-2",
+  "notabene_network": "stacks",
+  "chainalysis_asset": "SBTC",
+  "chainalysis_network": "Stacks"
+}

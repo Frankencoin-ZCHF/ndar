@@ -3,5 +3,6 @@
   "caip2": "stacks:mainnet",
   "chainalysis_network": "Stacks",
   "crystal_currency": "stx",
-  "merkle_blockchain": "83"
+  "merkle_blockchain": "83",
+  "notabene_asset_sufix": "STACKS"
 }

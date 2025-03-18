@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:43114/erc20:0x564a341df6c126f90cf3ecb92120fd7190acb401",
+  "notabene_asset": "TRYB-AVAX",
+  "notabene_description": "TRYB (avalanche)",
+  "notabene_network": "avalanche",
+  "coingecko_id": "bilira",
+  "decimals": "6"
+}

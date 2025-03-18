@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0xc1fdbed7dac39cae2ccc0748f7a80dc446f6a594",
+  "notabene_asset": "TRYB-BSC",
+  "notabene_description": "TRYB (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "bilira",
+  "decimals": "6"
+}

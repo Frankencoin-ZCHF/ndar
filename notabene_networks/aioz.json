@@ -1,0 +1,6 @@
+{
+  "notabene_network": "aioz",
+  "caip2": "cosmos:aioz_168-1",
+  "notabene_asset_sufix": "AIOZ",
+  "caip19_asset_namespaces": ["slip44","ibc"]
+}

@@ -1,0 +1,9 @@
+{
+  "asset_type": "cosmos:aioz_168-1/slip44:989",
+  "notabene_asset": "AIOZ-AIOZ",
+  "notabene_description": "AIOZ Network (aioz)",
+  "decimals": "18",
+  "coingecko_id": "aioz-network",
+  "notabene_network": "aioz",
+  "coinmarketcap_id": "9104"
+}
