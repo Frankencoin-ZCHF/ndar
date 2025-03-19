@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:41455/slip44:643",
+  "notabene_asset": "AZERO-AZEROEVM",
+  "notabene_description": "Aleph Zero (aleph_zero_evm)",
+  "decimals": "18",
+  "coingecko_id": "aleph-zero",
+  "notabene_network": "aleph_zero_evm",
+  "coinmarketcap_id": "11976"
+}

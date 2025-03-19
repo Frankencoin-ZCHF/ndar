@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:13371/erc20:0xfB457ea0990468FaB7ee53ecb9239dC45bD5a7D8",
+  "notabene_asset": "MBX-IMXZKEVM",
+  "notabene_description": "Marblex (immutable_zkevm)",
+  "decimals": "18",
+  "coingecko_id": "marblex",
+  "notabene_network": "immutable_zkevm",
+  "coinmarketcap_id": "18895"
+}

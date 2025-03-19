@@ -1,0 +1,9 @@
+{
+  "asset_type": "stellar:kinesis/native:kag",
+  "notabene_asset": "KAG-KINESIS",
+  "notabene_description": "Kinesis Silver (kinesis)",
+  "decimals": "5",
+  "coingecko_id": "kinesis-silver",
+  "notabene_network": "kinesis",
+  "coinmarketcap_id": "24439"
+}

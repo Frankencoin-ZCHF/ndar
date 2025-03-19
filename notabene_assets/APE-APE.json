@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:33139/native:ape",
+  "notabene_asset": "APE-APE",
+  "notabene_description": "ApeCoin (apechain)",
+  "decimals": "18",
+  "coingecko_id": "apecoin",
+  "notabene_network": "apechain",
+  "coinmarketcap_id": "18876"
+}

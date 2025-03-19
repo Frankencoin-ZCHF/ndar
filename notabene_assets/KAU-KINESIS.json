@@ -1,0 +1,9 @@
+{
+  "asset_type": "stellar:kinesis/native:kau",
+  "notabene_asset": "KAU-KINESIS",
+  "notabene_description": "Kinesis Gold (kinesis)",
+  "decimals": "5",
+  "coingecko_id": "kinesis-gold",
+  "notabene_network": "kinesis",
+  "coinmarketcap_id": "24382"
+}
