@@ -1,0 +1,9 @@
+{
+  "asset_type": "pinet:mainnet/slip44:314159",
+  "notabene_asset": "PI-PI",
+  "notabene_description": "Pi Network (pi_network)",
+  "decimals": "7",
+  "coingecko_id": "pi-network",
+  "notabene_network": "pi_network",
+  "coinmarketcap_id": "35697"
+}
