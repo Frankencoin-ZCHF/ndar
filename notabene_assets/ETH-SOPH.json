@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:50104/erc20:0x72af9F169B619D85A47Dfa8fefbCD39dE55c567D",
+  "notabene_asset": "ETH-SOPH",
+  "notabene_description": "Ethereum (sophon)",
+  "decimals": "18",
+  "coingecko_id": "ethereum",
+  "notabene_network": "sophon",
+  "coinmarketcap_id": "1027"
+}

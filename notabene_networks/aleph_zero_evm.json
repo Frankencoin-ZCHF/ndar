@@ -1,0 +1,5 @@
+{
+  "notabene_network": "aleph_zero_evm",
+  "caip2": "eip155:41455",
+  "notabene_asset_sufix": "AZEROEVM"
+}

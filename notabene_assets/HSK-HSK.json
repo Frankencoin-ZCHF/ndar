@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:177/slip44:1006",
+  "notabene_asset": "HSK-HSK",
+  "notabene_description": "HashKey Platform (hashkey)",
+  "decimals": "18",
+  "notabene_network": "hashkey",
+  "coingecko_id": "hashkey-ecopoints",
+  "coinmarketcap_id": "33849"
+}

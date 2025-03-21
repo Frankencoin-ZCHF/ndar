@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:369/erc20:0x22b2f187e6ee1f9bc8f7fc38bb0d9357462800e4",
+  "notabene_asset": "SOIL-PULSE",
+  "notabene_description": "Soil (pulsechain)",
+  "decimals": "2",
+  "coingecko_id": "sun-minimeal",
+  "notabene_network": "pulsechain"
+}

@@ -1,0 +1,9 @@
+{
+  "asset_type": "gala:mainnet/token:official-trump",
+  "notabene_asset": "TRUMP-GALA",
+  "notabene_description": "Official Trump (gala)",
+  "decimals": "6",
+  "coingecko_id": "official-trump",
+  "notabene_network": "gala",
+  "coinmarketcap_id": "35336"
+}

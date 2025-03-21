@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:50104/erc20:0x9Aa0F72392B5784Ad86c6f3E899bCc053D00Db4F",
+  "notabene_asset": "USDC-SOPH",
+  "notabene_description": "USDC (sophon)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "sophon"
+}

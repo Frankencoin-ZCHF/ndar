@@ -1,0 +1,9 @@
+{
+  "asset_type": "qrl:mainnet/slip44:238",
+  "notabene_asset": "QRL-QRL",
+  "notabene_description": " (quantum_resistant_ledger)",
+  "decimals": "6",
+  "coingecko_id": "quantum-resistant-ledger",
+  "notabene_network": "quantum_resistant_ledger",
+  "coinmarketcap_id": "1712"
+}
