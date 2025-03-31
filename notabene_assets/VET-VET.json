@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:100009/slip44:818",
+  "notabene_asset": "VET-VET",
+  "notabene_description": "VeChain (vechain)",
+  "decimals": "18",
+  "coingecko_id": "vechain",
+  "notabene_network": "vechain",
+  "chainalysis_asset": "VET",
+  "chainalysis_network": "Vechain",
+  "coinmarketcap_id": "3077",
+  "merkle_blockchain": "88"
+}
