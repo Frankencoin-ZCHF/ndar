@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:4TBi66vi32S7J8X1A6eWfaLHYmUXu7CStcEmsJQdpump",
+  "notabene_asset": "GHIBLI-SOL",
+  "notabene_description": "GHIBLI (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "ghiblification",
+  "decimals": "6"
+}

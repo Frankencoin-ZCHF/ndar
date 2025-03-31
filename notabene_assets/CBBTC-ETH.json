@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+  "notabene_asset": "CBBTC-ETH",
+  "notabene_description": "CBBTC (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "coinbase-wrapped-btc",
+  "decimals": "8"
+}
