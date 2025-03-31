@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:8453/erc20:0x5ab3d4c385b400f3abb49e80de2faf6a88a7b691",
+  "notabene_asset": "FLOCK-BASE",
+  "notabene_description": "FLOCK (base)",
+  "notabene_network": "base",
+  "coingecko_id": "flock-2",
+  "decimals": "18"
+}
