@@ -1,0 +1,6 @@
+{
+  "notabene_network": "babylon",
+  "caip2": "cosmos:bbn-1",
+  "notabene_asset_sufix": "BABY",
+  "caip19_asset_namespaces": ["slip44","ibc"]
+}
