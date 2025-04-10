@@ -1,0 +1,9 @@
+{
+  "asset_type": "cosmos:bbn-1/native:baby",
+  "notabene_asset": "BABY-BABY",
+  "notabene_description": "Babylon (babylon)",
+  "decimals": "6",
+  "coingecko_id": "babylon",
+  "notabene_network": "babylon",
+  "coinmarketcap_id": "32198"
+}
