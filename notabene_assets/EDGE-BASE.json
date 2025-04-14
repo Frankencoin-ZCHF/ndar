@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:8453/erc20:0xed6e000def95780fb89734c07ee2ce9f6dcaf110",
+  "notabene_asset": "EDGE-BASE",
+  "notabene_description": "EDGE (base)",
+  "notabene_network": "base",
+  "coingecko_id": "definitive",
+  "decimals": "18"
+}

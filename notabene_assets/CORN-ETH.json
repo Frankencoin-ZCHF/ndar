@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x44f49ff0da2498bcb1d3dc7c0f999578f67fd8c6",
+  "notabene_asset": "CORN-ETH",
+  "notabene_description": "CORN (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "corn-3",
+  "decimals": "18"
+}
