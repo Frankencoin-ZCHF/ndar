@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:43114/erc20:0x26deBD39D5eD069770406FCa10A0E4f8d2c743eB",
+  "notabene_asset": "GUN-AVAX",
+  "notabene_description": "Gunz (avalanche)",
+  "decimals": "18",
+  "coingecko_id": "gunz",
+  "notabene_network": "avalanche",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "GUN",
+  "chainalysis_network": "Avalanche",
+  "coinmarketcap_id": "36156"
+}
