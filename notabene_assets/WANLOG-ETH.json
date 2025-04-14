@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc20:0xf983da3ca66964C02628189Ea8Ca99fa9E24f66c",
+  "notabene_asset": "WANLOG-ETH",
+  "notabene_description": "Analog (ethereum)",
+  "decimals": "12",
+  "coingecko_id": "analog",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "WANLOG",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "35651"
+}
