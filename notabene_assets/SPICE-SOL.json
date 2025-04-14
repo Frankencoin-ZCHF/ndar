@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:SPQkEcsdALLLn4MqCb3XH64hYTmdD4fZZk9CF5LiQV8",
+  "notabene_asset": "SPICE-SOL",
+  "notabene_description": "SPICE (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "spice-3",
+  "decimals": "6"
+}

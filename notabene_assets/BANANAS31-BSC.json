@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x3d4f0513e8a29669b960f9dbca61861548a9a760",
+  "notabene_asset": "BANANAS31-BSC",
+  "notabene_description": "BANANAS31 (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "banana-for-scale-2",
+  "decimals": "18"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x59d9356e565ab3a36dd77763fc0d87feaf85508c",
+  "notabene_asset": "USDM-ETH",
+  "notabene_description": "USDM (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "mountain-protocol-usdm",
+  "decimals": "18"
+}

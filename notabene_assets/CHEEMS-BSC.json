@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x0df0587216a4a1bb7d5082fdc491d93d2dd4b413",
+  "notabene_asset": "CHEEMS-BSC",
+  "notabene_description": "CHEEMS (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "cheems-token",
+  "decimals": "18"
+}

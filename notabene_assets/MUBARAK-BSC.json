@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x5c85d6c6825ab4032337f11ee92a72df936b46f6",
+  "notabene_asset": "MUBARAK-BSC",
+  "notabene_description": "MUBARAK (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "mubarak",
+  "decimals": "18"
+}
