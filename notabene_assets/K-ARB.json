@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:42161/erc20:0x010700AB046Dd8e92b0e3587842080Df36364ed3",
+  "notabene_asset": "K-ARB",
+  "notabene_description": "Kinto (arbitrum-one)",
+  "decimals": "18",
+  "coingecko_id": "kinto",
+  "notabene_network": "arbitrum-one",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "K",
+  "chainalysis_network": "Arbitrum",
+  "coinmarketcap_id": "36142"
+}
