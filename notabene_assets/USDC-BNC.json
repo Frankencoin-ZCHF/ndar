@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:262e1b2ad728475fd6fe88e62d34c200/asset-id:usdc",
+  "notabene_asset": "USDC-BNC",
+  "notabene_description": "USDC (bifrost)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "bifrost",
+  "coinmarketcap_id": "3408",
+  "chainalysis_asset": "USDC",
+  "chainalysis_network": "Bifrost"
+}

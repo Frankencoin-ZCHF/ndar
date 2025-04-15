@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:262e1b2ad728475fd6fe88e62d34c200/asset-id:usdt",
+  "notabene_asset": "USDT-BNC",
+  "notabene_description": "USDT (bifrost)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "bifrost",
+  "coinmarketcap_id": "825",
+  "chainalysis_asset": "USDT",
+  "chainalysis_network": "Bifrost"
+}

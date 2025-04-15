@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:afdc188f45c71dacbaa0b62e16a91f72/asset-id:5",
+  "notabene_asset": "DOT-HDX",
+  "notabene_description": "Polkadot (hydration)",
+  "decimals": "10",
+  "coingecko_id": "polkadot",
+  "notabene_network": "hydration",
+  "coinmarketcap_id": "6636",
+  "chainalysis_asset": "DOT",
+  "chainalysis_network": "Hydradx"
+}

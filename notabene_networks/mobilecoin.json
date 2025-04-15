@@ -3,5 +3,6 @@
   "caip2": "mobile:mainnet",
   "chainalysis_network": "MobileCoin",
   "elliptic_blockchain": "holistic",
-  "crystal_currency": "mob"
+  "crystal_currency": "mob",
+  "notabene_asset_sufix": "MOB"
 }
