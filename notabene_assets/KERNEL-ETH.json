@@ -4,5 +4,7 @@
   "notabene_description": "KERNEL (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "kernel-2",
-  "decimals": "18"
+  "decimals": "18",
+  "chainalysis_asset": "KERNEL",
+  "chainalysis_network": "Ethereum"
 }
