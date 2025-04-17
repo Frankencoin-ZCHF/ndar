@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:57073/erc1967:0xe343167631d89B6Ffc58B88d6b7fB0228795491D",
+  "notabene_asset": "USDG-INK",
+  "notabene_description": "Global Dollar (ink)",
+  "decimals": "6",
+  "coingecko_id": "global-dollar",
+  "notabene_network": "ink",
+  "chainalysis_asset": "USDG",
+  "chainalysis_network": "Ink",
+  "coinmarketcap_id": "33793"
+}
