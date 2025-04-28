@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
+  "notabene_asset": "USD1-ETH",
+  "notabene_description": "USD1 (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "usd1-wlfi",
+  "decimals": "18"
+}

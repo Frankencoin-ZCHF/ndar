@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x12b4356c65340fb02cdff01293f95febb1512f3b",
+  "notabene_asset": "BROCCOLI2-BSC",
+  "notabene_description": "BROCCOLI (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "broccoli-3",
+  "decimals": "18"
+}
