@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0x79F05c263055BA20EE0e814ACD117C20CAA10e0c",
+  "notabene_asset": "ICE-ETH",
+  "notabene_description": "Ice Open Network (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "ice",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ICE",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "27650",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "scorechain_blockchain": "ETHEREUM"
+}

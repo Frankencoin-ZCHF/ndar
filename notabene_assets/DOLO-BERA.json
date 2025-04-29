@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:80094/erc20:0x0F81001eF0A83ecCE5ccebf63EB302c70a39a654",
+  "notabene_asset": "DOLO-BERA",
+  "notabene_description": "Dolomite (berachain)",
+  "decimals": "18",
+  "coingecko_id": "dolomite",
+  "notabene_network": "berachain",
+  "coinmarketcap_id": "35929"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:8453/erc20:0x1111111111166b7fe7bd91427724b487980afc69",
+  "notabene_asset": "ZORA-BASE",
+  "notabene_description": "ZORA (base)",
+  "notabene_network": "base",
+  "coingecko_id": "zora",
+  "decimals": "18"
+}

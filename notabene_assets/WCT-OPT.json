@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:10/erc20:0xeF4461891DfB3AC8572cCf7C794664A8DD927945",
+  "notabene_asset": "WCT-OPT",
+  "notabene_description": "Wallet Connect Token (Optimism)",
+  "decimals": "18",
+  "coingecko_id": "connect-token-wct",
+  "notabene_network": "optimism",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "WCT",
+  "chainalysis_network": "Optimism",
+  "merkle_blockchain": "16",
+  "coinmarketcap_id": "33152"
+}

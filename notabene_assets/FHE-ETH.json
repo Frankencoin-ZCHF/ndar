@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xd55c9fb62e176a8eb6968f32958fefdd0962727e",
+  "notabene_asset": "FHE-ETH",
+  "notabene_description": "FHE (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "mind-network",
+  "decimals": "18"
+}

@@ -1,0 +1,9 @@
+{
+  "asset_type": "cosmos:interwoven-1/native:init",
+  "notabene_asset": "INIT-INIT",
+  "notabene_description": "Initia (initia)",
+  "decimals": "6",
+  "coingecko_id": "initia",
+  "notabene_network": "initia",
+  "coinmarketcap_id": "33120"
+}

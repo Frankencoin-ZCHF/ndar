@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x28d38df637db75533bd3f71426f3410a82041544",
+  "notabene_asset": "PROMPT-ETH",
+  "notabene_description": "PROMPT (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "wayfinder",
+  "decimals": "18"
+}
