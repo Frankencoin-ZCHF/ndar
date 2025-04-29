@@ -1,0 +1,9 @@
+{
+  "asset_type": "polkadot:7eb9354488318e7549c722669dcbdcdc/asset-id:0x1dcdcb91b148cd7512fd82d006fb09ea55fcfe46b062c819f84e5cb19a04f69b",
+  "notabene_asset": "USDT-PLMC",
+  "notabene_description": "USDT (polimec)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "polimec",
+  "coinmarketcap_id": "825"
+}

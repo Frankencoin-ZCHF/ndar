@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:afdc188f45c71dacbaa0b62e16a91f72/asset-id:22",
+  "notabene_asset": "USDC-HDX",
+  "notabene_description": "USDC (hydration)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "hydration",
+  "coinmarketcap_id": "3408",
+  "chainalysis_asset": "USDC",
+  "chainalysis_network": "Hydradx"
+}

@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:262e1b2ad728475fd6fe88e62d34c200/asset-id:dot",
+  "notabene_asset": "DOT-BNC",
+  "notabene_description": "Polkadot (bifrost)",
+  "decimals": "10",
+  "coingecko_id": "polkadot",
+  "notabene_network": "bifrost",
+  "coinmarketcap_id": "6636",
+  "chainalysis_asset": "DOT",
+  "chainalysis_network": "Bifrost"
+}

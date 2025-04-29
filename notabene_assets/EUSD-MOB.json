@@ -1,0 +1,13 @@
+{
+  "asset_type": "mobile:mainnet/token-id:1",
+  "notabene_asset": "EUSD-MOB",
+  "notabene_description": "Electronic USD (mobilecoin)",
+  "decimals": "6",
+  "coingecko_id": "electronic-usd",
+  "notabene_network": "mobilecoin",
+  "chainalysis_asset": "EUSD",
+  "chainalysis_network": "MobileCoin",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "coinmarketcap_id": "22933"
+}

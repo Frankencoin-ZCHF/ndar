@@ -1,5 +1,5 @@
 {
-  "asset_type": "polimec:mainnet/slip44:3344",
+  "asset_type": "polkadot:7eb9354488318e7549c722669dcbdcdc/slip44:3344",
   "notabene_asset": "PLMC-PLMC",
   "notabene_description": "Polimec (polimec)",
   "decimals": "10",

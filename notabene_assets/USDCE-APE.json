@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:33139/erc20:0xF1815bd50389c46847f0Bda824eC8da914045D14",
+  "notabene_asset": "USDCE-APE",
+  "notabene_description": "Bridged USDC (apechain)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "apechain"
+}

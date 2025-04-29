@@ -1,0 +1,9 @@
+{
+  "asset_type": "polkadot:7eb9354488318e7549c722669dcbdcdc/asset-id:0x7dadc06a974252e2a81cf01a760b2b7dc3656ae8ea7f78a03e55bb72771a0032",
+  "notabene_asset": "USDC-PLMC",
+  "notabene_description": "USDC (polimec)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "polimec",
+  "coinmarketcap_id": "3408"
+}

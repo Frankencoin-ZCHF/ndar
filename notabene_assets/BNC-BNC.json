@@ -1,10 +1,10 @@
 {
   "asset_type": "polkadot:262e1b2ad728475fd6fe88e62d34c200/slip44:788",
   "notabene_asset": "BNC-BNC",
-  "notabene_description": "Bifrost Native Coin (bitfrost)",
+  "notabene_description": "Bifrost Native Coin (bifrost)",
   "decimals": "12",
   "coingecko_id": "bifrost-native-coin",
-  "notabene_network": "bitfrost",
+  "notabene_network": "bifrost",
   "chainalysis_asset": "BNC",
   "chainalysis_network": "Bifrost",
   "coinmarketcap_id": "8705"

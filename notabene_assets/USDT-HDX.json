@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:afdc188f45c71dacbaa0b62e16a91f72/asset-id:10",
+  "notabene_asset": "USDT-HDX",
+  "notabene_description": "USDT (hydration)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "hydration",
+  "coinmarketcap_id": "825",
+  "chainalysis_asset": "USDT",
+  "chainalysis_network": "Hydradx"
+}

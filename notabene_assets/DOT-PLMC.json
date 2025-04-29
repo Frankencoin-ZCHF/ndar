@@ -1,0 +1,9 @@
+{
+  "asset_type": "polkadot:7eb9354488318e7549c722669dcbdcdc/asset-id:0x8080778c30c20fa2ebc0ed18d2cbca1f30b027625c7d9d97f5d589721c91aeb6",
+  "notabene_asset": "DOT-PLMC",
+  "notabene_description": "Polkadot (polimec)",
+  "decimals": "10",
+  "coingecko_id": "polkadot",
+  "notabene_network": "polimec",
+  "coinmarketcap_id": "6636"
+}
