@@ -1,0 +1,11 @@
+{
+  "asset_type": "ton:mainnet/erc20:EQAIb6KmdfdDR7CN1GBqVJuP25iCnLKCvBlJ07Evuu2dzP5f",
+  "notabene_asset": "USDE-TON",
+  "notabene_description": "Ethena USDe (the-open-network)",
+  "decimals": "6",
+  "coingecko_id": "ethena-usde",
+  "notabene_network": "the-open-network",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "USDE"
+}
