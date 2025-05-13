@@ -1,0 +1,8 @@
+{
+  "asset_type": "cardano:testnet/slip44:1815",
+  "notabene_asset": "ADA-TEST",
+  "notabene_description": "Cardano Testnet",
+  "decimals": "6",
+  "coingecko_id": "cardano",
+  "notabene_network": "cardano_testnet"
+}

@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:1/erc20:0x3dc8e2d80b6215a1bccae4d38715c3520581e77c",
+  "notabene_asset": "EPT-ETH",
+  "notabene_description": "EPT (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "balance",
+  "decimals": "18",
+  "coinmarketcap_id": "35671"
+}

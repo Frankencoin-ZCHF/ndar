@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xd5f7838f5c461feff7fe49ea5ebaf7728bb0adfa",
+  "notabene_asset": "METH-ETH",
+  "notabene_description": "METH (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "mantle-staked-ether",
+  "decimals": "18"
+}

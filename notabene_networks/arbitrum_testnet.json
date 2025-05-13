@@ -1,0 +1,6 @@
+{
+  "notabene_network": "arbitrum_testnet",
+  "notabene_asset_sufix": "TEST",
+  "caip2": "eip155:421614",
+  "caip19_asset_namespaces": ["erc20"]
+}
