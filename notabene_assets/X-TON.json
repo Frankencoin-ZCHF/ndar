@@ -1,8 +1,8 @@
 {
-  "asset_type": "ton:mainnet/jetton:symbol",
+  "asset_type": "ton:mainnet/jetton:x",
   "notabene_asset": "X-TON",
   "notabene_description": "X (the-open-network)",
   "notabene_network": "the-open-network",
   "coingecko_id": "x-empire",
-  "decimals": "None"
+  "decimals": "9"
 }
