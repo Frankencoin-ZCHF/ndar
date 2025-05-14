@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:421614/erc20:0x637A1259C6afd7E3AdF63993cA7E58BB438aB1B1",
+  "notabene_asset": "FLX-TEST",
+  "notabene_description": "PayPal USD Test (arbitrum_testnet)",
+  "decimals": "6",
+  "coingecko_id": "paypal-usd",
+  "notabene_network": "arbitrum_testnet",
+  "coinmarketcap_id": "27772"
+}

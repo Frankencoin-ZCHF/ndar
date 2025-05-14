@@ -1,0 +1,8 @@
+{
+  "asset_type": "bip122:4966625a4b2851d9fdee139e56211a0d/slip44:2",
+  "notabene_asset": "LTC-TEST",
+  "notabene_description": "Litecoin Testnet",
+  "decimals": "8",
+  "coingecko_id": "litecoin",
+  "notabene_network": "litecoin_testnet"
+}

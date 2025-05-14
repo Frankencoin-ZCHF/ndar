@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xe6829d9a7ee3040e1276fa75293bde931859e8fa",
+  "notabene_asset": "CMETH-ETH",
+  "notabene_description": "CMETH (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "mantle-restaked-eth",
+  "decimals": "18"
+}

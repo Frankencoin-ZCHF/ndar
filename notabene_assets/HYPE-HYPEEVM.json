@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:999/native:hype",
+  "notabene_asset": "HYPE-HYPEEVM",
+  "notabene_description": "Hyperliquid EVM (hyper_evm)",
+  "decimals": "18",
+  "coingecko_id": "hyperliquid",
+  "notabene_network": "hyper_evm",
+  "coinmarketcap_id": "32196"
+}

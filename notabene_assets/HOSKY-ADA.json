@@ -1,0 +1,8 @@
+{
+  "asset_type": "cardano:mainnet/cip68:a0028f350aaabe0545fdcb56b039bfb08e4bb4d8c4d7c3c7d481c235",
+  "notabene_asset": "HOSKY-ADA",
+  "notabene_description": "HOSKY (cardano)",
+  "notabene_network": "cardano",
+  "coingecko_id": "hosky",
+  "decimals": "0"
+}
