@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:137/erc20:0xe5b49820e5a1063f6f4ddf851327b5e8b2301048",
+  "notabene_asset": "BONK-POLY",
+  "notabene_description": "Bonk (polygon)",
+  "decimals": "5",
+  "coingecko_id": "bonk",
+  "chainalysis_asset": "BONK",
+  "coinmarketcap_id": "23095",
+  "merkle_blockchain": "9"
+}
