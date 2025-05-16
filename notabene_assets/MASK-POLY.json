@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:137/erc20:0x2b9e7ccdf0f4e5b24757c1e1a80e311e34cb10c7",
+  "notabene_asset": "MASK-POLY",
+  "notabene_description": "Mask Network (polygon)",
+  "decimals": "18",
+  "coingecko_id": "mask-network",
+  "chainalysis_asset": "MASK",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "8536",
+  "merkle_blockchain": "9"
+}
