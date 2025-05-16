@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:137/erc20:0x41b3966b4ff7b427969ddf5da3627d6aeae9a48e",
+  "notabene_asset": "NEXO-POLY",
+  "notabene_description": "NEXO (polygon)",
+  "decimals": "18",
+  "coingecko_id": "nexo",
+  "chainalysis_asset": "NEXO",
+  "merkle_blockchain": "9"
+}
