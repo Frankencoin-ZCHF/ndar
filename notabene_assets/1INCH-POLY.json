@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:137/erc20:0x9c2c5fd7b07e95ee044ddeba0e97a665f142394f",
+  "notabene_asset": "1INCH-POLY",
+  "notabene_description": "1inch (polygon)",
+  "notabene_network": "polygon",
+  "decimals": "18",
+  "coingecko_id": "1inch",
+  "chainalysis_asset": "1INCH",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "8104",
+  "merkle_blockchain": "9"
+}
