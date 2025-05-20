@@ -1,9 +1,11 @@
 {
-  "asset_type": "pkdt-ast:mainnet/erc20:#6212dc295daf309533f0f5873ec3f3e62d9dba33",
+  "asset_type": "pkdt-ast:mainnet/asset-id:6212dc295daf309533f0f5873ec3f3e62d9dba33",
   "notabene_asset": "MYTH-PKDTAST",
   "notabene_description": "Mythos (polkadot-asset-hub)",
+  "notabene_network": "polkadot-asset-hub",
   "decimals": "18",
   "coingecko_id": "mythos",
   "chainalysis_asset": "MYTH",
+  "chainalysis_network": "Polkadot_Asset_Hub",
   "coinmarketcap_id": "22125"
 }
