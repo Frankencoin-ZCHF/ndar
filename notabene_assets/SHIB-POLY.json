@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:137/erc20:0x6f8a06447Ff6FcF75d803135a7de15CE88C1d4ec",
+  "notabene_asset": "SHIB-POLY",
+  "notabene_description": "Shiba Inu (polygon)",
+  "decimals": "18",
+  "coingecko_id": "shiba-inu",
+  "notabene_network": "polygon",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "SHIB",
+  "chainalysis_network": "Polygon",
+  "merkle_blockchain": "9"
+}
