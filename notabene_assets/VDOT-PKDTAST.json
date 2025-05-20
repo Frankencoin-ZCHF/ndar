@@ -1,0 +1,10 @@
+{
+  "asset_type": "pkdt-ast:mainnet/asset-id:98539667398fdaf07d9b8e69264d296d6e3a0ae1",
+  "notabene_asset": "VDOT-PKDTAST",
+  "notabene_description": "Voucher DOT (polkadot-asset-hub)",
+  "decimals": "10",
+  "coingecko_id": "voucher-dot",
+  "notabene_network": "polkadot-asset-hub",
+  "chainalysis_asset": "VDOT",
+  "chainalysis_network": "Polkadot_Asset_Hub"
+}
