@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0x1151cb3d861920e07a38e03eead12c32178567f6",
+  "notabene_asset": "BONK-ETH",
+  "notabene_description": "Bonk (ethereum)",
+  "decimals": "5",
+  "coingecko_id": "bonk",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "BONK",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "23095",
+  "merkle_blockchain": "1"
+}
