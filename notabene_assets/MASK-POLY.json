@@ -4,6 +4,7 @@
   "notabene_description": "Mask Network (polygon)",
   "decimals": "18",
   "coingecko_id": "mask-network",
+  "notabene_network": "polygon",
   "chainalysis_asset": "MASK",
   "chainalysis_network": "Polygon",
   "coinmarketcap_id": "8536",
