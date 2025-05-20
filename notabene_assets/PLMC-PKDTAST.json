@@ -1,0 +1,11 @@
+{
+  "asset_type": "pkdt-ast:mainnet/asset-id:48d70a55aa347ffc7ecb9109d219fe7a22d8bfcd",
+  "notabene_asset": "PLMC-PKDTAST",
+  "notabene_description": "Polimec (polkadot-asset-hub)",
+  "decimals": "10",
+  "coingecko_id": "polimec",
+  "notabene_network": "polkadot-asset-hub",
+  "chainalysis_asset": "PLMC",
+  "chainalysis_network": "Polkadot_Asset_Hub",
+  "coinmarketcap_id": "28501"
+}
