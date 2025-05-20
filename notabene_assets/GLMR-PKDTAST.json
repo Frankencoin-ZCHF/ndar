@@ -1,0 +1,11 @@
+{
+  "asset_type": "pkdt-ast:mainnet/asset-id:bbfbea68cc9ff03fc02f975e404421f516f5c6a3",
+  "notabene_asset": "GLMR-PKDTAST",
+  "notabene_description": "Moonbeam (polkadot-asset-hub)",
+  "decimals": "18",
+  "coingecko_id": "moonbeam",
+  "notabene_network": "polkadot-asset-hub",
+  "chainalysis_asset": "GLMR",
+  "chainalysis_network": "Polkadot_Asset_Hub",
+  "coinmarketcap_id": "6836"
+}
