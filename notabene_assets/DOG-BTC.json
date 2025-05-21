@@ -1,0 +1,14 @@
+{
+  "asset_type": "bip122:000000000019d6689c085ae165831e93/ordinal:618ffb4e23e19566c7567841187a1c424dfd775e4f8cb633a7a3d4836784835fi0",
+  "notabene_asset": "DOG-BTC",
+  "notabene_description": "Dog (bitcoin)",
+  "decimals": "5",
+  "coingecko_id": "dog-go-to-the-moon-rune",
+  "notabene_network": "bitcoin",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "DOG",
+  "chainalysis_network": "Bitcoin",
+  "merkle_blockchain": "0",
+  "scorechain_blockchain": "BITCOIN"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:42161/erc20:0x0b2b2b2076d95dda7817e785989fe353fe955ef9",
+  "notabene_asset": "SUSDAI-ARB",
+  "notabene_description": "SUSDAI (arbitrum-one)",
+  "notabene_network": "arbitrum-one",
+  "coingecko_id": "susdai",
+  "decimals": "18"
+}

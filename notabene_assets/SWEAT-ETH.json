@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xb4b9dc1c77bdbb135ea907fd5a08094d98883a35",
+  "notabene_asset": "SWEAT-ETH",
+  "notabene_description": "SWEAT (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "sweatcoin",
+  "decimals": "18"
+}
