@@ -7,5 +7,6 @@
   "notabene_network": "celo",
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
-  "chainalysis_asset": "MENTO"
+  "chainalysis_asset": "MENTO",
+  "chainalysis_network": "Celo"
 }
