@@ -8,5 +8,6 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "SQD",
+  "chainalysis_network": "Arbitrum",
   "coinmarketcap_id": "12894"
 }
