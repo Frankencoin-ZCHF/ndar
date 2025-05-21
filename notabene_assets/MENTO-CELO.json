@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:42220/erc20:0x7ff62f59e3e89ea34163ea1458eebcc81177cfb6",
+  "notabene_asset": "MENTO-CELO",
+  "notabene_description": "MENTO (celo)",
+  "decimals": "18",
+  "coingecko_id": "mento",
+  "notabene_network": "celo",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "MENTO",
+  "chainalysis_network": "Celo"
+}
