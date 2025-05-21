@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:42161/erc20:0x1337420ded5adb9980cfc35f8f2b054ea86f8ab1",
+  "notabene_asset": "SQD-ARB",
+  "notabene_description": "SQD (arbitrum-one)",
+  "decimals": "18",
+  "coingecko_id": "subsquid",
+  "notabene_network": "arbitrum-one",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "SQD",
+  "chainalysis_network": "Arbitrum",
+  "coinmarketcap_id": "12894"
+}
