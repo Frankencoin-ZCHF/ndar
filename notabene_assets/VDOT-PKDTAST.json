@@ -1,5 +1,5 @@
 {
-  "asset_type": "pkdt-ast:mainnet/asset-id:98539667398fdaf07d9b8e69264d296d6e3a0ae1",
+  "asset_type": "polkadot:68d56f15f85d3136970ec16946040bc1/asset-id:98539667398fdaf07d9b8e69264d296d6e3a0ae1",
   "notabene_asset": "VDOT-PKDTAST",
   "notabene_description": "Voucher DOT (polkadot-asset-hub)",
   "decimals": "10",

@@ -1,5 +1,5 @@
 {
-  "asset_type": "pkdt-ast:mainnet/asset-id:48d70a55aa347ffc7ecb9109d219fe7a22d8bfcd",
+  "asset_type": "polkadot:68d56f15f85d3136970ec16946040bc1/asset-id:48d70a55aa347ffc7ecb9109d219fe7a22d8bfcd",
   "notabene_asset": "PLMC-PKDTAST",
   "notabene_description": "Polimec (polkadot-asset-hub)",
   "decimals": "10",

@@ -1,5 +1,5 @@
 {
-  "asset_type": "cncrdium:mainnet/slip44:919",
+  "asset_type": "ccd:9dd9ca4d19e9393877d2c44b70f89acb/slip44:919",
   "notabene_asset": "CCD",
   "notabene_description": "Concordium (concordium)",
   "decimals": "6",

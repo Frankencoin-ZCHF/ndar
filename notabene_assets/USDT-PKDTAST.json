@@ -1,5 +1,5 @@
 {
-  "asset_type": "pkdt-ast:mainnet/asset-id:1984",
+  "asset_type": "polkadot:68d56f15f85d3136970ec16946040bc1/asset-id:1984",
   "notabene_asset": "USDT-PKDTAST",
   "notabene_description": "Tether (polkadot-asset-hub)",
   "decimals": "6",
