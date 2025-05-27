@@ -1,5 +1,5 @@
 {
-  "asset_type": "bittensr:mainnet/slip44:1005",
+  "asset_type": "polkadot:2f0555cc76fc2840a25a6ea3b9637146/slip44:1005",
   "notabene_asset": "TAO",
   "notabene_description": "TAO (bittensor)",
   "decimals": "9",
