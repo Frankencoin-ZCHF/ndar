@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xcccccccccc33d538dbc2ee4feab0a7a1ff4e8a94",
+  "notabene_asset": "CFG-ETH",
+  "notabene_description": "Centrifuge (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "centrifuge-2",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "CFG",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "6748",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

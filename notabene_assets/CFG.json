@@ -1,5 +1,5 @@
 {
-  "asset_type": "centrifg:mainnet/slip44:747",
+  "asset_type": "polkadot:b3db41421702df9a7fcac62b53ffeac8/slip44:747",
   "notabene_asset": "CFG",
   "notabene_description": "Centrifuge (Centrifuge)",
   "decimals": "18",
