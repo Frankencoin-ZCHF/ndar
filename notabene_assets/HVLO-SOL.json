@@ -1,0 +1,14 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:Gdck9KXSSiMMhNyjUjo4sVT1GDzeZnZP2yse9jhax3GR",
+  "notabene_asset": "HVLO-SOL",
+  "notabene_description": "Hivello (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "hivello",
+  "decimals": "8",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "HVLO",
+  "chainalysis_network": "Solana",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}

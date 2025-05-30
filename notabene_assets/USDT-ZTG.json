@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:1bf2a2ecb4a868de66ea8610f2ce7c8c/asset-id:usdt",
+  "notabene_asset": "USDT-ZTG",
+  "notabene_description": "Tether (zeitgeist)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "zeitgeist",
+  "coinmarketcap_id": "825",
+  "chainalysis_asset": "USDT",
+  "chainalysis_network": "Zeitgeist"
+}

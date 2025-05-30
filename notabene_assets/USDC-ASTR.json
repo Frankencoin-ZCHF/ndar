@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:9eb76c5184c4ab8679d2d5d819fdf90b/asset-id:usdc",
+  "notabene_asset": "USDC-ASTR",
+  "notabene_description": "USDC (astar)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "astar",
+  "coinmarketcap_id": "3408",
+  "chainalysis_asset": "USDC",
+  "chainalysis_network": "Astar"
+}

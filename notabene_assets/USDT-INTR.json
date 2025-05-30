@@ -1,0 +1,9 @@
+{
+  "asset_type": "polkadot:bf88efe70e9e0e916416e8bed61f2b45/asset-id:2",
+  "notabene_asset": "USDT-INTR",
+  "notabene_description": "Tether (interlay)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "interlay",
+  "coinmarketcap_id": "825"
+}

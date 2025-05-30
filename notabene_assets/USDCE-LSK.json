@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1135/erc20:0xF242275d3a6527d877f2c927a82D9b057609cc71",
+  "notabene_asset": "USDC-LSK",
+  "notabene_description": "USDC (lisk)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "lisk",
+  "coinmarketcap_id": "3408",
+  "chainalysis_asset": "USDC",
+  "chainalysis_network": "Lisk"
+}

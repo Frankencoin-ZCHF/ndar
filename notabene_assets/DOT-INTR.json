@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:bf88efe70e9e0e916416e8bed61f2b45/asset-id:dot",
+  "notabene_asset": "DOT-INTR",
+  "notabene_description": "Polkadot (interlay)",
+  "decimals": "10",
+  "coingecko_id": "polkadot",
+  "notabene_network": "interlay",
+  "coinmarketcap_id": "6636",
+  "chainalysis_asset": "DOT",
+  "chainalysis_network": "Interlay"
+}

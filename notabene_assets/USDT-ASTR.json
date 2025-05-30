@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:9eb76c5184c4ab8679d2d5d819fdf90b/asset-id:usdt",
+  "notabene_asset": "USDT-ASTR",
+  "notabene_description": "Tether (Astar)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "astar",
+  "coinmarketcap_id": "825",
+  "chainalysis_asset": "USDT",
+  "chainalysis_network": "Astar"
+}

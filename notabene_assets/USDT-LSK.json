@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1135/erc20:0x05D032ac25d322df992303dCa074EE7392C117b9",
+  "notabene_asset": "USDT-LSK",
+  "notabene_description": "Tether (lisk)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "lisk",
+  "coinmarketcap_id": "825",
+  "chainalysis_asset": "USDT",
+  "chainalysis_network": "Lisk"
+}

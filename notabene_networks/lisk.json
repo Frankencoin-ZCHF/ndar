@@ -1,7 +1,8 @@
 {
   "notabene_network": "lisk",
-  "caip2": "lisk:93d00fe5be70d90e7ae247936a2",
+  "caip2": "eip155:1135",
   "chainalysis_network": "Lisk",
   "crystal_currency": "lsk",
-  "merkle_blockchain": "63"
+  "merkle_blockchain": "63",
+  "notabene_asset_sufix": "LSK"
 }

@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:411f057b9107718c9624d6aa4a3f23c1/asset-id:dot",
+  "notabene_asset": "DOT-KILT",
+  "notabene_description": "Polkadot (kilt)",
+  "decimals": "10",
+  "coingecko_id": "polkadot",
+  "notabene_network": "kilt",
+  "coinmarketcap_id": "6636",
+  "chainalysis_asset": "DOT",
+  "chainalysis_network": "Kilt"
+}
