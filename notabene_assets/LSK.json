@@ -1,5 +1,5 @@
 {
-  "asset_type": "lisk:93d00fe5be70d90e7ae247936a2/native:lsk",
+  "asset_type": "eip155:1135/native:lsk",
   "notabene_asset": "LSK",
   "notabene_description": "Lisk",
   "decimals": "18",

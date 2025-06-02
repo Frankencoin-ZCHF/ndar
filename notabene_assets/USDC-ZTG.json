@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:1bf2a2ecb4a868de66ea8610f2ce7c8c/asset-id:usdc",
+  "notabene_asset": "USDC-ZTG",
+  "notabene_description": "USDC (zeitgeist)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "zeitgeist",
+  "coinmarketcap_id": "3408",
+  "chainalysis_asset": "USDC",
+  "chainalysis_network": "Zeitgeist"
+}

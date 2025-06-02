@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:411f057b9107718c9624d6aa4a3f23c1/asset-id:usdc",
+  "notabene_asset": "USDC-KILT",
+  "notabene_description": "USDC (kilt)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "kilt",
+  "coinmarketcap_id": "3408",
+  "chainalysis_asset": "USDC",
+  "chainalysis_network": "Kilt"
+}

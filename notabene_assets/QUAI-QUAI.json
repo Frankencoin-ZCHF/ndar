@@ -1,0 +1,9 @@
+{
+  "asset_type": "quai:mainnet/slip44:994",
+  "notabene_asset": "QUAI-QUAI",
+  "notabene_description": "Quai (quai)",
+  "decimals": "18",
+  "coingecko_id": "quai-network",
+  "notabene_network": "quai",
+  "coinmarketcap_id": "22354"
+}

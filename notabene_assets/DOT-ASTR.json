@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:9eb76c5184c4ab8679d2d5d819fdf90b/asset-id:dot",
+  "notabene_asset": "DOT-ASTR",
+  "notabene_description": "Polkadot (astar)",
+  "decimals": "10",
+  "coingecko_id": "polkadot",
+  "notabene_network": "astar",
+  "coinmarketcap_id": "6636",
+  "chainalysis_asset": "DOT",
+  "chainalysis_network": "Astar"
+}

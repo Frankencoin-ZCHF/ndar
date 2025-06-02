@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:bf88efe70e9e0e916416e8bed61f2b45/asset-id:usdc",
+  "notabene_asset": "USDC-INTR",
+  "notabene_description": "USDC (interlay)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "interlay",
+  "coinmarketcap_id": "3408",
+  "chainalysis_asset": "USDC",
+  "chainalysis_network": "Interlay"
+}

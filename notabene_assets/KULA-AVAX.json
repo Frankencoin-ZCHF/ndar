@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:43114/erc20:0x99f2bdf00acd067c65a79a0b6a3914c555196ea4",
+  "notabene_asset": "KULA-AVAX",
+  "notabene_description": "KULA (avalanche)",
+  "notabene_network": "avalanche",
+  "coingecko_id": "kula",
+  "decimals": "18"
+}

@@ -1,0 +1,11 @@
+{
+  "asset_type": "polkadot:411f057b9107718c9624d6aa4a3f23c1/asset-id:usdt",
+  "notabene_asset": "USDT-KILT",
+  "notabene_description": "Tether (kilt)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "kilt",
+  "coinmarketcap_id": "825",
+  "chainalysis_asset": "USDT",
+  "chainalysis_network": "Kilt"
+}
