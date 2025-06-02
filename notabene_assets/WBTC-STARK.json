@@ -1,0 +1,14 @@
+{
+  "asset_type": "starknet:mainnet/erc20:0x3fe2b97c1fd336e750087d68b9b867997fd64a2661ff3ca5a7c771641e8e7ac",
+  "notabene_asset": "WBTC-STARK",
+  "notabene_description": "Bridged Wrapped Bitcoin (starknet)",
+  "decimals": "8",
+  "coingecko_id": "bridged-wrapped-bitcoin-starkgate",
+  "notabene_network": "starknet",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "WBTC",
+  "chainalysis_network": "Starknet",
+  "coinmarketcap_id": "3717",
+  "merkle_blockchain": "113"
+}
