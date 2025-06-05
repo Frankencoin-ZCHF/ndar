@@ -1,0 +1,9 @@
+{
+  "asset_type": "supra:mainnet/native:supra",
+  "notabene_asset": "SUPRA-SUPRA",
+  "notabene_description": "Supra (supra)",
+  "decimals": "8",
+  "coingecko_id": "supra",
+  "notabene_network": "supra",
+  "coinmarketcap_id": "34240"
+}

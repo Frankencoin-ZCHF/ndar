@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:5evN2exivZXJfLaA1KhHfiJKWfwH8znqyH36w1SFz89Y",
+  "notabene_asset": "MIRAI-SOL",
+  "notabene_description": "MIRAI (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "project-mirai",
+  "decimals": "6"
+}

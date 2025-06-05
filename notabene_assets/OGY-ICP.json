@@ -1,0 +1,12 @@
+{
+  "asset_type": "icp:mainnet/icrc1:lkwrt-vyaaa-aaaaq-aadhq-cai",
+  "notabene_asset": "OGY-ICP",
+  "notabene_description": "Origyn (internet-computer)",
+  "decimals": "8",
+  "coingecko_id": "origyn-foundation",
+  "notabene_network": "internet-computer",
+  "elliptic_asset": "OGY",
+  "elliptic_blockchain": "holistic",
+  "elliptic_token": "holistic",
+  "coinmarketcap_id": "17960"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xdd50c053c096cb04a3e3362e2b622529ec5f2e8a",
+  "notabene_asset": "TBILL-ETH",
+  "notabene_description": "TBILL (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "openeden-tbill",
+  "decimals": "None"
+}

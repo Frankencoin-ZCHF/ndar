@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x7ddc52c4de30e94be3a6a0a2b259b2850f421989",
+  "notabene_asset": "GOMINING-ETH",
+  "notabene_description": "GOMINING (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "gmt-token",
+  "decimals": "18"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x44709a920fccf795fbc57baa433cc3dd53c44dbe",
+  "notabene_asset": "RADAR-ETH",
+  "notabene_description": "RADAR (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "dappradar",
+  "decimals": "18"
+}
