@@ -1,0 +1,8 @@
+{
+  "asset_type": "ton:mainnet/jetton:symbol",
+  "notabene_asset": "STON-TON",
+  "notabene_description": "STON (the-open-network)",
+  "notabene_network": "the-open-network",
+  "coingecko_id": "ston-2",
+  "decimals": "9"
+}

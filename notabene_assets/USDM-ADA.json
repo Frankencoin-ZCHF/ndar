@@ -1,0 +1,8 @@
+{
+  "asset_type": "cardano:mainnet/cip68:c48cbb3d5e57ed56e276bc45f99ab39abe94e6cd7ac39fb402da47ad",
+  "notabene_asset": "USDM-ADA",
+  "notabene_description": "USDM (cardano)",
+  "notabene_network": "cardano",
+  "coingecko_id": "usdm-2",
+  "decimals": "6"
+}
