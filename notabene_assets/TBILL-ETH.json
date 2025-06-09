@@ -4,5 +4,5 @@
   "notabene_description": "TBILL (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "openeden-tbill",
-  "decimals": "None"
+  "decimals": "6"
 }
