@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xa693B19d2931d498c5B318dF961919BB4aee87a5",
+  "notabene_asset": "UST-ETH",
+  "notabene_description": "Terra USD",
+  "decimals": "6",
+  "coingecko_id": "terrausd-wormhole",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "UST",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "317120",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

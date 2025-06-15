@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0x46b2deae6eff3011008ea27ea36b7c27255ddfa9",
+  "notabene_asset": "WETHDYDX-ETH",
+  "notabene_description": "Wrapped version of ethDYDX",
+  "decimals": "18",
+  "coingecko_id": "dydx-wethdydx",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "WETHDYDX",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

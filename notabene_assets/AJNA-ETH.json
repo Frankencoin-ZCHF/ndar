@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0x9a96ec9B57Fb64FbC60B423d1f4da7691Bd35079",
+  "notabene_asset": "AJNA-ETH",
+  "notabene_description": "AjnaToken (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "ajna-protocol",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "AJNA",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x579CEa1889991f68aCc35Ff5c3dd0621fF29b0C9",
+  "notabene_asset": "IQ-ETH",
+  "notabene_description": "Everipedia (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "everipedia",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "2930",
+  "chainalysis_asset": "iq",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "247418",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x26DB5439F651CAF491A87d48799dA81F191bDB6b",
+  "notabene_asset": "CBC-ETH",
+  "notabene_description": "CBC.Network (ethereum)",
+  "decimals": "8",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "CBC",
+  "coinmarketcap_id": "2855",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "130446",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

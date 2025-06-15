@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x5faa989af96af85384b8a938c2ede4a7378d9875",
+  "notabene_asset": "GAL-ETH",
+  "notabene_description": "Galxe",
+  "decimals": "18",
+  "coingecko_id": "project-galaxy",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "gal",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "341032",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

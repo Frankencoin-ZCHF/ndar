@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x0c7D5ae016f806603CB1782bEa29AC69471CAb9c",
+  "notabene_asset": "BFC-ETH",
+  "notabene_description": "Bifrost (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "bifrost",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "7817",
+  "chainalysis_asset": "bfc",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "31789",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xbb0e17ef65f82ab018d8edd776e8dd940327b28b",
+  "notabene_asset": "AXS-ETH",
+  "notabene_description": "Axie Infinity",
+  "decimals": "18",
+  "coingecko_id": "axie-infinity",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "AXS",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "258029",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

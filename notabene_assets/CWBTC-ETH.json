@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xccf4429db6322d5c611ee964527d42e5d685dd6a",
+  "notabene_asset": "CWBTC-ETH",
+  "notabene_description": "cWBTC",
+  "decimals": "8",
+  "coingecko_id": "compound-wrapped-btc",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "cwbtc",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "99255",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

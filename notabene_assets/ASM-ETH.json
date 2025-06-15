@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x2565ae0385659badcada1031db704442e1b69982",
+  "notabene_asset": "ASM-ETH",
+  "notabene_description": "Assemble Protocol (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "assemble-protocol",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "asm",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "65309",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

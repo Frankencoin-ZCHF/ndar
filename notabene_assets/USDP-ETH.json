@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x1456688345527be1f37e9e627da0837d6f08c925",
+  "notabene_asset": "USDP-ETH",
+  "notabene_description": "USDP Stablecoin",
+  "decimals": "18",
+  "coingecko_id": "usdp",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "USDP",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "220883",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

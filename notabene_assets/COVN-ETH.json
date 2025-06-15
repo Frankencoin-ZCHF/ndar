@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x19ac2659599fd01c853de846919544276ad26f50",
+  "notabene_asset": "COVN-ETH",
+  "notabene_description": "Covenant (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "covenant-child",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "16837",
+  "chainalysis_asset": "covn",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "332053",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

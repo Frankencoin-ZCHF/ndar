@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0x8eedefe828a0f16c8fc80e46a87bc0f1de2d960c",
+  "notabene_asset": "DGMV-ETH",
+  "notabene_description": "DigiMetaverse",
+  "decimals": "18",
+  "coingecko_id": "digimetaverse",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "dgmv",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0xd3E4Ba569045546D09CF021ECC5dFe42b1d7f6E4",
+  "notabene_asset": "MNW-ETH",
+  "notabene_description": "Morpheus.Network (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "morpheus-network",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "2763",
+  "chainalysis_asset": "mnw",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "295984",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

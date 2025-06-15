@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x653430560be843c4a3d143d0110e896c2ab8ac0d",
+  "notabene_asset": "MOF-ETH",
+  "notabene_description": "Molecular Future",
+  "decimals": "16",
+  "coingecko_id": "molecular-future",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "MOF",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "150320",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

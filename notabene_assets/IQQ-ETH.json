@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x68a9d92Fe19399FEEBEd6A9a0980a7ea7638074C",
+  "notabene_asset": "IQQ-ETH",
+  "notabene_description": "IQONIQ (ethereum)",
+  "decimals": "18",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "IQQ",
+  "coinmarketcap_id": "9233",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "246196",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

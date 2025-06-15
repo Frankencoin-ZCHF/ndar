@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xb3999f658c0391d94a37f7ff328f3fec942bcadc",
+  "notabene_asset": "HFT-ETH",
+  "notabene_description": "Hashflow",
+  "decimals": "18",
+  "coingecko_id": "hashflow",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "hft",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "363997",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x4946fcea7c692606e8908002e55a582af44ac121",
+  "notabene_asset": "FOAM-ETH",
+  "notabene_description": "Foam",
+  "decimals": "18",
+  "coingecko_id": "foam-protocol",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "FOAM",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "92950",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x594daad7d77592a2b97b725a7ad59d7e188b5bfa",
+  "notabene_asset": "APU-ETH",
+  "notabene_description": "Apu Apustaja (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "apu-s-club",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "APU",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "28291",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

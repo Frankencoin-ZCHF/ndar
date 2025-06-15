@@ -1,0 +1,19 @@
+{
+  "asset_type": "eip155:1/erc20:0xaaaaaa20d9e0e2461697782ef11675f668207961",
+  "notabene_asset": "AURORA-ETH",
+  "notabene_description": "Aurora (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "aurora-near",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "trmlabs_asset": "aoa",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "AURORA",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "14803",
+  "crystal_id": "316131",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

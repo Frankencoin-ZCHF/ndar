@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xa117000000f279d81a1d3cc75430faa017fa5a2e",
+  "notabene_asset": "ANT-ETH",
+  "notabene_description": "Aragon",
+  "decimals": "18",
+  "coingecko_id": "aragon",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "ANT",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "203319",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

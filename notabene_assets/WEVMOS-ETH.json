@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0x93581991f68dbae1ea105233b67f7fa0d6bdee7b",
+  "notabene_asset": "WEVMOS-ETH",
+  "notabene_description": "Wrapped Evmos (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "evmos",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "WEVMOS",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

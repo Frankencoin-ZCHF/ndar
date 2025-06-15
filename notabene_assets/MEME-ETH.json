@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0xb131f4a55907b10d1f0a50d8ab8fa09ec342cd74",
+  "notabene_asset": "MEME-ETH",
+  "notabene_description": "Memecoin (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "memecoin-2",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "28301",
+  "chainalysis_asset": "meme",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "5362",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

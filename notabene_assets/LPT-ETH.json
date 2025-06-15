@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x58b6a8a3302369daec383334672404ee733ab239",
+  "notabene_asset": "LPT-ETH",
+  "notabene_description": "Livepeer",
+  "decimals": "18",
+  "coingecko_id": "livepeer",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "LPT",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "163920",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

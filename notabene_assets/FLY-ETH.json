@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x4e568ab95f029e8df1e39b30c9d6d076eaa15945",
+  "notabene_asset": "FLY-ETH",
+  "notabene_description": "Flycoin FLY",
+  "decimals": "18",
+  "coingecko_id": "flycoin-fly",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "fly",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "235202",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

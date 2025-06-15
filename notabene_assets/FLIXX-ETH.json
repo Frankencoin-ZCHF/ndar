@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xf04a8ac553fcedb5ba99a64799155826c136b0be",
+  "notabene_asset": "FLIXX-ETH",
+  "notabene_description": "Flixxo (ethereum)",
+  "decimals": "18",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "FLIXX",
+  "coinmarketcap_id": "2231",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "70532",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

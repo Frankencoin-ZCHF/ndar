@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x43Dfc4159D86F3A37A5A4B3D4580b888ad7d4DDd",
+  "notabene_asset": "DODO-ETH",
+  "notabene_description": "DODO",
+  "decimals": "18",
+  "coingecko_id": "dodo",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "DODO",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "188543",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

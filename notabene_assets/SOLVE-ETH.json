@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x446C9033E7516D820cc9a2ce2d0B7328b579406F",
+  "notabene_asset": "SOLVE-ETH",
+  "notabene_description": "Solve.Care (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "solve-care",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "3724",
+  "chainalysis_asset": "solve",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "36794",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

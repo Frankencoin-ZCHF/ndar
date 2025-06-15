@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xFE3E6a25e6b192A42a44ecDDCd13796471735ACf",
+  "notabene_asset": "REEF-ETH",
+  "notabene_description": "Reef Finance",
+  "decimals": "18",
+  "coingecko_id": "reef",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "REEF",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "231972",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

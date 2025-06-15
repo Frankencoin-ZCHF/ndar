@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xA91ac63D040dEB1b7A5E4d4134aD23eb0ba07e14",
+  "notabene_asset": "BEL-ETH",
+  "notabene_description": "Bella Protocol",
+  "decimals": "18",
+  "coingecko_id": "bella-protocol",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "BEL",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "178798",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

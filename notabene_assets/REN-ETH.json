@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x408e41876cccdc0f92210600ef50372656052a38",
+  "notabene_asset": "REN-ETH",
+  "notabene_description": "Ren",
+  "decimals": "18",
+  "coingecko_id": "republic-protocol",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "REN",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "150403",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

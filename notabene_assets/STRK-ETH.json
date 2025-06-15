@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x74232704659ef37c08995e386A2E26cc27a8d7B1",
+  "notabene_asset": "STRK-ETH",
+  "notabene_description": "Strike Finance (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "starknet",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "8911",
+  "chainalysis_asset": "strk",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "246258",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0xdb792b1d8869a7cfc34916d6c845ff05a7c9b789",
+  "notabene_asset": "CCBCH-ETH",
+  "notabene_description": "Cross-Chain BCH",
+  "decimals": "8",
+  "coingecko_id": "cross-chain-bch",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

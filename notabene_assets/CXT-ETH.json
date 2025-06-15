@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0x7abc8a5768e6be61a6c693a6e4eacb5b60602c4d",
+  "notabene_asset": "CXT-ETH",
+  "notabene_description": "Covalent X Token (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "covalent-x-token",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "CXT",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

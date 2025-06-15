@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x320623b8E4fF03373931769A31Fc52A4E78B5d70",
+  "notabene_asset": "RSR-ETH",
+  "notabene_description": "Reserve Rights Token",
+  "decimals": "18",
+  "coingecko_id": "reserve-rights-token",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "RSR",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "340262",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

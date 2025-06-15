@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x33349b282065b0284d756f0577fb39c158f935e6",
+  "notabene_asset": "MPL-ETH",
+  "notabene_description": "Maple (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "maple",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "9417",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "mpl",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "255025",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

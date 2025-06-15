@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0x2be5e8c109e2197D077D13A82dAead6a9b3433C5",
+  "notabene_asset": "TOKAMAK-ETH",
+  "notabene_description": "Tokamak Network (ethereum)",
+  "decimals": "18",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "TON",
+  "coinmarketcap_id": "6731",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

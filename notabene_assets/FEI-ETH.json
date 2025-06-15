@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x956f47f50a910163d8bf957cf5846d573e7f87ca",
+  "notabene_asset": "FEI-ETH",
+  "notabene_description": "Fei USD",
+  "decimals": "18",
+  "coingecko_id": "fei-usd",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "fei",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "251142",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

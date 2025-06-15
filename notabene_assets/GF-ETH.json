@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xaaef88cea01475125522e117bfe45cf32044e238",
+  "notabene_asset": "GF-ETH",
+  "notabene_description": "GuildFi (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "guildfi",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "GF",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "329562",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

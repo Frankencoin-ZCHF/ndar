@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x8400D94A5cb0fa0D041a3788e395285d61c9ee5e",
+  "notabene_asset": "UBT-ETH",
+  "notabene_description": "Unibright (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "unibright",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "2758",
+  "chainalysis_asset": "ubt",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "79657",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_type": "eip155:1/erc20:0xb17548c7b510427baac4e267bea62e800b247173",
+  "notabene_asset": "SMT-ETH",
+  "notabene_description": "Swarm Markets (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "swarm-markets",
+  "notabene_network": "ethereum",
+  "trmlabs_asset": "swarm_markets",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "SMT",
+  "coinmarketcap_id": "11821",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "292730",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

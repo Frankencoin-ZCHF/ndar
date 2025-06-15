@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xfa5047c9c78b8877af97bdcb85db743fd7313d4a",
+  "notabene_asset": "ROOK-ETH",
+  "notabene_description": "Rook",
+  "decimals": "18",
+  "coingecko_id": "rook",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "rook",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "209365",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

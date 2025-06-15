@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xaf9f549774ecedbd0966c52f250acc548d3f36e5",
+  "notabene_asset": "RFUEL-ETH",
+  "notabene_description": "RioDeFi",
+  "decimals": "18",
+  "coingecko_id": "rio-defi",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "rfuel",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "186002",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

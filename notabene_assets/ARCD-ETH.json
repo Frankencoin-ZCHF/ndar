@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0xe020B01B6fbD83066aa2e8ee0CCD1eB8d9Cc70bF",
+  "notabene_asset": "ARCD-ETH",
+  "notabene_description": "ArcadeDAO (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "arcade-protocol",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ARCD",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

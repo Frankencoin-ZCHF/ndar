@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xcccd1ba9f7acd6117834e0d28f25645decb1736a",
+  "notabene_asset": "ECOX-ETH",
+  "notabene_description": "ECOx (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "ecox",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ECOX",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "462529",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

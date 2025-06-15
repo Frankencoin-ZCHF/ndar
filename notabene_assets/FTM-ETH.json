@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x4e15361fd6b4bb609fa63c81a2be19d873717870",
+  "notabene_asset": "FTM-ETH",
+  "notabene_description": "Fantom",
+  "decimals": "18",
+  "coingecko_id": "fantom",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "FTM",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "16406",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

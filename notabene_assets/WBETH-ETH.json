@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xa2e3356610840701bdf5611a53974510ae27e2e1",
+  "notabene_asset": "WBETH-ETH",
+  "notabene_description": "Wrapped Beacon ETH (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "wrapped-beacon-eth",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "24760",
+  "chainalysis_asset": "wbeth",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

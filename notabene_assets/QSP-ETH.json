@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x99ea4dB9EE77ACD40B119BD1dC4E33e1C070b80d",
+  "notabene_asset": "QSP-ETH",
+  "notabene_description": "Quantstamp",
+  "decimals": "18",
+  "coingecko_id": "quantstamp",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "QSP",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "13309",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

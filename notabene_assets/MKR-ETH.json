@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x9f8f72aa9304c8b593d555f12ef6589cc3a579a2",
+  "notabene_asset": "MKR-ETH",
+  "notabene_description": "Maker",
+  "decimals": "18",
+  "coingecko_id": "maker",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "MKR",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "57549",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

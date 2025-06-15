@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x226bb599a12C826476e3A771454697EA52E9E220",
+  "notabene_asset": "PRO-ETH",
+  "notabene_description": "Propy (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "prodigy-bot",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "1974",
+  "chainalysis_asset": "pro",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "104799",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

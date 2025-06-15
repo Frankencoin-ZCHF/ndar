@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xe41d2489571d322189246dafa5ebde1f4699f498",
+  "notabene_asset": "ZRX-ETH",
+  "notabene_description": "0x",
+  "decimals": "18",
+  "coingecko_id": "0x",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "ZRX",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "35147",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

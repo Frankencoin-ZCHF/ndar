@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0xf197ffc28c23e0309b5559e7a166f2c6164c80aa",
+  "notabene_asset": "MXNB-ETH",
+  "notabene_description": "MXNB (ethereum)",
+  "decimals": "6",
+  "coingecko_id": "mxnb",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "MXNB",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

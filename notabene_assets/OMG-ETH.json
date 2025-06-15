@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xd26114cd6ee289accf82350c8d8487fedb8a0c07",
+  "notabene_asset": "OMG-ETH",
+  "notabene_description": "OMG Network",
+  "decimals": "18",
+  "coingecko_id": "omisego",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "OMG",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "141991",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

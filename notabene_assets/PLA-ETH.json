@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x0198f46f520f33cd4329bd4be380a25a90536cd5",
+  "notabene_asset": "PLA-ETH",
+  "notabene_description": "PlayChip (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "playchip",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "PLA",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "133889",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

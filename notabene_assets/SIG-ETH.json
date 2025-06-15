@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x7777777777697cFEECF846A76326dA79CC606517",
+  "notabene_asset": "SIG-ETH",
+  "notabene_description": "xSigma (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "signet",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "8598",
+  "chainalysis_asset": "sig",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "243870",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

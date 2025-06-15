@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x491604c0FDF08347Dd1fa4Ee062a822A5DD06B5D",
+  "notabene_asset": "CTSI-ETH",
+  "notabene_description": "Cartesi",
+  "decimals": "18",
+  "coingecko_id": "cartesi",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "CTSI",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "94889",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

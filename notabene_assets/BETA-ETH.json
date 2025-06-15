@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xbe1a001fe942f96eea22ba08783140b9dcc09d28",
+  "notabene_asset": "BETA-ETH",
+  "notabene_description": "Beta Finance",
+  "decimals": "18",
+  "coingecko_id": "beta-finance",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "beta",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "310644",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

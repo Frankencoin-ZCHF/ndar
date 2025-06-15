@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0xae78736cd615f374d3085123a210448e74fc6393",
+  "notabene_asset": "RETH-ETH",
+  "notabene_description": "Rocket Pool ETH (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "rocket-pool-eth",
+  "coinmarketcap_id": "15060",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "RETH",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "315382",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

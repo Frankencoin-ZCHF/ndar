@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee",
+  "notabene_asset": "WEETH-ETH",
+  "notabene_description": "Wrapped eETH (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "wrapped-eeth",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "WEETH",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

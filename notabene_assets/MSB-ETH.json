@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x84c722e6F1363E8D5C6dB3eA600bEF9a006Da824",
+  "notabene_asset": "MSB-ETH",
+  "notabene_description": "Misbloc (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "misbloc",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "7591",
+  "chainalysis_asset": "msb",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "96224",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

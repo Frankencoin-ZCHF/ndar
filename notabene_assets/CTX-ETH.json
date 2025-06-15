@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x321c2fe4446c7c963dc41dd58879af648838f98d",
+  "notabene_asset": "CTX-ETH",
+  "notabene_description": "Cryptex Finance (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "cryptex-finance",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "CTX",
+  "chainalysis_network": "Arbitrum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "252239",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

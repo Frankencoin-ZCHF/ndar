@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x340D2bdE5Eb28c1eed91B2f790723E3B160613B7",
+  "notabene_asset": "VEE-ETH",
+  "notabene_description": "BLOCKv (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "blockv",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "2223",
+  "chainalysis_asset": "vee",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "9523",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

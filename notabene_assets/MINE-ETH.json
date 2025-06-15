@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xb7DE92bE975ccb27e7352a1D47512aCBdb0BaC32",
+  "notabene_asset": "MINE-ETH",
+  "notabene_description": "SpaceMine (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "minerva-money",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "19533",
+  "chainalysis_asset": "mine",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

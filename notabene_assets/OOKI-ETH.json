@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x0de05f6447ab4d22c8827449ee4ba2d5c288379b",
+  "notabene_asset": "OOKI-ETH",
+  "notabene_description": "Ooki",
+  "decimals": "18",
+  "coingecko_id": "ooki",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ooki",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "335115",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

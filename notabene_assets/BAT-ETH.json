@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x0d8775f648430679a709e98d2b0cb6250d2887ef",
+  "notabene_asset": "BAT-ETH",
+  "notabene_description": "Basic Attention Token",
+  "decimals": "18",
+  "coingecko_id": "basic-attention-token",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "BAT",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "93684",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

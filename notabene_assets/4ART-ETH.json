@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xFF44b5719f0B77A9951636fc5e69d3a1fc9E7d73",
+  "notabene_asset": "4ART-ETH",
+  "notabene_description": "4ArtCoin (ethereum)",
+  "decimals": "18",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "4ART",
+  "coinmarketcap_id": "5912",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "69846",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

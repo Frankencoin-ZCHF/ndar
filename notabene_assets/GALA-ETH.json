@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x15d4c048f83bd7e37d49ea4c83a07267ec4203da",
+  "notabene_asset": "GALA-ETH",
+  "notabene_description": "Gala",
+  "decimals": "8",
+  "coingecko_id": "gala",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "GALA",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "180253",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

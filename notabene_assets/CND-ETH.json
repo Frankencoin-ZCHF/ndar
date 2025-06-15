@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0xd4c435f5b09f855c3317c8524cb1f586e42795fa",
+  "notabene_asset": "CND-ETH",
+  "notabene_description": "Cindicator (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "cindicator",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "2043",
+  "chainalysis_asset": "cnd",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "116523",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

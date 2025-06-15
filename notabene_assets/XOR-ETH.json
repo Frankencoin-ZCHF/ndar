@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x40FD72257597aA14C7231A7B1aaa29Fce868F677",
+  "notabene_asset": "XOR-ETH",
+  "notabene_description": "Sora Network (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "sora",
+  "coinmarketcap_id": "5802",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "XOR",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "102480",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

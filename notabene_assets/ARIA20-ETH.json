@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0xedf6568618a00c6f0908bf7758a16f76b6e04af9",
+  "notabene_asset": "ARIA20-ETH",
+  "notabene_description": "Arianee (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "arianee",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "8276",
+  "chainalysis_asset": "aria20",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "142825",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

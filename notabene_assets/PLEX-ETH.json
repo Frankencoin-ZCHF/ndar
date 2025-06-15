@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x0F67A226c385500c68fFa8bb7Fbe0DB15fE65E24",
+  "notabene_asset": "PLEX-ETH",
+  "notabene_description": "MinePlex (ethereum)",
+  "decimals": "6",
+  "coingecko_id": "plex",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "7980",
+  "chainalysis_asset": "plex",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "427024",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

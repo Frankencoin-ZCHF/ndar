@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x970b9bb2c0444f5e81e9d0efb84c8ccdcdcaf84d",
+  "notabene_asset": "FUSE-ETH",
+  "notabene_description": "FUSE token (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "fuse-network-token",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "5634",
+  "chainalysis_asset": "fuse",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "168268",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

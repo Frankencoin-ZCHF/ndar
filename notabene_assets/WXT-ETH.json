@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xa02120696c7b8fe16c09c749e4598819b2b0e915",
+  "notabene_asset": "WXT-ETH",
+  "notabene_description": "WXT Token",
+  "decimals": "18",
+  "coingecko_id": "wirex",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "WXT",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "257091",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

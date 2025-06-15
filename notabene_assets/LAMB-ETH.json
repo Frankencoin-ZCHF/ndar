@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x8971f9fd7196e5cee2c1032b50f656855af7dd26",
+  "notabene_asset": "LAMB-ETH",
+  "notabene_description": "Lambda",
+  "decimals": "18",
+  "coingecko_id": "lambda",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "LAMB",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "56406",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

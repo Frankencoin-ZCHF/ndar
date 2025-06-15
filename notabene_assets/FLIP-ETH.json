@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x826180541412d574cf1336d22c0c0a287822678a",
+  "notabene_asset": "FLIP-ETH",
+  "notabene_description": "Chainflip (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "chainflip",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "13268",
+  "chainalysis_asset": "flip",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x9b62ec1453cea5dde760aaf662048ca6eeb66e7f",
+  "notabene_asset": "ECELL-ETH",
+  "notabene_description": "Ethereum Cell Network (ethereum)",
+  "decimals": "2",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ECELL",
+  "coinmarketcap_id": "7212",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "154849",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

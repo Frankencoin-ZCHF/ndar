@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xdbb7a34bf10169d6d2d0d02a6cbb436cf4381bfa",
+  "notabene_asset": "ZENT-ETH",
+  "notabene_description": "Zentry (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "zentry",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ZENT",
+  "coinmarketcap_id": "30963",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

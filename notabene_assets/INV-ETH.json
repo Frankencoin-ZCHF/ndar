@@ -1,0 +1,18 @@
+{
+  "asset_type": "eip155:1/erc20:0x41d5d79431a913c4ae7d69a668ecdfe5ff9dfb68",
+  "notabene_asset": "INV-ETH",
+  "notabene_description": "Inverse Finance (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "inverse-finance",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "inv",
+  "trmlabs_asset": "inverse_finance",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "230077",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

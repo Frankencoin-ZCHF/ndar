@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x0a6E7Ba5042B38349e437ec6Db6214AEC7B35676",
+  "notabene_asset": "SWELL-ETH",
+  "notabene_description": "Swell Network (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "swell-network",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "SWELL",
+  "coinmarketcap_id": "24924",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

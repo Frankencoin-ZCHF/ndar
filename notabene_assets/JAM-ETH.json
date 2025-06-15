@@ -1,0 +1,18 @@
+{
+  "asset_type": "eip155:1/erc20:0x23894dc9da6c94ecb439911caf7d337746575a72",
+  "notabene_asset": "JAM-ETH",
+  "notabene_description": "Geojam (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "geojam",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "jam",
+  "trmlabs_asset": "geojam",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "330681",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

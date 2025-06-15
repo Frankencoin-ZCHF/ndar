@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0x226bb599a12C826476e3A771454697EA52E9E220",
+  "notabene_asset": "PROPY-ETH",
+  "notabene_description": "Propy",
+  "decimals": "8",
+  "coingecko_id": "propy",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "PROPY",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

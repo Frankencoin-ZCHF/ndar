@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xd7dcd9b99787c619b4d57979521258d1a7267ad7",
+  "notabene_asset": "EVRY-ETH",
+  "notabene_description": "Evrynet",
+  "decimals": "18",
+  "coingecko_id": "evrynet",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "evry",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "316790",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

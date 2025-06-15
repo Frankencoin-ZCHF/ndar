@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x9469d013805bffb7d3debe5e7839237e535ec483",
+  "notabene_asset": "RING-ETH",
+  "notabene_description": "Darwinia Network (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "darwinia-network-native-token",
+  "coinmarketcap_id": "5798",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "RING",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "127340",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0xcaDC0acd4B445166f12d2C07EAc6E2544FbE2Eef",
+  "notabene_asset": "CADC-ETH",
+  "notabene_description": "CAD Coin",
+  "decimals": "18",
+  "coingecko_id": "cad-coin",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "cadc",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

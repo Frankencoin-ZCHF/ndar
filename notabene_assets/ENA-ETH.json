@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x57e114b691db790c35207b2e685d4a43181e6061",
+  "notabene_asset": "ENA-ETH",
+  "notabene_description": "Ethena (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "ethena",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ENA",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "30171",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "918556",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

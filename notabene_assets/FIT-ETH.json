@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x3c72fca8523686fd9e5740b0826fa4bb376e0241",
+  "notabene_asset": "FIT-ETH",
+  "notabene_description": "300FIT Network (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "300fit",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "8499",
+  "chainalysis_asset": "fit",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "131671",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x05d3606d5c81eb9b7b18530995ec9b29da05faba",
+  "notabene_asset": "TOMOE-ETH",
+  "notabene_description": "TomoChain ERC-20 (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "tomoe",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "tomoe",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "183407",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

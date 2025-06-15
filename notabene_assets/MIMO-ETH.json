@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x90B831fa3Bebf58E9744A14D638E25B4eE06f9Bc",
+  "notabene_asset": "MIMO-ETH",
+  "notabene_description": "MIMO Governance (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "million-monke",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "10831",
+  "chainalysis_asset": "mimo",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "246718",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

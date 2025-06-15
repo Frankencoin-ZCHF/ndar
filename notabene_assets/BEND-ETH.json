@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x0d02755a5700414b26ff040e1de35d337df56218",
+  "notabene_asset": "BEND-ETH",
+  "notabene_description": "BendDAO",
+  "decimals": "18",
+  "coingecko_id": "benddao",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "bend",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "355473",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

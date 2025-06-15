@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0xaC12e8f6b0C17d7B736A800920b336d764b59973",
+  "notabene_asset": "POPK-ETH",
+  "notabene_description": "POPKON (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "popkon",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "18596",
+  "chainalysis_asset": "popk",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "319864",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

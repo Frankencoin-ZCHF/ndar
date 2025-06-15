@@ -1,0 +1,19 @@
+{
+  "asset_type": "eip155:1/erc20:0xdab396ccf3d84cf2d07c4454e10c8a6f5b008d2b",
+  "notabene_asset": "GFI-ETH",
+  "notabene_description": "Goldfinch (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "goldfinch",
+  "notabene_network": "ethereum",
+  "trmlabs_asset": "goldfinch",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "GFI",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "13967",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "328479",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

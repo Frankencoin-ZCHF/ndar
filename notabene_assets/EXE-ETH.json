@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x412D397DDCa07D753E3E0C61e367fb1b474B3E7D",
+  "notabene_asset": "EXE-ETH",
+  "notabene_description": "8X8 Protocol (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "windoge98",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "5620",
+  "chainalysis_asset": "exe",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "55917",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

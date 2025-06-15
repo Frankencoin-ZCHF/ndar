@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x0f8c45B896784A1E408526B9300519ef8660209c",
+  "notabene_asset": "XMX-ETH",
+  "notabene_description": "XMAX (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "xmax",
+  "coinmarketcap_id": "2859",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "XMX",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "102907",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

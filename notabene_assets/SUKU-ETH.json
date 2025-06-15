@@ -1,0 +1,19 @@
+{
+  "asset_type": "eip155:1/erc20:0x0763fdccf1ae541a5961815c0872a8c5bc6de4d7",
+  "notabene_asset": "SUKU-ETH",
+  "notabene_description": "SUKU (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "suku",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "6180",
+  "chainalysis_asset": "suku",
+  "trmlabs_asset": "suku",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "136522",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

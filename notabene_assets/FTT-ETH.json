@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x50d1c9771902476076ecfc8b2a83ad6b9355a4c9",
+  "notabene_asset": "FTT-ETH",
+  "notabene_description": "FTX Token",
+  "decimals": "18",
+  "coingecko_id": "ftx-token",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "FTT",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "148313",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

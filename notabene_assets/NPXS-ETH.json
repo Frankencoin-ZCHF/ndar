@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xa15c7ebe1f07caf6bff097d8a589fb8ac49ae5b3",
+  "notabene_asset": "NPXS-ETH",
+  "notabene_description": "Pundi X [OLD]",
+  "decimals": "18",
+  "coingecko_id": "pundi-x",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "NPXS",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "58792",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

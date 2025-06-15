@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x824a50dF33AC1B41Afc52f4194E2e8356C17C3aC",
+  "notabene_asset": "KICK-ETH",
+  "notabene_description": "Kick Token (ethereum)",
+  "decimals": "10",
+  "coingecko_id": "kick",
+  "coinmarketcap_id": "10700",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "KICK",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "290385",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

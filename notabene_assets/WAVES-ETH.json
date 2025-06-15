@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x1cf4592ebffd730c7dc92c1bdffdfc3b9efcf29a",
+  "notabene_asset": "WAVES-ETH",
+  "notabene_description": "WAVES",
+  "decimals": "8",
+  "coingecko_id": "waves",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "WAVES",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "33463",
+  "crystal_currency": "xlm",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

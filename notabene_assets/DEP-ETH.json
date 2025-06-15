@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x1a3496c18d558bd9c6c8f609e1b129f67ab08163",
+  "notabene_asset": "DEP-ETH",
+  "notabene_description": "DEAPCOIN (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "deapcoin",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "5429",
+  "chainalysis_asset": "dep",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "159619",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+  "notabene_asset": "WBTC-ETH",
+  "notabene_description": "Wrapped Bitcoin",
+  "decimals": "8",
+  "coingecko_id": "wrapped-bitcoin",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "WBTC",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "156547",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

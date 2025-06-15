@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xF7970499814654CD13Cb7B6E7634A12a7A8A9ABc",
+  "notabene_asset": "TOM-ETH",
+  "notabene_description": "Tom Finance (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "tom-finance",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "7734",
+  "chainalysis_asset": "tom",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

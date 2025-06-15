@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0xe516D78d784C77D479977BE58905B3f2b1111126",
+  "notabene_asset": "SPWN-ETH",
+  "notabene_description": "Bitspawn (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "bitspawn",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "10285",
+  "chainalysis_asset": "spwn",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "282620",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

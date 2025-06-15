@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xC62DEF1701309bb76e6B39B6ab8B5fAC910A3C87",
+  "notabene_asset": "MTRA-ETH",
+  "notabene_description": "Metarare (ethereum)",
+  "decimals": "18",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "MTRA",
+  "coinmarketcap_id": "18896",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "335538",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0xdc8Da1C0B262F6325849E85eC220aD844Ef79d3f",
+  "notabene_asset": "MNTC-ETH",
+  "notabene_description": "MNTC (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "minativerse",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "mntc",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

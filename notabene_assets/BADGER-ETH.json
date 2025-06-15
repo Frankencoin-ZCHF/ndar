@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x3472A5A71965499acd81997a54BBA8D852C6E53d",
+  "notabene_asset": "BADGER-ETH",
+  "notabene_description": "Badger Dao",
+  "decimals": "18",
+  "coingecko_id": "badger-dao",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "BADGER",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "222485",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xde7d85157d9714eadf595045cc12ca4a5f3e2adb",
+  "notabene_asset": "STPT-ETH",
+  "notabene_description": "STP Network",
+  "decimals": "18",
+  "coingecko_id": "stp-network",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "STPT",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "33930",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

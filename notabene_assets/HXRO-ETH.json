@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x4bd70556ae3f8a6ec6c4080a0c327b24325438f3",
+  "notabene_asset": "HXRO-ETH",
+  "notabene_description": "Hxro (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "hxro",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "3748",
+  "chainalysis_asset": "hxro",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "90547",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

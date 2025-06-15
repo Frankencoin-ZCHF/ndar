@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xC581b735A1688071A1746c968e0798D642EDE491",
+  "notabene_asset": "EURT-ETH",
+  "notabene_description": "Euro Tether",
+  "decimals": "6",
+  "coingecko_id": "tether-eurt",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "EURT",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "193767",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

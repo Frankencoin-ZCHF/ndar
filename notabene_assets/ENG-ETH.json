@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xf0ee6b27b759c9893ce4f094b49ad28fd15a23e4",
+  "notabene_asset": "ENG-ETH",
+  "notabene_description": "Enigma",
+  "decimals": "8",
+  "coingecko_id": "enigma",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "ENG",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "16399",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

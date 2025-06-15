@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x4b9278b94a1112cad404048903b8d343a810b07e",
+  "notabene_asset": "HIFI-ETH",
+  "notabene_description": "Hifi Finance",
+  "decimals": "18",
+  "coingecko_id": "hifi-finance",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "hifi",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "502334",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

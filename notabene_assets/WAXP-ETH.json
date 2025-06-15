@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x2A79324c19Ef2B89Ea98b23BC669B7E7c9f8A517",
+  "notabene_asset": "WAXP-ETH",
+  "notabene_description": "WAXP Token",
+  "decimals": "8",
+  "coingecko_id": "wax",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "waxp",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "378968",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

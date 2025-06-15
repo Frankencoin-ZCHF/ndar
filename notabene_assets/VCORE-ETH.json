@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x733b5056a0697e7a4357305fe452999a0c409feb",
+  "notabene_asset": "VCORE-ETH",
+  "notabene_description": "IMVU (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "vcore",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "26743",
+  "chainalysis_asset": "vcore",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

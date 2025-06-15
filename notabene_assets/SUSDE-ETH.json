@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x9d39a5de30e57443bff2a8307a4256c8797a3497",
+  "notabene_asset": "SUSDE-ETH",
+  "notabene_description": "Ethena Staked USDe (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "ethena-staked-usde",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "SUSDE",
+  "coinmarketcap_id": "29471",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0x1abaea1f7c830bd89acc67ec4af516284b1bc33c",
+  "notabene_asset": "EUROC-ETH",
+  "notabene_description": "Euro Coin",
+  "decimals": "6",
+  "coingecko_id": "euro-coin",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "EUROC",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

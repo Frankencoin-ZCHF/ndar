@@ -1,0 +1,19 @@
+{
+  "asset_type": "eip155:1/erc20:0x525a8f6f3ba4752868cde25164382bfbae3990e1",
+  "notabene_asset": "NYM-ETH",
+  "notabene_description": "Nym (ethereum)",
+  "decimals": "6",
+  "coingecko_id": "nym",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "17591",
+  "chainalysis_asset": "nym",
+  "trmlabs_asset": "nym",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "343348",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

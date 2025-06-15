@@ -1,0 +1,18 @@
+{
+  "asset_type": "eip155:1/erc20:0xed04915c23f00a313a544955524eb7dbd823143d",
+  "notabene_asset": "ACH-ETH",
+  "notabene_description": "Alchemy Pay",
+  "decimals": "8",
+  "coingecko_id": "alchemy-pay",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "trmlabs_asset": "alchemy_pay",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "ACH",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "169816",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

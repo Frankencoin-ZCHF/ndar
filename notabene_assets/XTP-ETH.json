@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x6368e1E18c4C419DDFC608A0BEd1ccb87b9250fc",
+  "notabene_asset": "XTP-ETH",
+  "notabene_description": "Tap (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "tap",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "5070",
+  "chainalysis_asset": "xtp",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "13019",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

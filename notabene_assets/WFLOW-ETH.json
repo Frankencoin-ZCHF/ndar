@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x5c147e74d63b1d31aa3fd78eb229b65161983b2b",
+  "notabene_asset": "WFLOW-ETH",
+  "notabene_description": "Wrapped Flow (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "wrapped-flow",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "WFLOW",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "330534",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xf5238462e7235c7b62811567e63dd17d12c2eaa0",
+  "notabene_asset": "CGT-ETH",
+  "notabene_description": "CACHE Gold",
+  "decimals": "8",
+  "coingecko_id": "cache-gold",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "CGT",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "138207",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

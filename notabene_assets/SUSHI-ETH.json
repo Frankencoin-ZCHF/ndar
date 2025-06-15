@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x6b3595068778dd592e39a122f4f5a5cf09c90fe2",
+  "notabene_asset": "SUSHI-ETH",
+  "notabene_description": "Sushi",
+  "decimals": "18",
+  "coingecko_id": "sushi",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "SUSHI",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "161038",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x580c8520deda0a441522aeae0f9f7a5f29629afa",
+  "notabene_asset": "DAWN-ETH",
+  "notabene_description": "Dawn (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "dawn-protocol",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "5618",
+  "chainalysis_asset": "dawn",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "46521",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

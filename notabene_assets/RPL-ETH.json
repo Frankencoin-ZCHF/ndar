@@ -1,0 +1,18 @@
+{
+  "asset_type": "eip155:1/erc20:0xd33526068d116ce69f19a9ee46f0bd304f21a51f",
+  "notabene_asset": "RPL-ETH",
+  "notabene_description": "Rocket Pool",
+  "decimals": "18",
+  "coingecko_id": "rocket-pool",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "trmlabs_asset": "rocket_pool",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "RPL",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "315015",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

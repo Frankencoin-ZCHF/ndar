@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x53Bd789F2cDb846b227d8ffc7B46eD4263231FDf",
+  "notabene_asset": "SMBSWAP-ETH",
+  "notabene_description": "SimbCoin Swap (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "simbcoin-swap",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "7764",
+  "chainalysis_asset": "smbswap",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

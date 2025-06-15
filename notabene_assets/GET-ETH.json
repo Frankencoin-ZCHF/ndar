@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x8a854288a5976036a725879164ca3e91d30c6a1b",
+  "notabene_asset": "GET-ETH",
+  "notabene_description": "GET Protocol (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "get-token",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "2354",
+  "chainalysis_asset": "get",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "32552",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

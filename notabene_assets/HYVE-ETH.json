@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0xd794dd1cada4cf79c9eebaab8327a1b0507ef7d4",
+  "notabene_asset": "HYVE-ETH",
+  "notabene_description": "HYVE (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "hyve",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "7552",
+  "chainalysis_asset": "hyve",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "196038",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

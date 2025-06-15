@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0xb5a5f22694352c15b00323844ad545abb2b11028",
+  "notabene_asset": "ICX-ETH",
+  "notabene_description": "ICON",
+  "decimals": "18",
+  "coingecko_id": "icon",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "ICX",
+  "chainalysis_network": "Ethereum",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

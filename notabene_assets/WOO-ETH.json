@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x4691937a7508860f876c9c0a2a617e7d9e945d4b",
+  "notabene_asset": "WOO-ETH",
+  "notabene_description": "WOO Network",
+  "decimals": "18",
+  "coingecko_id": "woo-network",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "woo",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "198317",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

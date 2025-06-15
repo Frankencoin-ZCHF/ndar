@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0xec53bf9167f50cdeb3ae105f56099aaab9061f83",
+  "notabene_asset": "EIGEN-ETH",
+  "notabene_description": "Eigenlayer (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "eigenlayer",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "EIGEN",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

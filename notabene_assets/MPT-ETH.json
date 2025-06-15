@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x47481c1b44F2A1c0135c45AA402CE4F4dDE4D30e",
+  "notabene_asset": "MPT-ETH",
+  "notabene_description": "MeetPle (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "meetple",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "8769",
+  "chainalysis_asset": "mpt",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "232351",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

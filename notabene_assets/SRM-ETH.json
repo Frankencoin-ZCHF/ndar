@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x476c5e26a75bd202a9683ffd34359c0cc15be0ff",
+  "notabene_asset": "SRM-ETH",
+  "notabene_description": "Serum",
+  "decimals": "6",
+  "coingecko_id": "serum",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "SRM",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "168645",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

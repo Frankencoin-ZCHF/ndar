@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x79d4f0232a66c4c91b89c76362016a1707cfbf4f",
+  "notabene_asset": "VCHF-ETH",
+  "notabene_description": "VNX Swiss Franc (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "vnx-swiss-franc",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "VCHF",
+  "coinmarketcap_id": "24130",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

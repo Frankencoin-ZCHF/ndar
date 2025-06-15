@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x2A039B1D9bBDccBb91be28691b730ca893e5e743",
+  "notabene_asset": "RNB-ETH",
+  "notabene_description": "Rentible (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "rentible",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "9766",
+  "chainalysis_asset": "rnb",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "259680",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x88dF592F8eb5D7Bd38bFeF7dEb0fBc02cf3778a0",
+  "notabene_asset": "TRB-ETH",
+  "notabene_description": "Tellor",
+  "decimals": "18",
+  "coingecko_id": "tellor",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "TRB",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "243382",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

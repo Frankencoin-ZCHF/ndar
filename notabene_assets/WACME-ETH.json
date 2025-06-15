@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xDF4Ef6EE483953fE3B84ABd08C6A060445c01170",
+  "notabene_asset": "WACME-ETH",
+  "notabene_description": "Wrapped ACME (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "wrapped-accumulate",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "21762",
+  "chainalysis_asset": "wacme",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

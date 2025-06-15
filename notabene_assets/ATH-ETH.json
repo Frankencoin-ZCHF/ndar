@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xbe0ed4138121ecfc5c0e56b40517da27e6c5226b",
+  "notabene_asset": "ATH-ETH",
+  "notabene_description": "Aethir (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "aethir",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ATH",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "30083",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

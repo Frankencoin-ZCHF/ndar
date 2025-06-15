@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x0E5f00DA8AAef196a719d045DB89b5DA8F371b32",
+  "notabene_asset": "CNTM-ETH",
+  "notabene_description": "Connectome (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "connectome",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "6039",
+  "chainalysis_asset": "cntm",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "127135",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x18084fba666a33d37592fa2633fd49a74dd93a88",
+  "notabene_asset": "TBTC-ETH",
+  "notabene_description": "tBTC v2 (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "tbtc",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "TBTC",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "182405",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

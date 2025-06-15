@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0xaA8330FB2B4D5D07ABFE7A72262752a8505C6B37",
+  "notabene_asset": "POLC-ETH",
+  "notabene_description": "PolkaCity (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "polka-city",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "8549",
+  "chainalysis_asset": "polc",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "242998",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

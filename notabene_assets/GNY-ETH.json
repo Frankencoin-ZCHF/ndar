@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0xb1f871Ae9462F1b2C6826E88A7827e76f86751d4",
+  "notabene_asset": "GNY-ETH",
+  "notabene_description": "GNY (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "gny",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "3936",
+  "chainalysis_asset": "gny",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "87957",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

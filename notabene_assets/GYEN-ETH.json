@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xc08512927d12348f6620a698105e1baac6ecd911",
+  "notabene_asset": "GYEN-ETH",
+  "notabene_description": "GYEN",
+  "decimals": "6",
+  "coingecko_id": "gyen",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "GYEN",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "13555",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

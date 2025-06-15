@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xAC51066d7bEC65Dc4589368da368b212745d63E8",
+  "notabene_asset": "ALICE-ETH",
+  "notabene_description": "My Neighbor Alice",
+  "decimals": "6",
+  "coingecko_id": "my-neighbor-alice",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ALICE",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "244921",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

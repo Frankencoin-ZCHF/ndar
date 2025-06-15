@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x04fa0d235c4abf4bcf4787af4cf447de572ef828",
+  "notabene_asset": "UMA-ETH",
+  "notabene_description": "UMA",
+  "decimals": "18",
+  "coingecko_id": "uma",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "UMA",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "13678",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

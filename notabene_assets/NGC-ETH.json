@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x72dD4b6bd852A3AA172Be4d6C5a6dbEc588cf131",
+  "notabene_asset": "NGC-ETH",
+  "notabene_description": "Naga (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "naga",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "2305",
+  "chainalysis_asset": "ngc",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "55280",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

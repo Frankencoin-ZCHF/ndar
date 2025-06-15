@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x2Ebd53d035150f328bd754D6DC66B99B0eDB89aa",
+  "notabene_asset": "MET2-ETH",
+  "notabene_description": "Metronome (ethereum)",
+  "decimals": "18",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "MET",
+  "coinmarketcap_id": "2873",
+  "coingecko_id": "metronome",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_type": "eip155:1/erc20:0x03ab458634910aad20ef5f1c8ee96f1d6ac54919",
+  "notabene_asset": "RAI-ETH",
+  "notabene_description": "Rai Reflex Index (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "rai",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "8525",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "rai",
+  "trmlabs_asset": "rai_reflex_index",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "241309",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x3d658390460295fb963f54dc0899cfb1c30776df",
+  "notabene_asset": "COVAL-ETH",
+  "notabene_description": "Circuits of Value (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "circuits-of-value",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "coval",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "142333",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

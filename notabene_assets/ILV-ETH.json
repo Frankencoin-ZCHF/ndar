@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x767fe9edc9e0df98e07454847909b5e959d7ca0e",
+  "notabene_asset": "ILV-ETH",
+  "notabene_description": "Illuvium",
+  "decimals": "18",
+  "coingecko_id": "illuvium",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ILV",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "247931",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

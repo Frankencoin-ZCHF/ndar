@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x71ab77b7dbb4fa7e017bc15090b2163221420282",
+  "notabene_asset": "HIGH-ETH",
+  "notabene_description": "Highstreet",
+  "decimals": "18",
+  "coingecko_id": "highstreet",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "high",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "316777",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

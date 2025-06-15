@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x69af81e73a73b40adf4f3d4223cd9b1ece623074",
+  "notabene_asset": "MASK-ETH",
+  "notabene_description": "Mask Network",
+  "decimals": "18",
+  "coingecko_id": "mask-network",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "MASK",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "243222",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,19 @@
+{
+  "asset_type": "eip155:1/erc20:0xc770eefad204b5180df6a14ee197d99d808ee52d",
+  "notabene_asset": "FOX-ETH",
+  "notabene_description": "ShapeShift FOX (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "shapeshift-fox-token",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "8200",
+  "chainalysis_asset": "fox",
+  "crystal_currency": "eth",
+  "trmlabs_asset": "shapeshift_fox",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "107260",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0xb528edbef013aff855ac3c50b381f253af13b997",
+  "notabene_asset": "AEVO-ETH",
+  "notabene_description": "Aevo (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "aevo-exchange",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "AEVO",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x808507121b80c02388fad14726482e061b8da827",
+  "notabene_asset": "PENDLE-ETH",
+  "notabene_description": "Pendle",
+  "decimals": "18",
+  "coingecko_id": "pendle",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "pendle",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "258481",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

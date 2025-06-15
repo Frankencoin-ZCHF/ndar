@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xfe5F141Bf94fE84bC28deD0AB966c16B17490657",
+  "notabene_asset": "LBA-ETH",
+  "notabene_description": "Libra Credit (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "libra-credit",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "LBA",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "125228",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

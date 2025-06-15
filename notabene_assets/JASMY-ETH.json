@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x7420b4b9a0110cdc71fb720908340c03f9bc03ec",
+  "notabene_asset": "JASMY-ETH",
+  "notabene_description": "JasmyCoin",
+  "decimals": "18",
+  "coingecko_id": "jasmycoin",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "jasmy",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "77441",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

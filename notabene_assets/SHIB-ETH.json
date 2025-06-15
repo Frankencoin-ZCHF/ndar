@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x95ad61b0a150d79219dcf64e1e6cc01f0b64c4ce",
+  "notabene_asset": "SHIB-ETH",
+  "notabene_description": "Shiba Inu",
+  "decimals": "18",
+  "coingecko_id": "shiba-inu",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "SHIB",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "20642",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

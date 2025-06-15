@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x0abdace70d3790235af448c88547603b945604ea",
+  "notabene_asset": "DNT-ETH",
+  "notabene_description": "district0x",
+  "decimals": "18",
+  "coingecko_id": "district0x",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "DNT",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "175972",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xcc8fa225d80b9c7d42f96e9570156c65d6caaa25",
+  "notabene_asset": "SLP-ETH",
+  "notabene_description": "Smooth Love Potion",
+  "decimals": "0",
+  "coingecko_id": "smooth-love-potion",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "SLP",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "259030",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

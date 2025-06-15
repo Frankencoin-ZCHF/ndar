@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x9343e24716659a3551eb10aff9472a2dcad5db2d",
+  "notabene_asset": "STFX-ETH",
+  "notabene_description": "STFX (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "stfx",
+  "coinmarketcap_id": "23257",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "STFX",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "531014",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

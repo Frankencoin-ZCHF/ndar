@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xc011a73ee8576fb46f5e1c5751ca3b9fe0af2a6f",
+  "notabene_asset": "SNX-ETH",
+  "notabene_description": "Synthetix Network Token",
+  "decimals": "18",
+  "coingecko_id": "havven",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "SNX",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "67321",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

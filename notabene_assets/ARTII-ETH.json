@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0x07a858fc699f99ddf2b186bf162fd7f4d42f7f63",
+  "notabene_asset": "ARTII-ETH",
+  "notabene_description": "ARTII (ethereum)",
+  "decimals": "18",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ARTII",
+  "coinmarketcap_id": "15063",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

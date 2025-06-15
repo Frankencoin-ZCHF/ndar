@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x37fe0f067fa808ffbdd12891c0858532cfe7361d",
+  "notabene_asset": "CIV-ETH",
+  "notabene_description": "Civilization (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "civilization",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "11345",
+  "chainalysis_asset": "civ",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "303846",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x7d8146cf21e8d7cbe46054e01588207b51198729",
+  "notabene_asset": "BOB-ETH",
+  "notabene_description": "BOB Token",
+  "decimals": "18",
+  "coingecko_id": "bob-token",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "bob",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "97658",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

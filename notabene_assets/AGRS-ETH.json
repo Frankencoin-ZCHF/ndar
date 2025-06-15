@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x738865301a9b7dd80dc3666dd48cf034ec42bdda",
+  "notabene_asset": "AGRS-ETH",
+  "notabene_description": "IDNI Agoras (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "agoras-currency-of-tau",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "1037",
+  "chainalysis_asset": "agrs",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "235617",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

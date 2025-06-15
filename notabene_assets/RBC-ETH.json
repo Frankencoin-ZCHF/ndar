@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x3330bfb7332ca23cd071631837dc289b09c33333",
+  "notabene_asset": "RBC-ETH",
+  "notabene_description": "Rubic (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "rubic",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "RBC",
+  "coinmarketcap_id": "7219",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "185140",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

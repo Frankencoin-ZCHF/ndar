@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x701c244b988a513c945973defa05de933b23fe1d",
+  "notabene_asset": "OAX-ETH",
+  "notabene_description": "OAX",
+  "decimals": "18",
+  "coingecko_id": "openanx",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "OAX",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "35822",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

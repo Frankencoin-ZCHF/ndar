@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x94e9eb8b5ab9fd6b9ea3169d55ffade62a01702e",
+  "notabene_asset": "BREED-ETH",
+  "notabene_description": "BreederDAO (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "breederdao",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "BREED",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "368359",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

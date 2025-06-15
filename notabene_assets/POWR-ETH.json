@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x595832F8FC6BF59c85C527fEC3740A1b7a361269",
+  "notabene_asset": "POWR-ETH",
+  "notabene_description": "Power Ledger",
+  "decimals": "6",
+  "coingecko_id": "power-ledger",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "POWR",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "155135",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

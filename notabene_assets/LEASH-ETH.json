@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x27c70cd1946795b66be9d954418546998b546634",
+  "notabene_asset": "LEASH-ETH",
+  "notabene_description": "Doge Killer",
+  "decimals": "18",
+  "coingecko_id": "leash",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "leash",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "49801",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xd67b1Db49801b6F4c96a01a4F7964233150dc58b",
+  "notabene_asset": "KBC-ETH",
+  "notabene_description": "KaratBank (ethereum)",
+  "decimals": "7",
+  "coinmarketcap_id": "2907",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "KBC",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "109448",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

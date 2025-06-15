@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xdf2c7238198ad8b389666574f2d8bc411a4b7428",
+  "notabene_asset": "MFT-ETH",
+  "notabene_description": "Hifi Finance",
+  "decimals": "18",
+  "coingecko_id": "mainframe",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "MFT",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "173397",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x1559fa1b8f28238fd5d76d9f434ad86fd20d1559",
+  "notabene_asset": "EDEN-ETH",
+  "notabene_description": "EDEN",
+  "decimals": "18",
+  "coingecko_id": "eden",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "eden",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "303420",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x68749665ff8d2d112fa859aa293f07a622782f38",
+  "notabene_asset": "XAUT-ETH",
+  "notabene_description": "Tether Gold",
+  "decimals": "6",
+  "coingecko_id": "tether-gold",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "XAUT",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "323517",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}
