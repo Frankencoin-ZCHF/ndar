@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:42161/erc20:0x46850aD61C2B7d64d08c9C754F45254596696984",
+  "notabene_asset": "PYUSD-ARB",
+  "notabene_description": "PayPal USD (arbitrum-one)",
+  "decimals": "6",
+  "coingecko_id": "paypal-usd",
+  "notabene_network": "arbitrum-one",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "PYUSD",
+  "chainalysis_network": "Arbitrum",
+  "coinmarketcap_id": "27772"
+}
