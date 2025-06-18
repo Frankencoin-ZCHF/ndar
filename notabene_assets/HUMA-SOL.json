@@ -1,0 +1,12 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:HUMA1821qVDKta3u2ovmfDQeW2fSQouSKE8fkF44wvGw",
+  "notabene_asset": "HUMA-SOL",
+  "notabene_description": "Huma Finance (solana)",
+  "decimals": "6",
+  "coingecko_id": "huma-finance",
+  "notabene_network": "solana",
+  "chainalysis_asset": "HUMA",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "36576",
+  "merkle_blockchain": "24"
+}
