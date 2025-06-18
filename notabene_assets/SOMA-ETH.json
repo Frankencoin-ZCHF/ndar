@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1/erc20:0x77163c968c2506077dbe74838dea72314a2d5760",
+  "notabene_asset": "SOMA-ETH",
+  "notabene_description": "SOMA.finance (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "soma-finance",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "SOMA",
+  "chainalysis_network": "Ethereum",
+  "merkle_blockchain": "1"
+}
