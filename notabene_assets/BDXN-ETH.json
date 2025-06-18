@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0xbdbdbdd0c22888e63cb9098ad6d68439197cb091",
+  "notabene_asset": "BDXN-ETH",
+  "notabene_description": "Bondex (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "bondex",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "BDXN",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "26198",
+  "merkle_blockchain": "1"
+}
