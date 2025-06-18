@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:56/bep20:0x90869b3a42e399951bd5f5ff278b8cc5ee1dc0fe",
+  "notabene_asset": "REX-BSC",
+  "notabene_description": "REVOX (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "revox",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "REX",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "34600",
+  "merkle_blockchain": "8"
+}
