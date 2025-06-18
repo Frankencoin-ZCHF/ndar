@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:42161/erc20:0x0a1a1a107e45b7ced86833863f482bc5f4ed82ef",
+  "notabene_asset": "USDAI-ARB",
+  "notabene_description": "USDai (arbitrum-one)",
+  "decimals": "18",
+  "coingecko_id": "usdai",
+  "notabene_network": "arbitrum-one",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "USDAI"
+}
