@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x824e35f7a75324f99300afac75ecf7354e17ea26",
+  "notabene_asset": "TIA-ETH",
+  "notabene_description": "TIA",
+  "decimals": "9",
+  "coingecko_id": "tia",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "TIA",
+  "chainalysis_network": "ethereum",
+  "coinfirm_asset_type": "TIA",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x1494ca1f11d487c2bbe4543e90080aeba4ba3c2b",
+  "notabene_asset": "DPI-ETH",
+  "notabene_description": "DeFi Pulse Index (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "defipulse-index",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "DPI",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "179821",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

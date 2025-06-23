@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+  "notabene_asset": "WSTETH-ETH",
+  "notabene_description": "Wrapped stETH",
+  "decimals": "18",
+  "coingecko_id": "wrapped-steth",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "wsteth",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "243274",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

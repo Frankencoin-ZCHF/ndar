@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xc57d533c50bc22247d49a368880fb49a1caa39f7",
+  "notabene_asset": "PTF-ETH",
+  "notabene_description": "PowerTrade Fuel",
+  "decimals": "18",
+  "coingecko_id": "powertrade-fuel",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ptf",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "185221",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

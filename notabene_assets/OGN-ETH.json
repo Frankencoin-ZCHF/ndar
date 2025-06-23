@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x8207c1ffc5b6804f6024322ccf34f29c3541ae26",
+  "notabene_asset": "OGN-ETH",
+  "notabene_description": "Origin Protocol ",
+  "decimals": "18",
+  "coingecko_id": "origin-protocol",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "OGN",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "43745",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

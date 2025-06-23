@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x1b073382e63411e3bcffe90ac1b9a43fefa1ec6f",
+  "notabene_asset": "BEST-ETH",
+  "notabene_description": "Bitpanda Ecosystem",
+  "decimals": "8",
+  "coingecko_id": "bitpanda-ecosystem-token",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "BEST",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "165427",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

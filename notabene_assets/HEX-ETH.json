@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x2b591e99afe9f32eaa6214f7b7629768c40eeb39",
+  "notabene_asset": "HEX-ETH",
+  "notabene_description": "HEX",
+  "decimals": "8",
+  "coingecko_id": "hex",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "HEX",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "100917",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

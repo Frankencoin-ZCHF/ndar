@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1/erc20:0x94c9ceb2f9741230fad3a62781b27cc79a9460d4",
+  "notabene_asset": "MAYC-ETH",
+  "notabene_description": "MAYC Vault (NFTX)",
+  "decimals": "18",
+  "coingecko_id": "mayc-vault-nftx",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

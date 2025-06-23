@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xff20817765cb7f73d4bde2e66e067e58d11095c2",
+  "notabene_asset": "AMP-ETH",
+  "notabene_description": "Amp",
+  "decimals": "18",
+  "coingecko_id": "amp-token",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "AMP",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "69385",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

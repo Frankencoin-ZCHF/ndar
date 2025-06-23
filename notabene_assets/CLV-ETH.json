@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x80c62fe4487e1351b47ba49809ebd60ed085bf52",
+  "notabene_asset": "CLV-ETH",
+  "notabene_description": "Clover Finance",
+  "decimals": "18",
+  "coingecko_id": "clover-finance",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "CLV",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "265832",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

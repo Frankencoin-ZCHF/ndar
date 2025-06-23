@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x62b9c7356a2dc64a1969e19c23e4f579f9810aa7",
+  "notabene_asset": "CVXCRV-ETH",
+  "notabene_description": "Convex CRV",
+  "decimals": "18",
+  "coingecko_id": "convex-crv",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "cvxcrv",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "265989",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

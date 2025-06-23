@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x00c83aecc790e8a4453e5dd3b0b4b3680501a7a7",
+  "notabene_asset": "SKL-ETH",
+  "notabene_description": "Skale",
+  "decimals": "18",
+  "coingecko_id": "skale",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "SKL",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "179736",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

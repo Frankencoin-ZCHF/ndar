@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0xd9c2d319cd7e6177336b0a9c93c21cb48d84fb54",
+  "notabene_asset": "HAPI-ETH",
+  "notabene_description": "HAPI (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "hapi",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "8567",
+  "chainalysis_asset": "hapi",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "246042",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

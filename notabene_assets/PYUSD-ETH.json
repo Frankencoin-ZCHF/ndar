@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x6c3ea9036406852006290770bedfcaba0e23a0e8",
+  "notabene_asset": "PYUSD-ETH",
+  "notabene_description": "PayPal USD (ethereum)",
+  "decimals": "6",
+  "coingecko_id": "paypal-usd",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "27772",
+  "chainalysis_asset": "pyusd",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

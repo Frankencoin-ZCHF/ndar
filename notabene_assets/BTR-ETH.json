@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x5ea82c27efc7634f1c5ad20a3561c453433a2f3a",
+  "notabene_asset": "BTR-ETH",
+  "notabene_description": "Btrips (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "bitrue-token",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "13142",
+  "chainalysis_asset": "btr",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

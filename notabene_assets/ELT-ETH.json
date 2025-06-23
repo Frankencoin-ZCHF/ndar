@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0xfC1Cb4920dC1110fD61AfaB75Cf085C1f871b8C6",
+  "notabene_asset": "ELT-ETH",
+  "notabene_description": "EDENLOOP TOKEN (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "eclat",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "19238",
+  "chainalysis_asset": "elt",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "214487",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

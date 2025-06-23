@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xc00e94cb662c3520282e6f5717214004a7f26888",
+  "notabene_asset": "COMP-ETH",
+  "notabene_description": "Compound",
+  "decimals": "18",
+  "coingecko_id": "compound-governance-token",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "COMP",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "92882",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

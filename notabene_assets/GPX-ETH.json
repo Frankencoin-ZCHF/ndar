@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x3e7804c51a70ba26e904c2e0ab440c5623a8a83f",
+  "notabene_asset": "GPX-ETH",
+  "notabene_description": "GPEX (ethereum)",
+  "decimals": "8",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "GPX",
+  "coinmarketcap_id": "17241",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "325024",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

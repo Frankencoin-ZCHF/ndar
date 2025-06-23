@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xd4fa1460f537bb9085d22c7bccb5dd450ef28e3a",
+  "notabene_asset": "PPT-ETH",
+  "notabene_description": "Populous",
+  "decimals": "8",
+  "coingecko_id": "populous",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "PPT",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "165511",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

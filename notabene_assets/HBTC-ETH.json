@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x0316eb71485b0ab14103307bf65a021042c6d380",
+  "notabene_asset": "HBTC-ETH",
+  "notabene_description": "Huobi BTC",
+  "decimals": "18",
+  "coingecko_id": "huobi-btc",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "hbtc",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "16127",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

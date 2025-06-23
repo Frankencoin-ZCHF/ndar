@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x236501327e701692a281934230af0b6be8df3353",
+  "notabene_asset": "FLT-ETH",
+  "notabene_description": "Fluence (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "fluence-2",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "FLT",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "97900",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

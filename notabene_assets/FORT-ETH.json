@@ -1,0 +1,19 @@
+{
+  "asset_type": "eip155:1/erc20:0x41545f8b9472d758bb669ed8eaeeecd7a9c4ec29",
+  "notabene_asset": "FORT-ETH",
+  "notabene_description": "Forta (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "forta",
+  "notabene_network": "ethereum",
+  "trmlabs_asset": "forta",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "FORT",
+  "coinmarketcap_id": "20622",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "311482",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

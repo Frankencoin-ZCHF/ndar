@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xb4272071ecadd69d933adcd19ca99fe80664fc08",
+  "notabene_asset": "XCHF-ETH",
+  "notabene_description": "CryptoFranc",
+  "decimals": "18",
+  "coingecko_id": "cryptofranc",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "XCHF",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "146989",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

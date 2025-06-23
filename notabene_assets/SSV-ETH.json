@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x9d65ff81a3c488d585bbfb0bfe3c7707c7917f54",
+  "notabene_asset": "SSV-ETH",
+  "notabene_description": "SSV Network (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "ssv-network",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "SSV",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "310921",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

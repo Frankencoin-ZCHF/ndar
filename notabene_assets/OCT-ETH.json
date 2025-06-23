@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xf5cfbc74057c610c8ef151a439252680ac68c6dc",
+  "notabene_asset": "OCT-ETH",
+  "notabene_description": "Octopus Network (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "octopus-network",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "oct",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "306213",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

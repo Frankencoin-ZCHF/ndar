@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xe3A46b2Bc1d83C731D58cAb765D3b45bCe789095",
+  "notabene_asset": "DST-ETH",
+  "notabene_description": "DAYSTARTER (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "daystarter",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "22408",
+  "chainalysis_asset": "dst",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

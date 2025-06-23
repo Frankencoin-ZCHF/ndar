@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x8de5b80a0c1b02fe4976851d030b36122dbb8624",
+  "notabene_asset": "VANRY-ETH",
+  "notabene_description": "Vanar Chain (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "vanar-chain",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "VANRY",
+  "coinmarketcap_id": "8037",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

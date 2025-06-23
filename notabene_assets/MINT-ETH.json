@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x0cdf9acd87e940837ff21bb40c9fd55f68bba059",
+  "notabene_asset": "MINT-ETH",
+  "notabene_description": "Public Mint (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "mint-club",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "8423",
+  "chainalysis_asset": "mint",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "243674",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

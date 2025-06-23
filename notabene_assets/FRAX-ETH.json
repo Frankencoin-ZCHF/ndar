@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x853d955acef822db058eb8505911ed77f175b99e",
+  "notabene_asset": "FRAX-ETH",
+  "notabene_description": "Frax",
+  "decimals": "18",
+  "coingecko_id": "frax",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "frax",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "228543",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

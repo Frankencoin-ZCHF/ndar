@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x967da4048cD07aB37855c090aAF366e4ce1b9F48",
+  "notabene_asset": "OCEAN-ETH",
+  "notabene_description": "Ocean Protocol",
+  "decimals": "18",
+  "coingecko_id": "ocean-protocol",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "OCEAN",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "187533",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

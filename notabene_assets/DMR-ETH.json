@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xf74941046389c78f12fe44784c0ec9ca7ceb7dc2",
+  "notabene_asset": "DMR-ETH",
+  "notabene_description": "Dreamr (ethereum)",
+  "decimals": "18",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "DMR",
+  "coinmarketcap_id": "11897",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "306983",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

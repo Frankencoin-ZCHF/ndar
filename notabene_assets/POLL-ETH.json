@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x4b0f027d0b694Aae2761ED2d426295d4f949F5d0",
+  "notabene_asset": "POLL-ETH",
+  "notabene_description": "Pollchain (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "pollchain",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "12705",
+  "chainalysis_asset": "poll",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "305440",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

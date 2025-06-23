@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x6dea81c8171d0ba574754ef6f8b412f2ed88c54d",
+  "notabene_asset": "LQTY-ETH",
+  "notabene_description": "Liquity",
+  "decimals": "18",
+  "coingecko_id": "liquity",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "lqty",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "251628",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

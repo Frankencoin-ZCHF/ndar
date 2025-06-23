@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0xc8c424b91d8ce0137bab4b832b7f7d154156ba6c",
+  "notabene_asset": "APM-ETH",
+  "notabene_description": "APM Coin (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "apm-coin",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "5079",
+  "chainalysis_asset": "apm",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "169514",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x817bbDbC3e8A1204f3691d14bB44992841e3dB35",
+  "notabene_asset": "CUDOS-ETH",
+  "notabene_description": "Cudos",
+  "decimals": "18",
+  "coingecko_id": "cudos",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "CUDOS",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "234144",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

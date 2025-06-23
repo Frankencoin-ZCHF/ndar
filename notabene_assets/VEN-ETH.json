@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x3a529a8d4f2ea64d206339fa12a3af4d431f53c3",
+  "notabene_asset": "VEN-ETH",
+  "notabene_description": "Vendetta Finance",
+  "decimals": "18",
+  "coingecko_id": "vendetta-finance",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "VEN",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "241816",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

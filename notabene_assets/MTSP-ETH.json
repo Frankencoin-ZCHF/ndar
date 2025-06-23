@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0xC760cf21CB04c93928CCac88624D549e6BB530e5",
+  "notabene_asset": "MTSP-ETH",
+  "notabene_description": "MetaSphere (ethereum)",
+  "decimals": "18",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "MTSP",
+  "coinmarketcap_id": "19417",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

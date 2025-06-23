@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+  "notabene_asset": "USDC-ETH",
+  "notabene_description": "USDC",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "USDC",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "138052",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

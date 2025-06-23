@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x644192291cc835a93d6330b24ea5f5fedd0eef9e",
+  "notabene_asset": "NXRA-ETH",
+  "notabene_description": "AllianceBlock Nexera (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "allianceblock-nexera",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "NXRA",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "549744",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

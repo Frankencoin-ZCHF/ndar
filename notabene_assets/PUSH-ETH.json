@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xf418588522d5dd018b425e472991e52ebbeeeeee",
+  "notabene_asset": "PUSH-ETH",
+  "notabene_description": "Push Protocol",
+  "decimals": "18",
+  "coingecko_id": "ethereum-push-notification-service",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "push",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "253501",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

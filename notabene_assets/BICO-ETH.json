@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xf17e65822b568b3903685a7c9f496cf7656cc6c2",
+  "notabene_asset": "BICO-ETH",
+  "notabene_description": "Biconomy",
+  "decimals": "18",
+  "coingecko_id": "biconomy",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "bico",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "319912",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

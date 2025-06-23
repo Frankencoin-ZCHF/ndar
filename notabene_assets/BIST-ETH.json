@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x6e8908cfa881c9f6f2c64d3436e7b80b1bf0093f",
+  "notabene_asset": "BIST-ETH",
+  "notabene_description": "Bistroo (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "bistroo",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "9889",
+  "chainalysis_asset": "bist",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "241983",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

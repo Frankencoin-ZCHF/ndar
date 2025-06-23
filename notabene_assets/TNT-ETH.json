@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x08f5a9235B08173b7569F83645d2c7fB55e8cCD8",
+  "notabene_asset": "TNT-ETH",
+  "notabene_description": "Tierion (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "tierion",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "TNT",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "124536",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

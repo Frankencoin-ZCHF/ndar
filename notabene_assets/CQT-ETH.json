@@ -1,0 +1,18 @@
+{
+  "asset_type": "eip155:1/erc20:0xd417144312dbf50465b1c641d016962017ef6240",
+  "notabene_asset": "CQT-ETH",
+  "notabene_description": "Covalent (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "covalent",
+  "notabene_network": "ethereum",
+  "trmlabs_asset": "covalent",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "CQT",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "267529",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xc4c7ea4fab34bd9fb9a5e1b1a98df76e26e6407c",
+  "notabene_asset": "COCOS-ETH",
+  "notabene_description": "COCOS BCX",
+  "decimals": "18",
+  "coingecko_id": "cocos-bcx",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "COCOS",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "233487",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

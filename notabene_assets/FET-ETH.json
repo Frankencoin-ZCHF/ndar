@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xaea46A60368A7bD060eec7DF8CBa43b7EF41Ad85",
+  "notabene_asset": "FET-ETH",
+  "notabene_description": "Fetch.ai",
+  "decimals": "18",
+  "coingecko_id": "fetch-ai",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "FET",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "192225",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

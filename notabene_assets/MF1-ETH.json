@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x9b5161a41B58498Eb9c5FEBf89d60714089d2253",
+  "notabene_asset": "MF1-ETH",
+  "notabene_description": "MetaFinance (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "meta_finance",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "16545",
+  "chainalysis_asset": "mf1",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

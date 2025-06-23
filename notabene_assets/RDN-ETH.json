@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x255aa6df07540cb5d3d297f0d0d4d84cb52bc8e6",
+  "notabene_asset": "RDN-ETH",
+  "notabene_description": "Raiden Network",
+  "decimals": "18",
+  "coingecko_id": "raiden-network",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "RDN",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "163996",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

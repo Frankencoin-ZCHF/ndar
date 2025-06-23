@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x3E9BC21C9b189C09dF3eF1B824798658d5011937",
+  "notabene_asset": "LINA-ETH",
+  "notabene_description": "Linear",
+  "decimals": "18",
+  "coingecko_id": "linear",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "LINA",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "182126",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

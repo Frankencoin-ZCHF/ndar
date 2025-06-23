@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x196f4727526eA7FB1e17b2071B3d8eAA38486988",
+  "notabene_asset": "RSV-ETH",
+  "notabene_description": "Reserve (ethereum)",
+  "decimals": "18",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "RSV",
+  "coinmarketcap_id": "6727",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "105285",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

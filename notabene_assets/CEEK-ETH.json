@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xb056c38f6b7dc4064367403e26424cd2c60655e1",
+  "notabene_asset": "CEEK-ETH",
+  "notabene_description": "CEEK Smart VR",
+  "decimals": "18",
+  "coingecko_id": "ceek",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ceek",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "98504",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xf1f955016ecbcd7321c7266bccfb96c68ea5e49b",
+  "notabene_asset": "RLY-ETH",
+  "notabene_description": "Rally (Ethereum)",
+  "decimals": "18",
+  "coingecko_id": "rally-2",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "RLY",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "192202",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x61e90a50137e1f645c9ef4a0d3a4f01477738406",
+  "notabene_asset": "LOKA-ETH",
+  "notabene_description": "League of Kingdoms",
+  "decimals": "18",
+  "coingecko_id": "league-of-kingdoms",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "loka",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "340277",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

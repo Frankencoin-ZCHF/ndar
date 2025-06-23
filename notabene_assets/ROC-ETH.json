@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xda0B283316B1f998a0bE6C371dC7b4f446cD548e",
+  "notabene_asset": "ROC-ETH",
+  "notabene_description": "Roxe Cash (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "rocket-raccoon",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "8768",
+  "chainalysis_asset": "roc",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

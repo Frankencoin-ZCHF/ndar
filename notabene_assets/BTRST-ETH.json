@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x799ebfABE77a6E34311eeEe9825190B9ECe32824",
+  "notabene_asset": "BTRST-ETH",
+  "notabene_description": "Braintrust (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "braintrust",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "11584",
+  "chainalysis_asset": "btrst",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "306283",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

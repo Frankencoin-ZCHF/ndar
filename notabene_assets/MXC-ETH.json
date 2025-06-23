@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x5ca381bbfb58f0092df149bd3d243b08b9a8386e",
+  "notabene_asset": "MXC-ETH",
+  "notabene_description": "Moonchain (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "mxc",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "MXC",
+  "coinmarketcap_id": "3628",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "102317",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

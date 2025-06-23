@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x77271813bd9167e75B5DF9c230cf58d64f0A58Fd",
+  "notabene_asset": "BKR-ETH",
+  "notabene_description": "BALKARI Coin (ethereum)",
+  "decimals": "18",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "BKR",
+  "coinmarketcap_id": "12411",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "240583",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

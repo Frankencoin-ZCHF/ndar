@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0x9f52c8ecbee10e00d9faaac5ee9ba0ff6550f511",
+  "notabene_asset": "SIPHER-ETH",
+  "notabene_description": "Sipher Token (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "sipher",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "SIPHER",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

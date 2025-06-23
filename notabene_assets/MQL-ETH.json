@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x428dc22668E6F3468273634067e5545ED5417A3E",
+  "notabene_asset": "MQL-ETH",
+  "notabene_description": "MiraQle (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "miraqle",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "6804",
+  "chainalysis_asset": "mql",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "72680",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

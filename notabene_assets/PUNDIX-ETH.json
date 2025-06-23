@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x0FD10b9899882a6f2fcb5c371E17e70FdEe00C38",
+  "notabene_asset": "PUNDIX-ETH",
+  "notabene_description": "Pundi X",
+  "decimals": "18",
+  "coingecko_id": "pundi-x-2",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "PUNDIX",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "245771",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

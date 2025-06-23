@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x96f6ef951840721adbf46ac996b59e0235cb985c",
+  "notabene_asset": "USDY-ETH",
+  "notabene_description": "Ondo US Dollar Yield (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "ondo-us-dollar-yield",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "USDY",
+  "coinmarketcap_id": "29256",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

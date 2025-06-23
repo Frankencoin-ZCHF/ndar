@@ -1,0 +1,19 @@
+{
+  "asset_type": "eip155:1/erc20:0xdefa4e8a7bcba345f687a2f1456f5edd9ce97202",
+  "notabene_asset": "KNC-ETH",
+  "notabene_description": "Kyber Network Crystal (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "kyber-network-crystal",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "trmlabs_asset": "kyber_network_crystal",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "KNC",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "9444",
+  "crystal_id": "255089",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x9c7beba8f6ef6643abd725e45a4e8387ef260649",
+  "notabene_asset": "G-ETH",
+  "notabene_description": "Gravity (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "g-token",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "G",
+  "coinmarketcap_id": "32120",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "340609",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

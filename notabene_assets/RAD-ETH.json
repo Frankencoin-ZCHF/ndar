@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x31c8eacbffdd875c74b94b077895bd78cf1e64a3",
+  "notabene_asset": "RAD-ETH",
+  "notabene_description": "Radworks",
+  "decimals": "18",
+  "coingecko_id": "radicle",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "rad",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "241763",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

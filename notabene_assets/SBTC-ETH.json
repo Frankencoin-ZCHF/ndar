@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xfe18be6b3bd88a2d2a7f928d00292e7a9963cfc6",
+  "notabene_asset": "SBTC-ETH",
+  "notabene_description": "sBTC (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "sbtc",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "SBTC",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "93847",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x954b890704693af242613edef1b603825afcd708",
+  "notabene_asset": "CARD-ETH",
+  "notabene_description": "Cardstack ",
+  "decimals": "18",
+  "coingecko_id": "cardstack",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "CARD",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "116103",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

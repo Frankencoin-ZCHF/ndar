@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x5732046A883704404F284Ce41FfADd5b007FD668",
+  "notabene_asset": "BLZ-ETH",
+  "notabene_description": "Bluzelle",
+  "decimals": "18",
+  "coingecko_id": "bluzelle",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "BLZ",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "120056",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

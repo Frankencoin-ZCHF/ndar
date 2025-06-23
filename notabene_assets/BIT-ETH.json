@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x1a4b46696b2bb4794eb3d4c26f1c55f9170fa4c5",
+  "notabene_asset": "BIT-ETH",
+  "notabene_description": "BitDAO",
+  "decimals": "18",
+  "coingecko_id": "bitdao",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "bit",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "280181",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

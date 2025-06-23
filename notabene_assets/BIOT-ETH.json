@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0xc07A150ECAdF2cc352f5586396e344A6b17625EB",
+  "notabene_asset": "BIOT-ETH",
+  "notabene_description": "Bio Passport Token (ethereum)",
+  "decimals": "9",
+  "coingecko_id": "biopassport",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "8034",
+  "chainalysis_asset": "biot",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "196966",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

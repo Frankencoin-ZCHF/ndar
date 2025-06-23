@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xf3db5fa2c66b7af3eb0c0b782510816cbe4813b8",
+  "notabene_asset": "EVX-ETH",
+  "notabene_description": "Everex",
+  "decimals": "4",
+  "coingecko_id": "everex",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "EVX",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "80506",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

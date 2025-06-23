@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x8798249c2e607446efb7ad49ec89dd1865ff4272",
+  "notabene_asset": "XSUSHI-ETH",
+  "notabene_description": "xSUSHI",
+  "decimals": "18",
+  "coingecko_id": "xsushi",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "xsushi",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "177455",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

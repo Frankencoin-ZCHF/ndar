@@ -1,0 +1,19 @@
+{
+  "asset_type": "eip155:1/erc20:0x9e32b13ce7f2e80a01932b42553652e053d6ed8e",
+  "notabene_asset": "METIS-ETH",
+  "notabene_description": "Metis (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "metis-token",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "9640",
+  "chainalysis_asset": "metis",
+  "trmlabs_asset": "metis_token",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "263275",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

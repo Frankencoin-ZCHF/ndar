@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x0Ebb614204E47c09B6C3FeB9AAeCad8EE060E23E",
+  "notabene_asset": "CPAY-ETH",
+  "notabene_description": "Cryptopay",
+  "decimals": "0",
+  "coingecko_id": "cryptopay",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "CPAY",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "54697",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

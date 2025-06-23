@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x419d0d8bdd9af5e606ae2232ed285aff190e711b",
+  "notabene_asset": "FUN-ETH",
+  "notabene_description": "FunFair",
+  "decimals": "8",
+  "coingecko_id": "funfair",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "FUN",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "64257",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

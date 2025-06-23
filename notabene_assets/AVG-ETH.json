@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xa41f142b6eb2b164f8164cae0716892ce02f311f",
+  "notabene_asset": "AVG-ETH",
+  "notabene_description": "Avocado DAO Token (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "avaocado-dao",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "AVG",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "334462",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

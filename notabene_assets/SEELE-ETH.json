@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xb1e93236ab6073fdac58ada5564897177d4bcc43",
+  "notabene_asset": "SEELE-ETH",
+  "notabene_description": "Seele",
+  "decimals": "18",
+  "coingecko_id": "seele",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "SEELE",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "165915",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

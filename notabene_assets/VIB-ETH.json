@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x2c974b2d0ba1716e644c1fc59982a89ddd2ff724",
+  "notabene_asset": "VIB-ETH",
+  "notabene_description": "Viberate",
+  "decimals": "18",
+  "coingecko_id": "viberate",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "vib",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "35426",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x8Ab7404063Ec4DBcfd4598215992DC3F8EC853d7",
+  "notabene_asset": "AKRO-ETH",
+  "notabene_description": "Akropolis",
+  "decimals": "18",
+  "coingecko_id": "akropolis",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "AKRO",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "33048",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

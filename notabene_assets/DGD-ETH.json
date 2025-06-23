@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xe0b7927c4af23765cb51314a0e0521a9645f0e2a",
+  "notabene_asset": "DGD-ETH",
+  "notabene_description": "DigixDAO",
+  "decimals": "9",
+  "coingecko_id": "digixdao",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "DGD",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "59108",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

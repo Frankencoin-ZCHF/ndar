@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x5afe3855358e112b5647b952709e6165e1c1eeee",
+  "notabene_asset": "SAFE-ETH",
+  "notabene_description": "Safe (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "safe",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "SAFE",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "3918",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "179419",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

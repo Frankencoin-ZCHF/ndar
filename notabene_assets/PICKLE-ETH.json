@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x429881672b9ae42b8eba0e26cd9c73711b891ca5",
+  "notabene_asset": "PICKLE-ETH",
+  "notabene_description": "Pickle Finance (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "pickle-finance",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "PICKLE",
+  "chainalysis_network": "Arbitrum",
+  "coinmarketcap_id": "7022",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "179943",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x6c6ee5e31d828de241282b9606c8e98ea48526e2",
+  "notabene_asset": "HOT-ETH",
+  "notabene_description": "Holo",
+  "decimals": "18",
+  "coingecko_id": "holotoken",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "HOT",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "143299",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

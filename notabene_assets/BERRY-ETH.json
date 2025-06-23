@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x2d787D4f5005Bd66aC910c2E821241625c406ed5",
+  "notabene_asset": "BERRY-ETH",
+  "notabene_description": "Berry (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "berry",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "6257",
+  "chainalysis_asset": "berry",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "67884",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

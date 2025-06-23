@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x0e5c8c387c5eba2ecbc137ad012aed5fe729e251",
+  "notabene_asset": "RPG-ETH",
+  "notabene_description": "Rangers Protocol",
+  "decimals": "18",
+  "coingecko_id": "rangers-protocol-gas",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "rpg",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "316007",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

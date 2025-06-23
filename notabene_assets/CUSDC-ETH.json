@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x39aa39c021dfbae8fac545936693ac917d5e7563",
+  "notabene_asset": "CUSDC-ETH",
+  "notabene_description": "cUSDC",
+  "decimals": "8",
+  "coingecko_id": "compound-usd-coin",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "cusdc",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "19662",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

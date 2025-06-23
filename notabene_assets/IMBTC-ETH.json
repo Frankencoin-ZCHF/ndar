@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x3212b29e33587a00fb1c83346f5dbfa69a458923",
+  "notabene_asset": "IMBTC-ETH",
+  "notabene_description": "The Tokenized Bitcoin",
+  "decimals": "8",
+  "coingecko_id": "the-tokenized-bitcoin",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "imbtc",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "40460",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

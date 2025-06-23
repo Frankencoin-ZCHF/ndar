@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x3893b9422cd5d70a81edeffe3d5a1c6a978310bb",
+  "notabene_asset": "MITH-ETH",
+  "notabene_description": "Mithril",
+  "decimals": "18",
+  "coingecko_id": "mithril",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "MITH",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "134391",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

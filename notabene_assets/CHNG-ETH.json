@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xed0294dbd2a0e52a09c3f38a09f6e03de2c44fcf",
+  "notabene_asset": "CHNG-ETH",
+  "notabene_description": "ChaingeFinance (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "chainge-finance",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "9071",
+  "chainalysis_asset": "xchng",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

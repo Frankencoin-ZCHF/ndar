@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x31429d1856ad1377a8a0079410b297e1a9e214c2",
+  "notabene_asset": "ANGLE-ETH",
+  "notabene_description": "Angle  (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "angle-protocol",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ANGLE",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "319232",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

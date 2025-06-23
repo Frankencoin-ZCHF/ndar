@@ -1,0 +1,19 @@
+{
+  "asset_type": "eip155:1/erc20:0x626e8036deb333b408be468f951bdb42433cbf18",
+  "notabene_asset": "AIOZ-ETH",
+  "notabene_description": "AIOZ Network (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "aioz-network",
+  "notabene_network": "ethereum",
+  "trmlabs_asset": "aioz_network",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "AIOZ",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "9104",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "250703",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

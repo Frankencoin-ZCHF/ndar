@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xbef26bd568e421d6708cca55ad6e35f8bfa0c406",
+  "notabene_asset": "BCUT-ETH",
+  "notabene_description": "bitsCrunch Token (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "bitscrunch-token",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "BCUT",
+  "coinmarketcap_id": "28559",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

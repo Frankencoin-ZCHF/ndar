@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xb98d4c97425d9908e66e53a6fdf673acca0be986",
+  "notabene_asset": "ABT-ETH",
+  "notabene_description": "Arcblock ",
+  "decimals": "18",
+  "coingecko_id": "arcblock",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "ABT",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "111641",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

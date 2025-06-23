@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0xbcca60bb61934080951369a648fb03df4f96263c",
+  "notabene_asset": "AUSDC-ETH",
+  "notabene_description": "Aave USDC",
+  "decimals": "6",
+  "coingecko_id": "aave-usdc",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ausdc",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

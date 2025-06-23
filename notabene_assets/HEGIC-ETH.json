@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x584bC13c7D411c00c01A62e8019472dE68768430",
+  "notabene_asset": "HEGIC-ETH",
+  "notabene_description": "Hegic",
+  "decimals": "18",
+  "coingecko_id": "hegic",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "HEGIC",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "98397",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

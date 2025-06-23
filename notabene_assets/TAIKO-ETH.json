@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x10dea67478c5f8c5e2d90e5e9b26dbe60c54d800",
+  "notabene_asset": "TAIKO-ETH",
+  "notabene_description": "Taiko (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "taiko",
+  "coinmarketcap_id": "31525",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "TAIKO",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

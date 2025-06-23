@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x0e2ef8AeCB3c01Ad5D596f1B67134e178199984D",
+  "notabene_asset": "LAND-ETH",
+  "notabene_description": "LandBox (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "landboard",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "8752",
+  "chainalysis_asset": "land",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "248446",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

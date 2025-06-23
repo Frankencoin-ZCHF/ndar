@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0x686f2404e77ab0d9070a46cdfb0b7fecdd2318b0",
+  "notabene_asset": "LORDS-ETH",
+  "notabene_description": "LORDS",
+  "decimals": "18",
+  "coingecko_id": "lords",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "lords",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

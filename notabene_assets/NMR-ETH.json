@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x1776e1f26f98b1a5df9cd347953a26dd3cb46671",
+  "notabene_asset": "NMR-ETH",
+  "notabene_description": "Numeraire",
+  "decimals": "18",
+  "coingecko_id": "numeraire",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "NMR",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "126146",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

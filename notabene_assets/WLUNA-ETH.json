@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0xd2877702675e6ceb975b4a1dff9fb7baf4c91ea9",
+  "notabene_asset": "WLUNA-ETH",
+  "notabene_description": "Wrapped Luna (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "wrapped-terra",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "WLUNA",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

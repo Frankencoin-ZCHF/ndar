@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x6D0F5149c502faf215C89ab306ec3E50b15e2892",
+  "notabene_asset": "PRT-ETH",
+  "notabene_description": "Portion (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "parrot-protocol",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "7348",
+  "chainalysis_asset": "prt",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "182483",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

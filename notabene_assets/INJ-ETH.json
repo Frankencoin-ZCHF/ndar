@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xe28b3b32b6c345a34ff64674606124dd5aceca30",
+  "notabene_asset": "INJ-ETH",
+  "notabene_description": "Injective Protocol",
+  "decimals": "18",
+  "coingecko_id": "injective-protocol",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "INJ",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "198738",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

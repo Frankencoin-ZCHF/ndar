@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xd533a949740bb3306d119cc777fa900ba034cd52",
+  "notabene_asset": "CRV-ETH",
+  "notabene_description": "Curve DAO Token",
+  "decimals": "18",
+  "coingecko_id": "curve-dao-token",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "CRV",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "90796",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0xa849eaae994fb86afa73382e9bd88c2b6b18dc71",
+  "notabene_asset": "MVL-ETH",
+  "notabene_description": "MVL",
+  "decimals": "18",
+  "coingecko_id": "mass-vehicle-ledger",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "MVL",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "2982",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "99919",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

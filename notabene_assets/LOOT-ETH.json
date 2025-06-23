@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x721a1b990699ee9d90b6327faad0a3e840ae8335",
+  "notabene_asset": "LOOT-ETH",
+  "notabene_description": "Lootex",
+  "decimals": "18",
+  "coingecko_id": "loot",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "loot",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "213182",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

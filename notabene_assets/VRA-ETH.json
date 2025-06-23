@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc777:0xf411903cbc70a74d22900a5de66a2dda66507255",
+  "notabene_asset": "VRA-ETH",
+  "notabene_description": "Verasity (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "verasity",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "3816",
+  "chainalysis_asset": "VRA",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "238279",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xeb575c45004bd7b61c6a8d3446a62a05a6ce18d8",
+  "notabene_asset": "ELS-ETH",
+  "notabene_description": "Ethlas (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "ethlas",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ELS",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "611684",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

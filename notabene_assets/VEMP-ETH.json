@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0xcFEB09C3c5F0f78aD72166D55f9e6E9A60e96eEC",
+  "notabene_asset": "VEMP-ETH",
+  "notabene_description": "vEmpire Gamer Token (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "vempire-ddao",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "11423",
+  "chainalysis_asset": "vemp",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "299301",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

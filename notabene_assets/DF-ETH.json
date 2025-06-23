@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x431ad2ff6a9c365805ebad47ee021148d6f7dbe0",
+  "notabene_asset": "DF-ETH",
+  "notabene_description": "dForce",
+  "decimals": "18",
+  "coingecko_id": "dforce-token",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "df",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "73809",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

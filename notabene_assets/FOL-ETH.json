@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xA8580F3363684d76055bdC6660CaeFe8709744e1",
+  "notabene_asset": "FOL-ETH",
+  "notabene_description": "Folder Protocol (ethereum)",
+  "decimals": "18",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "FOL",
+  "coinmarketcap_id": "7687",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "212422",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

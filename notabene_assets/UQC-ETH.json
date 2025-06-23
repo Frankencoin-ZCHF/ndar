@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x8806926Ab68EB5a7b909DcAf6FdBe5d93271D6e2",
+  "notabene_asset": "UQC-ETH",
+  "notabene_description": "Uquid Coin (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "uquid-coin",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "2273",
+  "chainalysis_asset": "uqc",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "193125",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xa393473d64d2f9f026b60b6df7859a689715d092",
+  "notabene_asset": "LTX-ETH",
+  "notabene_description": "Lattice (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "lattice-token",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "ltx",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "207657",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

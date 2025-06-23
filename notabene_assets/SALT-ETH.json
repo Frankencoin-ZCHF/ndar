@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x4156D3342D5c385a87D264F90653733592000581",
+  "notabene_asset": "SALT-ETH",
+  "notabene_description": "Salt",
+  "decimals": "8",
+  "coingecko_id": "salt",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "SALT",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "30137",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

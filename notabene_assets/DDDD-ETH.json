@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0x8ca9a0fbd8db501f013f2e9e33a1b9dc129a48e0",
+  "notabene_asset": "DDDD-ETH",
+  "notabene_description": "People's Punk",
+  "decimals": "18",
+  "coingecko_id": "peoples-punk",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "309747",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

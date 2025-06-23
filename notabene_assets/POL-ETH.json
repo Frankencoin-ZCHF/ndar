@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x455e53cbb86018ac2b8092fdcd39d8444affc3f6",
+  "notabene_asset": "POL-ETH",
+  "notabene_description": "Polygon Ecosystem Token (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "polygon-ecosystem-token",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "POL",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "28321",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "833155",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

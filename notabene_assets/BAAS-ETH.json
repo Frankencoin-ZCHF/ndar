@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x5d929AA919E489505CcAAd8A199619c6DCA0c2de",
+  "notabene_asset": "BAAS-ETH",
+  "notabene_description": "BaaSid (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "baasid",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "3142",
+  "chainalysis_asset": "baas",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "195954",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

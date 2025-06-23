@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x1735Db6AB5BAa19eA55d0AdcEeD7bcDc008B3136",
+  "notabene_asset": "URQA-ETH",
+  "notabene_description": "UREEQA Token (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "ureeqa",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "9053",
+  "chainalysis_asset": "urqa",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "250545",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

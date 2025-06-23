@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0x3392d8a60b77f8d3eaa4fb58f09d835bd31add29",
+  "notabene_asset": "INDI-ETH",
+  "notabene_description": "IndiGG (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "indigg",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "INDI",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x618E75Ac90b12c6049Ba3b27f5d5F8651b0037F6",
+  "notabene_asset": "QASH-ETH",
+  "notabene_description": "QASH (ethereum)",
+  "decimals": "6",
+  "coingecko_id": "qash",
+  "coinmarketcap_id": "2213",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "QASH",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "160633",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

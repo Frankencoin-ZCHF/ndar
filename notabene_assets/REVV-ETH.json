@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x557b933a7c2c45672b610f8954a3deb39a51a8ca",
+  "notabene_asset": "REVV-ETH",
+  "notabene_description": "REVV",
+  "decimals": "18",
+  "coingecko_id": "revv",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "REVV",
+  "chainalysis_network": "Ethereum",
+  "coinfirm_asset_type": "REVV",
+  "crystal_id": "50347",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

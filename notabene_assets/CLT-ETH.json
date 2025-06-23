@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x2001f2a0cf801ecfda622f6c28fb6e10d803d969",
+  "notabene_asset": "CLT-ETH",
+  "notabene_description": "CoinLoan (ethereum)",
+  "decimals": "8",
+  "coingecko_id": "coinloan",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "5401",
+  "chainalysis_asset": "clt",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "20864",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

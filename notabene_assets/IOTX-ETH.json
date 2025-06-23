@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x6fb3e0a217407efff7ca062d46c26e5d60a14d69",
+  "notabene_asset": "IOTX-ETH",
+  "notabene_description": "IoTeX",
+  "decimals": "18",
+  "coingecko_id": "iotex",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "iotx",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "93732",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

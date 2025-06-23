@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x7de91b204c1c737bcee6f000aaa6569cf7061cb7",
+  "notabene_asset": "XRT-ETH",
+  "notabene_description": "Robonomics Network (ethereum)",
+  "decimals": "9",
+  "coingecko_id": "robonomics-network",
+  "coinmarketcap_id": "4757",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "XRT",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "46315",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

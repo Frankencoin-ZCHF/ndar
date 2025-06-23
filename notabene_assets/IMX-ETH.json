@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xf57e7e7c23978c3caec3c3548e3d615c346e79ff",
+  "notabene_asset": "IMX-ETH",
+  "notabene_description": "Immutable X",
+  "decimals": "18",
+  "coingecko_id": "immutable-x",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "IMX",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "318932",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

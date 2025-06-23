@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x2162f572B25f7358db9376AB58a947a4e45CeDE1",
+  "notabene_asset": "LBL-ETH",
+  "notabene_description": "Label Foundation (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "label-foundation",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "12988",
+  "chainalysis_asset": "lbl",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "256768",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

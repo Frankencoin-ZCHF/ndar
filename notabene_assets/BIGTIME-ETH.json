@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x64bc2ca1be492be7185faa2c8835d9b824c8a194",
+  "notabene_asset": "BIGTIME-ETH",
+  "notabene_description": "Big Time (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "big-time",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "28230",
+  "chainalysis_asset": "bigtime",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

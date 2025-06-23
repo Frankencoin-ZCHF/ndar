@@ -1,0 +1,18 @@
+{
+  "asset_type": "eip155:1/erc20:0x5b7533812759b45c2b44c19e320ba2cd2681b542",
+  "notabene_asset": "AGIX-ETH",
+  "notabene_description": "SingularityNET",
+  "decimals": "8",
+  "coingecko_id": "singularitynet",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "trmlabs_asset": "singularity_net",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "AGIX",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "258980",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

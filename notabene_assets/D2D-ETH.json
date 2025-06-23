@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0x43d4a3cd90ddd2f8f4f693170c9c8098163502ad",
+  "notabene_asset": "D2D-ETH",
+  "notabene_description": "Prime",
+  "decimals": "18",
+  "coingecko_id": "prime",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "d2d",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

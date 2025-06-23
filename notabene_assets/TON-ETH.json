@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x582d872a1b094fc48f5de31d3b73f2d9be47def1",
+  "notabene_asset": "TON-ETH",
+  "notabene_description": "Toncoin",
+  "decimals": "9",
+  "coingecko_id": "the-open-network",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "ton",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "78560",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

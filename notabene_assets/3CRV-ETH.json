@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0x6c3f90f043a72fa612cbac8115ee7e52bde6e490",
+  "notabene_asset": "3CRV-ETH",
+  "notabene_description": "LP 3pool Curve",
+  "decimals": "18",
+  "coingecko_id": "lp-3pool-curve",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "3crv",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

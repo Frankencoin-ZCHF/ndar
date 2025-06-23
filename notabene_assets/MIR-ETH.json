@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x09a3EcAFa817268f77BE1283176B946C4ff2E608",
+  "notabene_asset": "MIR-ETH",
+  "notabene_description": "Mirror Protocol",
+  "decimals": "18",
+  "coingecko_id": "mirror-protocol",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "MIR",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "224175",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

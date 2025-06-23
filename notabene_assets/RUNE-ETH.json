@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x3155ba85d5f96b2d030a4966af206230e46849cb",
+  "notabene_asset": "RUNE-ETH",
+  "notabene_description": "THORChain (ERC20)",
+  "decimals": "18",
+  "coingecko_id": "thorchain-erc20",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "RUNE",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "235123",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

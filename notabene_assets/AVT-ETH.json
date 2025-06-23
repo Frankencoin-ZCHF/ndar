@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x0d88ed6e74bbfd96b831231638b66c05571e824f",
+  "notabene_asset": "AVT-ETH",
+  "notabene_description": "Aventus Utility Token (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "aventus",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "1948",
+  "chainalysis_asset": "avt",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "93476",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

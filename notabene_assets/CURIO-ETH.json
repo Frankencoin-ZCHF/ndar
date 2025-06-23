@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0xF56b164efd3CFc02BA739b719B6526A6FA1cA32a",
+  "notabene_asset": "CURIO-ETH",
+  "notabene_description": "Curio Governance Token (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "curio-governance",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "CURIO",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

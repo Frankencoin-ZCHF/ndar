@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x4a615bb7166210cce20e6642a6f8fb5d4d044496",
+  "notabene_asset": "NAOS-ETH",
+  "notabene_description": "NAOS Finance",
+  "decimals": "18",
+  "coingecko_id": "naos-finance",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "naos",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "259135",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

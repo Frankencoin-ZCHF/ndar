@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x5283d291dbcf85356a21ba090e6db59121208b44",
+  "notabene_asset": "BLUR-ETH",
+  "notabene_description": "Blur",
+  "decimals": "18",
+  "coingecko_id": "blur",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "blur",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "536750",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

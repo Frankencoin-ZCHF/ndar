@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0xd9fcd98c322942075a5c3860693e9f4f03aae07b",
+  "notabene_asset": "EUL-ETH",
+  "notabene_description": "Euler (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "euler",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "9368",
+  "chainalysis_asset": "eul",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "338218",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

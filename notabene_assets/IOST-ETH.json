@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0xFA1a856Cfa3409CFa145Fa4e20Eb270dF3EB21ab",
+  "notabene_asset": "IOST-ETH",
+  "notabene_description": "IOST",
+  "decimals": "18",
+  "coingecko_id": "iostoken",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "IOST",
+  "chainalysis_network": "Ethereum",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

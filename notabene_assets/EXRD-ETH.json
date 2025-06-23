@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x6468e79A80C0eaB0F9A2B574c8d5bC374Af59414",
+  "notabene_asset": "EXRD-ETH",
+  "notabene_description": "e-Radix",
+  "decimals": "18",
+  "coingecko_id": "e-radix",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "EXRD",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "205981",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

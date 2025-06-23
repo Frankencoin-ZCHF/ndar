@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0x88909d489678dd17aa6d9609f89b0419bf78fd9a",
+  "notabene_asset": "L3-ETH",
+  "notabene_description": "Layer3 (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "layer3",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "L3",
+  "coinmarketcap_id": "27339",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

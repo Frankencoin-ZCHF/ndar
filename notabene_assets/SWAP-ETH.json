@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xcc4304a31d09258b0029ea7fe63d032f52e44efe",
+  "notabene_asset": "SWAP-ETH",
+  "notabene_description": "Trustswap",
+  "decimals": "18",
+  "coingecko_id": "trustswap",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "SWAP",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "150441",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

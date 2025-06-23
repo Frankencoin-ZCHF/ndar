@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x558ec3152e2eb2174905cd19aea4e34a23de9ad6",
+  "notabene_asset": "BRD-ETH",
+  "notabene_description": "Bread",
+  "decimals": "18",
+  "coingecko_id": "bread",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "BRD",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "159369",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

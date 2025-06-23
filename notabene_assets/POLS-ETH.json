@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x83e6f1e41cdd28eaceb20cb649155049fac3d5aa",
+  "notabene_asset": "POLS-ETH",
+  "notabene_description": "Polkastarter (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "polkastarter",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "7208",
+  "chainalysis_asset": "pols",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "188301",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

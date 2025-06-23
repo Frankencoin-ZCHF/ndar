@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0xE9966C1184f8552Fcb16F65addba9Dd08fe8f4EA",
+  "notabene_asset": "MYCE-ETH",
+  "notabene_description": "My Ceremonial Event (ethereum)",
+  "decimals": "18",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "MYCE",
+  "coinmarketcap_id": "12863",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

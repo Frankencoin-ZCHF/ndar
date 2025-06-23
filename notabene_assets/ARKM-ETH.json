@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x6e2a43be0b1d33b726f0ca3b8de60b3482b8b050",
+  "notabene_asset": "ARKM-ETH",
+  "notabene_description": "Arkham (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "arkham",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "27565",
+  "chainalysis_asset": "arkm",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "690183",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

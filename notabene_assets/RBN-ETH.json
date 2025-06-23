@@ -1,0 +1,19 @@
+{
+  "asset_type": "eip155:1/erc20:0x6123b0049f904d730db3c36a31167d9d4121fa6b",
+  "notabene_asset": "RBN-ETH",
+  "notabene_description": "Ribbon Finance (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "ribbon-finance",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "trmlabs_asset": "ribbon_finance",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "RBN",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "24404",
+  "crystal_id": "269036",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

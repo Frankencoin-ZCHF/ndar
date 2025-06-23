@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x7707aada3ce7722ac63b91727daf1999849f6835",
+  "notabene_asset": "BNK-ETH",
+  "notabene_description": "Bankera",
+  "decimals": "8",
+  "coingecko_id": "bankera",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "BNK",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "18820",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

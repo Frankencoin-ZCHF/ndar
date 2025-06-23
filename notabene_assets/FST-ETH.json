@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x0e192d382a36de7011f795acc4391cd302003606",
+  "notabene_asset": "FST-ETH",
+  "notabene_description": "Futureswap (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "futureswap",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "FST",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "225974",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

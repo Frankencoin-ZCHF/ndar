@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0xDE075D9ADbD0240b4462F124af926452Ad0BAC91",
+  "notabene_asset": "BBF-ETH",
+  "notabene_description": "Bubblefong (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "bubblefong",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "19134",
+  "chainalysis_asset": "bbf",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "339720",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

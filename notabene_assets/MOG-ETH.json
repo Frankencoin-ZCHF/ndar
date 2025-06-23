@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xaaee1a9723aadb7afa2810263653a34ba2c21c7a",
+  "notabene_asset": "MOG-ETH",
+  "notabene_description": "Mog Coin (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "mog-coin",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "MOG",
+  "coinmarketcap_id": "27659",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Ethereum",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

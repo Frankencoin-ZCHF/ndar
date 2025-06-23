@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0xa1d6Df714F91DeBF4e0802A542E13067f31b8262",
+  "notabene_asset": "RFOX-ETH",
+  "notabene_description": "RedFOX Labs (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "redfox-labs-2",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "7654",
+  "chainalysis_asset": "rfox",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "201695",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

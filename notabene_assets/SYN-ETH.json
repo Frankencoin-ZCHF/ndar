@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x0f2d719407fdbeff09d87557abb7232601fd9f29",
+  "notabene_asset": "SYN-ETH",
+  "notabene_description": "Synapse",
+  "decimals": "18",
+  "coingecko_id": "synapse-2",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "syn",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "307801",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0xf920e4f3fbef5b3ad0a25017514b769bdc4ac135",
+  "notabene_asset": "BAX-ETH",
+  "notabene_description": "BABB (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "babb",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "2572",
+  "chainalysis_asset": "bax",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "375160",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

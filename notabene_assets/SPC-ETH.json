@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x86ed939B500E121C0C5f493F399084Db596dAd20",
+  "notabene_asset": "SPC-ETH",
+  "notabene_description": "SpaceChain (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "spacechain-erc-20",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "2410",
+  "chainalysis_asset": "spc",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "183241",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

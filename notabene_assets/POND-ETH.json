@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x57B946008913B82E4dF85f501cbAeD910e58D26C",
+  "notabene_asset": "POND-ETH",
+  "notabene_description": "Marlin",
+  "decimals": "18",
+  "coingecko_id": "marlin",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "POND",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "228434",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

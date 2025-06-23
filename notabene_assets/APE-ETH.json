@@ -1,0 +1,19 @@
+{
+  "asset_type": "eip155:1/erc20:0x4d224452801aced8b2f0aebe155379bb5d594381",
+  "notabene_asset": "APE-ETH",
+  "notabene_description": "ApeCoin",
+  "decimals": "18",
+  "coingecko_id": "apecoin",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "trmlabs_asset": "apecoin",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "APE",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "18876",
+  "crystal_id": "346074",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

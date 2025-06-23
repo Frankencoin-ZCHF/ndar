@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x33D0568941C0C64ff7e0FB4fbA0B11BD37deEd9f",
+  "notabene_asset": "RAMP-ETH",
+  "notabene_description": "RAMP (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "ramp",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "7463",
+  "chainalysis_asset": "ramp",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "120741",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

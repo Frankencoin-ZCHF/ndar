@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0xB705268213D593B8FD88d3FDEFF93AFF5CbDcfAE",
+  "notabene_asset": "IDEX-ETH",
+  "notabene_description": "IDEX",
+  "decimals": "18",
+  "coingecko_id": "aurora-dao",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "IDEX",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "58596",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

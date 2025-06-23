@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x97872eafd79940c7b24f7bcc1eadb1457347adc9",
+  "notabene_asset": "STRP-ETH",
+  "notabene_description": "Strips Finance (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "strips-finance",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "STRP",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "316302",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

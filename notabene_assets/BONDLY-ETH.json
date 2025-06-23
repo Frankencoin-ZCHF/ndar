@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x91dfbee3965baaee32784c2d546b7a0c62f268c9",
+  "notabene_asset": "BONDLY-ETH",
+  "notabene_description": "Bondly (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "bondly",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "7931",
+  "chainalysis_asset": "bondly",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "310167",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

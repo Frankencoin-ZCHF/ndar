@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0xBd3de9a069648c84d27d74d701C9fa3253098B15",
+  "notabene_asset": "EQX-ETH",
+  "notabene_description": "EQIFi Token (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "eqifi",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "10455",
+  "chainalysis_asset": "eqx",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "305348",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

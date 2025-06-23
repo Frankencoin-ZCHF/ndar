@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9",
+  "notabene_asset": "AAVE-ETH",
+  "notabene_description": "AAVE",
+  "decimals": "18",
+  "coingecko_id": "aave",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "AAVE",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "190481",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

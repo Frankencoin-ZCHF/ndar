@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0xC19B6A4Ac7C7Cc24459F08984Bbd09664af17bD1",
+  "notabene_asset": "SENSO-ETH",
+  "notabene_description": "SENSO (ethereum)",
+  "decimals": "0",
+  "coingecko_id": "senso",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "5522",
+  "chainalysis_asset": "senso",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "201468",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

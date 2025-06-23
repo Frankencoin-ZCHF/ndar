@@ -1,0 +1,19 @@
+{
+  "asset_type": "eip155:1/erc20:0x9ab7bb7fdc60f4357ecfef43986818a2a3569c62",
+  "notabene_asset": "GOG-ETH",
+  "notabene_description": "Guild of Guardians (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "guild-of-guardians",
+  "notabene_network": "ethereum",
+  "trmlabs_asset": "guild_of_guardians",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "GOG",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "10630",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "320081",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,18 @@
+{
+  "asset_type": "eip155:1/erc20:0xef3a930e1ffffacd2fc13434ac81bd278b0ecc8d",
+  "notabene_asset": "FIS-ETH",
+  "notabene_description": "Stafi (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "stafi",
+  "notabene_network": "ethereum",
+  "trmlabs_asset": "stafi",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "FIS",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "223768",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

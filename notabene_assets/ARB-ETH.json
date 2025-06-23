@@ -1,0 +1,18 @@
+{
+  "asset_type": "eip155:1/erc20:0xb50721bcf8d664c30412cfbc6cf7a15145234ad1",
+  "notabene_asset": "ARB-ETH",
+  "notabene_description": "Arbitrum",
+  "decimals": "18",
+  "coingecko_id": "arbitrum",
+  "notabene_network": "ethereum",
+  "trmlabs_asset": "arbitrum",
+  "trmlabs_chain": "ethereum",
+  "chainalysis_asset": "ARB",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "564515",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

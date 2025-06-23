@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0xa444ec96ee01bb219a44b285de47bf33c3447ad5",
+  "notabene_asset": "LEOX-ETH",
+  "notabene_description": "LEOX",
+  "decimals": "18",
+  "coingecko_id": "leox",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "leox",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

@@ -1,0 +1,18 @@
+{
+  "asset_type": "eip155:1/erc20:0xdac17f958d2ee523a2206206994597c13d831ec7",
+  "notabene_asset": "USDT-ETH",
+  "notabene_description": "USDT",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "USDT",
+  "chainalysis_network": "Ethereum",
+  "crystal_id": "94252",
+  "crystal_currency": "eth",
+  "trmlabs_asset": "usdt",
+  "trmlabs_chain": "ethereum",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

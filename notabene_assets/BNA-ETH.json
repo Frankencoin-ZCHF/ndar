@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:1/erc20:0x20910e5b5f087f6439dfcb0dda4e27d1014ac2b8",
+  "notabene_asset": "BNA-ETH",
+  "notabene_description": "Bananatok (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "bananatok",
+  "notabene_network": "ethereum",
+  "coinmarketcap_id": "5792",
+  "chainalysis_asset": "bna",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "65603",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

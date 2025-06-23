@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x48c3399719b582dd63eb5aadf12a40b4c3f52fa2",
+  "notabene_asset": "SWISE-ETH",
+  "notabene_description": "StakeWise (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "stakewise",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "SWISE",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "254922",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

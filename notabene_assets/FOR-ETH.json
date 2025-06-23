@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x1fcdce58959f536621d76f5b7ffb955baa5a672f",
+  "notabene_asset": "FOR-ETH",
+  "notabene_description": "ForTube",
+  "decimals": "18",
+  "coingecko_id": "force-protocol",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "for",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "92133",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}
