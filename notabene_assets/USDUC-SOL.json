@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:CB9dDufT3ZuQXqqSfa1c5kY935TEreyBw9XJXxHKpump",
+  "notabene_asset": "USDUC-SOL",
+  "notabene_description": "USDUC (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "unstable-coin",
+  "decimals": "6"
+}

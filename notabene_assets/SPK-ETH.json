@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xc20059e0317de91738d13af027dfc4a50781b066",
+  "notabene_asset": "SPK-ETH",
+  "notabene_description": "SPK (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "spark-2",
+  "decimals": "18"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:SarosY6Vscao718M4A778z4CGtvcwcGef5M9MEH1LGL",
+  "notabene_asset": "SAROS-SOL",
+  "notabene_description": "SAROS (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "saros-finance",
+  "decimals": "6"
+}

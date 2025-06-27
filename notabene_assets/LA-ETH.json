@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x0fc2a55d5bd13033f1ee0cdd11f60f7efe66f467",
+  "notabene_asset": "LA-ETH",
+  "notabene_description": "LA (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "lagrange",
+  "decimals": "18"
+}

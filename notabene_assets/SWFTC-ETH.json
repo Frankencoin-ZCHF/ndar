@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x0bb217e40f8a5cb79adf04e1aab60e5abd0dfc1e",
+  "notabene_asset": "SWFTC-ETH",
+  "notabene_description": "SWFTC (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "swftcoin",
+  "decimals": "8"
+}

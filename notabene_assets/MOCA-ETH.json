@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xf944e35f95e819e752f3ccb5faf40957d311e8c5",
+  "notabene_asset": "MOCA-ETH",
+  "notabene_description": "MOCA (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "mocaverse",
+  "decimals": "18"
+}
