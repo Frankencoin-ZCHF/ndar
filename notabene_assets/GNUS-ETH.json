@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1/erc1155:0x614577036F0a024DBC1C88BA616b394DD65d105a",
+  "notabene_asset": "GNUS-ETH",
+  "notabene_description": "GENIUS AI (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "genius-ai",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "GNUS",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "30101"
+}

@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:43419/native:gun",
+  "notabene_asset": "GUN-GUNZ",
+  "notabene_description": "Gunz (gunz)",
+  "decimals": "18",
+  "coingecko_id": "gunz",
+  "notabene_network": "gunz",
+  "coinmarketcap_id": "36156"
+}

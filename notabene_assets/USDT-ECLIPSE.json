@@ -1,0 +1,9 @@
+{
+  "asset_type": "eclipse:mainnet/token:CEBP3CqAbW4zdZA57H2wfaSG1QNdzQ72GiQEbQXyW9Tm",
+  "notabene_asset": "USDT-ECLIPSE",
+  "notabene_description": "Tether (eclipse)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "eclipse",
+  "coinmarketcap_id": "825"
+}
