@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1116/erc20:0xb3a8f0f0da9ffc65318aa39e55079796093029ad",
+  "notabene_asset": "STCORE-CORE",
+  "notabene_description": "CoreDAO Staked (coredao)",
+  "decimals": "18",
+  "coingecko_id": "coredao-staked-core",
+  "notabene_network": "coredao",
+  "chainalysis_asset": "STCORE",
+  "chainalysis_network": "Core",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
+}
