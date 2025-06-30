@@ -1,0 +1,9 @@
+{
+  "asset_type": "stellar:testnet/asset:PYUSD-GAAO4Y7M3YZQ6UQNOBAUGJSC7EDWUAJ4ZONN2NT6SCV4R5D3H6N4WIAQ",
+  "notabene_asset": "PYUSD-TEST",
+  "notabene_description": "PayPal USD (stellar_testnet)",
+  "decimals": "6",
+  "coingecko_id": "paypal-usd",
+  "notabene_network": "stellar_testnet",
+  "coinmarketcap_id": "27772"
+}

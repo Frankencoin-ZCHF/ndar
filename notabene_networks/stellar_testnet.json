@@ -1,0 +1,5 @@
+{
+  "notabene_network": "stellar_testnet",
+  "notabene_asset_sufix": "TEST",
+  "caip2": "stellar:testnet"
+}
