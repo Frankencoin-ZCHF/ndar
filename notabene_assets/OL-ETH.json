@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x1f57da732a77636d913c9a75d685b26cc85dcc3a",
+  "notabene_asset": "OL-ETH",
+  "notabene_description": "OL (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "open-loot",
+  "decimals": "18"
+}

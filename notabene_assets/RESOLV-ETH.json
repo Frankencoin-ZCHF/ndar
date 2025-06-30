@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x259338656198ec7a76c729514d3cb45dfbf768a1",
+  "notabene_asset": "RESOLV-ETH",
+  "notabene_description": "RESOLV (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "resolv",
+  "decimals": "18"
+}

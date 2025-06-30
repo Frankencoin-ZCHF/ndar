@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:8453/erc20:0xf9569cfb8fd265e91aa478d86ae8c78b8af55df4",
+  "notabene_asset": "AUKI-BASE",
+  "notabene_description": "AUKI (base)",
+  "notabene_network": "base",
+  "coingecko_id": "auki-labs",
+  "decimals": "18"
+}

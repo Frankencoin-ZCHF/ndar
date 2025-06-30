@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:CudisfkgWvMKnZ3TWf6iCuHm8pN2ikXhDcWytwz6f6RN",
+  "notabene_asset": "CUDIS-SOL",
+  "notabene_description": "CUDIS (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "cudis",
+  "decimals": "9"
+}

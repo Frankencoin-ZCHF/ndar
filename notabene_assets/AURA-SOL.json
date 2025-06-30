@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:DtR4D9FtVoTX2569gaL837ZgrB6wNjj6tkmnX9Rdk9B2",
+  "notabene_asset": "AURA-SOL",
+  "notabene_description": "AURA (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "aura-on-sol",
+  "decimals": "6"
+}

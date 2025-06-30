@@ -1,0 +1,9 @@
+{
+  "asset_type": "quantum:mainnet/native:q",
+  "notabene_asset": "Q-Q",
+  "notabene_description": "QuantumCoin (quantumcoin)",
+  "decimals": "18",
+  "coingecko_id": "quantumcoin",
+  "notabene_network": "quantumcoin",
+  "coinmarketcap_id": "35255"
+}

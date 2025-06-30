@@ -1,0 +1,9 @@
+{
+  "asset_type": "eclipse:mainnet/slip44:60",
+  "notabene_asset": "ETH-ECLIPSE",
+  "notabene_description": "Ethereum (eclipse)",
+  "decimals": "9",
+  "coingecko_id": "ethereum",
+  "notabene_network": "eclipse",
+  "coinmarketcap_id": "1027"
+}

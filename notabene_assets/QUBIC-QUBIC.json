@@ -1,0 +1,9 @@
+{
+  "asset_type": "qubic:mainnet/slip44:83293",
+  "notabene_asset": "QUBIC-QUBIC",
+  "notabene_description": "Qubic (qubic)",
+  "decimals": "0",
+  "coingecko_id": "qubic-network",
+  "notabene_network": "qubic",
+  "coinmarketcap_id": "29169"
+}

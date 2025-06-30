@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:88/vrc25:0x0Fd0288AAAE91eaF935e2eC14b23486f86516c8C",
+  "notabene_asset": "C98-VIC",
+  "notabene_description": "Coin98 (viction)",
+  "decimals": "18",
+  "coingecko_id": "coin98",
+  "notabene_network": "viction",
+  "coinmarketcap_id": "10903"
+}

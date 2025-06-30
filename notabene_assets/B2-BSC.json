@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x783c3f003f172c6ac5ac700218a357d2d66ee2a2",
+  "notabene_asset": "B2-BSC",
+  "notabene_description": "B2 (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "bsquared-network",
+  "decimals": "18"
+}

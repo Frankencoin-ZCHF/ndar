@@ -1,0 +1,9 @@
+{
+  "asset_type": "eclipse:mainnet/token:AKEWE7Bgh87GPp171b4cJPSSZfmZwQ3KaqYqXoKLNAEE",
+  "notabene_asset": "USDC-ECLIPSE",
+  "notabene_description": "USDC (eclipse)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "eclipse",
+  "coinmarketcap_id": "3408"
+}

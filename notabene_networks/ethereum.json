@@ -5,7 +5,8 @@
   "caip2": "eip155:1",
   "caip19_asset_namespaces": [
     "erc20",
-    "erc777"
+    "erc777",
+    "erc1155"
   ],
   "elliptic_blockchain": "holistic",
   "crystal_currency": "eth",

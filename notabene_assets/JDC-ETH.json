@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x2fe39f22eac6d3c1c86dd9d143640ebb94609fce",
+  "notabene_asset": "JDC-ETH",
+  "notabene_description": "JDC (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "jd-coin",
+  "decimals": "18"
+}

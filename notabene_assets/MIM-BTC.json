@@ -1,0 +1,14 @@
+{
+  "asset_type": "bip122:000000000019d6689c085ae165831e93/ordinal:b84a1dd3cfb9ebb26f240afe7f17bf73f8a1b6cc9774ea26e360fbe077a26669i0",
+  "notabene_asset": "MIM-BTC",
+  "notabene_description": "Magic Internet Money (bitcoin)",
+  "decimals": "6",
+  "coingecko_id": "magic-internet-money-runes",
+  "notabene_network": "bitcoin",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "MIM",
+  "chainalysis_network": "Bitcoin",
+  "merkle_blockchain": "0",
+  "scorechain_blockchain": "BITCOIN"
+}

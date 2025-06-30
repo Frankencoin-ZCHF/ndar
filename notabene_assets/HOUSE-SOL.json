@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:DitHyRMQiSDhn5cnKMJV2CDDt6sVct96YrECiM49pump",
+  "notabene_asset": "HOUSE-SOL",
+  "notabene_description": "HOUSE (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "housecoin-2",
+  "decimals": "6"
+}

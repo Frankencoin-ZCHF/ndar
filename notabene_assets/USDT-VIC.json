@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:88/vrc25:0x69B946132B4a6C74cd29Ba3ff614cEEA1eF9fF2B",
+  "notabene_asset": "USDT-VIC",
+  "notabene_description": "Tether (viction)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "viction",
+  "coinmarketcap_id": "825"
+}
