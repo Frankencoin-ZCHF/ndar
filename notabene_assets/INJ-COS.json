@@ -1,5 +1,5 @@
 {
-  "asset_type": "cosmos:cosmoshub-3/ibc:inj",
+  "asset_type": "cosmos:cosmoshub-4/ibc:inj",
   "notabene_asset": "INJ-COS",
   "notabene_description": "Injective (cosmos)",
   "decimals": "6",

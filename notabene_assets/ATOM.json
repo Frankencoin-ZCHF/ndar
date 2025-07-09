@@ -1,5 +1,5 @@
 {
-  "asset_type": "cosmos:cosmoshub-3/slip44:118",
+  "asset_type": "cosmos:cosmoshub-4/slip44:118",
   "notabene_asset": "ATOM",
   "notabene_description": "Cosmos Hub",
   "decimals": "6",

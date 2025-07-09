@@ -1,5 +1,5 @@
 {
-  "asset_type": "cosmos:cosmoshub-3/ibc:dym",
+  "asset_type": "cosmos:cosmoshub-4/ibc:dym",
   "notabene_asset": "DYM-COS",
   "notabene_description": "Dymension (cosmos)",
   "decimals": "18",

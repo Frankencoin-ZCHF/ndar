@@ -1,7 +1,7 @@
 {
   "notabene_network": "cosmos",
   "notabene_asset_sufix": "COS",
-  "caip2": "cosmos:cosmoshub-3",
+  "caip2": "cosmos:cosmoshub-4",
   "chainalysis_network": "Cosmos",
   "elliptic_blockchain": "holistic",
   "crystal_currency": "atom",
