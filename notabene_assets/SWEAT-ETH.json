@@ -4,5 +4,7 @@
   "notabene_description": "SWEAT (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "sweatcoin",
-  "decimals": "18"
+  "decimals": "18",
+  "chainalysis_asset": "SWEAT",
+  "chainalysis_network": "Ethereum"
 }
