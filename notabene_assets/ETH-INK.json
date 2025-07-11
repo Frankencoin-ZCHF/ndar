@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:57073/slip44:1",
+  "notabene_asset": "ETH-INK",
+  "notabene_description": "Ethereum (Ink)",
+  "decimals": "18",
+  "coingecko_id": "ethereum",
+  "notabene_network": "ink",
+  "chainalysis_asset": "ETH",
+  "chainalysis_network": "Ink",
+  "coinmarketcap_id": "1027"
+}

@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:57073/erc20:0xf1815bd50389c46847f0bda824ec8da914045d14",
+  "notabene_asset": "USDCE-INK",
+  "notabene_description": "Stargate Bridged USDC.E (ink)",
+  "decimals": "6",
+  "coingecko_id": "stargate-bridged-usdc-ink",
+  "notabene_network": "ink",
+  "chainalysis_asset": "USDCE",
+  "chainalysis_network": "Ink",
+  "coinmarketcap_id": "18852"
+}
