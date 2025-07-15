@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xfdffb411c4a70aa7c95d5c981a6fb4da867e1111",
+  "notabene_asset": "SAHARA-ETH",
+  "notabene_description": "SAHARA (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "sahara-ai",
+  "decimals": "18"
+}

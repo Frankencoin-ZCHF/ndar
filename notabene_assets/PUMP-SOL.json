@@ -1,0 +1,15 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+  "notabene_asset": "PUMP-SOL",
+  "notabene_description": "Pump.fun (Solana)",
+  "decimals": "6",
+  "coingecko_id": "pump-fun",
+  "notabene_network": "solana",
+  "chainalysis_asset": "PUMP",
+  "chainalysis_network": "Solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA",
+  "coinmarketcap_id": "36507"
+}

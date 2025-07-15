@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:8453/erc20:0xe014d2a4da6e450f21b5050120d291e63c8940fd",
+  "notabene_asset": "SOGNI-BASE",
+  "notabene_description": "SOGNI (base)",
+  "notabene_network": "base",
+  "coingecko_id": "sogni-ai",
+  "decimals": "18"
+}

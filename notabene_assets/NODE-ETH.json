@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x2f714d7b9a035d4ce24af8d9b6091c07e37f43fb",
+  "notabene_asset": "NODE-ETH",
+  "notabene_description": "NODE (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "node-2",
+  "decimals": "18"
+}

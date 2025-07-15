@@ -1,0 +1,8 @@
+{
+  "asset_type": "sui:mainnet/coin:0x4c981f3ff786cdb9e514da897ab8a953647dae2ace9679e8358eec1e3e8871ac%3A%3Admc%3A%3ADMC",
+  "notabene_asset": "DMC-SUI",
+  "notabene_description": "DMC (sui)",
+  "notabene_network": "sui",
+  "coingecko_id": "delorean",
+  "decimals": "9"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x93a2db22b7c736b341c32ff666307f4a9ed910f5",
+  "notabene_asset": "HYPER-ETH",
+  "notabene_description": "HYPER (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "hyperlane",
+  "decimals": "18"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xcf5104d094e3864cfcbda43b82e1cefd26a016eb",
+  "notabene_asset": "H-ETH",
+  "notabene_description": "H (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "humanity",
+  "decimals": "18"
+}

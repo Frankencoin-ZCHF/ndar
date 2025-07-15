@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:7BgBvyjrZX1YKz4oh9mjb8ZScatkkwb8DzFx7LoiVkM3",
+  "notabene_asset": "SLERF-SOL",
+  "notabene_description": "SLERF (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "slerf",
+  "decimals": "9"
+}

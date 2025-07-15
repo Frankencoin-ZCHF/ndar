@@ -1,0 +1,16 @@
+{
+  "asset_type": "antelope:aca376f206b8fc25a6ed44dbdc66547c/native:a",
+  "notabene_asset": "A-VAULTA",
+  "notabene_description": "Vaulta A formerly Eos (vaulta)",
+  "decimals": "4",
+  "coingecko_id": "vaulta",
+  "notabene_network": "vaulta",
+  "chainalysis_asset": "EOS",
+  "chainalysis_network": "EOS",
+  "crystal_id": "0",
+  "crystal_currency": "eos",
+  "elliptic_asset": "EOS",
+  "elliptic_blockchain": "eos",
+  "merkle_blockchain": "44",
+  "coinmarketcap_id": "36462"
+}

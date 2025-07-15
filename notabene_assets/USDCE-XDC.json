@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:50/erc20:0x2a8e898b6242355c290e1f4fc966b8788729a4d4",
+  "notabene_asset": "USDCE-XDC",
+  "notabene_description": "Bridged USDC (xinfin)",
+  "decimals": "6",
+  "coingecko_id": "bridged-usdc-xdc-bridge",
+  "notabene_network": "xinfin",
+  "chainalysis_asset": "USDCE",
+  "chainalysis_network": "XinFin",
+  "coinmarketcap_id": "18852"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:8453/erc20:0xe0cd4cacddcbf4f36e845407ce53e87717b6601d",
+  "notabene_asset": "ICNT-BASE",
+  "notabene_description": "ICNT (base)",
+  "notabene_network": "base",
+  "coingecko_id": "impossible-cloud-network-token",
+  "decimals": "18"
+}

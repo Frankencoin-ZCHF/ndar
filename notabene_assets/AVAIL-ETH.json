@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xeeb4d8400aeefafc1b2953e0094134a887c76bd8",
+  "notabene_asset": "AVAIL-ETH",
+  "notabene_description": "AVAIL (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "avail",
+  "decimals": "18"
+}
