@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xa2b4c0af19cc16a6cfacce81f192b024d625817d",
+  "notabene_asset": "KISHU-ETH",
+  "notabene_description": "KISHU (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "kishu-inu",
+  "decimals": "9"
+}

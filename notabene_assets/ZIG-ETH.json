@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xb2617246d0c6c0087f18703d576831899ca94f01",
+  "notabene_asset": "ZIG-ETH",
+  "notabene_description": "ZIG (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "zignaly",
+  "decimals": "18"
+}
