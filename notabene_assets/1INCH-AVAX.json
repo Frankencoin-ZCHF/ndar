@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:43114/erc20:0xd501281565bf7789224523144fe5d98e8b28f267",
+  "notabene_asset": "1INCH-AVAX",
+  "notabene_description": "1INCH (avalanche)",
+  "notabene_network": "avalanche",
+  "coingecko_id": "1inch",
+  "decimals": "18"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:BNso1VUJnh4zcfpZa6986Ea66P6TCp59hvtNJ8b1X85",
+  "notabene_asset": "BNSOL-SOL",
+  "notabene_description": "BNSOL (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "binance-staked-sol",
+  "decimals": "9"
+}

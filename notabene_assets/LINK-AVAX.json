@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:43114/erc20:0x5947bb275c521040051d82396192181b413227a3",
+  "notabene_asset": "LINK-AVAX",
+  "notabene_description": "LINK (avalanche)",
+  "notabene_network": "avalanche",
+  "coingecko_id": "chainlink",
+  "decimals": "18"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x0e7779e698052f8fe56c415c3818fcf89de9ac6d",
+  "notabene_asset": "ULTI-BSC",
+  "notabene_description": "ULTI (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "ultiverse",
+  "decimals": "18"
+}

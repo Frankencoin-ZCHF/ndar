@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xdd3b11ef34cd511a2da159034a05fcb94d806686",
+  "notabene_asset": "REKT-ETH",
+  "notabene_description": "REKT (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "rekt-4",
+  "decimals": "18"
+}

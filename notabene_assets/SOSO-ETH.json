@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x76a0e27618462bdac7a29104bdcfff4e6bfcea2d",
+  "notabene_asset": "SOSO-ETH",
+  "notabene_description": "SOSO (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "sosovalue",
+  "decimals": "18"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xc08cd26474722ce93f4d0c34d16201461c10aa8c",
+  "notabene_asset": "CARV-ETH",
+  "notabene_description": "CARV (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "carv",
+  "decimals": "18"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:USDSwr9ApdHk5bvJKMjzff41FfuX8bSxdKcR81vTwcA",
+  "notabene_asset": "USDS-SOL",
+  "notabene_description": "USDS (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "usds",
+  "decimals": "6"
+}

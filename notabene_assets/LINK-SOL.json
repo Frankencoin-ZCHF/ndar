@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:LinkhB3afbBKb2EQQu7s7umdZceV3wcvAUJhQAfQ23L",
+  "notabene_asset": "LINK-SOL",
+  "notabene_description": "LINK (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "chainlink",
+  "decimals": "9"
+}
