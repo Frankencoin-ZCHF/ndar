@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:42161/erc20:0xf97f4df75117a78c1a5a0dbb814af92458539fb4",
+  "notabene_asset": "LINK-ARB",
+  "notabene_description": "LINK (arbitrum-one)",
+  "notabene_network": "arbitrum-one",
+  "coingecko_id": "chainlink",
+  "decimals": "18"
+}

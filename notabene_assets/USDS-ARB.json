@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:42161/erc20:0x6491c05a82219b8d1479057361ff1654749b876b",
+  "notabene_asset": "USDS-ARB",
+  "notabene_description": "USDS (arbitrum-one)",
+  "notabene_network": "arbitrum-one",
+  "coingecko_id": "usds",
+  "decimals": "18"
+}
