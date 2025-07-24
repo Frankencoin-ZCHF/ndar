@@ -1,0 +1,8 @@
+{
+  "notabene_network": "x_layer",
+  "notabene_asset_sufix": "XLAYER",
+  "caip2": "eip155:196",
+  "caip19_asset_namespaces": [
+    "erc20"
+  ]
+}
