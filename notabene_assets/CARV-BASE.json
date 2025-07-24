@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:8453/erc20:0xc08cd26474722ce93f4d0c34d16201461c10aa8c",
+  "notabene_asset": "CARV-BASE",
+  "notabene_description": "CARV (base)",
+  "notabene_network": "base",
+  "coingecko_id": "carv",
+  "decimals": "18"
+}

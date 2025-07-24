@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0xbda011d7f8ec00f66c1923b049b94c67d148d8b2",
+  "notabene_asset": "AI-BSC",
+  "notabene_description": "AI (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "sleepless-ai",
+  "decimals": "18"
+}

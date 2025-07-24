@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:AFJtnuqGMaj5jAo6Pwxo28r1f7XAXXTSA8q3rG3q8b4A",
+  "notabene_asset": "CARV-SOL",
+  "notabene_description": "CARV (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "carv",
+  "decimals": "6"
+}

@@ -1,0 +1,14 @@
+{
+  "asset_type": "bip122:000000000019d6689c085ae165831e93/ordinal:406046f4ef428a9b7b0da8e38bd7848ec6486188a3fb9968a8e6da07eb3c39ffi0",
+  "notabene_asset": "LOBO-BTC",
+  "notabene_description": "Lobo (bitcoin)",
+  "decimals": "8",
+  "coingecko_id": "lobo-the-wolf-pup-runes",
+  "notabene_network": "bitcoin",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "LOBO",
+  "chainalysis_network": "Bitcoin",
+  "merkle_blockchain": "0",
+  "scorechain_blockchain": "BITCOIN"
+}

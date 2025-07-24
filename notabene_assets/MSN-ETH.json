@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xaa247c0d81b83812e1abf8bab078e4540d87e3fb",
+  "notabene_asset": "MSN-ETH",
+  "notabene_description": "MSN (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "meson-network",
+  "decimals": "18"
+}

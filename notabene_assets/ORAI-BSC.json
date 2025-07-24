@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0xa325ad6d9c92b55a3fc5ad7e412b1518f96441c0",
+  "notabene_asset": "ORAI-BSC",
+  "notabene_description": "ORAI (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "oraichain-token",
+  "decimals": "18"
+}
