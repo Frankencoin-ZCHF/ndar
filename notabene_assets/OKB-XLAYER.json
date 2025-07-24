@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:196/native:okb",
+  "notabene_asset": "OKB-XLAYER",
+  "notabene_description": "OKB (x_layer)",
+  "decimals": "18",
+  "coingecko_id": "okb",
+  "notabene_network": "x_layer",
+  "coinmarketcap_id": "3897"
+}

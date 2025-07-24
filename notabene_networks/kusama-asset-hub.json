@@ -1,0 +1,9 @@
+{
+  "notabene_network": "kusama-asset-hub",
+  "notabene_asset_sufix": "KUSHUB",
+  "chainalysis_network": "kusama-asset-hub",
+  "caip2": "kusama:48239ef607d7928874027a43a6768920",
+  "caip19_asset_namespaces": [
+    "asset-id"
+  ]
+}

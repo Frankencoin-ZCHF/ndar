@@ -1,0 +1,8 @@
+{
+  "asset_type": "kusama:48239ef607d7928874027a43a6768920/slip44:434",
+  "notabene_asset": "KSM-KUSHUB",
+  "notabene_description": "Kusama (kusama-asset-hub)",
+  "decimals": "12",
+  "coingecko_id": "kusama",
+  "notabene_network": "kusama-asset-hub"
+}
