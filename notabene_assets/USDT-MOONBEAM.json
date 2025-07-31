@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1284/erc20:0xefaeee334f0fd1712f9a8cc375f427d9cdd40d73",
+  "notabene_asset": "USDT-MOONBEAM",
+  "notabene_description": "USDT (moonbeam)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "moonbeam",
+  "chainalysis_asset": "USDT",
+  "chainalysis_network": "Moonbeam",
+  "merkle_blockchain": "50"
+}

@@ -1,0 +1,11 @@
+{
+  "asset_type": "mversx:mainnet/esdt:USDC-c76f1f",
+  "notabene_asset": "USDC-MVRX",
+  "notabene_description": "USDC (MultiversX)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "multiversx",
+  "chainalysis_asset": "USDC",
+  "chainalysis_network": "Elrond",
+  "merkle_blockchain": "42"
+}

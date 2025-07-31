@@ -1,0 +1,14 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:AjkPkq3nsyDe1yKcbyZT7N4aK4Evv9om9tzhQD3wsRC",
+  "notabene_asset": "1INCH-SOL",
+  "notabene_description": "1INCH (Solana)",
+  "decimals": "8",
+  "coingecko_id": "1inch",
+  "notabene_network": "solana",
+  "chainalysis_asset": "1INCH",
+  "chainalysis_network": "Solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}

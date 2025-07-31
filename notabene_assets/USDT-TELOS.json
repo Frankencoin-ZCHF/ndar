@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:40/erc20:0x975Ed13fa16857E83e7C493C7741D556eaaD4A3f",
+  "notabene_asset": "USDT-TELOS",
+  "notabene_description": "Tether (telos)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "telos"
+}

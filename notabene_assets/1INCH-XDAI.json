@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:100/erc20:0x7f7440C5098462f833E123B44B8A03E1d9785BAb",
+  "notabene_asset": "1INCH-XDAI",
+  "notabene_description": "1inch (gnosischain)",
+  "decimals": "18",
+  "coingecko_id": "1inch",
+  "notabene_network": "gnosischain"
+}

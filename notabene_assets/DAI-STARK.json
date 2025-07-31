@@ -1,0 +1,11 @@
+{
+  "asset_type": "starknet:mainnet/erc20:0x00da114221cb83fa859dbdb4c44beeaa0bb37c7537ad5ae66fe5e0efd20e6eb3",
+  "notabene_asset": "DAI-STARK",
+  "notabene_description": "DAI (starknet)",
+  "decimals": "18",
+  "coingecko_id": "bridged-dai-starkgate",
+  "notabene_network": "starknet",
+  "chainalysis_asset": "DAI",
+  "chainalysis_network": "Starknet",
+  "merkle_blockchain": "113"
+}

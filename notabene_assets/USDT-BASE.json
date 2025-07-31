@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:8453/erc20:0xfde4c96c8593536e31f229ea8f37b2ada2699bb2",
+  "notabene_asset": "USDT-BASE",
+  "notabene_description": "USDT (Base)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "base",
+  "chainalysis_asset": "USDT",
+  "chainalysis_network": "Base",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "scorechain_blockchain": "BASE"
+}
