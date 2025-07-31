@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:43114/erc20:0xa7d7079b0fead91f3e65f86e8915cb59c1a4c664",
+  "notabene_asset": "USDCE-AVAX",
+  "notabene_description": "USDCE (Avalanche)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin-avalanche-bridged-usdc-e",
+  "notabene_network": "avalanche",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "USDCE",
+  "chainalysis_network": "Avalanche",
+  "crystal_id": "241",
+  "crystal_currency": "avax",
+  "merkle_blockchain": "25",
+  "scorechain_blockchain": "AVALANCHE"
+}

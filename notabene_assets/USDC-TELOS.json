@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:40/erc20:0x8D97Cea50351Fb4329d591682b148D43a0C3611b",
+  "notabene_asset": "USDC-TELOS",
+  "notabene_description": "USDC (telos)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "telos",
+  "coinmarketcap_id": "4660",
+  "crystal_id": "0",
+  "crystal_currency": "tlos"
+}

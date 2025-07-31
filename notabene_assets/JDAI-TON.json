@@ -1,0 +1,10 @@
+{
+  "asset_type": "ton:mainnet/jetton:jdai",
+  "notabene_asset": "JDAI-TON",
+  "notabene_description": "DAI (the-open-network)",
+  "decimals": "18",
+  "coingecko_id": "dai",
+  "notabene_network": "the-open-network",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
+}

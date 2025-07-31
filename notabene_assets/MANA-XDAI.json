@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:100/erc20:0x7838796B6802B18D7Ef58fc8B757705D6c9d12b3",
+  "notabene_asset": "MANA-XDAI",
+  "notabene_description": "Mana (gnosischain)",
+  "decimals": "18",
+  "coingecko_id": "decentraland",
+  "notabene_network": "gnosischain"
+}

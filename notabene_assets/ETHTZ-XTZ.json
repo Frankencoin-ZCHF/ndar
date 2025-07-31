@@ -1,0 +1,14 @@
+{
+  "asset_type": "tezos:NetXdQprcVkpaWU/tzip012:KT19at7rQUvyjxnZ2fBv7D9zc8rkyG7gAoU8",
+  "notabene_asset": "ETHTZ-XTZ",
+  "notabene_description": "Wrapped Ethereum (tezos)",
+  "decimals": "18",
+  "coingecko_id": "ethereum",
+  "notabene_network": "tezos",
+  "chainalysis_asset": "ETHTZ",
+  "chainalysis_network": "Tezos",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "94",
+  "scorechain_blockchain": "TEZOS"
+}

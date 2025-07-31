@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:1284/erc20:0x765277eebeca2e31912c9946eae1021199b39c61",
+  "notabene_asset": "DAI-MOONBEAM",
+  "notabene_description": "DAI (moonbeam)",
+  "decimals": "18",
+  "coingecko_id": "dai",
+  "notabene_network": "moonbeam",
+  "chainalysis_asset": "DAI",
+  "chainalysis_network": "Moonbeam",
+  "merkle_blockchain": "50"
+}

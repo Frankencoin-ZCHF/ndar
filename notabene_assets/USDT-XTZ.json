@@ -1,0 +1,14 @@
+{
+  "asset_type": "tezos:NetXdQprcVkpaWU/tzip012:KT1XnTn74bUtxHfDtBmm2bGZAQfhPbvKWR8o",
+  "notabene_asset": "USDT-XTZ",
+  "notabene_description": "Tether (tezos)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "tezos",
+  "chainalysis_asset": "USDT",
+  "chainalysis_network": "Tezos",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "94",
+  "scorechain_blockchain": "TEZOS"
+}

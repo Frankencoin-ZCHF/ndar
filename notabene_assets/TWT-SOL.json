@@ -1,0 +1,14 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:HZNpqL7RT9gxf9eWoWsWzC5DfjzQ41XTQgEA7p3VzaaD",
+  "notabene_asset": "TWT-SOL",
+  "notabene_description": "Trust Wallet Token (Solana)",
+  "decimals": "8",
+  "coingecko_id": "trust-wallet-token",
+  "notabene_network": "solana",
+  "chainalysis_asset": "TWT",
+  "chainalysis_network": "Solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}

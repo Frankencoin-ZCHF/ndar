@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:8453/erc20:0x0000206329b97DB379d5E1Bf586BbDB969C63274",
+  "notabene_asset": "USDA-BASE",
+  "notabene_description": "USDA (Base)",
+  "decimals": "18",
+  "coingecko_id": "usda-2",
+  "notabene_network": "base",
+  "chainalysis_asset": "USDA",
+  "chainalysis_network": "Base",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "scorechain_blockchain": "BASE"
+}

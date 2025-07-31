@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:8453/erc20:0xd9aaec86b65d86f6a7b5b1b0c42ffa531710b6ca",
+  "notabene_asset": "USDCE-BASE",
+  "notabene_description": "USDCE (Base)",
+  "decimals": "6",
+  "coingecko_id": "bridged-usd-coin-base",
+  "notabene_network": "base",
+  "chainalysis_asset": "USDCE",
+  "chainalysis_network": "Base",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "scorechain_blockchain": "BASE"
+}
