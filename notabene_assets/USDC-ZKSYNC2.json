@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:324/erc20:0x3355df6d4c9c3035724fd0e3914de96a5a83aaf4",
+  "asset_type": "eip155:324/erc20:0x1d17cbcf0d6d143135ae902365d2e5e2a16538d4",
   "notabene_asset": "USDC-ZKSYNC2",
   "notabene_description": "USDC (zkSync2)",
   "decimals": "6",
