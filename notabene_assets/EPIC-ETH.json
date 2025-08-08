@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x94314a14df63779c99c0764a30e0cd22fa78fc0e",
+  "notabene_asset": "EPIC-ETH",
+  "notabene_description": "EPIC (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "epic-chain",
+  "decimals": "18"
+}

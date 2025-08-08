@@ -1,0 +1,14 @@
+{
+  "asset_type": "bip122:000000000019d6689c085ae165831e93/ordinal:e7c6518f90775d67f1e5dc12f90c67de2dd299bb5d78d9ec759226b7a2055a71i0",
+  "notabene_asset": "PUPS-BTC",
+  "notabene_description": "Pups World Peace (bitcoin)",
+  "decimals": "18",
+  "coingecko_id": "rune-pups",
+  "notabene_network": "bitcoin",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "PUPS",
+  "chainalysis_network": "Bitcoin",
+  "merkle_blockchain": "0",
+  "scorechain_blockchain": "BITCOIN"
+}

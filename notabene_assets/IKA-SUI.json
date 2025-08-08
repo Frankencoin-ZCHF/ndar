@@ -1,0 +1,8 @@
+{
+  "asset_type": "sui:mainnet/coin:0x7262fb2f7a3a14c888c438a3cd9b912469a58cf60f367352c46584262e8299aa%3A%3Aika%3A%3AIKA",
+  "notabene_asset": "IKA-SUI",
+  "notabene_description": "IKA (sui)",
+  "notabene_network": "sui",
+  "coingecko_id": "ika",
+  "decimals": "9"
+}

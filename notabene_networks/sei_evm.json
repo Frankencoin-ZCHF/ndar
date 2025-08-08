@@ -1,0 +1,7 @@
+{
+  "notabene_network": "sei_evm",
+  "caip2": "eip155:1329",
+  "chainalysis_network": "Sei",
+  "merkle_blockchain": "99",
+  "notabene_asset_sufix": "SEIEVM"
+}

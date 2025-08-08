@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:42161/erc20:0x1114982539A2Bfb84e8B9e4e320bbC04532a9e44",
+  "notabene_asset": "TRN-ARB",
+  "notabene_description": "t3rn (Arbitrum One)",
+  "decimals": "18",
+  "coingecko_id": "t3rn",
+  "notabene_network": "arbitrum-one",
+  "chainalysis_asset": "TRN",
+  "chainalysis_network": "Arbitrum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "coinmarketcap_id": "24765",
+  "crystal_id": "156",
+  "crystal_currency": "arb",
+  "merkle_blockchain": "17"
+}

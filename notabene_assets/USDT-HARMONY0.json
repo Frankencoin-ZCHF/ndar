@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1666600000/erc20:0x3c2b8be99c50593081eaa2a724f0b8285f5aba8f",
+  "notabene_asset": "USDT-HARMONY0",
+  "notabene_description": "USDT (harmony)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "harmony-shard-0",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "USDT",
+  "chainalysis_network": "Harmony"
+}

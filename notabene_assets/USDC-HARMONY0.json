@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:1666600000/erc20:0x985458e523db3d53125813ed68c274899e9dfab4",
+  "notabene_asset": "USDC-HARMONY0",
+  "notabene_description": "USD Coin (harmony)",
+  "decimals": "6",
+  "coingecko_id": "harmony-horizen-bridged-usdc-harmony",
+  "notabene_network": "harmony-shard-0",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "USDC",
+  "chainalysis_network": "Harmony"
+}
