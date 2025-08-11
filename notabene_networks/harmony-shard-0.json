@@ -1,0 +1,6 @@
+{
+  "notabene_network": "harmony-shard-0",
+  "notabene_asset_sufix": "HARMONY0",
+  "caip2": "eip155:1666600000",
+  "chainalysis_network": "Harmony"
+}

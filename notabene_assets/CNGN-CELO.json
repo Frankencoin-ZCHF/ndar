@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:42220/erc20:0xe2702bd97ee33c88c8f6f92da3b733608aa76f71",
+  "notabene_asset": "CNGN-CELO",
+  "notabene_description": "Celo Nigerian Naira (celo)",
+  "decimals": "18",
+  "coingecko_id": "celo-nigerian-naira",
+  "notabene_network": "celo",
+  "chainalysis_asset": "CNGN",
+  "chainalysis_network": "Celo",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "37"
+}

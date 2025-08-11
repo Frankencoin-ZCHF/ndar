@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1666600000/erc20:0xef977d2f931c1978db5f6747666fa1eacb0d0339",
+  "notabene_asset": "DAI-HARMONY0",
+  "notabene_description": "Harmony Horizon Bridged DAI",
+  "decimals": "18",
+  "coingecko_id": "harmony-horizon-bridged-dai-harmony-shard-0",
+  "notabene_network": "harmony-shard-0",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "DAI",
+  "chainalysis_network": "Harmony",
+  "coinmarketcap_id": "4943"
+}

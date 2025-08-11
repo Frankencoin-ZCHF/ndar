@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x08dcb9b5989fb09ef80e85567ec1f49577a70d29",
+  "notabene_asset": "A2Z-ETH",
+  "notabene_description": "A2Z (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "arena-z",
+  "decimals": "18"
+}

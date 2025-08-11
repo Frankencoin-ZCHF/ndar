@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xf9ff95468cb9a0cd57b8542bbc4c148e290ff465",
+  "notabene_asset": "THINK-ETH",
+  "notabene_description": "THINK (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "think-protocol",
+  "decimals": "18"
+}

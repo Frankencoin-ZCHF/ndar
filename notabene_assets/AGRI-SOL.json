@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:AGRidUXLeDij9CJprkZx7WBXtTQC67jtfiwz293mVrJ",
+  "notabene_asset": "AGRI-SOL",
+  "notabene_description": "AGRI (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "agridex-governance-token",
+  "decimals": "6"
+}

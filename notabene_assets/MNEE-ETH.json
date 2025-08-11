@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x8ccedbae4916b79da7f3f612efb2eb93a2bfd6cf",
+  "notabene_asset": "MNEE-ETH",
+  "notabene_description": "MNEE (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "mnee-usd-stablecoin",
+  "decimals": "18"
+}
