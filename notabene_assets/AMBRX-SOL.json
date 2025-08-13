@@ -1,0 +1,14 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:XsaQTCgebC2KPbf27KUhdv5JFvHhQ4GDAPURwrEhAzb",
+  "notabene_asset": "AMBRX-SOL",
+  "notabene_description": "Amber xStock (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "amber-xstock",
+  "decimals": "8",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "AMBRX",
+  "chainalysis_network": "Solana",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}

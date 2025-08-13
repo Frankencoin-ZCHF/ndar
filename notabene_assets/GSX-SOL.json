@@ -1,0 +1,14 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:XsgaUyp4jd1fNBCxgtTKkW64xnnhQcvgaxzsbAq5ZD1",
+  "notabene_asset": "GSX-SOL",
+  "notabene_description": "Goldman Sachs xStock (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "goldman-sachs-xstock",
+  "decimals": "8",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "GSX",
+  "chainalysis_network": "Solana",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}

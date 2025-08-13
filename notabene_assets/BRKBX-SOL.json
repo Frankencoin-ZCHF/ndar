@@ -1,0 +1,14 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:Xs6B6zawENwAbWVi7w92rjazLuAr5Az59qgWKcNb45x",
+  "notabene_asset": "BRKBX-SOL",
+  "notabene_description": "Berkshire Hathaway xStock (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "berkshire-hathaway-xstock",
+  "decimals": "8",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "BRK.BX",
+  "chainalysis_network": "Solana",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}
