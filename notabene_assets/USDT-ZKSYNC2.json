@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:324/erc20:0x493257fd37edb34451f62edf8d2a0c418852ba4c",
+  "notabene_asset": "USDT-ZKSYNC2",
+  "notabene_description": "Tether (zksync2)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "zksync2",
+  "coinmarketcap_id": "825"
+}
