@@ -1,0 +1,14 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:XswbinNKyPmzTa5CskMbCPvMW6G5CMnZXZEeQSSQoie",
+  "notabene_asset": "ABBVX-SOL",
+  "notabene_description": "AbbVie xStock (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "abbvie-xstock",
+  "decimals": "8",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "ABBVX",
+  "chainalysis_network": "Solana",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}

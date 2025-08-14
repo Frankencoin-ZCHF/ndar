@@ -1,0 +1,14 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:Xsba6tUnSjDae2VcopDB6FGGDaxRrewFCDa5hKn5vT3",
+  "notabene_asset": "PMX-SOL",
+  "notabene_description": "Philip Morris xStock (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "philip-morris-xstock",
+  "decimals": "8",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "PMX",
+  "chainalysis_network": "Solana",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}

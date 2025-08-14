@@ -1,0 +1,14 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:Xsv99frTRUeornyvCfvhnDesQDWuvns1M852Pez91vF",
+  "notabene_asset": "PEPX-SOL",
+  "notabene_description": "PepsiCo xStock (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "pepsico-xstock",
+  "decimals": "8",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "PEPX",
+  "chainalysis_network": "Solana",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}
