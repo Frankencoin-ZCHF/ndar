@@ -1,0 +1,15 @@
+{
+  "asset_type": "bip122:000000000019d6689c085ae165831e93/ordinal:c5e59f3f8024c80fe7f8685c1d920f66cee5e9d4a423f3f293d844b291381ba5i0",
+  "notabene_asset": "BDC-BTC",
+  "notabene_description": "Billy (bitcoin)",
+  "decimals": "18",
+  "coingecko_id": "billion-dollar-cat-runes",
+  "notabene_network": "bitcoin",
+  "coinmarketcap_id": "31668",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "BDG",
+  "chainalysis_network": "Bitcoin",
+  "merkle_blockchain": "0",
+  "scorechain_blockchain": "BITCOIN"
+}
