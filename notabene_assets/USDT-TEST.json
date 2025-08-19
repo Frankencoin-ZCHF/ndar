@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:11155111/erc20:0xA2c7341dAdB120aa638795Dc73f7c74Ebd35D868",
+  "notabene_asset": "USDT-TEST",
+  "notabene_description": "Tether (sepolia_testnet)",
+  "decimals": "18",
+  "coingecko_id": "tether",
+  "notabene_network": "sepolia_testnet"
+}
