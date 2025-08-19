@@ -1,0 +1,15 @@
+{
+  "asset_type": "bip122:000000000019d6689c085ae165831e93/ordinal:99dfe03e22d556dc6e12209403936f840ff0eb542d075cfb0efa7f794192862bi0",
+  "notabene_asset": "LIQ-BTC",
+  "notabene_description": "LIQUIDIUM TOKEN (bitcoin)",
+  "decimals": "2",
+  "coingecko_id": "liquidium-token",
+  "notabene_network": "bitcoin",
+  "coinmarketcap_id": "32888",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "LIQ",
+  "chainalysis_network": "Bitcoin",
+  "merkle_blockchain": "0",
+  "scorechain_blockchain": "BITCOIN"
+}

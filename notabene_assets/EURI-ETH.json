@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x9d1a7a3191102e9f900faa10540837ba84dcbae7",
+  "notabene_asset": "EURI-ETH",
+  "notabene_description": "EURI (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "eurite",
+  "decimals": "18"
+}

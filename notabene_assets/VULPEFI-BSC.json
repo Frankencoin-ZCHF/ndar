@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0xde914ed9f96853ab95df19481bd14f0fd9dc2249",
+  "notabene_asset": "VULPEFI-BSC",
+  "notabene_description": "VULPEFI (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "vulpe-finance",
+  "decimals": "18"
+}

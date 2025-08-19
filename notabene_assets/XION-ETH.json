@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x24d7ad9402717f429a81925fe7643b78918eda8b",
+  "notabene_asset": "XION-ETH",
+  "notabene_description": "XION (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "xion-2",
+  "decimals": "6"
+}
