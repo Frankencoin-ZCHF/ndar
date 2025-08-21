@@ -1,0 +1,14 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:6FrrzDk5mQARGc1TDYoyVnSyRdds1t4PbtohCD6p3tgG",
+  "notabene_asset": "USX",
+  "notabene_description": "USX (solana)",
+  "decimals": "6",
+  "coingecko_id": "usx",
+  "notabene_network": "solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "USX",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "10236",
+  "merkle_blockchain": "24"
+}
