@@ -1,6 +1,6 @@
 {
   "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:6FrrzDk5mQARGc1TDYoyVnSyRdds1t4PbtohCD6p3tgG",
-  "notabene_asset": "USX",
+  "notabene_asset": "USX-SOL",
   "notabene_description": "USX (solana)",
   "decimals": "6",
   "coingecko_id": "usx",
