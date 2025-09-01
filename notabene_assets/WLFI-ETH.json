@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0xda5e1988097297dcdc1f90d4dfe7909e847cbef6",
+  "notabene_asset": "WLFI-ETH",
+  "notabene_description": "World Liberty Financial (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "world-liberty-financial",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "WLFI",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "33251",
+  "merkle_blockchain": "1"
+}
