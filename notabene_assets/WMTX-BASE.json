@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:8453/erc20:0x3e31966d4f81c72d2a55310a6365a56a4393e98d",
+  "notabene_asset": "WMTX-BASE",
+  "notabene_description": "WMTX (base)",
+  "notabene_network": "base",
+  "coingecko_id": "world-mobile-token",
+  "decimals": "6"
+}

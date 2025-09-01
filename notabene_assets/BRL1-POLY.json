@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:137/erc20:0x5c067c80c00ecd2345b05e83a3e758ef799c40b5",
+  "notabene_asset": "BRL1-POLY",
+  "notabene_description": "BRL1 (Polygon)",
+  "decimals": "18",
+  "coinmarketcap_id": "36330",
+  "notabene_network": "polygon",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "BRL1",
+  "chainalysis_network": "Polygon",
+  "merkle_blockchain": "9",
+  "scorechain_blockchain": "POLYGON"
+}

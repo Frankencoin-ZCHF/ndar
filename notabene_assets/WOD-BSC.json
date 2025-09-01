@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0xb994882a1b9bd98a71dd6ea5f61577c42848b0e8",
+  "notabene_asset": "WOD-BSC",
+  "notabene_description": "WOD (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "world-of-dypians",
+  "decimals": "18"
+}

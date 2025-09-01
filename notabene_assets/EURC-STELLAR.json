@@ -1,0 +1,13 @@
+{
+  "asset_type": "stellar:pubnet/asset:EURC-GDHU6WRG4IEQXM5NZ4BMPKOXHW76MZM4Y2IEMFDVXBSDP6SJY4ITNPP2",
+  "notabene_asset": "EURC-STELLAR",
+  "notabene_description": "EURC (stellar)",
+  "decimals": "6",
+  "coingecko_id": "euro-coin",
+  "notabene_network": "stellar",
+  "chainalysis_asset": "EURC",
+  "chainalysis_network": "Stellar",
+  "coinmarketcap_id": "20641",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:8453/erc20:0xa992ffb0c9b753307b9704079c61db4e405deffd",
+  "notabene_asset": "COA-BASE",
+  "notabene_description": "COA (base)",
+  "notabene_network": "base",
+  "coingecko_id": "alliance-games",
+  "decimals": "18"
+}

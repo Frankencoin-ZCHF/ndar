@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x4274cd7277c7bb0806bd5fe84b9adae466a8da0a",
+  "notabene_asset": "YUSD-ETH",
+  "notabene_description": "YUSD (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "aegis-yusd",
+  "decimals": "18"
+}
