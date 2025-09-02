@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:1689/native:nero",
+  "notabene_asset": "NERO-NERO",
+  "notabene_description": "Nero (nero)",
+  "decimals": "18",
+  "coingecko_id": "nero-chain",
+  "notabene_network": "nero",
+  "coinmarketcap_id": "37544"
+}

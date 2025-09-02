@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:42161/erc20:0x0c5fa0e07949f941a6c2c29a008252db1527d6ee",
+  "notabene_asset": "OPUL-ARB",
+  "notabene_description": "OPUL (arbitrum-one)",
+  "notabene_network": "arbitrum-one",
+  "coingecko_id": "opulous",
+  "decimals": "18"
+}

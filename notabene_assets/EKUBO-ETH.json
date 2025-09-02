@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x04c46e830bb56ce22735d5d8fc9cb90309317d0f",
+  "notabene_asset": "EKUBO-ETH",
+  "notabene_description": "EKUBO (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "ekubo-protocol",
+  "decimals": "18"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0xf970706063b7853877f39515c96932d49d5ac9cd",
+  "notabene_asset": "YALA-BSC",
+  "notabene_description": "YALA (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "yala",
+  "decimals": "18"
+}

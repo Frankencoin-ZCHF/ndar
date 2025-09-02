@@ -1,0 +1,13 @@
+{
+  "asset_type": "hedera:mainnet/hts:0.0.8279134",
+  "notabene_asset": "BONZO-HBAR",
+  "notabene_description": "Bonzo Finance (hedera)",
+  "decimals": "8",
+  "coingecko_id": "bonzo-finance",
+  "notabene_network": "hedera",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "BONZO",
+  "chainalysis_network": "Hedera",
+  "merkle_blockchain": "14"
+}

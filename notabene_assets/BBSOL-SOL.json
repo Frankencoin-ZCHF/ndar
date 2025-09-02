@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:Bybit2vBJGhPF52GBdNaQfUJ6ZpThSgHBobjWZpLPb4B",
+  "notabene_asset": "BBSOL-SOL",
+  "notabene_description": "BBSOL (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "bybit-staked-sol",
+  "decimals": "9"
+}

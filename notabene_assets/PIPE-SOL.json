@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:3T721bpRc5FNY84W36vWffxoKs4FLXhBpSaqwUCRpump",
+  "notabene_asset": "PIPE-SOL",
+  "notabene_description": "PIPE (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "pipe",
+  "decimals": "6"
+}
