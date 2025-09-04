@@ -6,6 +6,7 @@
   "notabene_network": "ethereum",
   "chainalysis_asset": "SKY",
   "chainalysis_network": "Ethereum",
+  "coingecko_id": "sky",
   "coinmarketcap_id": "33038",
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
