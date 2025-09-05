@@ -1,0 +1,14 @@
+{
+  "asset_type": "hedera:mainnet/hts:0.0.731861",
+  "notabene_asset": "SAUCE-HBAR",
+  "notabene_description": "SaucerSwap (hedera)",
+  "decimals": "6",
+  "coingecko_id": "saucerswap",
+  "coinmarketcap_id": "21914",
+  "notabene_network": "hedera",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "SAUCE",
+  "chainalysis_network": "Hedera",
+  "merkle_blockchain": "14"
+}

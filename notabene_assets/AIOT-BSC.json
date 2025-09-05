@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x55ad16bd573b3365f43a9daeb0cc66a73821b4a5",
+  "notabene_asset": "AIOT-BSC",
+  "notabene_description": "AIOT (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "okzoo",
+  "decimals": "18"
+}
