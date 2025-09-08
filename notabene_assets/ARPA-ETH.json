@@ -3,7 +3,7 @@
   "notabene_asset": "ARPA-ETH",
   "notabene_description": "ARPA Chain",
   "decimals": "18",
-  "coingecko_id": "arpa-chain",
+  "coingecko_id": "arpa",
   "notabene_network": "ethereum",
   "chainalysis_asset": "ARPA",
   "chainalysis_network": "Ethereum",
