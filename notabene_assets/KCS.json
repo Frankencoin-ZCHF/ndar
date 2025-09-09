@@ -3,7 +3,7 @@
   "notabene_asset": "KCS",
   "notabene_description": "KuCoin",
   "decimals": "6",
-  "coingecko_id": "kucoin",
+  "coingecko_id": "kucoin-shares",
   "notabene_network": "ethereum",
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
