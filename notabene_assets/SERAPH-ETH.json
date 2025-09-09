@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xd6b48ccf41a62eb3891e58d0f006b19b01d50cca",
+  "notabene_asset": "SERAPH-ETH",
+  "notabene_description": "SERAPH (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "seraph",
+  "decimals": "18"
+}

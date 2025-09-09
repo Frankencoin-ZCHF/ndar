@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xb113c6cf239f60d380359b762e95c13817275277",
+  "notabene_asset": "BMEX-ETH",
+  "notabene_description": "BMEX (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "bitmex-token",
+  "decimals": "6"
+}

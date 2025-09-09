@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xed35af169af46a02ee13b9d79eb57d6d68c1749e",
+  "notabene_asset": "OMI-ETH",
+  "notabene_description": "OMI (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "ecomi",
+  "decimals": "18"
+}
