@@ -1,0 +1,9 @@
+{
+  "asset_type": "ergo:mainnet/slip44:429",
+  "notabene_asset": "ERG-ERG",
+  "notabene_description": "Ergo (ergo)",
+  "decimals": "9",
+  "coingecko_id": "ergo",
+  "coinmarketcap_id": "1762",
+  "notabene_network": "ergo"
+}

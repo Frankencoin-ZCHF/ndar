@@ -1,0 +1,12 @@
+{
+  "asset_type": "starknet:mainnet/erc20:0x04daa17763b286d1e59b97c283c0b8c949994c361e426a28f743c67bdfe9a32f",
+  "notabene_asset": "TBTC-STARK",
+  "notabene_description": "tBTC (starknet)",
+  "decimals": "18",
+  "coingecko_id": "tbtc",
+  "coinmarketcap_id": "26133",
+  "notabene_network": "starknet",
+  "chainalysis_asset": "TBTC",
+  "chainalysis_network": "Starknet",
+  "merkle_blockchain": "113"
+}

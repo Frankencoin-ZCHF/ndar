@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:3338/erc20:0xf4d9235269a96aadafc9adae454a0618ebe37949",
+  "notabene_asset": "USDT-PEAQ",
+  "notabene_description": "USDT (peaq)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "notabene_network": "peaq",
+  "chainalysis_asset": "USDT",
+  "chainalysis_network": "Peaq",
+  "coinmarketcap_id": "825"
+}

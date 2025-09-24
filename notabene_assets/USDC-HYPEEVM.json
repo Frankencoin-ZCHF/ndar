@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:999/erc20:0xb88339CB7199b77E23DB6E890353E22632Ba630f",
+  "notabene_asset": "USDC-HYPEEVM",
+  "notabene_description": "USDC (hyper_evm)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "hyper_evm",
+  "coinmarketcap_id": "3408"
+}

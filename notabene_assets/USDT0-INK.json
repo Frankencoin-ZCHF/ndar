@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:57073/erc20:0x0200C29006150606B650577BBE7B6248F58470c1",
+  "notabene_asset": "USDT0-INK",
+  "notabene_description": "USDT0 (Ink)",
+  "decimals": "6",
+  "coingecko_id": "usdt0",
+  "notabene_network": "ink",
+  "chainalysis_asset": "USDT0",
+  "chainalysis_network": "Ink"
+}

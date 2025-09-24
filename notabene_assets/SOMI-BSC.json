@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:56/bep20:0xa9616e5e23EC1582c2828B025bEcf3Ef610e266F",
+  "notabene_asset": "SOMI-BSC",
+  "notabene_description": "Somnia (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "somnia",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "SOMI",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "37637",
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
+}

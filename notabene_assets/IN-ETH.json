@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x61fac5f038515572d6f42d4bcb6b581642753d50",
+  "notabene_asset": "IN-ETH",
+  "notabene_description": "IN (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "infinit",
+  "decimals": "18"
+}

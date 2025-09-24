@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:42793/erc20:0x2c03058c8afc06713be23e58d2febc8337dbfe6a",
+  "notabene_asset": "USDT-ETHERLINK",
+  "notabene_description": "USDT (etherlink)",
+  "decimals": "6",
+  "coingecko_id": "tether",
+  "coinmarketcap_id": "825",
+  "notabene_network": "etherlink"
+}

@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:5031/native:somi",
+  "notabene_asset": "SOMI-SOMI",
+  "notabene_description": "Somnia (somnia)",
+  "decimals": "18",
+  "coingecko_id": "somnia",
+  "notabene_network": "somnia",
+  "chainalysis_asset": "SOMI",
+  "chainalysis_network": "Somnia",
+  "coinmarketcap_id": "37637"
+}

@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:480/slip44:60",
+  "notabene_asset": "ETH-WLD",
+  "notabene_description": "Ethereum (Worldchain)",
+  "decimals": "18",
+  "coingecko_id": "ethereum",
+  "coinmarketcap_id": "1027",
+  "notabene_network": "worldchain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
+}

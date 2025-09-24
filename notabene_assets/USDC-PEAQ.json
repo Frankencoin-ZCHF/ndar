@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:3338/erc20:0xbba60da06c2c5424f03f7434542280fcad453d10",
+  "notabene_asset": "USDC-PEAQ",
+  "notabene_description": "USDC (peaq)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "peaq",
+  "chainalysis_asset": "USDC",
+  "chainalysis_network": "Peaq",
+  "coinmarketcap_id": "3408"
+}

@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:3338/erc20:0x5c3126bfB9A68a7021d461230127470b3824886B",
+  "notabene_asset": "SLC-PEAQ",
+  "notabene_description": "Silencio (peaq)",
+  "decimals": "18",
+  "coingecko_id": "silencio",
+  "notabene_network": "peaq",
+  "chainalysis_asset": "SLC",
+  "chainalysis_network": "Peaq",
+  "coinmarketcap_id": "35433"
+}
