@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:W2bAuFf2Xeb7ZNpJTywFSaCs5jYkaLYtBMR53SzVXUo",
+  "notabene_asset": "STOP-SOL",
+  "notabene_description": "STOP (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "letstop",
+  "decimals": "9"
+}

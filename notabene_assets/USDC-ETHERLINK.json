@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:42793/erc20:0x796ea11fa2dd751ed01b53c372ffdb4aaa8f00f9",
+  "notabene_asset": "USDC-ETHERLINK",
+  "notabene_description": "USDC (etherlink)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "coinmarketcap_id": "3408",
+  "notabene_network": "etherlink"
+}

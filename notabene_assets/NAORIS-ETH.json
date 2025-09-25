@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x1b379a79c91a540b2bcd612b4d713f31de1b80cc",
+  "notabene_asset": "NAORIS-ETH",
+  "notabene_description": "NAORIS (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "naoris",
+  "decimals": "18"
+}

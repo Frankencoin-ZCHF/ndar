@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:5330/erc20:0x6EA1fFcbD7F5D210dB07D9E773862B0512fA219B",
+  "notabene_asset": "SUPR-SUPR",
+  "notabene_description": "Superseed (superseed)",
+  "decimals": "18",
+  "coingecko_id": "superseed",
+  "notabene_network": "superseed",
+  "coinmarketcap_id": "36436"
+}

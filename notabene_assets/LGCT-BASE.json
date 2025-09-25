@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:8453/erc20:0xd38b305cac06990c0887032a02c03d6839f770a8",
+  "notabene_asset": "LGCT-BASE",
+  "notabene_description": "LGCT (base)",
+  "notabene_network": "base",
+  "coingecko_id": "legacy-token",
+  "decimals": "18"
+}

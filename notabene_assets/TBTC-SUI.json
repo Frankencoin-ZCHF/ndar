@@ -1,0 +1,9 @@
+{
+  "asset_type": "sui:mainnet/coin:0x77045f1b9f811a7a8fb9ebd085b5b0c55c5cb0d1520ff55f7037f89b5da9f5f1%3A%3ATBTC%3A%3ATBTC",
+  "notabene_asset": "TBTC-SUI",
+  "notabene_description": "tBTC (sui)",
+  "notabene_network": "sui",
+  "coingecko_id": "tbtc",
+  "coinmarketcap_id": "26133",
+  "decimals": "8"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xcdbddbdefb0ee3ef03a89afcd714aa4ef310d567",
+  "notabene_asset": "VERTAI-ETH",
+  "notabene_description": "VERTAI (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "vertical-ai",
+  "decimals": "18"
+}

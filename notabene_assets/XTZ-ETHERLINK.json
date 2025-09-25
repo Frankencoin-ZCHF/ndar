@@ -1,0 +1,9 @@
+{
+  "notabene_asset": "XTZ-ETHERLINK",
+  "asset_type": "eip155:42793/slip44:1729",
+  "notabene_description": "Tezos (etherlink)",
+  "decimals": "18",
+  "coingecko_id": "tezos",
+  "coinmarketcap_id": "2011",
+  "notabene_network": "etherlink"
+}

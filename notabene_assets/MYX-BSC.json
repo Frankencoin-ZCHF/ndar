@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0xd82544bf0dfe8385ef8fa34d67e6e4940cc63e16",
+  "notabene_asset": "MYX-BSC",
+  "notabene_description": "MYX (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "myx-finance",
+  "decimals": "18"
+}
