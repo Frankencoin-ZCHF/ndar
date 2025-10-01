@@ -1,0 +1,6 @@
+{
+  "notabene_network": "plasma",
+  "notabene_asset_sufix": "XPL",
+  "chainalysis_network": "Plasma",
+  "caip2": "eip155:9745"
+}

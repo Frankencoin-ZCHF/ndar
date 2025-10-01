@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x23878914efe38d27c4d67ab83ed1b93a74d4086a",
+  "notabene_asset": "AUSDT-ETH",
+  "notabene_description": "AUSDT (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "aave-v3-usdt",
+  "decimals": "6"
+}

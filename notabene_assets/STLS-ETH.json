@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x02Df0361f9332Be1Bd9774A8b51eF8540Fad4148",
+  "notabene_asset": "STLS-ETH",
+  "notabene_description": "Stelsi (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "stelsi",
+  "decimals": "18"
+}

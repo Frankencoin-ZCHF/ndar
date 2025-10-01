@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x868fced65edbf0056c4163515dd840e9f287a4c3",
+  "notabene_asset": "SIGN-ETH",
+  "notabene_description": "SIGN (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "sign-global",
+  "decimals": "18"
+}

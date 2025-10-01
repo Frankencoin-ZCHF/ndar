@@ -1,0 +1,8 @@
+{
+  "asset_type": "aptos:mainnet/coins:0x435ad41e7b383cef98899c4e5a22c8dc88ab67b22f95e5663d6c6649298c3a9d",
+  "notabene_asset": "RION-APTOS",
+  "notabene_description": "RION (aptos)",
+  "notabene_network": "aptos",
+  "coingecko_id": "hyperion-2",
+  "decimals": "6"
+}

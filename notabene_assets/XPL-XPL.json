@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:9745/native:xpl",
+  "notabene_asset": "XPL-XPL",
+  "notabene_description": "Plasma (plasma)",
+  "decimals": "18",
+  "coingecko_id": "plasma",
+  "notabene_network": "plasma",
+  "chainalysis_asset": "XPL",
+  "chainalysis_network": "Plasma",
+  "coinmarketcap_id": "36645"
+}
