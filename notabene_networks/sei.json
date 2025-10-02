@@ -2,5 +2,6 @@
   "notabene_network": "sei",
   "caip2": "cosmos:pacific-1",
   "chainalysis_network": "Sei",
-  "merkle_blockchain": "99"
+  "merkle_blockchain": "99",
+  "notabene_asset_sufix": "SEI"
 }

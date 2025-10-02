@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x825459139c897d769339f295e962396c4f9e4a4d",
+  "notabene_asset": "GAMEBUILD-ETH",
+  "notabene_description": "GAME (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "gamebuild",
+  "decimals": "18"
+}

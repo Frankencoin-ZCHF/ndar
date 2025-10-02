@@ -1,0 +1,11 @@
+{
+  "asset_type": "cosmos:pacific-1/erc20:0xe15fC38F6D8c56aF07bbCBe3BAf5708A2Bf42392",
+  "notabene_asset": "USDC-SEI",
+  "notabene_description": "USDC (sei)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "sei",
+  "chainalysis_asset": "USDC",
+  "chainalysis_network": "Sei",
+  "coinmarketcap_id": "3408"
+}

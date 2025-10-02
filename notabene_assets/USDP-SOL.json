@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:HVbpJAQGNpkgBaYBZQBR1t7yFdvaYVp2vCQQfKKEN4tM",
+  "notabene_asset": "USDP-SOL",
+  "notabene_description": "USDP (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "paxos-standard",
+  "decimals": "6"
+}

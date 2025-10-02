@@ -1,0 +1,12 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs",
+  "notabene_asset": "ETH-SOL",
+  "notabene_description": "Wormhole Ethereum (solana)",
+  "decimals": "8",
+  "coingecko_id": "ethereum-wormhole",
+  "notabene_network": "solana",
+  "chainalysis_asset": "ETH",
+  "chainalysis_network": "Solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
+}

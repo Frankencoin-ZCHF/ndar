@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:43114/erc20:0x61f23250451305f6c4426e81c50ae535edf94a02",
+  "notabene_asset": "FTR-AVAX",
+  "notabene_description": "FTR (avalanche)",
+  "notabene_network": "avalanche",
+  "coingecko_id": "fautor",
+  "decimals": "18"
+}

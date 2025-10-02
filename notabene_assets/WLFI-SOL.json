@@ -1,0 +1,13 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:WLFinEv6ypjkczcS83FZqFpgFZYwQXutRbxGe7oC16g",
+  "notabene_asset": "WLFI-SOL",
+  "notabene_description": "World Liberty Financial (solana)",
+  "decimals": "6",
+  "coingecko_id": "world-liberty-financial",
+  "notabene_network": "solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "WLFI",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "33251"
+}

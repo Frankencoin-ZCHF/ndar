@@ -1,17 +1,8 @@
 {
-  "asset_type": "eip155:1/erc20:0x4123a133ae3c521fd134d7b13a2dec35b56c2463",
+  "asset_type": "eip155:1/erc20:0xa227cc36938f0c9e09ce0e64dfab226cad739447",
   "notabene_asset": "OPEN-ETH",
-  "notabene_description": "Open Custody Protocol (ethereum)",
-  "decimals": "8",
-  "coingecko_id": "qredo",
+  "notabene_description": "OPEN (ethereum)",
   "notabene_network": "ethereum",
-  "chainalysis_asset": "OPEN",
-  "chainalysis_network": "Ethereum",
-  "coinmarketcap_id": "10750",
-  "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic",
-  "crystal_id": "17536",
-  "crystal_currency": "eth",
-  "merkle_blockchain": "1",
-  "scorechain_blockchain": "ETHEREUM"
+  "coingecko_id": "openledger-2",
+  "decimals": "18"
 }

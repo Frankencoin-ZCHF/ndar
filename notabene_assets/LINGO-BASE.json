@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:8453/erc20:0xfb42da273158b0f642f59f2ba7cc1d5457481677",
+  "notabene_asset": "LINGO-BASE",
+  "notabene_description": "LINGO (base)",
+  "notabene_network": "base",
+  "coingecko_id": "lingo",
+  "decimals": "18"
+}
