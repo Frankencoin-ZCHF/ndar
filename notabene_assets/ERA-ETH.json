@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xe2ad0bf751834f2fbdc62a41014f84d67ca1de2a",
+  "notabene_asset": "ERA-ETH",
+  "notabene_description": "ERA (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "caldera",
+  "decimals": "18"
+}

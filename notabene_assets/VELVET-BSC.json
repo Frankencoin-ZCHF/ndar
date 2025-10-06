@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x8b194370825e37b33373e74a41009161808c1488",
+  "notabene_asset": "VELVET-BSC",
+  "notabene_description": "VELVET (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "velvet",
+  "decimals": "18"
+}

@@ -1,0 +1,14 @@
+{
+  "asset_type": "stellar:pubnet/asset:PYUSD-GDQE7IXJ4HUHV6RQHIUPRJSEZE4DRS5WY577O2FY6YQ5LVWZ7JZTU2V5",
+  "notabene_asset": "PYUSD-STELLAR",
+  "notabene_description": "PayPal USD (Stellar)",
+  "decimals": "6",
+  "coingecko_id": "paypal-usd",
+  "notabene_network": "stellar",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "PYUSD",
+  "chainalysis_network": "Stellar",
+  "merkle_blockchain": "13",
+  "coinmarketcap_id": "27772"
+}

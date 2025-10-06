@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x6bdcce4a559076e37755a78ce0c06214e59e4444",
+  "notabene_asset": "B-BSC",
+  "notabene_description": "B (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "build-on",
+  "decimals": "18"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "cardano:mainnet/cip68:5d16cc1a177b5d9ba9cfa9793b07e60f1fb70fea1f8aef064415d114494147",
+  "notabene_asset": "IAG-ADA",
+  "notabene_description": "IAG (cardano)",
+  "notabene_network": "cardano",
+  "coingecko_id": "iagon",
+  "decimals": "6"
+}

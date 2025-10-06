@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:8453/erc20:0xc734635cd30e882037c3f3de1ebccf9fa9d27d9f",
+  "notabene_asset": "LVLY-BASE",
+  "notabene_description": "LVLY (base)",
+  "notabene_network": "base",
+  "coingecko_id": "lyvely",
+  "decimals": "18"
+}

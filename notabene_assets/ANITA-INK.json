@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:57073/erc20:0x0606fc632ee812ba970af72f8489baaa443c4b98",
+  "notabene_asset": "ANITA-INK",
+  "notabene_description": "Anita (ink)",
+  "decimals": "18",
+  "coingecko_id": "anita",
+  "notabene_network": "ink",
+  "chainalysis_asset": "Anita",
+  "chainalysis_network": "Ink"
+}

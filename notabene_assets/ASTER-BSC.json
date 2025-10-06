@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x000ae314e2a2172a039b26378814c252734f556a",
+  "notabene_asset": "ASTER-BSC",
+  "notabene_description": "ASTER (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "aster-2",
+  "decimals": "18"
+}
