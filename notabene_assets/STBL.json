@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:56/bep20:0x8dedf84656fa932157e27c060d8613824e7979e3",
+  "notabene_asset": "STBL",
+  "notabene_description": "STBL (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "stbl",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "STBL",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "38359"
+}
