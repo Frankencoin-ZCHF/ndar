@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x3d1c949a761c11e4cc50c3ae6bdb0f24fd7a39da",
+  "notabene_asset": "NEURA-ETH",
+  "notabene_description": "NEURA (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "neurahub",
+  "decimals": "18"
+}

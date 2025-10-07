@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x405fbc9004d857903bfd6b3357792d71a50726b0",
+  "notabene_asset": "XPL-BSC",
+  "notabene_description": "XPL (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "plasma",
+  "decimals": "18"
+}

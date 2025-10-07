@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x614da3b37b6f66f7ce69b4bbbcf9a55ce6168707",
+  "notabene_asset": "MMX-ETH",
+  "notabene_description": "M2 Global Wealth Limited (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "m2-global-wealth-limited-mmx",
+  "decimals": "18"
+}

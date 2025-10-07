@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xfeac2eae96899709a43e252b6b92971d32f9c0f9",
+  "notabene_asset": "ANYONE-ETH",
+  "notabene_description": "ANYONE (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "airtor-protocol",
+  "decimals": "18"
+}
