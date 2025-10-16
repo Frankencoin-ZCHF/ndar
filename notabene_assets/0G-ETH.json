@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x4b948d64de1f71fcd12fb586f4c776421a35b3ee",
+  "notabene_asset": "0G-ETH",
+  "notabene_description": "0G (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "zero-gravity",
+  "decimals": "18"
+}

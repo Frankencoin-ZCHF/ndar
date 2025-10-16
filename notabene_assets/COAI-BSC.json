@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x0a8d6c86e1bce73fe4d0bd531e1a567306836ea5",
+  "notabene_asset": "COAI-BSC",
+  "notabene_description": "COAI (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "chainopera-ai",
+  "decimals": "18"
+}

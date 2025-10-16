@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:970/native:oort",
+  "notabene_asset": "OORT-OORT",
+  "notabene_description": "OORT (oort)",
+  "decimals": "18",
+  "coingecko_id": "oort",
+  "notabene_network": "oort",
+  "coinmarketcap_id": "29331"
+}

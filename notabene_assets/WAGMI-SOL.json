@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:GnM6XZ7DN9KSPW2ZVMNqCggsxjnxHMGb2t4kiWrUpump",
+  "notabene_asset": "WAGMI-SOL",
+  "notabene_description": "WAGMI (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "wagmi-6",
+  "decimals": "6"
+}

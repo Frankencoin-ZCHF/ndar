@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x825459139c897d769339f295e962396c4f9e4a4d",
+  "notabene_asset": "GAME-BSC",
+  "notabene_description": "GAME (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "gamebuild",
+  "decimals": "18"
+}

@@ -1,0 +1,9 @@
+{
+  "asset_type": "polkadot:060e3dd3fa2904d031206bb913c95468/native:vfy",
+  "notabene_asset": "VFY-VFY",
+  "notabene_description": "VFY (zkverify)",
+  "notabene_network": "zkverify",
+  "coingecko_id": "zkverify",
+  "decimals": "18",
+  "coinmarketcap_id": "38436"
+}

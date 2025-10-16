@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:8453/erc20:0x4da9a0f397db1397902070f93a4d6ddbc0e0e6e8",
+  "notabene_asset": "LCAP-BASE",
+  "notabene_description": "LCAP (base)",
+  "notabene_network": "base",
+  "coingecko_id": "cf-large-cap-index",
+  "decimals": "18"
+}
