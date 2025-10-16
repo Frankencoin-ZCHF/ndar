@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:8453/erc20:0x696f9436b67233384889472cd7cd58a6fb5df4f1",
+  "notabene_asset": "AVNT-BASE",
+  "notabene_description": "AVNT (base)",
+  "notabene_network": "base",
+  "coingecko_id": "avantis",
+  "decimals": "18"
+}

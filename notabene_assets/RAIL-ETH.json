@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xe76c6c83af64e4c60245d8c7de953df673a7a33d",
+  "notabene_asset": "RAIL-ETH",
+  "notabene_description": "RAIL (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "railgun",
+  "decimals": "18"
+}

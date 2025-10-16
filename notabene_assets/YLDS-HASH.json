@@ -1,0 +1,10 @@
+{
+  "asset_type": "cosmos:pio-mainnet-1/asset:uylds.fcc",
+  "notabene_asset": "YLDS-PROV",
+  "notabene_description": "YLDS (provenance)",
+  "decimals": "6",
+  "coingecko_id": "ylds",
+  "notabene_network": "provenance",
+  "chainalysis_asset": "YLDS",
+  "chainalysis_network": "Provenance"
+}

@@ -2,7 +2,7 @@
   "notabene_network": "provenance",
   "caip2": "cosmos:pio-mainnet-1",
   "notabene_asset_sufix": "PROV",
-  "caip19_asset_namespaces": ["slip44","ibc"],
+  "caip19_asset_namespaces": ["slip44","ibc","asset"],
   "chainalysis_network": "Provenance",
   "crystal_currency": "hash"
 }

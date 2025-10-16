@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:8453/erc20:0x4933a85b5b5466fbaf179f72d3de273c287ec2c2",
+  "notabene_asset": "EURAU-BASE",
+  "notabene_description": "EURAU (base)",
+  "notabene_network": "base",
+  "coingecko_id": "allunity-eur",
+  "decimals": "6"
+}

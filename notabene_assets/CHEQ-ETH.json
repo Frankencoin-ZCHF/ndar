@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x70edf1c215d0ce69e7f16fd4e6276ba0d99d4de7",
+  "notabene_asset": "CHEQ-ETH",
+  "notabene_description": "CHEQ (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "cheqd-network",
+  "decimals": "9"
+}

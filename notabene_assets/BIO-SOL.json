@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:bioJ9JTqW62MLz7UKHU69gtKhPpGi1BQhccj2kmSvUJ",
+  "notabene_asset": "BIO-SOL",
+  "notabene_description": "BIO (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "bio-protocol",
+  "decimals": "9"
+}

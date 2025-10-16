@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:8453/erc20:0xa749de6c28262b7ffbc5de27dc845dd7ecd2b358",
+  "notabene_asset": "VFY-BASE",
+  "notabene_description": "VFY (base)",
+  "notabene_network": "base",
+  "coingecko_id": "zkverify",
+  "decimals": "18"
+}

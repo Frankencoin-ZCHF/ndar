@@ -1,0 +1,13 @@
+{
+  "asset_type": "hedera:mainnet/hts:0.0.4794920",
+  "notabene_asset": "PACK-HBAR",
+  "notabene_description": "HashPack (hedera)",
+  "decimals": "6",
+  "coingecko_id": "hashpack",
+  "notabene_network": "hedera",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "PACK",
+  "chainalysis_network": "Hedera",
+  "merkle_blockchain": "14"
+}
