@@ -1,0 +1,9 @@
+{
+  "asset_type": "move:mainnet/native:move",
+  "notabene_asset": "MOVE-MOVE",
+  "notabene_description": "Movement (movement)",
+  "decimals": "8",
+  "coingecko_id": "movement",
+  "notabene_network": "movement",
+  "coinmarketcap_id": "32452"
+}

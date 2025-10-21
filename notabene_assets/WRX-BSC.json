@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:56/bep20:0x2a459DD33f05Ed8EA9584505Cf04698BE5654e6d",
+  "notabene_asset": "WRX-BSC",
+  "notabene_description": "WazirX",
+  "decimals": "18",
+  "coingecko_id": "wazirx",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "WRX",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "crystal_id": "172124",
+  "crystal_currency": "bsc",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
+}

@@ -1,0 +1,8 @@
+{
+  "notabene_network": "movement",
+  "notabene_asset_sufix": "MOVE",
+  "caip2": "move:mainnet",
+  "caip19_asset_namespaces": [
+    "coins"
+  ]
+}

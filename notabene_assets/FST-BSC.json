@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:56/bep20:0xfa35e2250e376c23955247383dc32c79082e7fcc",
+  "notabene_asset": "FST-BSC",
+  "notabene_description": "FreeStyle Classic (BSC)",
+  "decimals": "18",
+  "coingecko_id": "freestyle-classic",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "FST",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC",
+  "coinmarketcap_id": "38163"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x7ec43cf65f1663f820427c62a5780b8f2e25593a",
+  "notabene_asset": "LAB-BSC",
+  "notabene_description": "LAB (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "lab",
+  "decimals": "18"
+}

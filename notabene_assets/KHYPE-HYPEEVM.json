@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:999/erc20:0xfd739d4e423301ce9385c1fb8850539d657c296d",
+  "notabene_asset": "KHYPE-HYPEEVM",
+  "notabene_description": "Kinetiq Staked HYPE (hyper_evm)",
+  "decimals": "18",
+  "coingecko_id": "kinetic-staked-hype",
+  "notabene_network": "hyper_evm"
+}

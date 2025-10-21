@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x85375d3e9c4a39350f1140280a8b0de6890a40e7",
+  "notabene_asset": "SIGMA-BSC",
+  "notabene_description": "SIGMA (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "sigmadotmoney",
+  "decimals": "18"
+}

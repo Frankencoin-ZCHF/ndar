@@ -1,9 +1,0 @@
-{
-  "asset_type": "eip155:80002/slip44:1",
-  "notabene_asset": "MATIC-TEST",
-  "notabene_description": "Polygon (amoy_testnet)",
-  "decimals": "18",
-  "coingecko_id": "matic-network",
-  "notabene_network": "amoy_testnet",
-  "coinmarketcap_id": "3890"
-}

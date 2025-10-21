@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x11cf6bf6d87cb0eb9c294fd6cbfec91ee3a1a7d0",
+  "notabene_asset": "FOREST-BSC",
+  "notabene_description": "FOREST (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "forest-protocol",
+  "decimals": "18"
+}
