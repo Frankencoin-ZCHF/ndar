@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:42161/erc20:0x11e969e9b3f89cb16d686a03cd8508c9fc0361af",
+  "notabene_asset": "LAVA-ARB",
+  "notabene_description": "LAVA (arbitrum-one)",
+  "notabene_network": "arbitrum-one",
+  "coingecko_id": "lava-network",
+  "decimals": "6"
+}

@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:8453/erc20:0xfbb75a59193a3525a8825bebe7d4b56899e2f7e1",
+  "notabene_asset": "RSC-BASE",
+  "notabene_description": "RSC (base)",
+  "notabene_network": "base",
+  "coingecko_id": "researchcoin",
+  "decimals": "18"
+}

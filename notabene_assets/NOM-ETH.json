@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x6e6f6d696e61decd6605bd4a57836c5db6923340",
+  "notabene_asset": "NOM-ETH",
+  "notabene_description": "NOM (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "nomina",
+  "decimals": "18"
+}

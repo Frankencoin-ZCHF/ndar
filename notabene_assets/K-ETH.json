@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xfb072b42907da2bf7a8e8cb5dcaa790d45fd81a8",
+  "notabene_asset": "K-ETH",
+  "notabene_description": "K (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "sidekick",
+  "decimals": "18"
+}
