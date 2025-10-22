@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:1/erc20:0x056354F3Ff20743aa4c0DA365603871c7000b081",
+  "notabene_asset": "TRIX",
+  "notabene_description": "TriumphX (ethereum)",
+  "decimals": "18",
+  "notabene_network": "ethereum",
+  "chainalysis_asset": "TRIX",
+  "coinmarketcap_id": "6801",
+  "chainalysis_network": "Ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "119337",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM"
+}

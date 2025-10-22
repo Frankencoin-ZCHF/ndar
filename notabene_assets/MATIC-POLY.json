@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:137/slip44:966",
+  "notabene_asset": "MATIC-POLY",
+  "notabene_description": "Polygon (Polygon)",
+  "decimals": "18",
+  "coingecko_id": "polygon-ecosystem-token",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "MATIC",
+  "chainalysis_network": "Polygon",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "0",
+  "crystal_currency": "matic",
+  "merkle_blockchain": "9",
+  "scorechain_blockchain": "POLYGON"
+}
