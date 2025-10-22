@@ -3,7 +3,7 @@
   "notabene_asset": "MATIC-TEST",
   "notabene_description": "Polygon (amoy_testnet)",
   "decimals": "18",
-  "coingecko_id": "matic-network",
+  "coingecko_id": "polygon-ecosystem-token",
   "notabene_network": "amoy_testnet",
   "coinmarketcap_id": "3890"
 }

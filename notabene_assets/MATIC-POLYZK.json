@@ -3,7 +3,7 @@
   "notabene_asset": "MATIC-POLYZK",
   "notabene_description": "Polygon (Polygon zkEVM)",
   "decimals": "18",
-  "coingecko_id": "matic-network",
+  "coingecko_id": "polygon-ecosystem-token",
   "notabene_network": "polygon_zkevm",
   "chainalysis_asset": "MATIC",
   "chainalysis_network": "Polygon_ZKEVM"
