@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:8453/erc20:0xb5d409f6e679b0f89a669ac9714173177683eb7c",
+  "notabene_asset": "CIK-BASE",
+  "notabene_description": "CIK (base)",
+  "notabene_network": "base",
+  "coingecko_id": "christ-is-king",
+  "decimals": "18"
+}

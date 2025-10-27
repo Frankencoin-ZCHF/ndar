@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:42161/erc20:0xa4eaec0b1d564061a4951816fd5b1ba8cfbc425c",
+  "notabene_asset": "GIZA-ARB",
+  "notabene_description": "GIZA (arbitrum-one)",
+  "notabene_network": "arbitrum-one",
+  "coingecko_id": "giza",
+  "decimals": "18"
+}

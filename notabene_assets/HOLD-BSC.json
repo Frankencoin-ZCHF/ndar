@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0xff583dc5ddc7c0bb3625fff39a587a2000e78888",
+  "notabene_asset": "HOLD-BSC",
+  "notabene_description": "HOLD (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "holdstation-2",
+  "decimals": "18"
+}

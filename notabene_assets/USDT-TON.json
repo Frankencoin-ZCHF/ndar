@@ -8,6 +8,8 @@
   "coinmarketcap_id": "825",
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "USDT",
+  "chainalysis_network": "TON",
   "crystal_id": "370",
   "crystal_currency": "ton"
 }
