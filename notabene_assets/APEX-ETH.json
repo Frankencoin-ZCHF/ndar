@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x52a8845df664d76c69d2eea607cd793565af42b8",
+  "notabene_asset": "APEX-ETH",
+  "notabene_description": "APEX (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "apex-token-2",
+  "decimals": "18"
+}

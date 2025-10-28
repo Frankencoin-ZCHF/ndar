@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x80563fc2dd549bf36f82d3bf3b970bb5b08dbddb",
+  "notabene_asset": "RVV-BSC",
+  "notabene_description": "RVV (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "astra-nova",
+  "decimals": "18"
+}

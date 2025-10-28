@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:1/erc20:0x6243558a24cc6116abe751f27e6d7ede50abfc76",
+  "notabene_asset": "LVVA-ETH",
+  "notabene_description": "Levva Protocol (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "levva-protocol",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "LVVA",
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "36265",
+  "merkle_blockchain": "1"
+}

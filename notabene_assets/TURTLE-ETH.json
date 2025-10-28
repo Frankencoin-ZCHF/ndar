@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0x66fd8de541c0594b4dccdfc13bf3a390e50d3afd",
+  "notabene_asset": "TURTLE-ETH",
+  "notabene_description": "TURTLE (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "turtle-4",
+  "decimals": "18"
+}

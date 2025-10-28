@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:43114/erc20:0xb8d7710f7d8349a506b75dd184f05777c82dad0c",
+  "notabene_asset": "ARENA-AVAX",
+  "notabene_description": "ARENA (avalanche)",
+  "notabene_network": "avalanche",
+  "coingecko_id": "the-arena",
+  "decimals": "18"
+}
