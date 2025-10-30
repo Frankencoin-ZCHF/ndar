@@ -1,0 +1,13 @@
+{
+  "asset_type": "aptos:mainnet/coins:0xef0d49f03e48dbd055c3a369f74a304c366bda148005ddf6bb881ced79da0b09",
+  "notabene_asset": "NIGHT-APTOS",
+  "notabene_description": "Midnight (aptos)",
+  "decimals": "8",
+  "coingecko_id": "midnight-2",
+  "notabene_network": "aptos",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "NIGHT",
+  "chainalysis_network": "Aptos",
+  "coinmarketcap_id": "34135"
+}
