@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:9745/erc20:0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb",
+  "notabene_asset": "USDT0-XPL",
+  "notabene_description": "USDT0 (plasma)",
+  "decimals": "6",
+  "coingecko_id": "usdt0",
+  "notabene_network": "plasma",
+  "chainalysis_asset": "USDT0",
+  "chainalysis_network": "Plasma",
+  "coinmarketcap_id": "38517"
+}
