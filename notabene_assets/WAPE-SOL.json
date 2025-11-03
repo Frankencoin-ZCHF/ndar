@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:C1MHyoTJpRTeS9AQCyspNVu2EWAYCZwmJ1jNkEArFP1f",
+  "notabene_asset": "WAPE-SOL",
+  "notabene_description": "WAPE (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "wrapped-apecoin",
+  "decimals": "9"
+}
