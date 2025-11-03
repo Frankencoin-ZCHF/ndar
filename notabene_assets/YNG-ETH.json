@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1/erc20:0xa26cbb76156090f4b40a1799a220fc4c946afb3c",
+  "notabene_asset": "YNG-ETH",
+  "notabene_description": "Young (ethereum)",
+  "decimals": "18",
+  "coingecko_id": "young",
+  "notabene_network": "ethereum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "YNG",
+  "chainalysis_network": "Ethereum",
+  "merkle_blockchain": "1",
+  "scorechain_blockchain": "ETHEREUM",
+  "coinmarketcap_id": "37393"
+}

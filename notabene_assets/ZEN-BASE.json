@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:8453/erc20:0xf43eb8de897fbc7f2502483b2bef7bb9ea179229",
+  "notabene_asset": "ZEN-BASE",
+  "notabene_description": "ZEN (base)",
+  "notabene_network": "base",
+  "coingecko_id": "zencash",
+  "decimals": "18"
+}
