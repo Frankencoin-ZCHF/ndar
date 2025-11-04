@@ -9,6 +9,8 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "XRP",
   "chainalysis_network": "XRP",
+  "trmlabs_asset": "xrp",
+  "trmlabs_chain": "ripple",
   "coinfirm_asset_type": "XRP",
   "crystal_id": "0",
   "crystal_currency": "xrp",
