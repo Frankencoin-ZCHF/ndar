@@ -1,0 +1,13 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:6FtbGaqgZzti1TxJksBV4PSya5of9VqA9vJNDxPwbonk",
+  "notabene_asset": "GIB-SOL",
+  "notabene_description": "gib (solana)",
+  "decimals": "6",
+  "coingecko_id": "gib-3",
+  "notabene_network": "solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "GIB",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "36591"
+}
