@@ -1,0 +1,8 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:CASHx9KJUStyftLFWGvEVf59SGeG9sh5FfcnZMVPCASH",
+  "notabene_asset": "CASH-SOL",
+  "notabene_description": "CASH (solana)",
+  "notabene_network": "solana",
+  "coingecko_id": "cash-4",
+  "decimals": "6"
+}
