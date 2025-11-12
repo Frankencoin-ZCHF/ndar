@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:56/bep20:0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+  "notabene_asset": "WBNB-BSC",
+  "notabene_description": "Wrapped BNB",
+  "decimals": "18",
+  "coingecko_id": "wbnb",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "wbnb",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "13",
+  "crystal_currency": "bsc",
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
+}

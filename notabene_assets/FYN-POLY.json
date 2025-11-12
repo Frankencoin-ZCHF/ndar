@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:137/erc20:0x3b56a704c01d650147ade2b8cee594066b3f9421",
+  "notabene_asset": "FYN-POLY",
+  "notabene_description": "Affyn (polygon)",
+  "decimals": "18",
+  "coingecko_id": "affyn",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "17073",
+  "chainalysis_asset": "fyn",
+  "chainalysis_network": "Polygon",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "9",
+  "scorechain_blockchain": "POLYGON"
+}

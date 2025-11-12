@@ -1,0 +1,14 @@
+{
+  "asset_type": "mobile:mainnet/slip44:866",
+  "notabene_asset": "MOB-MOB",
+  "notabene_description": "Mobilecoin",
+  "decimals": "18",
+  "coingecko_id": "mobilecoin",
+  "notabene_network": "mobilecoin",
+  "chainalysis_asset": "mob",
+  "chainalysis_network": "MobileCoin",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "0",
+  "crystal_currency": "mob"
+}

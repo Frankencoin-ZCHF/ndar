@@ -1,0 +1,14 @@
+{
+  "asset_type": "tron:mainnet/trc20:TAFjULxiVgT4qWk6UZwjqwZXTSaGaqnVp4",
+  "notabene_asset": "BTT-TRON",
+  "notabene_description": "BitTorrent",
+  "decimals": "18",
+  "coingecko_id": "bittorrent",
+  "notabene_network": "tron",
+  "chainalysis_asset": "btt",
+  "chainalysis_network": "Tron",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "10",
+  "scorechain_blockchain": "TRON"
+}

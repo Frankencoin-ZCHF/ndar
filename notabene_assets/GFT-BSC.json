@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:56/bep20:0x72ff5742319ef07061836f5c924ac6d72c919080",
+  "notabene_asset": "GFT-BSC",
+  "notabene_description": "Gifto",
+  "decimals": "18",
+  "coingecko_id": "gifto",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "gft",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "2707983",
+  "crystal_currency": "bsc",
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
+}

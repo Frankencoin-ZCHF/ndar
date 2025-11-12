@@ -1,0 +1,15 @@
+{
+  "asset_type": "hedera:mainnet/slip44:3030",
+  "notabene_asset": "HBAR-HBAR",
+  "notabene_description": "Hedera",
+  "decimals": "8",
+  "coingecko_id": "hedera-hashgraph",
+  "notabene_network": "hedera",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "hbar",
+  "chainalysis_network": "Hedera",
+  "crystal_id": "0",
+  "crystal_currency": "hbar",
+  "merkle_blockchain": "14"
+}

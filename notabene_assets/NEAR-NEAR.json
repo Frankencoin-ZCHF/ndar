@@ -1,0 +1,15 @@
+{
+  "asset_type": "near:mainnet/slip44:397",
+  "notabene_asset": "NEAR-NEAR",
+  "notabene_description": "NEAR Protocol",
+  "decimals": "24",
+  "coingecko_id": "near",
+  "notabene_network": "near",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "near",
+  "crystal_id": "0",
+  "crystal_currency": "near",
+  "chainalysis_network": "Near",
+  "merkle_blockchain": "68"
+}

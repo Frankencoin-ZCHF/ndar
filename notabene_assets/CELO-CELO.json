@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:42220/slip44:52752",
+  "notabene_asset": "CELO-CELO",
+  "notabene_description": "Celo",
+  "decimals": "18",
+  "coingecko_id": "celo",
+  "notabene_network": "celo",
+  "chainalysis_asset": "CELO",
+  "chainalysis_network": "Celo",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "0",
+  "crystal_currency": "celo",
+  "merkle_blockchain": "37"
+}

@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:2020/native:ron",
+  "notabene_asset": "RON-RON",
+  "notabene_description": "Ronin",
+  "decimals": "18",
+  "coingecko_id": "ronin",
+  "notabene_network": "ronin",
+  "chainalysis_asset": "RON",
+  "chainalysis_network": "Ronin",
+  "crystal_id": "0",
+  "crystal_currency": "ron",
+  "merkle_blockchain": "107"
+}

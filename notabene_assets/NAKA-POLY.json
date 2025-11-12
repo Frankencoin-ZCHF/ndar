@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:137/erc20:0x311434160d7537be358930def317afb606c0d737",
+  "notabene_asset": "NAKA-POLY",
+  "notabene_description": "Nakamoto Games (polygon)",
+  "decimals": "18",
+  "coingecko_id": "nakamoto-games",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "NAKA",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "12749",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "181",
+  "crystal_currency": "matic",
+  "merkle_blockchain": "9",
+  "scorechain_blockchain": "POLYGON"
+}

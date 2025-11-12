@@ -1,0 +1,16 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:C98A4nkJXhpVZNAZdHUA95RpTF3T4whtQubL3YobiUX9",
+  "notabene_asset": "C98-SOL",
+  "notabene_description": "Coin98 ",
+  "decimals": "6",
+  "coingecko_id": "coin98",
+  "notabene_network": "solana",
+  "chainalysis_asset": "c98",
+  "chainalysis_network": "Solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "298813",
+  "crystal_currency": "eth",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}

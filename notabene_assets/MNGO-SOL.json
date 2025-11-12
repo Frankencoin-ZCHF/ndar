@@ -1,0 +1,15 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:MangoCzJ36AjZyKwVj3VnYU4GTonjfVEnJmvvWaxLac",
+  "notabene_asset": "MNGO-SOL",
+  "notabene_description": "Mango (solana)",
+  "decimals": "6",
+  "coingecko_id": "mango-markets",
+  "notabene_network": "solana",
+  "chainalysis_asset": "MNGO",
+  "coinmarketcap_id": "11171",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Solana",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}

@@ -1,0 +1,14 @@
+{
+  "asset_type": "near:mainnet/nep141:token.v2.ref-finance.near",
+  "notabene_asset": "REF-NEAR",
+  "notabene_description": "Ref Finance (near)",
+  "decimals": "18",
+  "coingecko_id": "ref-finance",
+  "notabene_network": "near",
+  "coinmarketcap_id": "11809",
+  "chainalysis_asset": "REF",
+  "chainalysis_network": "Near",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "68"
+}

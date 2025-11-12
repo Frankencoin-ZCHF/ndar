@@ -1,0 +1,17 @@
+{
+  "asset_type": "xrpl:0/slip44:990",
+  "notabene_asset": "COREUM-XRP",
+  "notabene_description": "Coreum (ripple)",
+  "decimals": "9",
+  "coingecko_id": "coreum",
+  "notabene_network": "ripple",
+  "coinmarketcap_id": "16399",
+  "chainalysis_asset": "coreum",
+  "trmlabs_asset": "coreum",
+  "trmlabs_chain": "ripple",
+  "chainalysis_network": "XRP",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "4",
+  "scorechain_blockchain": "RIPPLE"
+}

@@ -1,0 +1,14 @@
+{
+  "asset_type": "xrpl:0/token:534F4C4F00000000000000000000000000000000",
+  "notabene_asset": "SOLO-XRP",
+  "notabene_description": "Sologenic (ripple)",
+  "decimals": "15",
+  "coingecko_id": "solo-coin",
+  "notabene_network": "ripple",
+  "chainalysis_asset": "solo",
+  "chainalysis_network": "XRP",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "4",
+  "scorechain_blockchain": "RIPPLE"
+}

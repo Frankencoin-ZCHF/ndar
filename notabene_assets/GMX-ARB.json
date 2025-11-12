@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:42161/erc20:0xfc5a1a6eb076a2c7ad06ed22c90d7e710e35ad0a",
+  "notabene_asset": "GMX-ARB",
+  "notabene_description": "GMX",
+  "decimals": "18",
+  "coingecko_id": "gmx",
+  "notabene_network": "arbitrum-one",
+  "chainalysis_asset": "gmx",
+  "chainalysis_network": "Arbitrum",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "88",
+  "crystal_currency": "arb",
+  "merkle_blockchain": "17"
+}

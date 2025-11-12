@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:66/slip44:996",
+  "notabene_asset": "OKT-OKT",
+  "notabene_description": "OKT Chain",
+  "decimals": "18",
+  "coingecko_id": "oec-token",
+  "notabene_network": "okxchain",
+  "chainalysis_asset": "OKT",
+  "chainalysis_network": "Okexchain",
+  "crystal_id": "0",
+  "crystal_currency": "okt"
+}

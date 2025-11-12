@@ -1,0 +1,14 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:JET6zMJWkCN9tpRT2v2jfAmm5VnQFDpUBCyaKojmGtz",
+  "notabene_asset": "JET-SOL",
+  "notabene_description": "Jet Protocol (Solana)",
+  "decimals": "9",
+  "coingecko_id": "jet",
+  "notabene_network": "solana",
+  "chainalysis_asset": "JET",
+  "chainalysis_network": "Solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}

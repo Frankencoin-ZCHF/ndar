@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:14/native:flr",
+  "notabene_asset": "FLR-FLARE",
+  "notabene_description": "Flare (flare)",
+  "decimals": "18",
+  "coingecko_id": "flare-networks",
+  "notabene_network": "flare",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "flr",
+  "crystal_currency": "flr",
+  "chainalysis_network": "Flare",
+  "crystal_id": "0",
+  "merkle_blockchain": "49"
+}

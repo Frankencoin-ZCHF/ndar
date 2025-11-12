@@ -1,0 +1,19 @@
+{
+  "asset_type": "bip122:000000000019d6689c085ae165831e93/slip44:0",
+  "notabene_asset": "XBT-BTC",
+  "notabene_description": "Bitcoin",
+  "decimals": "8",
+  "coingecko_id": "bitcoin",
+  "notabene_network": "bitcoin",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "trmlabs_asset": "btc",
+  "trmlabs_chain": "bitcoin",
+  "chainalysis_asset": "BTC",
+  "chainalysis_network": "Bitcoin",
+  "coinfirm_asset_type": "BTC",
+  "crystal_id": "0",
+  "crystal_currency": "btc",
+  "merkle_blockchain": "0",
+  "scorechain_blockchain": "BITCOIN"
+}

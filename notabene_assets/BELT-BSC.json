@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:56/bep20:0xe0e514c71282b6f4e823703a39374cf58dc3ea4f",
+  "notabene_asset": "BELT-BSC",
+  "notabene_description": "Belt",
+  "decimals": "18",
+  "coingecko_id": "belt",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "belt",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "18579",
+  "crystal_currency": "bsc",
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
+}

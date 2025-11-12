@@ -1,0 +1,12 @@
+{
+  "asset_type": "cosmos:core-1/slip44:750",
+  "notabene_asset": "XPRT-PRST",
+  "notabene_description": "XPRT (persistence)",
+  "decimals": "6",
+  "coingecko_id": "persistence",
+  "notabene_network": "persistence",
+  "chainalysis_asset": "XPRT",
+  "chainalysis_network": "Persistence",
+  "crystal_id": "0",
+  "crystal_currency": "xprt"
+}

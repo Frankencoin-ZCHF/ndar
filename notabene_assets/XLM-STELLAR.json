@@ -1,0 +1,17 @@
+{
+  "asset_type": "stellar:pubnet/slip44:148",
+  "notabene_asset": "XLM-STELLAR",
+  "notabene_description": "Stellar",
+  "decimals": "7",
+  "coingecko_id": "stellar",
+  "notabene_network": "stellar",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "trmlabs_asset": "xlm",
+  "chainalysis_asset": "XLM",
+  "chainalysis_network": "Stellar",
+  "coinfirm_asset_type": "XLM",
+  "crystal_id": "0",
+  "crystal_currency": "xlm",
+  "merkle_blockchain": "13"
+}

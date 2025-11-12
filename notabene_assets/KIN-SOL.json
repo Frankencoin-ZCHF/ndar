@@ -1,0 +1,16 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:kinXdEcpDQeHPEuQnqmUgtYykqKGVFq6CeVX5iAHJq6",
+  "notabene_asset": "KIN-SOL",
+  "notabene_description": "Kin",
+  "decimals": "5",
+  "coingecko_id": "kin",
+  "notabene_network": "solana",
+  "chainalysis_asset": "kin",
+  "chainalysis_network": "Solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "194",
+  "crystal_currency": "xlm",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}

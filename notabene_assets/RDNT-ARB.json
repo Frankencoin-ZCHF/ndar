@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:42161/erc20:0x3082cc23568ea640225c2467653db90e9250aaa0",
+  "notabene_asset": "RDNT-ARB",
+  "notabene_description": "Radiant Capital (arbitrum-one)",
+  "decimals": "18",
+  "coingecko_id": "radiant-capital",
+  "notabene_network": "arbitrum-one",
+  "chainalysis_asset": "RDNT",
+  "chainalysis_network": "Arbitrum",
+  "coinmarketcap_id": "21106",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "17"
+}

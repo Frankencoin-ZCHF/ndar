@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:250/erc20:0x6c021ae822bea943b2e66552bde1d2696a53fbb7",
+  "notabene_asset": "TOMB-FANT",
+  "notabene_description": "Tomb",
+  "decimals": "18",
+  "coingecko_id": "tomb",
+  "notabene_network": "fantom",
+  "chainalysis_asset": "tomb",
+  "chainalysis_network": "Fantom",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "18"
+}

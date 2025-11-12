@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:1116/slip44:1116",
+  "notabene_asset": "CORE-CORE",
+  "notabene_description": "Core (coredao)",
+  "decimals": "18",
+  "coingecko_id": "coredaoorg",
+  "notabene_network": "coredao",
+  "coinmarketcap_id": "23254",
+  "chainalysis_asset": "CORE",
+  "chainalysis_network": "Core",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "0",
+  "crystal_currency": "core"
+}

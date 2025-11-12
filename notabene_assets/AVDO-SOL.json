@@ -1,0 +1,12 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:EE5L8cMU4itTsCSuor7NLK6RZx6JhsBe8GGV3oaAHm3P",
+  "notabene_asset": "AVDO-SOL",
+  "notabene_description": "AvocadoCoin",
+  "decimals": "8",
+  "coingecko_id": "avocadocoin",
+  "notabene_network": "solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}

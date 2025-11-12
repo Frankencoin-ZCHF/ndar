@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:42161/erc20:0x18c11fd286c5ec11c3b683caa813b77f5163a122",
+  "notabene_asset": "GNS-ARB",
+  "notabene_description": "Gains Network (arbitrum-one)",
+  "decimals": "18",
+  "coingecko_id": "gains-network",
+  "notabene_network": "arbitrum-one",
+  "chainalysis_asset": "GNS",
+  "chainalysis_network": "Arbitrum",
+  "coinmarketcap_id": "13663",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "17"
+}

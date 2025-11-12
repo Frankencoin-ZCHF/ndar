@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:56/bep20:0x9c65ab58d8d978db963e63f2bfb7121627e3a739",
+  "notabene_asset": "MDX-BSC",
+  "notabene_description": "Mdex (BSC)",
+  "decimals": "18",
+  "coingecko_id": "mdex-bsc",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "mdx",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "74492",
+  "crystal_currency": "bsc",
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
+}

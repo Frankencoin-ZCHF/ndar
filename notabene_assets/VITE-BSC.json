@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:56/bep20:0x2794dad4077602ed25a88d03781528d1637898b4",
+  "notabene_asset": "VITE-BSC",
+  "notabene_description": "Vite",
+  "decimals": "18",
+  "coingecko_id": "vite",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "VITE",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "crystal_id": "232806",
+  "crystal_currency": "bsc",
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
+}

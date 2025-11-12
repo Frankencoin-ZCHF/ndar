@@ -1,0 +1,15 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:mSoLzYCxHdYgdzU16g5QSh3i5K3z3KZK7ytfqcJm7So",
+  "notabene_asset": "MSOL-SOL",
+  "notabene_description": "Marinade Staked SOL (solana)",
+  "decimals": "9",
+  "coingecko_id": "msol",
+  "notabene_network": "solana",
+  "chainalysis_asset": "MSOL",
+  "coinmarketcap_id": "11461",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Solana",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}

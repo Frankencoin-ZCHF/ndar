@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:1135/native:lsk",
+  "notabene_asset": "LSK-LSK",
+  "notabene_description": "Lisk",
+  "decimals": "18",
+  "coingecko_id": "lisk",
+  "notabene_network": "lisk",
+  "chainalysis_asset": "lsk",
+  "chainalysis_network": "Lisk",
+  "crystal_id": "0",
+  "crystal_currency": "lsk",
+  "merkle_blockchain": "63"
+}

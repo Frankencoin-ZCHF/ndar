@@ -1,0 +1,16 @@
+{
+  "asset_type": "stellar:pubnet/asset:VELO-GDM4RQUQQUVSKQA7S6EM7XBZP3FCGH4Q7CL6TABQ7B2BEJ5ERARM2M5M",
+  "notabene_asset": "VELO-STELLAR",
+  "notabene_description": "Velo (stellar)",
+  "decimals": "18",
+  "coingecko_id": "velo",
+  "notabene_network": "stellar",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "VELO",
+  "chainalysis_network": "Stellar",
+  "coinmarketcap_id": "7127",
+  "crystal_id": "9277",
+  "crystal_currency": "xlm",
+  "merkle_blockchain": "13"
+}

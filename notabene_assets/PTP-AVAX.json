@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:43114/erc20:0x22d4002028f537599be9f666d1c4fa138522f9c8",
+  "notabene_asset": "PTP-AVAX",
+  "notabene_description": "Platypus Finance",
+  "decimals": "18",
+  "coingecko_id": "platypus-finance",
+  "notabene_network": "avalanche",
+  "chainalysis_asset": "ptp",
+  "chainalysis_network": "Avalanche",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "25",
+  "scorechain_blockchain": "AVALANCHE"
+}

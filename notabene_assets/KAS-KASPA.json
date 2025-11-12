@@ -1,0 +1,13 @@
+{
+  "asset_type": "kaspa:mainnet/slip44:111111",
+  "notabene_asset": "KAS-KASPA",
+  "notabene_description": "Kaspa (Kaspa)",
+  "decimals": "9",
+  "coingecko_id": "kaspa",
+  "notabene_network": "kaspa",
+  "coinmarketcap_id": "20396",
+  "chainalysis_asset": "kas",
+  "chainalysis_network": "Kaspa",
+  "crystal_id": "0",
+  "crystal_currency": "kas"
+}

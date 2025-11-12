@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:56/bep20:0x87e837803513e8c735a4eC1bcbf97Bc3050F41a5",
+  "notabene_asset": "ECM-BSC",
+  "notabene_description": "Ezcoinmarket",
+  "decimals": "0",
+  "coingecko_id": "ezcoinmarket",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "ECM",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
+}

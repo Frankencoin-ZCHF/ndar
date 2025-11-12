@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:56/bep20:0x965f527d9159dce6288a2219db51fc6eef120dd1",
+  "notabene_asset": "BSW-BSC",
+  "notabene_description": "Biswap",
+  "decimals": "18",
+  "coingecko_id": "biswap",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "bsw",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "362798",
+  "crystal_currency": "bsc",
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
+}

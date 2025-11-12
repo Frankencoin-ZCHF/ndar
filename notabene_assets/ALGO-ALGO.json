@@ -1,0 +1,15 @@
+{
+  "asset_type": "algorand:wGHE2Pwdvd7S12BL5FaOP20EGYesN73k/slip44:283",
+  "notabene_asset": "ALGO-ALGO",
+  "notabene_description": "Algorand",
+  "decimals": "6",
+  "coingecko_id": "algorand",
+  "notabene_network": "algorand",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "ALGO",
+  "chainalysis_network": "Algorand",
+  "crystal_id": "0",
+  "crystal_currency": "algo",
+  "merkle_blockchain": "28"
+}

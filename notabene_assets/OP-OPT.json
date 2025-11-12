@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:10/erc20:0x4200000000000000000000000000000000000042",
+  "notabene_asset": "OP-OPT",
+  "notabene_description": "Optimism (optimism)",
+  "decimals": "18",
+  "coingecko_id": "optimism",
+  "notabene_network": "optimism",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "OP",
+  "chainalysis_network": "Optimism",
+  "coinfirm_asset_type": "OP",
+  "coinmarketcap_id": "11840",
+  "crystal_id": "0",
+  "crystal_currency": "op",
+  "merkle_blockchain": "16"
+}

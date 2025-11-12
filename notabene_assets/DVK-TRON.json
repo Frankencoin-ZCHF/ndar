@@ -1,0 +1,15 @@
+{
+  "asset_type": "tron:mainnet/trc20:TKk6DLX1xWRKHjDhHfdyQKefnP1WUppEXB",
+  "notabene_asset": "DVK-TRON",
+  "notabene_description": "Devikins (tron)",
+  "decimals": "6",
+  "coingecko_id": "devikins",
+  "notabene_network": "tron",
+  "chainalysis_asset": "DVK",
+  "chainalysis_network": "Tron",
+  "coinmarketcap_id": "12810",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "10",
+  "scorechain_blockchain": "TRON"
+}

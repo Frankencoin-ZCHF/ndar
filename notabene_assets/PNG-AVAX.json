@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:43114/erc20:0x60781c2586d68229fde47564546784ab3faca982",
+  "notabene_asset": "PNG-AVAX",
+  "notabene_description": "Pangolin",
+  "decimals": "18",
+  "coingecko_id": "pangolin",
+  "notabene_network": "avalanche",
+  "chainalysis_asset": "png",
+  "chainalysis_network": "Avalanche",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "25",
+  "scorechain_blockchain": "AVALANCHE"
+}

@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:100/slip44:700",
+  "notabene_asset": "XDAI-XDAI",
+  "notabene_description": "XDAI",
+  "decimals": "18",
+  "coingecko_id": "xdai",
+  "notabene_network": "gnosischain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
+}

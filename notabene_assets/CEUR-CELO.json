@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:42220/erc20:0xD8763CBa276a3738E6DE85b4b3bF5FDed6D6cA73",
+  "notabene_asset": "CEUR-CELO",
+  "notabene_description": "Celo Euro",
+  "decimals": "18",
+  "coingecko_id": "celo-euro",
+  "notabene_network": "celo",
+  "chainalysis_asset": "CEUR",
+  "chainalysis_network": "Celo",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "237",
+  "crystal_currency": "celo",
+  "merkle_blockchain": "37"
+}

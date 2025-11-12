@@ -1,0 +1,16 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:AFbX8oGjGpmVFywbVouvhQSRmiW2aR1mohfahi4Y2AdB",
+  "notabene_asset": "GST-SOL",
+  "notabene_description": "Green Satoshi Token",
+  "decimals": "18",
+  "coingecko_id": "green-satoshi-token",
+  "notabene_network": "solana",
+  "chainalysis_asset": "gst-sol",
+  "chainalysis_network": "Solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "557",
+  "crystal_currency": "sol",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}

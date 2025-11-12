@@ -1,0 +1,14 @@
+{
+  "asset_type": "near:mainnet/nep141:token.burrow.near",
+  "notabene_asset": "BRRR-NEAR",
+  "notabene_description": "Burrow (near)",
+  "decimals": "18",
+  "coingecko_id": "burrow",
+  "notabene_network": "near",
+  "coinmarketcap_id": "20604",
+  "chainalysis_asset": "BRRR",
+  "chainalysis_network": "Near",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "68"
+}

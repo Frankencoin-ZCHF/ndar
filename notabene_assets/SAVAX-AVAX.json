@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:43114/erc20:0x2b2c81e08f1af8835a78bb2a90ae924ace0ea4be",
+  "notabene_asset": "SAVAX-AVAX",
+  "notabene_description": "BENQI Liquid Staked AVAX",
+  "decimals": "18",
+  "coingecko_id": "benqi-liquid-staked-avax",
+  "notabene_network": "avalanche",
+  "chainalysis_asset": "savax",
+  "chainalysis_network": "Avalanche",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "25",
+  "scorechain_blockchain": "AVALANCHE"
+}

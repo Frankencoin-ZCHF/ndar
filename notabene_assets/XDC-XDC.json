@@ -1,0 +1,12 @@
+{
+  "asset_type": "eip155:50/slip44:550",
+  "notabene_asset": "XDC-XDC",
+  "notabene_description": "XDC Network (xinfin)",
+  "decimals": "18",
+  "coingecko_id": "xdce-crowd-sale",
+  "notabene_network": "xinfin",
+  "elliptic_asset": "XDC",
+  "elliptic_blockchain": "xdc_network",
+  "chainalysis_asset": "xdc",
+  "chainalysis_network": "XinFin"
+}

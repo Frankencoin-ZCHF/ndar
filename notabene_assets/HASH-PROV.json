@@ -1,0 +1,12 @@
+{
+  "asset_type": "cosmos:pio-mainnet-1/native:hash",
+  "notabene_asset": "HASH-PROV",
+  "notabene_description": "Hash (Provenance blockchain)",
+  "decimals": "9",
+  "coingecko_id": "hash-2",
+  "notabene_network": "provenance",
+  "chainalysis_asset": "HASH",
+  "chainalysis_network": "Provenance",
+  "crystal_id": "0",
+  "crystal_currency": "hash"
+}

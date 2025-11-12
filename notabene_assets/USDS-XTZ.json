@@ -1,0 +1,14 @@
+{
+  "asset_type": "tezos:NetXdQprcVkpaWU/tzip012:KT1REEb5VxWRjcHm5GzDMwErMmNFftsE5Gpf",
+  "notabene_asset": "USDS-XTZ",
+  "notabene_description": "Stably USDS",
+  "decimals": "6",
+  "coingecko_id": "stableusd",
+  "notabene_network": "tezos",
+  "chainalysis_asset": "USDS",
+  "chainalysis_network": "Tezos",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "94",
+  "scorechain_blockchain": "TEZOS"
+}

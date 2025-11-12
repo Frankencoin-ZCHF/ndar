@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:56/bep20:0x4be63a9b26ee89b9a3a13fd0aa1d0b2427c135f8",
+  "notabene_asset": "XCV-BSC",
+  "notabene_description": "XCarnival",
+  "decimals": "18",
+  "coingecko_id": "xcarnival",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "xcv",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "1169021",
+  "crystal_currency": "bsc",
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
+}

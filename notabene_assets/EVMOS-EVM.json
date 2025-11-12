@@ -1,0 +1,12 @@
+{
+  "asset_type": "cosmos:evmos_9001-2/native:evmos",
+  "notabene_asset": "EVMOS-EVM",
+  "notabene_description": "Evmos",
+  "decimals": "18",
+  "coingecko_id": "evmos",
+  "notabene_network": "evmos",
+  "chainalysis_asset": "EVMOS",
+  "chainalysis_network": "Evmos",
+  "crystal_id": "0",
+  "crystal_currency": "evmos"
+}

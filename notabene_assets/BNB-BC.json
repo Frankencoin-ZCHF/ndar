@@ -1,0 +1,14 @@
+{
+  "asset_type": "cosmos:Binance-Chain-Tigris/slip44:714",
+  "notabene_asset": "BNB-BC",
+  "notabene_description": "Binance Coin (BC)",
+  "decimals": "8",
+  "coingecko_id": "binancecoin",
+  "notabene_network": "binance_chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "bnb",
+  "crystal_id": "36013",
+  "crystal_currency": "eth",
+  "chainalysis_network": "Binance_Chain"
+}

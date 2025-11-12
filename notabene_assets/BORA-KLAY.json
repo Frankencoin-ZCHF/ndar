@@ -1,0 +1,10 @@
+{
+  "asset_type": "klaytn:mainnet/erc20:0x02cbe46fb8a1f579254a9b485788f2d86cad51aa",
+  "notabene_asset": "BORA-KLAY",
+  "notabene_description": "BORA",
+  "decimals": "18",
+  "coingecko_id": "bora",
+  "notabene_network": "klay-token",
+  "crystal_id": "231",
+  "crystal_currency": "klay"
+}

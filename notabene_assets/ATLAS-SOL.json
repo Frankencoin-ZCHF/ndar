@@ -1,0 +1,15 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:ATLASXmbPQxBUYbxPsV97usA3fPQYEqzQBUHgiFCUsXx",
+  "notabene_asset": "ATLAS-SOL",
+  "notabene_description": "Star Atlas (solana)",
+  "decimals": "8",
+  "coingecko_id": "star-atlas",
+  "notabene_network": "solana",
+  "chainalysis_asset": "ATLAS",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "11212",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}

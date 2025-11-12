@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:56/bep20:0x20de22029ab63cf9a7cf5feb2b737ca1ee4c82a6",
+  "notabene_asset": "CHESS-BSC",
+  "notabene_description": "Tranchess",
+  "decimals": "18",
+  "coingecko_id": "tranchess",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "chess",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "628057",
+  "crystal_currency": "bsc",
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
+}

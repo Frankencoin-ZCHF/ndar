@@ -1,0 +1,16 @@
+{
+  "notabene_asset": "XTZ-XTZ",
+  "asset_type": "tezos:NetXdQprcVkpaWU/slip44:1729",
+  "notabene_description": "Tezos",
+  "decimals": "6",
+  "coingecko_id": "tezos",
+  "notabene_network": "tezos",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "xtz",
+  "crystal_id": "0",
+  "crystal_currency": "xtz",
+  "chainalysis_network": "Tezos",
+  "merkle_blockchain": "94",
+  "scorechain_blockchain": "TEZOS"
+}
