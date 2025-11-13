@@ -1,0 +1,14 @@
+{
+  "asset_type": "cosmos:Binance-Chain-Tigris/slip44:3077",
+  "notabene_asset": "COS-BC",
+  "notabene_description": "Contentos",
+  "decimals": "18",
+  "coingecko_id": "contentos",
+  "notabene_network": "binance_chain",
+  "chainalysis_asset": "cos",
+  "crystal_id": "12899",
+  "crystal_currency": "bsc",
+  "chainalysis_network": "Binance_Chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic"
+}

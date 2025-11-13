@@ -1,0 +1,15 @@
+{
+  "asset_type": "cardano:mainnet/slip44:1815",
+  "notabene_asset": "ADA-ADA",
+  "notabene_description": "Cardano",
+  "decimals": "6",
+  "coingecko_id": "cardano",
+  "notabene_network": "cardano",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "ada",
+  "crystal_id": "0",
+  "crystal_currency": "ada",
+  "chainalysis_network": "Cardano",
+  "merkle_blockchain": "11"
+}

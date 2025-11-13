@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:137/erc20:0x800002a10x5ec03c1f7fa7ff05ec476d19e34a22eddb48acdc",
+  "notabene_asset": "ZED-POLY",
+  "notabene_description": "ZED RUN (polygon)",
+  "decimals": "18",
+  "coingecko_id": "zed-run",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "zed",
+  "chainalysis_network": "Polygon",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "9",
+  "scorechain_blockchain": "POLYGON"
+}

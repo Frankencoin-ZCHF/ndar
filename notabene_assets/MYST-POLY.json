@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:137/erc20:0x1379e8886a944d2d9d440b3d88df536aea08d9f3",
+  "notabene_asset": "MYST-POLY",
+  "notabene_description": "Mysterium (polygon)",
+  "decimals": "18",
+  "coingecko_id": "mysterium",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "1721",
+  "chainalysis_asset": "myst",
+  "chainalysis_network": "Polygon",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "60",
+  "crystal_currency": "matic",
+  "merkle_blockchain": "9",
+  "scorechain_blockchain": "POLYGON"
+}

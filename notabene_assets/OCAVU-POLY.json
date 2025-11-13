@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:137/erc20:0xf796969fa47fb0748c80b8b153cbb895e88cbd54",
+  "notabene_asset": "OCAVU-POLY",
+  "notabene_description": "Ocavu Network (polygon)",
+  "decimals": "18",
+  "coingecko_id": "ocavu-network",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "20350",
+  "chainalysis_asset": "ocavu",
+  "chainalysis_network": "Polygon",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "9",
+  "scorechain_blockchain": "POLYGON"
+}

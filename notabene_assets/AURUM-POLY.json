@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:137/erc20:0x34d4ab47bee066f361fa52d792e69ac7bd05ee23",
+  "notabene_asset": "AURUM-POLY",
+  "notabene_description": "Raider Aurum (polygon)",
+  "decimals": "18",
+  "coingecko_id": "raider-aurum",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "11588",
+  "chainalysis_asset": "aurum",
+  "chainalysis_network": "Polygon",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "9",
+  "scorechain_blockchain": "POLYGON"
+}

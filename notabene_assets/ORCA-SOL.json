@@ -1,0 +1,14 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE",
+  "notabene_asset": "ORCA-SOL",
+  "notabene_description": "Orca",
+  "decimals": "6",
+  "coingecko_id": "orca",
+  "notabene_network": "solana",
+  "chainalysis_asset": "orca",
+  "chainalysis_network": "Solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}

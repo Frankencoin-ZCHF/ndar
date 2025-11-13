@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:56/bep20:0x9e24415d1e549ebc626a13a482bb117a2b43e9cf",
+  "notabene_asset": "LOVELY-BSC",
+  "notabene_description": "Lovely Inu finance",
+  "decimals": "8",
+  "coingecko_id": "lovely-inu-finance",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "lovely",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "475119",
+  "crystal_currency": "bsc",
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
+}

@@ -1,0 +1,17 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82",
+  "notabene_asset": "BOME-SOL",
+  "notabene_description": "BOOK OF MEME (solana)",
+  "decimals": "6",
+  "coingecko_id": "book-of-meme",
+  "notabene_network": "solana",
+  "chainalysis_asset": "BOME",
+  "coinmarketcap_id": "29870",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Solana",
+  "crystal_id": "555",
+  "crystal_currency": "sol",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}

@@ -1,0 +1,15 @@
+{
+  "asset_type": "tron:mainnet/trc20:TFczxzPhnThNSqr5by8tvxsdCFRRz6cPNq",
+  "notabene_asset": "APENFT-TRON",
+  "chainalysis_asset": "NFT",
+  "chainalysis_network": "Tron",
+  "notabene_description": "APENFT (tron)",
+  "decimals": "6",
+  "coingecko_id": "apenft",
+  "coinmarketcap_id": "9816",
+  "notabene_network": "tron",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "10",
+  "scorechain_blockchain": "TRON"
+}

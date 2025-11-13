@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:56/bep20:0x77d547256a2cd95f32f67ae0313e450ac200648d",
+  "notabene_asset": "LAZIO-BSC",
+  "notabene_description": "Lazio Fan Token",
+  "decimals": "8",
+  "coingecko_id": "lazio-fan-token",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "lazio",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "1149417",
+  "crystal_currency": "bsc",
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
+}

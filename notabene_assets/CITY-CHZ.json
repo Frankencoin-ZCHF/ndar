@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:88888/erc20:0xf30d150250f5301ef34a0e4a64aafa93f242d87a",
+  "notabene_asset": "CITY-CHZ",
+  "notabene_description": "Manchester City Fan Token",
+  "decimals": "2",
+  "coingecko_id": "manchester-city-fan-token",
+  "notabene_network": "chiliz",
+  "chainalysis_asset": "city",
+  "chainalysis_network": "Chiliz",
+  "merkle_blockchain": "38"
+}

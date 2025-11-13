@@ -1,0 +1,17 @@
+{
+  "asset_type": "tron:mainnet/trc20:TVj7RNVHy6thbM7BWdSe9G6gXwKhjhdNZS",
+  "notabene_asset": "KLV-TRON",
+  "chainalysis_asset": "KLV",
+  "chainalysis_network": "Tron",
+  "notabene_description": "Klever (tron)",
+  "decimals": "6",
+  "coingecko_id": "klever",
+  "coinmarketcap_id": "6724",
+  "notabene_network": "tron",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "1848",
+  "crystal_currency": "trx",
+  "merkle_blockchain": "10",
+  "scorechain_blockchain": "TRON"
+}

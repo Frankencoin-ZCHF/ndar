@@ -1,0 +1,17 @@
+{
+  "asset_type": "tron:mainnet/trc20:TSSMHYeV2uE9qYH95DqyoCuNCzEL1NvU3S",
+  "notabene_asset": "SUN-TRON",
+  "chainalysis_asset": "SUN",
+  "chainalysis_network": "Tron",
+  "notabene_description": "SUN (tron)",
+  "decimals": "18",
+  "coingecko_id": "sunala",
+  "coinmarketcap_id": "10529",
+  "notabene_network": "tron",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "23751",
+  "crystal_currency": "trx",
+  "merkle_blockchain": "10",
+  "scorechain_blockchain": "TRON"
+}

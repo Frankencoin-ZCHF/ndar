@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:245022934/native:neon",
+  "notabene_asset": "NEON-NEON",
+  "notabene_description": "Neon",
+  "decimals": "18",
+  "coingecko_id": "neon",
+  "notabene_network": "neon",
+  "coinmarketcap_id": "23015"
+}

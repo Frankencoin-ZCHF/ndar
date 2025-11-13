@@ -1,0 +1,10 @@
+{
+  "asset_type": "eip155:122/erc20:0xd0ce1b4A349C35e61Af02f5971e71ac502441E49",
+  "notabene_asset": "FUSD-FUSE",
+  "notabene_description": "Fuse Dollar",
+  "decimals": "18",
+  "coingecko_id": "fuse-dollar",
+  "notabene_network": "fuse",
+  "chainalysis_asset": "fusd",
+  "chainalysis_network": "Fuse"
+}

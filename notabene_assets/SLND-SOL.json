@@ -1,0 +1,14 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:SLNDpmoWTVADgEdndyvWzroNL7zSi1dF9PC3xHGtPwp",
+  "notabene_asset": "SLND-SOL",
+  "notabene_description": "Solend",
+  "decimals": "6",
+  "coingecko_id": "solend",
+  "notabene_network": "solana",
+  "chainalysis_asset": "slnd",
+  "chainalysis_network": "Solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}

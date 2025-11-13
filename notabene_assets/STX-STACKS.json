@@ -1,0 +1,15 @@
+{
+  "asset_type": "stacks:mainnet/slip44:5757",
+  "notabene_asset": "STX-STACKS",
+  "notabene_description": "Stacks",
+  "decimals": "8",
+  "coingecko_id": "blockstack",
+  "notabene_network": "stacks",
+  "elliptic_asset": "STX",
+  "elliptic_blockchain": "stacks",
+  "chainalysis_asset": "stx",
+  "chainalysis_network": "Stacks",
+  "crystal_id": "0",
+  "crystal_currency": "stx",
+  "merkle_blockchain": "83"
+}

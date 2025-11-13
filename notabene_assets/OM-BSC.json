@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:56/bep20:0xf78d2e7936f5fe18308a3b2951a93b6c4a41f5e2",
+  "notabene_asset": "OM-BSC",
+  "notabene_description": "MANTRA DAO",
+  "decimals": "18",
+  "coingecko_id": "mantra-dao",
+  "notabene_network": "binance_smart_chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "OM",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "crystal_id": "71237",
+  "crystal_currency": "bsc",
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
+}

@@ -1,0 +1,15 @@
+{
+  "notabene_asset": "ZIL-ZIL",
+  "asset_type": "zilliqa:mainnet/slip44:313",
+  "notabene_description": "Zilliqa",
+  "decimals": "12",
+  "coingecko_id": "zilliqa",
+  "notabene_network": "zilliqa",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "zil",
+  "crystal_id": "0",
+  "crystal_currency": "zil",
+  "chainalysis_network": "Zilliqa",
+  "merkle_blockchain": "7"
+}

@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:137/erc20:0xe8d17b127ba8b9899a160d9a07b69bca8e08bfc6",
+  "notabene_asset": "NSDX-POLY",
+  "notabene_description": "NASDEX (polygon)",
+  "decimals": "18",
+  "coingecko_id": "nasdex-token",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "12312",
+  "chainalysis_asset": "nsdx",
+  "chainalysis_network": "Polygon",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "9",
+  "scorechain_blockchain": "POLYGON"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:56/bep20:0x78650B139471520656b9E7aA7A5e9276814a38e9",
+  "notabene_asset": "BTCST-BSC",
+  "notabene_description": "BTC Standard Hashrate Token",
+  "decimals": "17",
+  "coingecko_id": "btc-standard-hashrate-token",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "BTCST",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "crystal_id": "4940",
+  "crystal_currency": "bsc",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
+}

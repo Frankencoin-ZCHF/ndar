@@ -1,0 +1,13 @@
+{
+  "asset_type": "cardano:mainnet/cip68:bf9354cba4ee83c5de05c72830c6430967a26a1656b06293541d23e1",
+  "notabene_asset": "TANG-ADA",
+  "notabene_description": "Tangent",
+  "decimals": "6",
+  "coingecko_id": "tangent",
+  "notabene_network": "cardano",
+  "chainalysis_asset": "tang",
+  "chainalysis_network": "Cardano",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "11"
+}

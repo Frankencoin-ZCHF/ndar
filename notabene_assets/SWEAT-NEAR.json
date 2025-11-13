@@ -1,0 +1,13 @@
+{
+  "asset_type": "near:mainnet/nep141:token.sweat",
+  "notabene_asset": "SWEAT-NEAR",
+  "notabene_description": "Sweatcoin",
+  "decimals": "18",
+  "coingecko_id": "sweatcoin",
+  "notabene_network": "near",
+  "chainalysis_asset": "sweat",
+  "chainalysis_network": "Near",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "68"
+}

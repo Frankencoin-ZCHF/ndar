@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:56/bep20:0xa64455a4553c9034236734faddaddbb64ace4cc7",
+  "notabene_asset": "SANTOS-BSC",
+  "notabene_description": "Santos FC Fan Token",
+  "decimals": "8",
+  "coingecko_id": "santos-fc-fan-token",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "santos",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "1373811",
+  "crystal_currency": "bsc",
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
+}

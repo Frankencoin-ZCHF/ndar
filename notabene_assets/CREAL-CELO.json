@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:42220/erc20:0xe8537a3d056da446677b9e9d6c5db704eaab4787",
+  "notabene_asset": "CREAL-CELO",
+  "notabene_description": "Celo Real",
+  "decimals": "18",
+  "coingecko_id": "celo-real-creal",
+  "notabene_network": "celo",
+  "chainalysis_asset": "creal",
+  "chainalysis_network": "Celo",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "37"
+}

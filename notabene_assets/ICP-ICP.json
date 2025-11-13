@@ -1,0 +1,12 @@
+{
+  "asset_type": "icp:mainnet/slip44:223",
+  "notabene_asset": "ICP-ICP",
+  "notabene_description": "Internet Computer",
+  "decimals": "8",
+  "coingecko_id": "internet-computer",
+  "notabene_network": "internet-computer",
+  "elliptic_asset": "ICP",
+  "elliptic_blockchain": "internet_computer",
+  "coinfirm_asset_type": "ICP",
+  "coinmarketcap_id": "8916"
+}

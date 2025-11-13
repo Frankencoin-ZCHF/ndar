@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:56/bep20:0xE02dF9e3e622DeBdD69fb838bB799E3F168902c5",
+  "notabene_asset": "BAKE-BSC",
+  "notabene_description": "BakerySwap",
+  "decimals": "18",
+  "coingecko_id": "bakerytoken",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "BAKE",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "crystal_id": "229",
+  "crystal_currency": "bsc",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
+}

@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:137/erc20:0x8f9e8e833a69aa467e42c46cca640da84dd4585f",
+  "notabene_asset": "CHAMP-POLY",
+  "notabene_description": "NFT Champions",
+  "decimals": "8",
+  "coingecko_id": "nft-champions",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "champ",
+  "chainalysis_network": "Polygon",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "9",
+  "scorechain_blockchain": "POLYGON"
+}

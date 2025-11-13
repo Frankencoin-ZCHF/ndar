@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:56/bep20:0x2dff88a56767223a5529ea5960da7a3f5f766406",
+  "notabene_asset": "ID-BSC",
+  "notabene_description": "SPACE ID",
+  "decimals": "18",
+  "coingecko_id": "space-id",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "id",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "2836215",
+  "crystal_currency": "bsc",
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
+}

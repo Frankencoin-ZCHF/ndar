@@ -1,0 +1,15 @@
+{
+  "asset_type": "tezos:NetXdQprcVkpaWU/tzip012:KT1K9gCRgaLRFKTErYt1wVxA3Frb9FjasjTV",
+  "notabene_asset": "KUSD-XTZ",
+  "notabene_description": "Kolibri USD (tezos)",
+  "decimals": "0",
+  "coingecko_id": "kolibri-usd",
+  "notabene_network": "tezos",
+  "chainalysis_asset": "KUSD",
+  "chainalysis_network": "Tezos",
+  "coinmarketcap_id": "21568",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "94",
+  "scorechain_blockchain": "TEZOS"
+}

@@ -1,0 +1,14 @@
+{
+  "asset_type": "xrpl:0/token:rMxCKbEDwqr76QuheSUMdEGf4B9xJ8m5De",
+  "notabene_asset": "RLUSD-XRP",
+  "notabene_description": "Ripple USD (ripple)",
+  "decimals": "7",
+  "coingecko_id": "ripple-usd",
+  "notabene_network": "ripple",
+  "chainalysis_asset": "RLUSD",
+  "chainalysis_network": "XRP",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "4",
+  "scorechain_blockchain": "RIPPLE"
+}

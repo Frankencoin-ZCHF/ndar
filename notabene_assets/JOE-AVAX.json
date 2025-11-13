@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:43114/erc20:0x6e84a6216ea6dacc71ee8e6b0a5b7322eebc0fdd",
+  "notabene_asset": "JOE-AVAX",
+  "notabene_description": "JOE",
+  "decimals": "18",
+  "coingecko_id": "joe",
+  "notabene_network": "avalanche",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "joe",
+  "chainalysis_network": "Avalanche",
+  "crystal_id": "269",
+  "crystal_currency": "avax",
+  "merkle_blockchain": "25",
+  "scorechain_blockchain": "AVALANCHE"
+}

@@ -1,0 +1,14 @@
+{
+  "asset_type": "eip155:43114/erc20:0x420fca0121dc28039145009570975747295f2329",
+  "notabene_asset": "COQ-AVAX",
+  "notabene_description": "Coq Inu (avalanche)",
+  "decimals": "18",
+  "coingecko_id": "coq-inu",
+  "notabene_network": "avalanche",
+  "chainalysis_asset": "COQ",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Avalanche",
+  "merkle_blockchain": "25",
+  "scorechain_blockchain": "AVALANCHE"
+}

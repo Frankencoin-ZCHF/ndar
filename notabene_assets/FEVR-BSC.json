@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:56/bep20:0x82030CDBD9e4B7c5bb0b811A61DA6360D69449cc",
+  "notabene_asset": "FEVR-BSC",
+  "notabene_description": "RealFevr ",
+  "decimals": "18",
+  "coingecko_id": "realfevr",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "fevr",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "741036",
+  "crystal_currency": "bsc",
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
+}

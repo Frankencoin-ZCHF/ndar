@@ -1,0 +1,17 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:EchesyfXePKdLtoiZSL8pBe8Myagyy8ZRqsACNCFGnvp",
+  "notabene_asset": "FIDA-SOL",
+  "notabene_description": "Bonfida (solana)",
+  "decimals": "6",
+  "coingecko_id": "bonfida",
+  "notabene_network": "solana",
+  "chainalysis_asset": "FIDA",
+  "coinmarketcap_id": "7978",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "trmlabs_asset": "bonfida",
+  "trmlabs_chain": "solana",
+  "chainalysis_network": "Solana",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}

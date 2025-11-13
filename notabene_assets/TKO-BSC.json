@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:56/bep20:0x9f589e3eabe42ebC94A44727b3f3531C0c877809",
+  "notabene_asset": "TKO-BSC",
+  "notabene_description": "Tokocrypto",
+  "decimals": "18",
+  "coingecko_id": "tokocrypto",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "TKO",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "crystal_id": "62972",
+  "crystal_currency": "bsc",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
+}

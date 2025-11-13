@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:56/bep20:0x42981d0bfbaf196529376ee702f2a9eb9092fcb5",
+  "notabene_asset": "SFM-BSC",
+  "notabene_description": "SafeMoon",
+  "decimals": "9",
+  "coingecko_id": "safemoon-2",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "sfm",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "1437071",
+  "crystal_currency": "bsc",
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
+}

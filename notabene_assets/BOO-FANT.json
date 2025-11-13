@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:250/erc20:0x841fad6eae12c286d1fd18d1d525dffa75c7effe",
+  "notabene_asset": "BOO-FANT",
+  "notabene_description": "Spookyswap",
+  "decimals": "18",
+  "coingecko_id": "spookyswap",
+  "notabene_network": "fantom",
+  "chainalysis_asset": "boo",
+  "chainalysis_network": "Fantom",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "328",
+  "crystal_currency": "ftm",
+  "merkle_blockchain": "18"
+}

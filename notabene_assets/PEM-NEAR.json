@@ -1,0 +1,13 @@
+{
+  "asset_type": "near:mainnet/nep141:token.pembrock.near",
+  "notabene_asset": "PEM-NEAR",
+  "notabene_description": "Pembrock (near)",
+  "decimals": "18",
+  "coingecko_id": "pembrock",
+  "notabene_network": "near",
+  "chainalysis_asset": "PEM",
+  "chainalysis_network": "Near",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "68"
+}

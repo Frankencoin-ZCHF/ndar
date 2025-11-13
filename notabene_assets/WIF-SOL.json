@@ -1,0 +1,17 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+  "notabene_asset": "WIF-SOL",
+  "notabene_description": "dogwifhat (solana)",
+  "decimals": "6",
+  "coingecko_id": "dogwifcoin",
+  "notabene_network": "solana",
+  "chainalysis_asset": "wif",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "28752",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "558",
+  "crystal_currency": "sol",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}

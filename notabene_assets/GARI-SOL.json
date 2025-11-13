@@ -1,0 +1,15 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:CKaKtYvz6dKPyMvYq9Rh3UBrnNqYZAyd7iF4hJtjUvks",
+  "notabene_asset": "GARI-SOL",
+  "notabene_description": "Gari Network (solana)",
+  "decimals": "9",
+  "coingecko_id": "gari-network",
+  "notabene_network": "solana",
+  "chainalysis_asset": "GARI",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "12969",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}

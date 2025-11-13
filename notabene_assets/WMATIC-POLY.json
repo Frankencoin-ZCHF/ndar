@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:137/erc20:0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270",
+  "notabene_asset": "WMATIC-POLY",
+  "notabene_description": "Wrapped Matic",
+  "decimals": "18",
+  "coingecko_id": "wmatic",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "wmatic",
+  "chainalysis_network": "Polygon",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "144",
+  "crystal_currency": "matic",
+  "merkle_blockchain": "9",
+  "scorechain_blockchain": "POLYGON"
+}

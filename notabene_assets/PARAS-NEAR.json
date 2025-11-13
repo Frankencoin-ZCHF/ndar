@@ -1,0 +1,14 @@
+{
+  "asset_type": "near:mainnet/nep141:token.paras.near",
+  "notabene_asset": "PARAS-NEAR",
+  "notabene_description": "Paras (near)",
+  "decimals": "18",
+  "coingecko_id": "paras",
+  "notabene_network": "near",
+  "coinmarketcap_id": "13018",
+  "chainalysis_asset": "PARAS",
+  "chainalysis_network": "Near",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "68"
+}

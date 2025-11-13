@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:56/bep20:0x12bb890508c125661e03b09ec06e404bc9289040",
+  "notabene_asset": "RACA-BSC",
+  "notabene_description": "Radio Caca",
+  "decimals": "18",
+  "coingecko_id": "radio-caca",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "raca",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "979726",
+  "crystal_currency": "bsc",
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
+}

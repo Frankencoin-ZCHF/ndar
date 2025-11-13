@@ -1,0 +1,15 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:ZEUS1aR7aX8DFFJf5QjWj2ftDDdNTroMNGo8YoQm3Gq",
+  "notabene_asset": "ZEUS-SOL",
+  "notabene_description": "Zeus Network (solana)",
+  "decimals": "6",
+  "coingecko_id": "zeus-network",
+  "notabene_network": "solana",
+  "chainalysis_asset": "ZEUS",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "30391",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}

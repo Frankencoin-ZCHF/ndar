@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:56/bep20:0xd2cdfd5d26dfa1d11116b9ed7dbd7c6b88c6e1d3",
+  "notabene_asset": "BLK-BSC",
+  "notabene_description": "BlackCoin (binance_smart_chain)",
+  "decimals": "18",
+  "coingecko_id": "blackcoin",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "BLK",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "coinmarketcap_id": "170",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
+}

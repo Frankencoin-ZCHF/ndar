@@ -1,0 +1,14 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:2FPyTwcZLUg1MDrwsyoP4D6s1tM7hAkHYRjkNb5w6Pxk",
+  "notabene_asset": "SOETH-SOL",
+  "notabene_description": "Wrapped Ethereum (Sollet)",
+  "decimals": "6",
+  "coingecko_id": "wrapped-ethereum-sollet",
+  "notabene_network": "solana",
+  "chainalysis_asset": "soeth",
+  "chainalysis_network": "Solana",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}

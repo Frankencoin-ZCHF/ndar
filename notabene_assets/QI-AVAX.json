@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:43114/erc20:0x8729438eb15e2c8b576fcc6aecda6a148776c0f5",
+  "notabene_asset": "QI-AVAX",
+  "notabene_description": "BENQI",
+  "decimals": "18",
+  "coingecko_id": "benqi",
+  "notabene_network": "avalanche",
+  "chainalysis_asset": "qi",
+  "chainalysis_network": "Avalanche",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "281",
+  "crystal_currency": "avax",
+  "merkle_blockchain": "25",
+  "scorechain_blockchain": "AVALANCHE"
+}

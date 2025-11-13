@@ -1,0 +1,15 @@
+{
+  "asset_type": "eip155:137/erc20:0xc6c855ad634dcdad23e64da71ba85b8c51e5ad7c",
+  "notabene_asset": "ICE-POLY",
+  "notabene_description": "Decentral Games ICE (polygon)",
+  "decimals": "18",
+  "coingecko_id": "decentral-games-ice",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "ICE",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "13133",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "9",
+  "scorechain_blockchain": "POLYGON"
+}

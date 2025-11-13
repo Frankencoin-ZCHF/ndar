@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:19/native:sgb",
+  "notabene_asset": "SGB-SONGBIRD",
+  "notabene_description": "Songbird (flare)",
+  "decimals": "18",
+  "coingecko_id": "songbird",
+  "notabene_network": "songbird",
+  "coinmarketcap_id": "12186",
+  "elliptic_asset": "SGB",
+  "elliptic_blockchain": "flare",
+  "chainalysis_asset": "sgb",
+  "chainalysis_network": "Songbird",
+  "crystal_id": "0",
+  "crystal_currency": "sgb",
+  "merkle_blockchain": "81"
+}

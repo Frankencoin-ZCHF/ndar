@@ -1,0 +1,15 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:4vMsoUT2BWatFweudnQM1xedRLfJgJ7hswhcpz4xgBTy",
+  "notabene_asset": "HONEY-SOL",
+  "notabene_description": "Hivemapper (solana)",
+  "decimals": "9",
+  "coingecko_id": "hivemapper",
+  "notabene_network": "solana",
+  "chainalysis_asset": "HONEY",
+  "coinmarketcap_id": "22850",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Solana",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}

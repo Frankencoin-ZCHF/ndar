@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:56/bep20:0x747D74dB20cc422F39ab54EDB2A3Ce21f3C98AF1",
+  "notabene_asset": "CGU-BSC",
+  "notabene_description": "Crypto Global United",
+  "decimals": "8",
+  "coingecko_id": "crypto-gaming-united",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "CGU",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "crystal_id": "1141261",
+  "crystal_currency": "bsc",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
+}

@@ -1,0 +1,16 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:7i5KKsX2weiTkry7jA4ZwSuXGhs5eJBEjY8vVxR4pfRx",
+  "notabene_asset": "GMT-SOL",
+  "notabene_description": "STEPN",
+  "decimals": "9",
+  "coingecko_id": "stepn",
+  "notabene_network": "solana",
+  "chainalysis_asset": "GMT",
+  "chainalysis_network": "Solana",
+  "crystal_id": "258300",
+  "crystal_currency": "eth",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}

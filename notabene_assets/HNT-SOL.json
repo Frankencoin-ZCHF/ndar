@@ -1,0 +1,15 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux",
+  "notabene_asset": "HNT-SOL",
+  "notabene_description": "Helium (solana)",
+  "decimals": "8",
+  "coingecko_id": "helium",
+  "notabene_network": "solana",
+  "chainalysis_asset": "hnt",
+  "chainalysis_network": "Solana",
+  "coinmarketcap_id": "5665",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}

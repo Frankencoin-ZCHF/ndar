@@ -1,0 +1,16 @@
+{
+  "asset_type": "eip155:56/bep20:0x13616F44Ba82D63c8C0DC3Ff843D36a8ec1c05a9",
+  "notabene_asset": "AVA-BSC",
+  "notabene_description": "Travala.com",
+  "decimals": "18",
+  "coingecko_id": "concierge-io",
+  "notabene_network": "binance_smart_chain",
+  "chainalysis_asset": "ava",
+  "chainalysis_network": "Binance_Smart_Chain",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "1119",
+  "crystal_currency": "bsc",
+  "merkle_blockchain": "8",
+  "scorechain_blockchain": "BSC"
+}

@@ -1,0 +1,10 @@
+{
+  "asset_type": "klaytn:mainnet/slip44:8217",
+  "notabene_asset": "KLAY-KLAY",
+  "notabene_description": "Klaytn",
+  "decimals": "18",
+  "coingecko_id": "klay-token",
+  "notabene_network": "klay-token",
+  "crystal_id": "0",
+  "crystal_currency": "klay"
+}

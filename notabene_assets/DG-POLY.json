@@ -1,0 +1,17 @@
+{
+  "asset_type": "eip155:137/erc20:0xef938b6da8576a896f6e0321ef80996f4890f9c4",
+  "notabene_asset": "DG-POLY",
+  "notabene_description": "Decentral Games (polygon)",
+  "decimals": "18",
+  "coingecko_id": "decentral-games",
+  "notabene_network": "polygon",
+  "coinmarketcap_id": "7798",
+  "chainalysis_asset": "dg",
+  "chainalysis_network": "Polygon",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "crystal_id": "130",
+  "crystal_currency": "matic",
+  "merkle_blockchain": "9",
+  "scorechain_blockchain": "POLYGON"
+}
