@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:100/erc20:0x420CA0f9B9b604cE0fd9C18EF134C705e5Fa3430",
+  "notabene_asset": "EURE-XDAI",
+  "notabene_description": "EURe (gnosischain)",
+  "decimals": "18",
+  "coingecko_id": "monerium-eur-money-2",
+  "notabene_network": "gnosischain"
+}

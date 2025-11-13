@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xfa2b947eec368f42195f24f36d2af29f7c24cec2",
+  "notabene_asset": "USDF-ETH",
+  "notabene_description": "Falcon USD (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "falcon-finance",
+  "decimals": "18"
+}

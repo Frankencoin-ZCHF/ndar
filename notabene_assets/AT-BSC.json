@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:56/bep20:0x9be61a38725b265bc3eb7bfdf17afdfc9d26c130",
+  "notabene_asset": "AT-BSC",
+  "notabene_description": "AT (binance_smart_chain)",
+  "notabene_network": "binance_smart_chain",
+  "coingecko_id": "apro",
+  "decimals": "18"
+}
