@@ -1,0 +1,13 @@
+{
+  "asset_type": "eip155:50/erc20:0xfa2958cb79b0491cc627c1557f441ef849ca8eb1",
+  "notabene_asset": "USDC-XDC",
+  "notabene_description": "USDC (xinfin)",
+  "decimals": "6",
+  "coingecko_id": "usd-coin",
+  "notabene_network": "xinfin",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_asset": "USDC",
+  "chainalysis_network": "XinFin",
+  "coinmarketcap_id": "3408"
+}
