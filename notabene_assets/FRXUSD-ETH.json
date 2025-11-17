@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:1/erc20:0xcacd6fd266af91b8aed52accc382b4e165586e29",
+  "notabene_asset": "FRXUSD-ETH",
+  "notabene_description": "FRXUSD (ethereum)",
+  "notabene_network": "ethereum",
+  "coingecko_id": "frax-usd",
+  "decimals": "18"
+}
