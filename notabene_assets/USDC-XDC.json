@@ -1,5 +1,5 @@
 {
-  "asset_type": "eip155:50/erc20:0xfa2958cb79b0491cc627c1557f441ef849ca8eb1",
+  "asset_type": "eip155:50/xrc20:0xfa2958cb79b0491cc627c1557f441ef849ca8eb1",
   "notabene_asset": "USDC-XDC",
   "notabene_description": "USDC (xinfin)",
   "decimals": "6",
