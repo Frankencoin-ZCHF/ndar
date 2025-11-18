@@ -4,5 +4,6 @@
   "notabene_description": "K (solana)",
   "notabene_network": "solana",
   "coingecko_id": "sidekick",
-  "decimals": "9"
+  "decimals": "9",
+  "coinmarketcap_id": "37617"
 }

@@ -4,5 +4,6 @@
   "notabene_description": "SWFTC (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "swftcoin",
-  "decimals": "8"
+  "decimals": "8",
+  "coinmarketcap_id": "2341"
 }

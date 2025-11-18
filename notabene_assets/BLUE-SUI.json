@@ -4,5 +4,6 @@
   "notabene_description": "BLUE (sui)",
   "notabene_network": "sui",
   "coingecko_id": "bluefin",
-  "decimals": "9"
+  "decimals": "9",
+  "coinmarketcap_id": "8724"
 }

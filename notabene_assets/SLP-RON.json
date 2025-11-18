@@ -7,5 +7,6 @@
   "notabene_network": "ronin",
   "chainalysis_asset": "SLP",
   "chainalysis_network": "Ronin",
-  "merkle_blockchain": "107"
+  "merkle_blockchain": "107",
+  "coinmarketcap_id": "5824"
 }

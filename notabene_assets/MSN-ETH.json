@@ -4,5 +4,6 @@
   "notabene_description": "MSN (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "meson-network",
-  "decimals": "18"
+  "decimals": "18",
+  "coinmarketcap_id": "27026"
 }

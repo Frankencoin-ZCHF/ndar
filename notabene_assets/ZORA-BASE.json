@@ -4,5 +4,6 @@
   "notabene_description": "ZORA (base)",
   "notabene_network": "base",
   "coingecko_id": "zora",
-  "decimals": "18"
+  "decimals": "18",
+  "coinmarketcap_id": "35931"
 }

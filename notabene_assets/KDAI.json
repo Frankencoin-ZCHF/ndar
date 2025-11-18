@@ -4,5 +4,6 @@
   "notabene_description": "Klaytn Dai",
   "decimals": "18",
   "coingecko_id": "klaytn-dai",
-  "notabene_network": "klay-token"
+  "notabene_network": "klay-token",
+  "coinmarketcap_id": "4943"
 }

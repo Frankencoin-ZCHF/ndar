@@ -5,5 +5,6 @@
   "notabene_network": "solana",
   "coingecko_id": "virtual-protocol",
   "decimals": "9",
-  "scorechain_blockchain": "SOLANA"
+  "scorechain_blockchain": "SOLANA",
+  "coinmarketcap_id": "29420"
 }

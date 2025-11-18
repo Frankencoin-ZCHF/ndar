@@ -4,5 +4,6 @@
   "notabene_description": "BLESS (solana)",
   "notabene_network": "solana",
   "coingecko_id": "bless-2",
-  "decimals": "9"
+  "decimals": "9",
+  "coinmarketcap_id": "38466"
 }

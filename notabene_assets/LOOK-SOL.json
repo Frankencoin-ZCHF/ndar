@@ -4,5 +4,6 @@
   "notabene_description": "LOOK (solana)",
   "notabene_network": "solana",
   "coingecko_id": "look",
-  "decimals": "9"
+  "decimals": "9",
+  "coinmarketcap_id": "38308"
 }

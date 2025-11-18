@@ -4,5 +4,6 @@
   "notabene_description": "CORN (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "corn-3",
-  "decimals": "18"
+  "decimals": "18",
+  "coinmarketcap_id": "36164"
 }

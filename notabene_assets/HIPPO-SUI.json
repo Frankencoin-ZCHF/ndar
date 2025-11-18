@@ -4,5 +4,6 @@
   "notabene_description": "HIPPO (sui)",
   "notabene_network": "sui",
   "coingecko_id": "sudeng",
-  "decimals": "9"
+  "decimals": "9",
+  "coinmarketcap_id": "33258"
 }

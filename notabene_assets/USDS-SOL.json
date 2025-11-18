@@ -4,5 +4,6 @@
   "notabene_description": "USDS (solana)",
   "notabene_network": "solana",
   "coingecko_id": "usds",
-  "decimals": "6"
+  "decimals": "6",
+  "coinmarketcap_id": "33039"
 }

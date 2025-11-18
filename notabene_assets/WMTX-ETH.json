@@ -4,5 +4,6 @@
   "notabene_description": "WMTX (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "world-mobile-token",
-  "decimals": "6"
+  "decimals": "6",
+  "coinmarketcap_id": "13769"
 }

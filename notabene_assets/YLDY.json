@@ -11,5 +11,6 @@
   "crystal_currency": "eth",
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
-  "merkle_blockchain": "28"
+  "merkle_blockchain": "28",
+  "coinmarketcap_id": "10820"
 }

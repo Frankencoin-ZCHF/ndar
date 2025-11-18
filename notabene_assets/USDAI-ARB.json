@@ -7,5 +7,6 @@
   "notabene_network": "arbitrum-one",
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
-  "chainalysis_asset": "USDAI"
+  "chainalysis_asset": "USDAI",
+  "coinmarketcap_id": "38562"
 }

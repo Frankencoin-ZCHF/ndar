@@ -9,5 +9,6 @@
   "chainalysis_network": "Optimism",
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
-  "merkle_blockchain": "16"
+  "merkle_blockchain": "16",
+  "coinmarketcap_id": "4943"
 }

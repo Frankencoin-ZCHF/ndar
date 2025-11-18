@@ -6,5 +6,6 @@
   "coingecko_id": "sweatcoin",
   "decimals": "18",
   "chainalysis_asset": "SWEAT",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "21351"
 }

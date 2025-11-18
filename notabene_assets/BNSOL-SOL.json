@@ -4,5 +4,6 @@
   "notabene_description": "BNSOL (solana)",
   "notabene_network": "solana",
   "coingecko_id": "binance-staked-sol",
-  "decimals": "9"
+  "decimals": "9",
+  "coinmarketcap_id": "32882"
 }

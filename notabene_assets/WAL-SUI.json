@@ -4,5 +4,6 @@
   "notabene_description": "WAL (sui)",
   "notabene_network": "sui",
   "coingecko_id": "walrus-2",
-  "decimals": "9"
+  "decimals": "9",
+  "coinmarketcap_id": "36119"
 }

@@ -4,5 +4,6 @@
   "notabene_description": "LINK (avalanche)",
   "notabene_network": "avalanche",
   "coingecko_id": "chainlink",
-  "decimals": "18"
+  "decimals": "18",
+  "coinmarketcap_id": "1975"
 }

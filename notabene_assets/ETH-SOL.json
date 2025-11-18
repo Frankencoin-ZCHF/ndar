@@ -8,5 +8,6 @@
   "chainalysis_asset": "ETH",
   "chainalysis_network": "Solana",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "coinmarketcap_id": "2396"
 }

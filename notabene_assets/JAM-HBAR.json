@@ -9,5 +9,6 @@
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "JAM",
   "chainalysis_network": "Hedera",
-  "merkle_blockchain": "14"
+  "merkle_blockchain": "14",
+  "coinmarketcap_id": "11420"
 }

@@ -4,5 +4,6 @@
   "notabene_description": "OL (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "open-loot",
-  "decimals": "18"
+  "decimals": "18",
+  "coinmarketcap_id": "34034"
 }

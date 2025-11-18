@@ -10,5 +10,6 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "merkle_blockchain": "10",
-  "scorechain_blockchain": "TRON"
+  "scorechain_blockchain": "TRON",
+  "coinmarketcap_id": "16086"
 }

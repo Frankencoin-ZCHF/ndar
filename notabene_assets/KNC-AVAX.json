@@ -12,5 +12,6 @@
   "crystal_id": "272",
   "crystal_currency": "avax",
   "merkle_blockchain": "25",
-  "scorechain_blockchain": "AVALANCHE"
+  "scorechain_blockchain": "AVALANCHE",
+  "coinmarketcap_id": "11329"
 }

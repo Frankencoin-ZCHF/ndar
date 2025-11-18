@@ -4,5 +4,6 @@
   "notabene_description": "SAHARA (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "sahara-ai",
-  "decimals": "18"
+  "decimals": "18",
+  "coinmarketcap_id": "36671"
 }

@@ -4,5 +4,6 @@
   "notabene_description": "SLN (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "smart-layer-network",
-  "decimals": "18"
+  "decimals": "18",
+  "coinmarketcap_id": "29482"
 }

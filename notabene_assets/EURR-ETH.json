@@ -5,5 +5,6 @@
   "notabene_network": "ethereum",
   "coingecko_id": "stablr-euro",
   "decimals": "6",
-  "scorechain_blockchain": "ETHEREUM"
+  "scorechain_blockchain": "ETHEREUM",
+  "coinmarketcap_id": "29042"
 }

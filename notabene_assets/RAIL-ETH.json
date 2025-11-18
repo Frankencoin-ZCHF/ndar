@@ -4,5 +4,6 @@
   "notabene_description": "RAIL (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "railgun",
-  "decimals": "18"
+  "decimals": "18",
+  "coinmarketcap_id": "10854"
 }

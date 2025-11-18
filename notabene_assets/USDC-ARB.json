@@ -11,5 +11,6 @@
   "chainalysis_network": "Arbitrum",
   "crystal_id": "376",
   "crystal_currency": "arb",
-  "merkle_blockchain": "17"
+  "merkle_blockchain": "17",
+  "coinmarketcap_id": "3408"
 }

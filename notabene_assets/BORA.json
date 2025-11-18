@@ -6,5 +6,6 @@
   "coingecko_id": "bora",
   "notabene_network": "klay-token",
   "crystal_id": "231",
-  "crystal_currency": "klay"
+  "crystal_currency": "klay",
+  "coinmarketcap_id": "3801"
 }

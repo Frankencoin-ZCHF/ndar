@@ -6,5 +6,6 @@
   "coingecko_id": "axie-infinity",
   "notabene_network": "harmony-shard-0",
   "chainalysis_asset": "AXS",
-  "chainalysis_network": "Harmony"
+  "chainalysis_network": "Harmony",
+  "coinmarketcap_id": "6783"
 }

@@ -4,5 +4,6 @@
   "notabene_description": "FITFI (avalanche)",
   "notabene_network": "avalanche",
   "coingecko_id": "step-app-fitfi",
-  "decimals": "18"
+  "decimals": "18",
+  "coinmarketcap_id": "19778"
 }

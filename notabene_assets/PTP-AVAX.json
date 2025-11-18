@@ -10,5 +10,6 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "merkle_blockchain": "25",
-  "scorechain_blockchain": "AVALANCHE"
+  "scorechain_blockchain": "AVALANCHE",
+  "coinmarketcap_id": "16231"
 }

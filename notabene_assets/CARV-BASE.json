@@ -4,5 +4,6 @@
   "notabene_description": "CARV (base)",
   "notabene_network": "base",
   "coingecko_id": "carv",
-  "decimals": "18"
+  "decimals": "18",
+  "coinmarketcap_id": "33372"
 }
