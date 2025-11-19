@@ -6,5 +6,6 @@
   "coingecko_id": "sbtc-2",
   "notabene_network": "stacks",
   "chainalysis_asset": "SBTC",
-  "chainalysis_network": "Stacks"
+  "chainalysis_network": "Stacks",
+  "coinmarketcap_id": "38906"
 }

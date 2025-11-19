@@ -4,5 +4,6 @@
   "notabene_description": "NOBODY (solana)",
   "notabene_network": "solana",
   "coingecko_id": "nobody-sausage",
-  "decimals": "9"
+  "decimals": "9",
+  "coinmarketcap_id": "36377"
 }

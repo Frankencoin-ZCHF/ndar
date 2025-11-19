@@ -4,5 +4,6 @@
   "notabene_description": "EURAU (base)",
   "notabene_network": "base",
   "coingecko_id": "allunity-eur",
-  "decimals": "6"
+  "decimals": "6",
+  "coinmarketcap_id": "37504"
 }

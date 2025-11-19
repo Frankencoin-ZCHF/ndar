@@ -4,5 +4,6 @@
   "notabene_description": "FLUID (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "instadapp",
-  "decimals": "18"
+  "decimals": "18",
+  "coinmarketcap_id": "10508"
 }

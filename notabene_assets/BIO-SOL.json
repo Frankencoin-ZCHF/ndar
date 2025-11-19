@@ -4,5 +4,6 @@
   "notabene_description": "BIO (solana)",
   "notabene_network": "solana",
   "coingecko_id": "bio-protocol",
-  "decimals": "9"
+  "decimals": "9",
+  "coinmarketcap_id": "34812"
 }

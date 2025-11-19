@@ -4,5 +4,6 @@
   "notabene_description": "SOON (solana)",
   "notabene_network": "solana",
   "coingecko_id": "soon-2",
-  "decimals": "9"
+  "decimals": "9",
+  "coinmarketcap_id": "36542"
 }

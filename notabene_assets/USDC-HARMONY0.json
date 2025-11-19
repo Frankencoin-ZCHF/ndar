@@ -8,5 +8,6 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "chainalysis_asset": "USDC",
-  "chainalysis_network": "Harmony"
+  "chainalysis_network": "Harmony",
+  "coinmarketcap_id": "3408"
 }

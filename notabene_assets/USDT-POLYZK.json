@@ -6,5 +6,6 @@
   "coingecko_id": "tether",
   "notabene_network": "polygon_zkevm",
   "chainalysis_asset": "USDT",
-  "chainalysis_network": "Polygon_ZKEVM"
+  "chainalysis_network": "Polygon_ZKEVM",
+  "coinmarketcap_id": "825"
 }

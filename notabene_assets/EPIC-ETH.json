@@ -4,5 +4,6 @@
   "notabene_description": "EPIC (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "epic-chain",
-  "decimals": "18"
+  "decimals": "18",
+  "coinmarketcap_id": "8615"
 }

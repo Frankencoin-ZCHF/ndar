@@ -4,5 +4,6 @@
   "notabene_description": "M2 Global Wealth Limited (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "m2-global-wealth-limited-mmx",
-  "decimals": "18"
+  "decimals": "18",
+  "coinmarketcap_id": "28506"
 }

@@ -4,5 +4,6 @@
   "notabene_description": "CLANKER (base)",
   "notabene_network": "base",
   "coingecko_id": "tokenbot-2",
-  "decimals": "18"
+  "decimals": "18",
+  "coinmarketcap_id": "34285"
 }

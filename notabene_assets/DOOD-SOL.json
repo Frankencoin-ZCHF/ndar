@@ -4,5 +4,6 @@
   "notabene_description": "DOOD (solana)",
   "notabene_network": "solana",
   "coingecko_id": "doodles",
-  "decimals": "9"
+  "decimals": "9",
+  "coinmarketcap_id": "35747"
 }

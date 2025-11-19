@@ -4,5 +4,6 @@
   "notabene_description": "FBTC (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "ignition-fbtc",
-  "decimals": "8"
+  "decimals": "8",
+  "coinmarketcap_id": "32306"
 }

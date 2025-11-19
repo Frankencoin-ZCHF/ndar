@@ -4,5 +4,6 @@
   "notabene_description": "LOFI (sui)",
   "notabene_network": "sui",
   "coingecko_id": "lofi-2",
-  "decimals": "9"
+  "decimals": "9",
+  "coinmarketcap_id": "34187"
 }

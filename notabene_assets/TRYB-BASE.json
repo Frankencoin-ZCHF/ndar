@@ -4,5 +4,6 @@
   "notabene_description": "TRYB (base)",
   "notabene_network": "base",
   "coingecko_id": "bilira",
-  "decimals": "6"
+  "decimals": "6",
+  "coinmarketcap_id": "5181"
 }

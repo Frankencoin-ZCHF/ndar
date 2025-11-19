@@ -4,5 +4,6 @@
   "notabene_description": "APEX (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "apex-token-2",
-  "decimals": "18"
+  "decimals": "18",
+  "coinmarketcap_id": "19843"
 }

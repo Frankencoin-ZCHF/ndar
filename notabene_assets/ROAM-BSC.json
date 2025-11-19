@@ -4,5 +4,6 @@
   "notabene_description": "ROAM (binance_smart_chain)",
   "notabene_network": "binance_smart_chain",
   "coingecko_id": "roam-token",
-  "decimals": "6"
+  "decimals": "6",
+  "coinmarketcap_id": "32088"
 }

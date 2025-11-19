@@ -4,5 +4,6 @@
   "notabene_description": "LVLY (base)",
   "notabene_network": "base",
   "coingecko_id": "lyvely",
-  "decimals": "18"
+  "decimals": "18",
+  "coinmarketcap_id": "32849"
 }

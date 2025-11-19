@@ -4,5 +4,6 @@
   "notabene_description": "NS (sui)",
   "notabene_network": "sui",
   "coingecko_id": "suins-token",
-  "decimals": "6"
+  "decimals": "6",
+  "coinmarketcap_id": "32942"
 }

@@ -6,5 +6,6 @@
   "coingecko_id": "gods-unchained",
   "notabene_network": "immutablex",
   "chainalysis_asset": "gods",
-  "chainalysis_network": "ImmutableX"
+  "chainalysis_network": "ImmutableX",
+  "coinmarketcap_id": "10631"
 }

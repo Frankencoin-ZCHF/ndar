@@ -4,5 +4,6 @@
   "notabene_description": "CBBTC (base)",
   "notabene_network": "base",
   "coingecko_id": "coinbase-wrapped-btc",
-  "decimals": "8"
+  "decimals": "8",
+  "coinmarketcap_id": "32994"
 }

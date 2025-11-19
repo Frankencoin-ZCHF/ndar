@@ -4,5 +4,6 @@
   "notabene_description": "ALCH (solana)",
   "notabene_network": "solana",
   "coingecko_id": "alchemist-ai",
-  "decimals": "6"
+  "decimals": "6",
+  "coinmarketcap_id": "34880"
 }

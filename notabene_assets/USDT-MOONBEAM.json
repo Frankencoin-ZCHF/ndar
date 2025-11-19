@@ -7,5 +7,6 @@
   "notabene_network": "moonbeam",
   "chainalysis_asset": "USDT",
   "chainalysis_network": "Moonbeam",
-  "merkle_blockchain": "50"
+  "merkle_blockchain": "50",
+  "coinmarketcap_id": "825"
 }

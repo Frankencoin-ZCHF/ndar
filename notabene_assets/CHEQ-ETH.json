@@ -4,5 +4,6 @@
   "notabene_description": "CHEQ (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "cheqd-network",
-  "decimals": "9"
+  "decimals": "9",
+  "coinmarketcap_id": "12256"
 }

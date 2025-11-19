@@ -4,5 +4,6 @@
   "notabene_description": "WAGMI (solana)",
   "notabene_network": "solana",
   "coingecko_id": "wagmi-6",
-  "decimals": "6"
+  "decimals": "6",
+  "coinmarketcap_id": "38656"
 }

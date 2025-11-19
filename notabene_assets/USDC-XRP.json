@@ -10,5 +10,6 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "merkle_blockchain": "4",
-  "scorechain_blockchain": "RIPPLE"
+  "scorechain_blockchain": "RIPPLE",
+  "coinmarketcap_id": "3408"
 }

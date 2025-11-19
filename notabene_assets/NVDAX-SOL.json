@@ -10,5 +10,6 @@
   "chainalysis_asset": "NVDAX",
   "chainalysis_network": "Solana",
   "merkle_blockchain": "24",
-  "scorechain_blockchain": "SOLANA"
+  "scorechain_blockchain": "SOLANA",
+  "coinmarketcap_id": "36992"
 }

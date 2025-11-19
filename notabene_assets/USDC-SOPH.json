@@ -4,5 +4,6 @@
   "notabene_description": "USDC (sophon)",
   "decimals": "6",
   "coingecko_id": "usd-coin",
-  "notabene_network": "sophon"
+  "notabene_network": "sophon",
+  "coinmarketcap_id": "3408"
 }

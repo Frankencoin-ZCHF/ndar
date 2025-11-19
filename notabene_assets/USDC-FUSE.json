@@ -6,5 +6,6 @@
   "coingecko_id": "usd-coin",
   "notabene_network": "fuse",
   "chainalysis_asset": "usdc",
-  "chainalysis_network": "Fuse"
+  "chainalysis_network": "Fuse",
+  "coinmarketcap_id": "3408"
 }

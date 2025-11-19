@@ -12,5 +12,6 @@
   "crystal_id": "557",
   "crystal_currency": "sol",
   "merkle_blockchain": "24",
-  "scorechain_blockchain": "SOLANA"
+  "scorechain_blockchain": "SOLANA",
+  "coinmarketcap_id": "16352"
 }

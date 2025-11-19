@@ -4,5 +4,6 @@
   "notabene_description": "SIGN (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "sign-global",
-  "decimals": "18"
+  "decimals": "18",
+  "coinmarketcap_id": "35600"
 }

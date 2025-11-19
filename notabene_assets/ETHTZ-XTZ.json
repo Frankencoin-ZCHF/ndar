@@ -10,5 +10,6 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "merkle_blockchain": "94",
-  "scorechain_blockchain": "TEZOS"
+  "scorechain_blockchain": "TEZOS",
+  "coinmarketcap_id": "1027"
 }

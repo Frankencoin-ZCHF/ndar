@@ -12,5 +12,6 @@
   "crystal_id": "134",
   "crystal_currency": "matic",
   "merkle_blockchain": "9",
-  "scorechain_blockchain": "POLYGON"
+  "scorechain_blockchain": "POLYGON",
+  "coinmarketcap_id": "6210"
 }

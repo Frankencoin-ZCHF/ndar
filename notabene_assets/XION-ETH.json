@@ -4,5 +4,6 @@
   "notabene_description": "XION (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "xion-2",
-  "decimals": "6"
+  "decimals": "6",
+  "coinmarketcap_id": "32089"
 }

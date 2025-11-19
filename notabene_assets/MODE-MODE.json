@@ -6,5 +6,6 @@
   "coingecko_id": "mode",
   "notabene_network": "mode",
   "chainalysis_asset": "MODE",
-  "chainalysis_network": "Mode"
+  "chainalysis_network": "Mode",
+  "coinmarketcap_id": "31016"
 }

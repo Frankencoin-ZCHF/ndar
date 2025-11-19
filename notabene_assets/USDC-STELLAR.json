@@ -11,5 +11,6 @@
   "chainalysis_network": "Stellar",
   "crystal_id": "10194",
   "crystal_currency": "xlm",
-  "merkle_blockchain": "13"
+  "merkle_blockchain": "13",
+  "coinmarketcap_id": "3408"
 }

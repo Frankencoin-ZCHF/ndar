@@ -4,5 +4,6 @@
   "notabene_description": "IAG (cardano)",
   "notabene_network": "cardano",
   "coingecko_id": "iagon",
-  "decimals": "6"
+  "decimals": "6",
+  "coinmarketcap_id": "11078"
 }

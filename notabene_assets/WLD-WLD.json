@@ -6,5 +6,6 @@
   "coingecko_id": "worldcoin-wld",
   "notabene_network": "worldchain",
   "elliptic_asset": "holistic",
-  "elliptic_blockchain": "holistic"
+  "elliptic_blockchain": "holistic",
+  "coinmarketcap_id": "13502"
 }

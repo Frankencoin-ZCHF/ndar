@@ -10,5 +10,6 @@
   "chainalysis_asset": "HTP",
   "chainalysis_network": "Binance_Smart_Chain",
   "merkle_blockchain": "8",
-  "scorechain_blockchain": "BSC"
+  "scorechain_blockchain": "BSC",
+  "coinmarketcap_id": "35229"
 }

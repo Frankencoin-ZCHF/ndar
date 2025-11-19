@@ -4,5 +4,6 @@
   "notabene_description": "SAROS (solana)",
   "notabene_network": "solana",
   "coingecko_id": "saros-finance",
-  "decimals": "6"
+  "decimals": "6",
+  "coinmarketcap_id": "29082"
 }

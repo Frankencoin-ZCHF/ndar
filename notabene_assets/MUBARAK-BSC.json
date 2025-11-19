@@ -4,5 +4,6 @@
   "notabene_description": "MUBARAK (binance_smart_chain)",
   "notabene_network": "binance_smart_chain",
   "coingecko_id": "mubarak",
-  "decimals": "18"
+  "decimals": "18",
+  "coinmarketcap_id": "36041"
 }

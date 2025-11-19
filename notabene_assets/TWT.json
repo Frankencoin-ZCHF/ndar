@@ -12,5 +12,6 @@
   "elliptic_asset": "holistic",
   "elliptic_blockchain": "holistic",
   "merkle_blockchain": "8",
-  "scorechain_blockchain": "BSC"
+  "scorechain_blockchain": "BSC",
+  "coinmarketcap_id": "5964"
 }

@@ -12,5 +12,6 @@
   "crystal_id": "150403",
   "crystal_currency": "eth",
   "merkle_blockchain": "1",
-  "scorechain_blockchain": "ETHEREUM"
+  "scorechain_blockchain": "ETHEREUM",
+  "coinmarketcap_id": "2539"
 }

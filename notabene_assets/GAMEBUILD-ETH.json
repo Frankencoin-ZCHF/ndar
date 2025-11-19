@@ -4,5 +4,6 @@
   "notabene_description": "GAME (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "gamebuild",
-  "decimals": "18"
+  "decimals": "18",
+  "coinmarketcap_id": "31246"
 }

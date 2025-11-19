@@ -6,5 +6,6 @@
   "coingecko_id": "kernel-2",
   "decimals": "18",
   "chainalysis_asset": "KERNEL",
-  "chainalysis_network": "Ethereum"
+  "chainalysis_network": "Ethereum",
+  "coinmarketcap_id": "36180"
 }

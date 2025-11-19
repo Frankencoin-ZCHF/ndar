@@ -4,5 +4,6 @@
   "notabene_description": "YUSD (ethereum)",
   "notabene_network": "ethereum",
   "coingecko_id": "aegis-yusd",
-  "decimals": "18"
+  "decimals": "18",
+  "coinmarketcap_id": "35976"
 }

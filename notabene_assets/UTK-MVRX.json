@@ -7,5 +7,6 @@
   "notabene_network": "multiversx",
   "chainalysis_asset": "UTK",
   "chainalysis_network": "Elrond",
-  "merkle_blockchain": "42"
+  "merkle_blockchain": "42",
+  "coinmarketcap_id": "2320"
 }
