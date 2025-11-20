@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:196/erc20:0x4ae46a509f6b1d9056937ba4500cb143933d2dc8",
+  "notabene_asset": "USDG-XLAYER",
+  "notabene_description": "Global Dollar (x_layer)",
+  "decimals": "6",
+  "coingecko_id": "global-dollar",
+  "notabene_network": "x_layer",
+  "coinmarketcap_id": "33793"
+}
