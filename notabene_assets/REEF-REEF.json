@@ -1,0 +1,9 @@
+{
+  "asset_type": "polkadot:7834781d38e4798d548e34ec947d19de/slip44:819",
+  "notabene_asset": "REEF-REEF",
+  "notabene_description": "Reef (reef)",
+  "decimals": "18",
+  "coingecko_id": "reef",
+  "notabene_network": "reef",
+  "coinmarketcap_id": "6951"
+}

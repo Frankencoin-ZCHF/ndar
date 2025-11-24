@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:42161/erc20:0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+  "notabene_asset": "USDT0-ARB",
+  "notabene_description": "USDT0 (arbitrum-one)",
+  "decimals": "6",
+  "coingecko_id": "usdt0",
+  "notabene_network": "arbitrum-one",
+  "chainalysis_asset": "USDT0",
+  "chainalysis_network": "Arbitrum",
+  "coinmarketcap_id": "38517"
+}

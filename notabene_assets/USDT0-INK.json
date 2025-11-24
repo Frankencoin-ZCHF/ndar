@@ -6,5 +6,6 @@
   "coingecko_id": "usdt0",
   "notabene_network": "ink",
   "chainalysis_asset": "USDT0",
-  "chainalysis_network": "Ink"
+  "chainalysis_network": "Ink",
+  "coinmarketcap_id": "38517"
 }

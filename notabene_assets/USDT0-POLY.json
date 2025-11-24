@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:137/erc20:0xc2132d05d31c914a87c6611c10748aeb04b58e8f",
+  "notabene_asset": "USDT0-POLY",
+  "notabene_description": "USDT0 (polygon)",
+  "decimals": "6",
+  "coingecko_id": "usdt0",
+  "notabene_network": "polygon",
+  "chainalysis_asset": "USDT0",
+  "chainalysis_network": "Polygon",
+  "coinmarketcap_id": "38517"
+}

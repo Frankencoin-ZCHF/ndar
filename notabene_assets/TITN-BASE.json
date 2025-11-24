@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:8453/erc20:0xe62bfbe57763ec24c0f130426f34dbce11fc5b06",
+  "notabene_asset": "TITN-BASE",
+  "notabene_description": "TITN (base)",
+  "notabene_network": "base",
+  "coingecko_id": "thor-wallet",
+  "decimals": "18"
+}
