@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:143/slip44:268435779",
+  "notabene_asset": "MON-MON",
+  "notabene_description": "Monad (monad)",
+  "decimals": "18",
+  "coingecko_id": "monad",
+  "notabene_network": "monad",
+  "coinmarketcap_id": "30495"
+}

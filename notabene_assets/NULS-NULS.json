@@ -1,0 +1,9 @@
+{
+  "asset_type": "nuls:1/slip44:8964",
+  "notabene_asset": "NULS-NULS",
+  "notabene_description": "Nuls (nuls)",
+  "decimals": "8",
+  "coingecko_id": "nuls",
+  "notabene_network": "nuls",
+  "coinmarketcap_id": "2092"
+}

@@ -1,0 +1,11 @@
+{
+  "asset_type": "eip155:196/erc20:0x779ded0c9e1022225f8e0630b35a9b54be713736",
+  "notabene_asset": "USDT0-XLAYER",
+  "notabene_description": "USDT0 (x_layer)",
+  "decimals": "6",
+  "coingecko_id": "usdt0",
+  "notabene_network": "x_layer",
+  "chainalysis_asset": "USDT0",
+  "chainalysis_network": "XLayer",
+  "coinmarketcap_id": "38517"
+}

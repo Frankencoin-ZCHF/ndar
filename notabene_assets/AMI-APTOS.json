@@ -1,0 +1,8 @@
+{
+  "asset_type": "aptos:mainnet/coins:0xb36527754eb54d7ff55daf13bcb54b42b88ec484bd6f0e3b2e0d1db169de6451",
+  "notabene_asset": "AMI-APTOS",
+  "notabene_description": "AMI (aptos)",
+  "notabene_network": "aptos",
+  "coingecko_id": "ami",
+  "decimals": "8"
+}

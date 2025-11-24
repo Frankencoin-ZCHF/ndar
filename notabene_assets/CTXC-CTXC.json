@@ -1,0 +1,9 @@
+{
+  "notabene_asset": "CTXC-CTXC",
+  "asset_type": "cortex:mainnet/native:ctxc",
+  "notabene_description": "Cortex (cortex)",
+  "decimals": "18",
+  "coingecko_id": "cortex",
+  "notabene_network": "cortex",
+  "coinmarketcap_id": "2638"
+}

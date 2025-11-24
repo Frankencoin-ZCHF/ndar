@@ -1,0 +1,8 @@
+{
+  "asset_type": "sui:mainnet/coin:0x8b449b4dc0f8c5f996734eaf23d36a5f6724e02e312a7e4af34bd0bb74de7b17",
+  "notabene_asset": "AIA-SUI",
+  "notabene_description": "AIA (sui)",
+  "notabene_network": "sui",
+  "coingecko_id": "aia",
+  "decimals": "9"
+}
