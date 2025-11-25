@@ -1,9 +1,0 @@
-{
-  "asset_type": "eip155:143/erc20:0x754704Bc059F8C67012fEd69BC8A327a5aafb603",
-  "notabene_asset": "USDT-MON",
-  "notabene_description": "Tether (monad)",
-  "decimals": "6",
-  "coingecko_id": "tether",
-  "notabene_network": "monad",
-  "coinmarketcap_id": "825"
-}
