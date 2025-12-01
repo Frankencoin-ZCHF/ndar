@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:42793/erc20:0x79052ab3c166d4899a1e0dd033ac3b379af0b1fd",
+  "notabene_asset": "XU3O8-ETHERLINK",
+  "notabene_description": "XU3O8 (etherlink)",
+  "decimals": "18",
+  "coingecko_id": "uranium",
+  "notabene_network": "etherlink"
+}

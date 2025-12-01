@@ -1,0 +1,18 @@
+{
+  "asset_type": "solana:5eykt4UsFv8P8NJdTREpY1vzqKqZKvdp/token:So11111111111111111111111111111111111111112",
+  "notabene_asset": "WSOL-SOL",
+  "notabene_description": "Wrapped Solana (solana)",
+  "decimals": "9",
+  "coingecko_id": "wrapped-solana",
+  "notabene_network": "solana",
+  "chainalysis_asset": "WSOL",
+  "coinmarketcap_id": "16116",
+  "coinfirm_asset_type": "SOL",
+  "elliptic_asset": "holistic",
+  "elliptic_blockchain": "holistic",
+  "chainalysis_network": "Solana",
+  "crystal_id": "0",
+  "crystal_currency": "sol",
+  "merkle_blockchain": "24",
+  "scorechain_blockchain": "SOLANA"
+}
