@@ -1,0 +1,9 @@
+{
+  "asset_type": "eip155:31612/erc20:0xdD468A1DDc392dcdbEf6db6e34E89AA338F9F186",
+  "notabene_asset": "MUSD-MEZO",
+  "notabene_description": "Mezo USD (mezo)",
+  "decimals": "18",
+  "coingecko_id": "mezo-usd",
+  "notabene_network": "mezo",
+  "coinmarketcap_id": "37163"
+}

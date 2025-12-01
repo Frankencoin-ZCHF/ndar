@@ -1,0 +1,8 @@
+{
+  "asset_type": "eip155:42161/erc20:0x0c880f6761f1af8d9aa9c466984b80dab9a8c9e8",
+  "notabene_asset": "PENDLE-ARB",
+  "notabene_description": "PENDLE (arbitrum-one)",
+  "notabene_network": "arbitrum-one",
+  "coingecko_id": "pendle",
+  "decimals": "18"
+}
