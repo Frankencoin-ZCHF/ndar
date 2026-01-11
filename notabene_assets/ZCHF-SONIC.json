@@ -1,0 +1,13 @@
+{
+	"asset_type": "eip155:146/erc20:0xd4dd9e2f021bb459d5a5f6c24c12fe09c5d45553",
+	"notabene_asset": "ZCHF-SONIC",
+	"notabene_description": "Frankencoin (sonic)",
+	"decimals": "18",
+	"coingecko_id": "frankencoin",
+	"notabene_network": "sonic",
+	"elliptic_asset": "holistic",
+	"elliptic_blockchain": "holistic",
+	"chainalysis_asset": "ZCHF",
+	"chainalysis_network": "Sonic",
+	"coinmarketcap_id": "31379"
+}
